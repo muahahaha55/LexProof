@@ -57,7 +57,7 @@ Intelligence and Law*, xem [publication-q1.md](publication-q1.md)) và **khóa l
 | 2 | Level 2: nhiều văn bản | Thứ bậc hiệu lực (cấp trên thắng cấp dưới, sau thắng trước), ngày hiệu lực, dẫn chiếu chéo; định lý liên kết mở rộng | chưa; mở theo ADR-0032 (2026-11-27) |
 | 3 | Mở rộng lõi hình thức | (a) ràng buộc giữa atom, chứng minh phép chiếu vẫn đúng khi có ràng buộc; (b) cách đọc là tham số, kết luận ∀/∃ theo cách đọc; (c) ngữ nghĩa cạnh kéo theo hoàn chỉnh | chưa |
 | 4 | Mở rộng dữ liệu | ≥ 3 văn bản khác lĩnh vực, có nhiều quyền; ≥ 300 khoản qua pipeline; dịch theo lô | chưa; Q3, Q5 đã chốt (ADR-0032, ADR-0033) |
-| 5 | Ground truth và độ trung thực | ≥ 2 người có chuyên môn luật gán nhãn độc lập, không xem bản nháp AI; kappa; bộ ca chuyên gia (FR12); đồng ý tham gia | chưa; có ≥ 2 người (Q2), bắt đầu ngay |
+| 5 | Ground truth và độ trung thực | ≥ 2 người có chuyên môn luật gán nhãn độc lập, không xem bản nháp AI; kappa; bộ ca chuyên gia (FR12); đồng ý tham gia | có ≥ 2 người (Q2); hướng dẫn `review/huong-dan-gan-nhan.md` và phiếu đồng ý `review/mau-dong-y-tham-gia.md` (2026-11-27); còn: phiếu tình huống mù |
 | 6 | Baseline và đánh giá | LLM hỏi thẳng; LLM có bước tự kiểm; LLM + SMT kiểu L4L. Precision/recall trên xung đột gieo vào và thật; chi phí duyệt; thời gian kernel | chưa |
 | 7 | Phát hiện có ý nghĩa | Xung đột hoặc mơ hồ được chuyên gia xác nhận, có trích điều khoản; nếu không có thì kết quả âm có lập luận | chưa |
 | 8 | Tái lập và công bố | Repo công khai, DOI Zenodo, phiên bản LLM và prompt; bài tiếng Anh 25–40 trang; khai báo dùng AI | chưa |
