@@ -2,8 +2,9 @@
 
 Lean 4 system that checks the logical consistency of legal texts.
 Graduation thesis project; research follow-up later. A journal paper has top
-priority (first target: Artificial Intelligence and Law); conferences are
-secondary. See `docs/publication-q1.md`.
+priority (first target: Artificial Intelligence and Law). An early
+conference paper (ICAIL 2027) is wanted before the thesis deadline, as
+long as it leaves new material for the journal. See `docs/publication-q1.md`.
 
 ## Scope
 - Level 1 only: consistency WITHIN a single document (conflicting obligation /
@@ -14,9 +15,11 @@ secondary. See `docs/publication-q1.md`.
   act and modality, exception that never fires). Reported apart; never part of
   the consistency conclusion; an item without a witness is «unknown», never a
   proven defect.
-- Level 2 (consistency ACROSS documents, hierarchy of legal force) is a later
-  extension. Do not implement it, but keep `doc_id`, document type and
-  effective date fields in schemas.
+- Level 2 (consistency ACROSS documents: hierarchy of legal force, later
+  wins over earlier, effective dates, cross-document references) is open
+  since ADR-0032. Until the linking theorem is extended to it, Level 2
+  results are candidates only, reported apart from Level 1 conclusions.
+  Design the `Core` extension in an ADR before writing code.
 - Domain: legal texts in general (Vietnamese). Not university training regulations.
 
 ## Top priority: correctness

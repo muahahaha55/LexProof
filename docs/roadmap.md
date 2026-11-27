@@ -54,10 +54,10 @@ Intelligence and Law*, xem [publication-q1.md](publication-q1.md)) và **khóa l
 | # | Đầu mục | Kết quả cần có | Trạng thái |
 |---|---|---|---|
 | 1 | Định vị nghiên cứu và câu hỏi nghiên cứu (RQ) | Một câu tuyên bố đóng góp; RQ1–RQ4; bảng so sánh với L4L, LexGuard, Yadamsuren 2025, Catala | bản nháp: `research-plan.md` |
-| 2 | Level 2: nhiều văn bản | Thứ bậc hiệu lực (cấp trên thắng cấp dưới, sau thắng trước), ngày hiệu lực, dẫn chiếu chéo; định lý liên kết mở rộng | chưa; **chờ quyết định Q1** |
+| 2 | Level 2: nhiều văn bản | Thứ bậc hiệu lực (cấp trên thắng cấp dưới, sau thắng trước), ngày hiệu lực, dẫn chiếu chéo; định lý liên kết mở rộng | chưa; mở theo ADR-0032 (2026-11-27) |
 | 3 | Mở rộng lõi hình thức | (a) ràng buộc giữa atom, chứng minh phép chiếu vẫn đúng khi có ràng buộc; (b) cách đọc là tham số, kết luận ∀/∃ theo cách đọc; (c) ngữ nghĩa cạnh kéo theo hoàn chỉnh | chưa |
-| 4 | Mở rộng dữ liệu | ≥ 3 văn bản khác lĩnh vực, có nhiều quyền; ≥ 300 khoản qua pipeline; dịch theo lô | chưa; chờ Q3, Q5 |
-| 5 | Ground truth và độ trung thực | ≥ 2 người có chuyên môn luật gán nhãn độc lập, không xem bản nháp AI; kappa; bộ ca chuyên gia (FR12); đồng ý tham gia | chưa; **nút thắt lớn nhất**, chờ Q2 |
+| 4 | Mở rộng dữ liệu | ≥ 3 văn bản khác lĩnh vực, có nhiều quyền; ≥ 300 khoản qua pipeline; dịch theo lô | chưa; Q3, Q5 đã chốt (ADR-0032, ADR-0033) |
+| 5 | Ground truth và độ trung thực | ≥ 2 người có chuyên môn luật gán nhãn độc lập, không xem bản nháp AI; kappa; bộ ca chuyên gia (FR12); đồng ý tham gia | chưa; có ≥ 2 người (Q2), bắt đầu ngay |
 | 6 | Baseline và đánh giá | LLM hỏi thẳng; LLM có bước tự kiểm; LLM + SMT kiểu L4L. Precision/recall trên xung đột gieo vào và thật; chi phí duyệt; thời gian kernel | chưa |
 | 7 | Phát hiện có ý nghĩa | Xung đột hoặc mơ hồ được chuyên gia xác nhận, có trích điều khoản; nếu không có thì kết quả âm có lập luận | chưa |
 | 8 | Tái lập và công bố | Repo công khai, DOI Zenodo, phiên bản LLM và prompt; bài tiếng Anh 25–40 trang; khai báo dùng AI | chưa |
@@ -75,13 +75,26 @@ Khóa luận (9) cần 2, 3, một phần 6 và dữ liệu mở rộng vừa ph
            └────────────────────────────────────────────► 9 Khóa luận
 ```
 
-**Quyết định đang chờ người phụ trách dự án:**
+**Quyết định Q1–Q5 (người phụ trách dự án trả lời 2026-11-27):**
 
-- **Q1.** Mở Level 2: `CLAUDE.md` hiện ghi «không làm Level 2». Khi đồng ý: sửa `CLAUDE.md` và viết một ADR mới.
-- **Q2.** Có ≥ 2 người có chuyên môn luật gán nhãn độc lập (ngoài Phong) không? Có ai đứng đồng tác giả không?
-- **Q3.** Kinh phí gọi API cho dịch theo lô, hay tiếp tục dán tay?
-- **Q4.** Hạn nộp khóa luận.
-- **Q5.** Văn bản thứ hai, thứ ba: nghị định hướng dẫn Luật 44 (cho Level 2), một luật khác lĩnh vực có nhiều quyền (cho Level 1 có nội dung), hay cả hai.
+- **Q1. Mở Level 2: có.** [ADR-0032](decisions/0032-open-level-2.md); `CLAUDE.md` đã sửa.
+- **Q2. Người gán nhãn: có ≥ 2 người** có chuyên môn luật ngoài Phong. Còn mở: ai đứng đồng tác giả (phải chốt trước khi nộp, ICAIL không cho đổi tác giả sau hạn).
+- **Q3. Dịch theo lô qua API: có kinh phí.** [ADR-0033](decisions/0033-api-batch-translation.md).
+- **Q4. Hạn khóa luận: khoảng 7 tháng (≈ cuối 06/2027).** Muốn có một bài hội nghị trong khoảng này; xem lịch dưới đây.
+- **Q5. Cả hai văn bản**: nghị định hướng dẫn Luật 44 (Level 2) và một luật khác lĩnh vực có nhiều quyền (Level 1). [ADR-0032](decisions/0032-open-level-2.md).
+
+**Lịch đến hạn khóa luận (đề xuất, 2026-11-27).** Hội nghị đích: **ICAIL 2027** (Vienna, 5–9/07/2027; nộp bài 28/01/2027;
+báo kết quả 19/04/2027). Chi tiết và rủi ro: [publication-q1.md](publication-q1.md) mục 6c.
+
+| Khoảng | Việc chính | Đầu mục |
+|---|---|---|
+| 28/11 – 15/12/2026 | Hướng dẫn gán nhãn + mẫu đồng ý; người gán bắt đầu trên Luật 44 (không xem bản nháp AI); chốt tác giả | 5 |
+| 28/11 – 31/12/2026 | Đường dịch API + chạy thử 30 khoản; baseline LLM hỏi thẳng (một mô hình đóng, một open-weights) | 4, 6 |
+| 01/01 – 28/01/2027 | Kappa, precision/recall trên Luật 44; viết bài ICAIL (short 5 trang hoặc long 10 trang tùy kết quả) | 6, 8 |
+| 02 – 04/2027 | ADR thiết kế Level 2 → mã → định lý liên kết; mã hóa nghị định hướng dẫn | 2, 3 |
+| 03 – 05/2027 | Luật thứ ba qua đường API; đánh giá mở rộng | 4, 6, 7 |
+| 05 – 06/2027 | Viết và nộp khóa luận | 9 |
+| sau 06/2027 | Bài tạp chí AI & Law: mở rộng bài ICAIL với Level 2, 3 văn bản, baseline đầy đủ | 8 |
 
 ## Tạm gác (không chặn lộ trình)
 

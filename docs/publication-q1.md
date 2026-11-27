@@ -156,6 +156,30 @@ bài có thể được chấp nhận sớm nhất vào năm 2028. Muốn sớm 
 - Gán nhãn: để giảm số người cần thiết, có thể cho **khoảng 20–30% khoản gán đôi** để tính kappa, phần còn lại một người gán, một người có chuyên môn
   cao hơn phân xử bất đồng. Phong có thể là một trong hai người **nếu** gán mà không thấy bản nháp AI. Tỉ lệ này là đề xuất của tôi, không phải chuẩn.
 
+## 6c. Bài hội nghị trước hạn khóa luận (chốt 2026-11-27)
+
+Người phụ trách dự án muốn có một bài hội nghị (trong nước hoặc quốc tế) trước hạn khóa luận (≈ 7 tháng, cuối 06/2027). Tạp chí
+vẫn là mục tiêu chính; bài hội nghị chỉ dùng Level 1 trên Luật 44, để Level 2, văn bản thứ hai, thứ ba và baseline đầy đủ cho bài tạp chí.
+
+**Đích: ICAIL 2027** (hội nghị chính của cộng đồng AI & Law, cùng cộng đồng với tạp chí). Tra trang CFP 2026-11-27:
+
+- Nộp 28/01/2027; rebuttal 18–25/03; báo kết quả 19/04; camera-ready 26/04; hội nghị 5–9/07/2027 tại Vienna. ICAIL nay họp hằng năm.
+- Long ≤ 10 trang, short ≤ 5 trang, demo ≤ 2 trang (gồm tài liệu tham khảo), mẫu ACM `sigconf`.
+- Phản biện ẩn danh hai chiều: không tên, không «our previous work», link mã qua dịch vụ ẩn danh; **không đăng preprint mở trước 19/04**.
+- Có đánh giá của người thì người gán phải có chuyên môn luật và phải báo kappa. Dùng LLM đóng qua API thì phải so với ít nhất
+  một mô hình open-weights cùng điều kiện. Không nhận bài «chỉ áp LLM có sẵn lên vài ca chọn tay».
+- Phải có tuyên bố đóng góp rõ và so sánh với công trình ở ICAIL, JURIX, tạp chí AI & Law.
+- **Phải có một tác giả dự trực tiếp tại Vienna** (từ xa chỉ khi đặc biệt) và phí open access ACM nếu trường không thuộc ACM Open.
+  Cần kiểm tra trường có trong danh sách ACM Open, và khả năng đi Áo (visa, kinh phí) trước khi đăng ký bài.
+- Không thêm hoặc bớt tác giả sau hạn nộp.
+
+**Đề xuất loại bài**: short paper nếu đến 01/2027 chỉ có kappa trên một phần Luật 44; long paper nếu có đủ nhãn, baseline và ít nhất
+một phát hiện được xác nhận. Demo 2 trang là phương án tối thiểu.
+
+**Dự phòng** nếu không đi được hoặc bị từ chối: workshop đi kèm ICAIL 2027 (hạn thường muộn hơn hội nghị chính; chưa tra); JURIX 2027
+(hạn thường khoảng tháng 9, sau hạn khóa luận). Hội nghị trong nước có kỷ yếu quốc tế (RIVF, SoICT, KSE) có hạn nộp khoảng tháng 8–9:
+năm 2026 RIVF hạn 15/09, SoICT hạn 25/09, tức đều sau hạn khóa luận. Cần tra lại khi có CFP 2027.
+
 ## 7. Câu hỏi cần bạn trả lời để chốt hướng
 
 1. Trường / quỹ tính Q1 theo SJR hay JCR, best quartile hay nhóm ngành? (Quyết định AI & Law có được tính Q1 không.)

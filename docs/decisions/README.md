@@ -47,6 +47,8 @@ Một quyết định có thể `Accepted` mà vẫn `Planned`: đã chốt làm
 | [0029](0029-act-entailment-edges.md) | Cạnh kéo theo giữa các hành vi (suy ra trong Lean, có chứng minh), duyệt theo nhu cầu; module gộp `Law44`; phiếu không mất hiệu lực khi bảng thuật ngữ chỉ thêm mục |
 | [0030](0030-drafting-defects.md) | Dấu hiệu lỗi soạn thảo (norm chết, norm thừa, ngoại lệ không kích hoạt) bằng chứng nhân do công cụ tìm, kernel kiểm; mở rộng phạm vi Level 1 ở mức Should |
 | [0031](0031-scope-down-for-thesis.md) | Thu gọn yêu cầu cho bản đồ án: FR4 Won't; FR5 đạt ở mức bộ in tất định; N5, N8, N9 xuống Should |
+| [0032](0032-open-level-2.md) | Mở Level 2 (thứ bậc, thời gian, dẫn chiếu chéo); thêm nghị định hướng dẫn Luật 44 và một luật khác lĩnh vực; kết quả Level 2 là ứng viên đến khi có định lý liên kết |
+| [0033](0033-api-batch-translation.md) | Dịch theo lô qua API; ranh giới tin cậy và bước duyệt không đổi; ghi model, prompt, tham số để tái lập |
 | [0026](0026-promote-reviewed-translation.md) | Đưa bản dịch đã duyệt vào `Laws` qua phiếu ghim sha256; module có định lý kernel; build hỏng thì hoàn tác |
 | [0025](0025-run-command-draft-path.md) | Một lệnh cho đường nháp: gộp bản dịch đã kiểm, chạy Lean, báo cáo nháp vào `eval/run/` |
 | [0024](0024-translation-manual-paste.md) | Bước dịch dán tay: LLM trả JSON, `check` từ chối bịa trích dẫn và khoản bị bỏ, bản nháp Lean nằm ngoài `Laws` |
