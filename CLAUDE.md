@@ -20,6 +20,14 @@ long as it leaves new material for the journal. See `docs/publication-q1.md`.
   since ADR-0032. Until the linking theorem is extended to it, Level 2
   results are candidates only, reported apart from Level 1 conclusions.
   Design the `Core` extension in an ADR before writing code.
+- Focus of the project: verification and repair proposals (ADR-0034):
+  (b) repair of the encoding, where the kernel proves the patch valid, fixing
+  the triggering case, local and non-regressing before a human reviews it;
+  (c) amendment proposals for the legal text, each with a kernel proof that
+  the conflict is gone and the exact list of situations whose outcome
+  changes. The tool never picks an amendment; proposals never enter `Laws`.
+  A chatbot is only an interface for lawyers, not a contribution: do not
+  design or build it before Level 2 is done.
 - Domain: legal texts in general (Vietnamese). Not university training regulations.
 
 ## Top priority: correctness

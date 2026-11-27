@@ -58,10 +58,11 @@ Chi tiết thiết kế: [design-core.md](design-core.md). Ma trận truy vết:
 ### FR4 — Sửa lỗi có giới hạn
 - **Phát biểu**: Hệ thống phải thử sửa lỗi dịch tối đa N vòng, sau đó đánh dấu
   điều khoản là "not encoded".
-- **Ưu tiên**: ~~Must~~ **Won't (bản đồ án)**, [ADR-0031](decisions/0031-scope-down-for-thesis.md)
+- **Ưu tiên**: ~~Must~~ ~~Won't (bản đồ án)~~ **Should (giai đoạn 2)**, [ADR-0031](decisions/0031-scope-down-for-thesis.md), mở lại bởi [ADR-0034](decisions/0034-repair-scope.md)
 - **AC**: Không điều khoản nào bị loại bỏ mà không có bản ghi lý do.
 - **Kiểm chứng**: Test
-- **Trạng thái**: **Won't (bản đồ án)**. Không có dịch tự động nên không có vòng sửa tự động; dịch lại khi người duyệt bác do người làm (Điều 32 lần 2, Điều 5 lần 3). AC vẫn đúng: khoản không mã hóa luôn có lý do (`notEncoded`, lý do bác ghi vào module).
+- **AC bổ sung (ADR-0034)**: bản sửa chỉ tới người duyệt khi kernel đã chứng minh S1 hợp lệ, S2 đúng ca kích hoạt, S3 cục bộ ngoài vùng khai báo, S4 không lùi.
+- **Trạng thái**: **Planned** (giai đoạn 2, sau ADR-0033 và nhãn chuyên gia). Trước đó: Won't (bản đồ án). Không có dịch tự động nên không có vòng sửa tự động; dịch lại khi người duyệt bác do người làm (Điều 32 lần 2, Điều 5 lần 3). AC vẫn đúng: khoản không mã hóa luôn có lý do (`notEncoded`, lý do bác ghi vào module).
 
 ### FR5 — Dịch ngược để đối chiếu
 - **Phát biểu**: Hệ thống phải diễn đạt lại mỗi `Norm` thành tiếng Việt để
@@ -203,6 +204,16 @@ Chi tiết thiết kế: [design-core.md](design-core.md). Ma trận truy vết:
   322 cặp không bao trùm, 5 ngoại lệ có kích hoạt; 1 mục «không biết» (ngoại lệ của norm 15.2).
 
 ---
+
+### FR15 — Đề xuất sửa văn bản
+- **Phát biểu**: Với một xung đột có chứng minh hoặc một dấu hiệu lỗi soạn thảo có chứng nhân, hệ thống sinh các phương án sửa
+  văn bản từ một tập toán tử đóng (thêm ưu tiên, thêm ngoại lệ, thu hẹp điều kiện, sửa đích dẫn chiếu), mỗi phương án kèm chứng
+  minh kernel rằng xung đột đó hết và không sinh xung đột mới trên phần đã mã hóa, cùng danh sách tình huống đổi kết quả.
+- **Ưu tiên**: Should (giai đoạn 2)
+- **AC**: Không phương án nào được báo mà thiếu chứng minh; công cụ không chọn và không xếp hạng phương án theo giá trị pháp lý;
+  phương án không vào `Laws`; kết luận chỉ ở dạng «hết xung đột trên phần đã mã hóa».
+- **Kiểm chứng**: Test trên xung đột gieo (`eval/mutation/`); người có chuyên môn luật đánh giá phương án
+- **Trạng thái**: **Planned** ([ADR-0034](decisions/0034-repair-scope.md)); cần ADR thiết kế trước khi viết mã.
 
 ## 2. Yêu cầu phi chức năng
 

@@ -13,6 +13,12 @@ Chuẩn tạp chí và khoảng cách: [publication-q1.md](publication-q1.md). C
 
 Phần trong ngoặc vuông chỉ điền được sau đầu mục 5 và 7 của roadmap.
 
+**Mở rộng tuyên bố (2026-11-27, [ADR-0034](decisions/0034-repair-scope.md)).** Trọng tâm của đề tài là **kiểm chứng và đề xuất
+sửa**. Ngoài việc tìm xung đột, LexProof (b) sửa bản mã hóa khi dịch sai, với bản sửa được kernel chứng minh là hợp lệ, đúng ca
+kích hoạt, cục bộ và không lùi trước khi tới người duyệt; và (c) đề xuất nhiều phương án sửa văn bản cho một xung đột, mỗi phương
+án kèm chứng minh hết xung đột và danh sách chính xác các tình huống đổi kết quả, để luật sư chọn. Chatbot chỉ là giao diện, để
+sau Level 2, không phải đóng góp.
+
 ## 2. Khoảng trống
 
 Theo [related-work.md](related-work.md), mục 3:
@@ -35,6 +41,8 @@ Cái mới phải nằm ở: **độ trung thực có bằng chứng**, **xung �
 | RQ2 | Bao nhiêu xung đột phụ thuộc cách đọc: đứng vững dưới mọi cách đọc đã liệt kê, so với chỉ dưới một số cách? | 3(b), 5 | tỉ lệ ∀ / ∃; số câu hỏi phân biệt cần để chốt cách đọc |
 | RQ3 | So với LLM hỏi thẳng, LLM có bước tự kiểm, và LLM + SMT kiểu L4L, LexProof khác thế nào về độ chính xác và về tính kiểm chứng được? | 6 | precision/recall trên xung đột gieo vào và xung đột thật; tỉ lệ kết luận có chứng minh |
 | RQ4 | Độ trung thực và chi phí duyệt: quy trình duyệt bắt được bao nhiêu lỗi dịch gieo vào, tốn bao nhiêu thời gian cho mỗi khoản? | 5, 6 | số đột biến bị bắt; phút mỗi khoản; kappa giữa người gán nhãn |
+| RQ5 | Sửa bản mã hóa (b): với lỗi dịch gieo vào và bất đồng với nhãn chuyên gia, vòng sửa có chứng minh S1–S4 sửa được bao nhiêu, sau bao nhiêu vòng, và người duyệt chấp nhận bao nhiêu bản sửa? | 4, 5, 10 | tỉ lệ sửa được; số vòng; tỉ lệ người duyệt chấp nhận; kích thước vùng thay đổi |
+| RQ6 | Đề xuất sửa văn bản (c): trên xung đột gieo và xung đột thật, luật sư thấy bao nhiêu phương án chấp nhận được, và danh sách tình huống đổi kết quả có giúp họ chọn không? | 5, 7, 11 | tỉ lệ phương án chấp nhận được; phương án được chọn; đồng thuận giữa luật sư |
 
 ## 4. Thiết kế đánh giá (bản nháp)
 

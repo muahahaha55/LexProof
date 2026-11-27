@@ -53,7 +53,7 @@ Intelligence and Law*, xem [publication-q1.md](publication-q1.md)) và **khóa l
 
 | # | Đầu mục | Kết quả cần có | Trạng thái |
 |---|---|---|---|
-| 1 | Định vị nghiên cứu và câu hỏi nghiên cứu (RQ) | Một câu tuyên bố đóng góp; RQ1–RQ4; bảng so sánh với L4L, LexGuard, Yadamsuren 2025, Catala | bản nháp: `research-plan.md` |
+| 1 | Định vị nghiên cứu và câu hỏi nghiên cứu (RQ) | Một câu tuyên bố đóng góp; RQ1–RQ6; bảng so sánh với L4L, LexGuard, Yadamsuren 2025, Catala | bản nháp: `research-plan.md` |
 | 2 | Level 2: nhiều văn bản | Thứ bậc hiệu lực (cấp trên thắng cấp dưới, sau thắng trước), ngày hiệu lực, dẫn chiếu chéo; định lý liên kết mở rộng | chưa; mở theo ADR-0032 (2026-11-27) |
 | 3 | Mở rộng lõi hình thức | (a) ràng buộc giữa atom, chứng minh phép chiếu vẫn đúng khi có ràng buộc; (b) cách đọc là tham số, kết luận ∀/∃ theo cách đọc; (c) ngữ nghĩa cạnh kéo theo hoàn chỉnh | chưa |
 | 4 | Mở rộng dữ liệu | ≥ 3 văn bản khác lĩnh vực, có nhiều quyền; ≥ 300 khoản qua pipeline; dịch theo lô | chưa; Q3, Q5 đã chốt (ADR-0032, ADR-0033) |
@@ -62,10 +62,14 @@ Intelligence and Law*, xem [publication-q1.md](publication-q1.md)) và **khóa l
 | 7 | Phát hiện có ý nghĩa | Xung đột hoặc mơ hồ được chuyên gia xác nhận, có trích điều khoản; nếu không có thì kết quả âm có lập luận | chưa |
 | 8 | Tái lập và công bố | Repo công khai, DOI Zenodo, phiên bản LLM và prompt; bài tiếng Anh 25–40 trang; khai báo dùng AI | chưa |
 | 9 | Khóa luận | Báo cáo dự án làm nền, cộng chương cho đầu mục 2, 3, 6; bảo vệ | dàn ý: `thesis-outline.md` |
+| 10 | Sửa bản mã hóa (b) | Vòng sửa Loop A: LLM đề xuất, kernel chứng minh S1 hợp lệ, S2 đúng ca, S3 cục bộ, S4 không lùi, rồi người duyệt; tối đa N vòng (FR4) | chưa; ADR-0034; cần 4 (API) và 5 (nhãn); ADR thiết kế trước |
+| 11 | Đề xuất sửa văn bản (c) | Tập toán tử đóng; mỗi phương án có chứng minh hết xung đột và danh sách tình huống đổi kết quả; luật sư đánh giá (FR15) | chưa; ADR-0034; khảo sát norm change trước, ADR thiết kế trước |
 
 **Thứ tự.** Làm ngay và song song: 1 (viết) và 5 (tìm người, chậm nhất, không phụ thuộc mã). Phần kỹ thuật chính: 2 rồi 3;
 Level 2 trước vì là đường ngắn nhất tới một phát hiện thật (ví dụ Luật 44 với nghị định hướng dẫn). Sau đó 4 → 6 → 7 → 8.
 Khóa luận (9) cần 2, 3, một phần 6 và dữ liệu mở rộng vừa phải; bài Q1 cần đủ 5, 6, 7.
+**Trọng tâm (ADR-0034): kiểm chứng và đề xuất sửa.** 10 làm sau 4 và 5; 11 cần xung đột (gieo trước, thật sau). Khóa luận cần ít
+nhất 10 và một phần 11 trên xung đột gieo. Chatbot (giao diện cho luật sư) không thuộc lộ trình này: chỉ bàn tới khi 2 xong.
 
 ```
 1 Định vị ──► quyết định 2 và 3 làm đến đâu

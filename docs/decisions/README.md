@@ -49,6 +49,7 @@ Một quyết định có thể `Accepted` mà vẫn `Planned`: đã chốt làm
 | [0031](0031-scope-down-for-thesis.md) | Thu gọn yêu cầu cho bản đồ án: FR4 Won't; FR5 đạt ở mức bộ in tất định; N5, N8, N9 xuống Should |
 | [0032](0032-open-level-2.md) | Mở Level 2 (thứ bậc, thời gian, dẫn chiếu chéo); thêm nghị định hướng dẫn Luật 44 và một luật khác lĩnh vực; kết quả Level 2 là ứng viên đến khi có định lý liên kết |
 | [0033](0033-api-batch-translation.md) | Dịch theo lô qua API; ranh giới tin cậy và bước duyệt không đổi; ghi model, prompt, tham số để tái lập |
+| [0034](0034-repair-scope.md) | Trọng tâm là kiểm chứng và đề xuất sửa: sửa bản mã hóa có chứng minh S1–S4 (mở lại FR4), đề xuất sửa văn bản có chứng minh (FR15); chatbot chỉ là giao diện, sau Level 2 |
 | [0026](0026-promote-reviewed-translation.md) | Đưa bản dịch đã duyệt vào `Laws` qua phiếu ghim sha256; module có định lý kernel; build hỏng thì hoàn tác |
 | [0025](0025-run-command-draft-path.md) | Một lệnh cho đường nháp: gộp bản dịch đã kiểm, chạy Lean, báo cáo nháp vào `eval/run/` |
 | [0024](0024-translation-manual-paste.md) | Bước dịch dán tay: LLM trả JSON, `check` từ chối bịa trích dẫn và khoản bị bỏ, bản nháp Lean nằm ngoài `Laws` |
