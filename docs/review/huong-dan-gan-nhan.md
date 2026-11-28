@@ -31,7 +31,7 @@ Không có câu trả lời nào được coi là đúng trước khi bạn tr�
 
 ## 3. Nhiệm vụ 1: trả lời tình huống
 
-Phiếu `phieu-tinh-huong-A?.md` có khoảng 100 tình huống, thứ tự đã xáo, phiếu của mỗi người xáo khác nhau. Mỗi tình huống mô tả
+Phiếu `phieu-tinh-huong-A?.md` có 70 tình huống (đợt 1), thứ tự đã xáo, phiếu của mỗi người xáo khác nhau. Mỗi tình huống mô tả
 một người làm (hoặc không làm) một việc trong một hoàn cảnh cụ thể, rồi hỏi: **theo Luật 44, việc đó có địa vị pháp lý gì?**
 
 Chọn **đúng một** nhãn:
@@ -111,13 +111,13 @@ Bạn **không** nhận và không nên tìm: kho mã của dự án, các phi�
 
 | Nhiệm vụ | Ước lượng | Hạn nộp đề xuất |
 |---|---|---|
-| 1. ~100 tình huống | 5–6 giờ | 15/01/2027 |
+| 1. 70 tình huống | 3,5–4,5 giờ | 15/01/2027 |
 | 1b. 15 tình huống tự viết | 1,5–2 giờ | 15/01/2027 |
 | 2. Đọc toàn văn, tìm mâu thuẫn | 3–5 giờ | 15/01/2027 |
 | 3. Đánh giá ứng viên | 2–4 giờ | 15/02/2027 |
 | Thảo luận bất đồng | 1–2 giờ | 28/02/2027 |
 
-Tổng khoảng 13–19 giờ mỗi người. Ước lượng này chưa được đo; số giờ thật bạn ghi lại sẽ thay nó.
+Tổng khoảng 11–17 giờ mỗi người. Ước lượng này chưa được đo; số giờ thật bạn ghi lại sẽ thay nó.
 
 ## 9. Dữ liệu của bạn
 

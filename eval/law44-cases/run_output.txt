@@ -1,0 +1,71 @@
+UNMENTIONED	
+R	L01	inScope	forbidden	Điều 5:5.1
+R	L02	inScope	forbidden	Điều 5:5.2
+R	L03	inScope	noNormApplies	
+R	L04	inScope	forbidden	Điều 5:5.3a
+R	L05	inScope	forbidden	Điều 5:5.3b
+R	L06	inScope	forbidden	Điều 5:5.3c
+R	L07	inScope	forbidden	Điều 5:5.4
+R	L08	inScope	forbidden	Điều 5:5.5
+R	L09	inScope	noNormApplies	
+R	L10	inScope	forbidden	Điều 5:5.5
+R	L11	inScope	forbidden	Điều 5:5.6
+R	L12	inScope	forbidden	Điều 5:5.7
+R	L13	inScope	forbidden	Điều 5:5.8
+R	L14	inScope	forbidden	Điều 5:5.9.i
+R	L15	inScope	forbidden	Điều 5:5.9.ii
+R	L16	outOfScope:Điều 11	noNormApplies	
+R	L17	inScope	forbidden	Điều 5:5.10
+R	L18	inScope	noNormApplies	
+R	L19	inScope	forbidden	Điều 5:5.11.i
+R	L20	inScope	noNormApplies	
+R	L21	inScope	noNormApplies	
+R	L22	inScope	forbidden	Điều 5:5.11.ii
+R	L23	inScope	forbidden	Điều 5:5.12.i.b
+R	L24	inScope	forbidden	Điều 5:5.12.i.c
+R	L25	outOfScope:Điều 18	forbidden	Điều 18:18.1
+R	L26	inScope	forbidden	Điều 10:10.1
+R	L27	inScope	noNormApplies	
+R	L28	inScope	forbidden	Điều 10:10.6
+R	L29	inScope	noNormApplies	
+R	L30	outOfScope:Điều 10 khoản 7	noNormApplies	
+R	L31	inScope	forbidden	Điều 12:12.3.c.ii
+R	L32	inScope	noNormApplies	
+R	L33	inScope	noNormApplies	
+R	L34	inScope	forbidden	Điều 12:12.4
+R	L35	inScope	forbidden	Điều 12:12.3.b
+R	L36	inScope	forbidden	Điều 12:12.5
+R	L37	inScope	forbidden	Điều 12:12.2.b
+R	L38	inScope	forbidden	Điều 12:12.2.a
+R	L39	inScope	forbidden	Điều 13:13.1
+R	L40	inScope	forbidden	Điều 13:13.2
+R	L41	inScope	noNormApplies	
+R	L42	outOfScope:Điều 13	noNormApplies	
+R	L43	outOfScope:Điều 14	forbidden	Điều 14:14.1
+R	L44	inScope	explicitlyPermitted	Điều 15:15.1.p
+R	L45	inScope	forbidden	Điều 15:15.1
+R	L46	inScope	explicitlyPermitted	Điều 15:15.4.p
+R	L47	inScope	noNormApplies	
+R	L48	inScope	forbidden	Điều 16:16.4
+R	L49	inScope	noNormApplies	
+R	L50	outOfScope:Điều 17 khoản 1	forbidden	Điều 17:17.1
+R	L51	outOfScope:Điều 17 khoản 1	noNormApplies	
+R	L52	inScope	forbidden	Điều 19:19.1
+R	L53	inScope	noNormApplies	
+R	L54	inScope	forbidden	Điều 19:19.3
+R	L55	inScope	noNormApplies	
+R	L56	inScope	required	Điều 20:20.2
+R	L57	inScope	forbidden	Điều 21:21.1
+R	L58	inScope	required	Điều 32:32.5.i
+R	L59	inScope	explicitlyPermitted	Điều 32:32.5.ii
+R	L60	inScope	noNormApplies	
+R	L61	inScope	forbidden	Điều 32:32.7
+R	L62	inScope	noNormApplies	
+R	L63	inScope	noNormApplies	
+R	L64	inScope	required	Điều 32:32.6.i
+R	L65	inScope	forbidden	Điều 32:32.3
+R	L66	inScope	required	Điều 32:32.4
+R	L67	inScope	required	Điều 32:32.2
+R	L68	inScope	required	Điều 33:33.3.a.i
+R	L69	inScope	required	Điều 33:33.3.a.ii
+R	L70	inScope	required	Điều 34:34.1.i
