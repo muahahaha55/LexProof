@@ -156,7 +156,9 @@ bài có thể được chấp nhận sớm nhất vào năm 2028. Muốn sớm 
 - Gán nhãn: để giảm số người cần thiết, có thể cho **khoảng 20–30% khoản gán đôi** để tính kappa, phần còn lại một người gán, một người có chuyên môn
   cao hơn phân xử bất đồng. Phong có thể là một trong hai người **nếu** gán mà không thấy bản nháp AI. Tỉ lệ này là đề xuất của tôi, không phải chuẩn.
 
-## 6c. Bài hội nghị trước hạn khóa luận (chốt 2026-11-27)
+## 6c. Bài hội nghị trước hạn khóa luận (chốt 2026-11-27, **hoãn 2026-11-28**)
+
+**Hoãn.** Ngày 2026-11-28 người phụ trách dự án để việc nộp bài sau; công việc đi theo `roadmap.md`. Phần dưới giữ để tham khảo.
 
 Người phụ trách dự án muốn có một bài hội nghị (trong nước hoặc quốc tế) trước hạn khóa luận (≈ 7 tháng, cuối 06/2027). Tạp chí
 vẫn là mục tiêu chính; bài hội nghị chỉ dùng Level 1 trên Luật 44, để Level 2, văn bản thứ hai, thứ ba và baseline đầy đủ cho bài tạp chí.

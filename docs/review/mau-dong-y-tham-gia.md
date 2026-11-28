@@ -9,7 +9,7 @@
 ## Bạn được mời làm gì
 
 Gán nhãn độc lập trên Luật 44/2019/QH14 theo `huong-dan-gan-nhan.md`: trả lời tình huống, tự tìm mâu thuẫn, đánh giá danh sách mâu
-thuẫn ứng viên, thảo luận các ca bất đồng. Thời gian ước lượng 13–19 giờ, từ 12/2026 đến 01/2027.
+thuẫn ứng viên, thảo luận các ca bất đồng. Thời gian ước lượng 13–19 giờ, từ 12/2026 đến 02/2027.
 
 ## Cam kết của dự án
 

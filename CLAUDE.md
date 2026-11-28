@@ -2,9 +2,9 @@
 
 Lean 4 system that checks the logical consistency of legal texts.
 Graduation thesis project; research follow-up later. A journal paper has top
-priority (first target: Artificial Intelligence and Law). An early
-conference paper (ICAIL 2027) is wanted before the thesis deadline, as
-long as it leaves new material for the journal. See `docs/publication-q1.md`.
+priority (first target: Artificial Intelligence and Law). Paper submission
+is postponed (2026-11-28): work follows `docs/roadmap.md`; the venue is
+chosen later. See `docs/publication-q1.md`.
 
 ## Scope
 - Level 1 only: consistency WITHIN a single document (conflicting obligation /

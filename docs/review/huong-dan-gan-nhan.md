@@ -111,11 +111,11 @@ Bạn **không** nhận và không nên tìm: kho mã của dự án, các phi�
 
 | Nhiệm vụ | Ước lượng | Hạn nộp đề xuất |
 |---|---|---|
-| 1. ~100 tình huống | 5–6 giờ | 31/12/2026 |
-| 1b. 15 tình huống tự viết | 1,5–2 giờ | 31/12/2026 |
-| 2. Đọc toàn văn, tìm mâu thuẫn | 3–5 giờ | 31/12/2026 |
-| 3. Đánh giá ứng viên | 2–4 giờ | 15/01/2027 |
-| Thảo luận bất đồng | 1–2 giờ | 20/01/2027 |
+| 1. ~100 tình huống | 5–6 giờ | 15/01/2027 |
+| 1b. 15 tình huống tự viết | 1,5–2 giờ | 15/01/2027 |
+| 2. Đọc toàn văn, tìm mâu thuẫn | 3–5 giờ | 15/01/2027 |
+| 3. Đánh giá ứng viên | 2–4 giờ | 15/02/2027 |
+| Thảo luận bất đồng | 1–2 giờ | 28/02/2027 |
 
 Tổng khoảng 13–19 giờ mỗi người. Ước lượng này chưa được đo; số giờ thật bạn ghi lại sẽ thay nó.
 

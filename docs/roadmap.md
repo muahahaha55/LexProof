@@ -87,18 +87,20 @@ nhất 10 và một phần 11 trên xung đột gieo. Chatbot (giao diện cho l
 - **Q4. Hạn khóa luận: khoảng 7 tháng (≈ cuối 06/2027).** Muốn có một bài hội nghị trong khoảng này; xem lịch dưới đây.
 - **Q5. Cả hai văn bản**: nghị định hướng dẫn Luật 44 (Level 2) và một luật khác lĩnh vực có nhiều quyền (Level 1). [ADR-0032](decisions/0032-open-level-2.md).
 
-**Lịch đến hạn khóa luận (đề xuất, 2026-11-27).** Hội nghị đích: **ICAIL 2027** (Vienna, 5–9/07/2027; nộp bài 28/01/2027;
-báo kết quả 19/04/2027). Chi tiết và rủi ro: [publication-q1.md](publication-q1.md) mục 6c.
+**Lịch đến hạn khóa luận (sửa 2026-11-28).** Việc nộp bài báo **hoãn** (người phụ trách dự án, 2026-11-28): làm theo đầu mục,
+chọn hội nghị hay tạp chí sau. Thông tin ICAIL 2027 giữ ở [publication-q1.md](publication-q1.md) mục 6c để tham khảo.
 
 | Khoảng | Việc chính | Đầu mục |
 |---|---|---|
-| 28/11 – 15/12/2026 | Hướng dẫn gán nhãn + mẫu đồng ý; người gán bắt đầu trên Luật 44 (không xem bản nháp AI); chốt tác giả | 5 |
-| 28/11 – 31/12/2026 | Đường dịch API + chạy thử 30 khoản; baseline LLM hỏi thẳng (một mô hình đóng, một open-weights) | 4, 6 |
-| 01/01 – 28/01/2027 | Kappa, precision/recall trên Luật 44; viết bài ICAIL (short 5 trang hoặc long 10 trang tùy kết quả) | 6, 8 |
-| 02 – 04/2027 | ADR thiết kế Level 2 → mã → định lý liên kết; mã hóa nghị định hướng dẫn | 2, 3 |
-| 03 – 05/2027 | Luật thứ ba qua đường API; đánh giá mở rộng | 4, 6, 7 |
+| 28/11 – 20/12/2026 | Bộ ca `Law44` (FR12) và phiếu tình huống mù cho người gán nhãn; người gán bắt đầu | 5 |
+| 12/2026 | Đường dịch API, chạy thử khoảng 30 khoản (ADR-0033) | 4 |
+| 12/2026 – 01/2027 | ADR thiết kế Level 2 (văn bản, cấp, ngày hiệu lực, quan hệ hướng dẫn, định lý liên kết) | 2 |
+| 01 – 02/2027 | Nhãn chuyên gia vòng 1 xong, kappa; ADR thiết kế sửa bản mã hóa (S1–S4) | 5, 10 |
+| 02 – 04/2027 | Level 2: mã và định lý liên kết; mã hóa nghị định hướng dẫn | 2, 3 |
+| 03 – 04/2027 | Sửa bản mã hóa chạy trên bất đồng thật; luật thứ ba qua API | 10, 4 |
+| 04 – 05/2027 | Đề xuất sửa văn bản trên xung đột gieo (thêm ưu tiên, thêm ngoại lệ); baseline LLM | 11, 6 |
 | 05 – 06/2027 | Viết và nộp khóa luận | 9 |
-| sau 06/2027 | Bài tạp chí AI & Law: mở rộng bài ICAIL với Level 2, 3 văn bản, baseline đầy đủ | 8 |
+| sau 06/2027 | Bài báo: chọn nơi nộp sau | 8 |
 
 ## Tạm gác (không chặn lộ trình)
 
