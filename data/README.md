@@ -12,6 +12,8 @@ Quy ước:
 
 Ngày tải: **2026-10-23** (UTC).
 
+Quy trình đầy đủ từ thu thập tới dữ liệu đánh giá, và bước nào cần người: [`../docs/conventions.md`](../docs/conventions.md) mục 8.
+
 ---
 
 ## Luật Phòng, chống tác hại của rượu, bia số 44/2019/QH14
@@ -114,3 +116,250 @@ Kết luận chi tiết và các URL nguồn nằm trong
   từ 01/01/2025, nên khoản sửa đổi đó đã **hết đối tượng**.
 - **Chưa xác minh được** trường "tình trạng hiệu lực" trên `vbpl.vn` (trang là
   ứng dụng JavaScript, không đọc được bằng công cụ hiện có).
+
+---
+
+## Nghị định số 24/2020/NĐ-CP quy định chi tiết một số điều của Luật Phòng, chống tác hại của rượu, bia
+
+Ngày tải: **2026-11-28**. Văn bản thứ hai của cụm Level 2 (ADR-0032); quan hệ với Luật 44: [`../docs/corpus-level2.md`](../docs/corpus-level2.md).
+
+**Tình trạng (từ nguồn chính thức):** Cổng TTĐT Chính phủ, `https://vanban.chinhphu.vn/?pageid=27160&docid=199236`: số ký hiệu
+24/2020/NĐ-CP, ban hành 24-02-2020, hiệu lực 24-02-2020, người ký Nguyễn Xuân Phúc. Điều 26 của chính nghị định ghi cùng ngày
+hiệu lực. **Chưa tìm thấy** văn bản sửa đổi, thay thế; chưa rà soát hết (`vbpl.vn` vẫn không đọc được).
+
+| Tệp `data/raw/` | Nguồn | SHA-256 | Kích thước | Ghi chú |
+|---|---|---|---|---|
+| `congbao-255-256-24-2020-ND-CP.pdf` — **bản dùng chính** | Công báo Số 255 + 256 ngày 03-3-2020, trang `https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-24-2020-nd-cp-30796.htm` (liên kết tải PDF) | `716060524162b3cc0f2b71c575aef11ebbeaac91534fa4b701752213ef45bd7d` | 460 951 byte | PDF 20 trang, **có lớp văn bản** |
+| `congbao-255-256-24-2020-ND-CP.doc` | cùng trang Công báo (liên kết tải `.doc`) | `e266b9e73d2b3a354f6a11d5b22b3bfe464b15f607b275eadd9a9554e2e5ad16` | 671 744 byte | Word 97–2003; dùng để đối chiếu chữ |
+| `24-2020-ND-CP.signed.pdf` | Cổng TTĐT Chính phủ, `https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/02/24.signed.pdf` | `b3760c3975400af18a346f0574ef05fd91c9a223810aabb5cfbf372d9ccfb5ef` | 1 070 365 byte | 18 trang, **ảnh quét**, `pdftotext` chỉ ra 158 ký tự; không dùng làm nguồn chữ |
+
+**Bản trích xuất** `data/extracted/24-2020-ND-CP.txt`: lệnh
+`pdftotext -enc UTF-8 -layout data/raw/congbao-255-256-24-2020-ND-CP.pdf data/extracted/24-2020-ND-CP.txt` (pdftotext 4.00),
+SHA-256 `94c2b402ffae275f18a7c290629353da3f2c3c4980fce5c4cf09086e0b91adda`, 52 824 byte / 39 720 ký tự, NFC, không có `U+FFFD`.
+
+**Đã kiểm (2026-11-28):**
+
+- Cấu trúc: 5 chương (I–V), **27 điều**, đánh số 1–27 liên tục, không trùng.
+- **Đối chiếu hai bản chính thức**: so từng từ bản trích từ PDF với bản `.doc` (đọc bằng `antiword -m UTF-8.txt`), sau khi bỏ dòng
+  chạy trang: 8 121 và 8 122 từ, chỉ lệch ở (1) bố cục dòng số ký hiệu ở đầu văn bản, (2) 5 chỗ chữ «và» mà `antiword` giải mã hỏng
+  thành `U+FFFD` (lỗi công cụ đọc `.doc`, không phải của văn bản), (3) một chữ «pic» của ảnh chữ ký trong `.doc`. **Không có chỗ lệch
+  nào về chữ của nội dung.** Mức tin cậy của bản chữ vì vậy cao hơn Luật 44 (Luật 44 chưa có bản thứ hai để đối chiếu).
+- **Tạo tác đã biết**: dòng chạy trang `CÔNG BÁO/Số 255 + 256/Ngày 03-3-2020` xen vào ở 20 chỗ sang trang; bộ phân đoạn phải bỏ.
+  Tên Chương II in «RƯỢU, BlA» (chữ «l» thường thay «I»); lỗi có trong cả PDF lẫn `.doc`, tức lỗi của bản Công báo, giữ nguyên.
+
+---
+
+## Nghị quyết số 66.18/2026/NQ-CP phân quyền, cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh
+
+Ngày tải: **2026-11-28**. D3 của cụm Level 2 ([`../docs/corpus-level2.md`](../docs/corpus-level2.md)).
+
+**Tình trạng (từ nguồn chính thức):** Cổng TTĐT Chính phủ, `https://vanban.chinhphu.vn/?pageid=27160&docid=218181`: số ký hiệu
+66.18/2026/NQ-CP, ban hành 18-05-2026, hiệu lực 01-07-2026, người ký Phạm Thị Thanh Trà. Điều 7 của chính nghị quyết: hiệu lực từ
+01/7/2026 **đến hết 28/02/2027**, trừ các phần nêu ở khoản 2 (từ 20/5/2026) và trường hợp ở khoản 4 (hết hiệu lực sớm).
+
+| Tệp `data/raw/` | Nguồn | SHA-256 | Kích thước | Ghi chú |
+|---|---|---|---|---|
+| `congbao-301-66.18-2026-NQ-CP.pdf` — **bản dùng chính** | Công báo Số 301 ngày 02-06-2026, trang `https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-6618-2026-nq-cp-469585.htm` (liên kết tải PDF) | `b2dfeff40762273f3d02f41d98ccacc358335fadfe0bd3f4eb27ef793be8a96e` | 7 895 047 byte | PDF 452 trang, **có lớp văn bản** (Word 2019); gồm nghị quyết, Phụ lục I.1–I.11, Phụ lục II |
+| `congbao-301-66.18-2026-NQ-CP.docx` | cùng trang Công báo (liên kết tải `.docx`) | `c65df9bd52c10589ea51cc50ea7a36b8ba64d14470343e5d2e309c806b3f130f` | 887 706 byte | dùng để đối chiếu chữ |
+| `66.18-nqcp-1.signed.pdf` | Cổng TTĐT Chính phủ, `https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/66.18-nqcp-1.signed.pdf` | `45cbf5da445428891abb869e46e7fd88e884beb022efe0100a4a23d1dc3dbfbd` | 1 984 106 byte | 52 trang, **ảnh quét** (Kodak), không có lớp chữ; không dùng làm nguồn chữ |
+
+**Không lưu** (ảnh quét, cùng nội dung với bản Công báo, tổng ~13 MB): `66.18-2.pdf` (180 trang, SHA-256 `c13f887f…b790`),
+`66.18-3.pdf` (120 trang, `0a3e863c…a3c9`), `66.18-4ndcp.pdf` (100 trang, `925a3ce5…d0aa`), cùng thư mục `datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/`.
+Tổng số trang bốn tệp quét (52 + 180 + 120 + 100 = 452) bằng số trang bản Công báo.
+
+**Bản trích xuất** `data/extracted/66.18-2026-NQ-CP.txt`: lệnh
+`pdftotext -enc UTF-8 -layout data/raw/congbao-301-66.18-2026-NQ-CP.pdf data/extracted/66.18-2026-NQ-CP.txt` (pdftotext 4.00),
+SHA-256 `dc1f542bdd0f53553ccec76b7ff9920dc2ea3bd582097c2f754cb37123b0e19c`, 1 147 032 byte / 877 309 ký tự, NFC, không có `U+FFFD`.
+
+**Đã kiểm (2026-11-28):**
+
+- Cấu trúc phần nghị quyết: 7 điều. Dòng chạy trang `CÔNG BÁO/Số 301/Ngày 02-06-2026` xuất hiện 452 lần (một lần mỗi trang).
+- **Đối chiếu hai bản chính thức** (PDF và `.docx`, bỏ mọi khoảng trắng, bỏ dòng chạy trang): **trùng khít từng ký tự** ở bốn đoạn
+  đã kiểm: toàn bộ Điều 1–7 (6 946 ký tự); Phụ lục I.2 tiểu mục 2.3 phần C (xử phạt, kinh doanh rượu); tiểu mục 3.1 phần B (thủ tục
+  cấp phép rượu); tiểu mục 3.2 phần B (điều kiện kinh doanh rượu, gồm ba mục về Luật 44). Phần còn lại (bảng, biểu mẫu) lệch về bố
+  cục, **chưa** đối chiếu chữ.
+- Vị trí ba mục về Luật 44 (trả lời Q8 của `docs/review/huong-dan-doi-chieu.md` theo chữ, chờ người duyệt xác nhận): **Phụ lục I.2,
+  Mục 3, Tiểu mục 3.2, phần B, các mục I, II, III**, Công báo trang 35–36.
+- Phụ lục II (Công báo trang 428), hàng 26: Luật 44 được đề xuất sửa ở khoản 11 Điều 5, Điều 15, khoản 1 Điều 16 **và Điều 17**.
+
+---
+
+## Nghị định số 105/2017/NĐ-CP về kinh doanh rượu
+
+Ngày tải: **2026-11-28**. D4 của cụm Level 2.
+
+**Tình trạng:** trang Công báo `https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-105-2017-nd-cp-24722/19252.htm` ghi ban hành
+14/09/2017, hiệu lực 01/11/2017; Điều 40 khoản 1 của nghị định ghi cùng ngày hiệu lực, khoản 2 cho Nghị định 94/2012/NĐ-CP hết hiệu
+lực. Đã được sửa bởi Nghị định 17/2020/NĐ-CP (mục dưới). Nghị quyết 66.18 tạm «không thực hiện» nhiều điều (corpus-level2 mục 1).
+Có **dự thảo** nghị định thay thế (Bộ Công Thương, 11/2026; theo dõi, không đưa vào kho). **Chưa rà** các văn bản sửa khác (ví dụ
+Nghị định 146/2025/NĐ-CP được Nghị quyết 66.18 nhắc tới cùng các điều của 105).
+
+| Tệp `data/raw/` | Nguồn | SHA-256 | Kích thước | Ghi chú |
+|---|---|---|---|---|
+| `congbao-703-704-105-2017-ND-CP.pdf` — **bản dùng chính** | Công báo Số 703 + 704 ngày 25-9-2017, trang trên (liên kết tải PDF) | `e0b05e4e9bb969ff7ac6df591420dae1090579be8edd3974a058dd8ba1b024db` | 575 552 byte | PDF 39 trang, có lớp văn bản |
+| `congbao-703-704-105-2017-ND-CP.doc` | cùng trang (liên kết tải `.doc`) | `504cf0d836ee9b81124b49fbb31e07dd1d07fa827c5ebaae363c791450e7a7ad` | 1 081 344 byte | Word 97–2003; đối chiếu chữ |
+
+**Bản trích xuất** `data/extracted/105-2017-ND-CP.txt`: lệnh
+`pdftotext -enc UTF-8 -layout data/raw/congbao-703-704-105-2017-ND-CP.pdf data/extracted/105-2017-ND-CP.txt` (pdftotext 4.00),
+SHA-256 `40d88e01c59265d9d5e4970360a08f4c6cd822c36a51acaa56830825059dfbd4`, 79 116 ký tự, NFC, không có `U+FFFD`.
+
+**Đã kiểm:** 5 chương, **41 điều** đánh số 1–41 liên tục (các «Điều 1, 2, 3» sau đó thuộc biểu mẫu giấy phép); 39 dòng chạy trang
+`CÔNG BÁO/Số 703 + 704/Ngày 25-9-2017`. Đối chiếu PDF với `.doc` (đọc bằng `antiword -m UTF-8.txt`, thay 7 chỗ `U+FFFD` của
+`antiword` bằng «và», «mà»; bỏ khoảng trắng): **toàn bộ Điều 1 đến hết Điều 41 trùng khít** (26 720 ký tự). Phụ lục biểu mẫu lệch bố
+cục bảng, chưa đối chiếu chữ.
+
+---
+
+## Nghị định số 17/2020/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị định liên quan đến điều kiện đầu tư kinh doanh thuộc lĩnh vực quản lý nhà nước của Bộ Công Thương
+
+Ngày tải: **2026-11-28**. D5 của cụm Level 2 (sửa D4 ở Điều 16, Điều 17).
+
+**Tình trạng:** Cổng TTĐT Chính phủ `https://vanban.chinhphu.vn/?pageid=27160&docid=199137` ghi ban hành 05-02-2020; trang Công báo
+`https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-17-2020-nd-cp-30717.htm` ghi hiệu lực 22/03/2020. Điều 21 của nghị định: hiệu lực
+22/3/2020, **riêng các quy định về kinh doanh rượu có hiệu lực từ ngày ký** (khoản 3), tức 05/02/2020. Căn cứ ban hành có Luật Phòng,
+chống tác hại của rượu, bia ngày 14/6/2019.
+
+| Tệp `data/raw/` | Nguồn | SHA-256 | Kích thước | Ghi chú |
+|---|---|---|---|---|
+| `congbao-233-234-17-2020-ND-CP.pdf` — **bản dùng chính** | Công báo Số 233 + 234 ngày 22-02-2020, trang Công báo trên (liên kết tải PDF) | `855219e81515c2c4e9be2935c030ff629ddb5f187bf1bf12a1d7b29b0ef6392c` | 879 913 byte | PDF 88 trang, có lớp văn bản |
+| `congbao-233-234-17-2020-ND-CP.doc` | cùng trang (liên kết tải `.doc`) | `3b403fb03c125e94261c7352663593fd83ef2867d9eddcd7bc81719c1913df55` | 1 671 168 byte | Word 97–2003; đối chiếu chữ |
+
+**Bản trích xuất** `data/extracted/17-2020-ND-CP.txt`: lệnh
+`pdftotext -enc UTF-8 -layout data/raw/congbao-233-234-17-2020-ND-CP.pdf data/extracted/17-2020-ND-CP.txt` (pdftotext 4.00),
+SHA-256 `4d720889c11d4e282dc5a09995eb6668e98544e52e8737a04dde2c36c63f93f4`, 155 277 ký tự, NFC, không có `U+FFFD`.
+
+**Đã kiểm:** 21 điều; 88 dòng chạy trang `CÔNG BÁO/Số 233 + 234/Ngày 22-02-2020`. Đối chiếu PDF với `.doc` như trên (29 chỗ `U+FFFD`
+của `antiword` là «và», «nhà»): **Điều 16 và Điều 17** (phần sửa Nghị định 105, 9 404 ký tự) và **Điều 20** trùng khít. Phần sửa các
+nghị định khác (điện lực, hóa chất, ô tô…) ngoài cụm, chưa đối chiếu.
+
+---
+
+## Nghị định số 98/2020/NĐ-CP xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng, cùng hai văn bản sửa (17/2022/NĐ-CP, 24/2025/NĐ-CP)
+
+Ngày tải: **2026-11-28**. D9 của cụm Level 2 (chế tài cho kinh doanh rượu; Nghị quyết 66.18 tạm ngừng một phần).
+
+**Tình trạng (từ nguồn chính thức):**
+
+| Văn bản | Trang chính thức | Ban hành / hiệu lực | Công báo |
+|---|---|---|---|
+| 98/2020/NĐ-CP | `https://vanban.chinhphu.vn/?pageid=27160&docid=200841`; `https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-98-2020-nd-cp-31986.htm` | 26/8/2020 / **15/10/2020** (Điều 89 khoản 1; trang Công báo ghi hiệu lực «01/01/1900», là lỗi dữ liệu của trang) | 861 + 862 và 863 + 864 (10-9-2020) |
+| 17/2022/NĐ-CP (Điều 3 sửa 98/2020) | `https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-17-2022-nd-cp-36786.htm` | 31/01/2022 / 31/01/2022 (Điều 6 khoản 1: từ ngày ký) | 231 + 232 và 233 + 234 (15-02-2022) |
+| 24/2025/NĐ-CP | `https://vanban.chinhphu.vn/?pageid=27160&docid=212837`; `https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-24-2025-nd-cp-44269.htm` | 21/02/2025 / 21/02/2025 (Điều 4 khoản 1: từ ngày ký) | 375 + 376 (06-3-2025) |
+
+Nghị quyết 66.18 (18/5/2026) còn dẫn 98/2020 «được sửa đổi, bổ sung tại Nghị định số 17/2022/NĐ-CP và Nghị định số 24/2025/NĐ-CP»,
+tức tới ngày đó chưa bị thay. **Chưa rà** văn bản sửa hay thay thế sau 18/5/2026.
+
+Mỗi văn bản dài hai số Công báo được giữ thành hai tệp, đúng như nguồn phát hành; không ghép.
+
+| Tệp `data/raw/` | SHA-256 | Kích thước | Trang |
+|---|---|---|---|
+| `congbao-861-862-98-2020-ND-CP.pdf` | `b6f90b48d306e09f04e144e8424b821fa58b2f6cd21565370150bab5e1d06111` | 1 162 195 | 95 |
+| `congbao-861-862-98-2020-ND-CP.doc` | `4cd17e4ad45d46d193cb87c47c2b20fcd7d14d24d61f027688f3ad5f5f4ee045` | 1 048 576 | — |
+| `congbao-863-864-98-2020-ND-CP.pdf` | `5670ce9784bf7370e1751c897f4f9cf449588f0a1d529599ad240993ca9a2077` | 514 685 | 38 |
+| `congbao-863-864-98-2020-ND-CP.doc` | `ba471d97acff50c46d3cec82aeb4eaded5ed3c47cebe87a74b924d45c2273ea2` | 770 048 | — |
+| `congbao-231-232-17-2022-ND-CP.pdf` | `20f70bb3e7ab93d6747b2ef65c6644cb38f9ffeddcf9eb044141df32fcb3072f` | 1 139 454 | 95 |
+| `congbao-231-232-17-2022-ND-CP.doc` | `b387800744cc03fca0eda218c17eb8de4774563798c5937aed068ef5c0e9e436` | 851 968 | — |
+| `congbao-233-234-17-2022-ND-CP.pdf` | `79dd8b64a51e0eba44914bf60a69723b163657176d6e423646718b9a1acfd0a0` | 507 762 | 43 |
+| `congbao-233-234-17-2022-ND-CP.doc` | `5e7bc0b4afe9c47190f47b8482764fab139c127e84b2390a4975e6740cb302d5` | 770 048 | — |
+| `congbao-375-376-24-2025-ND-CP.pdf` | `ac2704bf0b6498ec15bbd9b26372c5d07e647899711dbd8c7c8267268748334c` | 606 856 | 37 |
+| `congbao-375-376-24-2025-ND-CP.doc` | `90c6067a57ec27f051c7d6d336657660ca6ea9fa6d856a544d3847a876a44fb7` | 638 976 | — |
+
+Mọi tệp tải từ liên kết «Tải về» trên trang Công báo của văn bản; PDF đều có lớp văn bản.
+
+**Bản trích xuất** `data/extracted/congbao-<số>-<văn bản>-ND-CP.txt`, mỗi tệp PDF một tệp, lệnh
+`pdftotext -enc UTF-8 -layout data/raw/<tệp>.pdf data/extracted/<tệp>.txt` (pdftotext 4.00); NFC, không có `U+FFFD`:
+
+| Tệp `data/extracted/` | SHA-256 | Ký tự |
+|---|---|---|
+| `congbao-861-862-98-2020-ND-CP.txt` | `a7f7f2dcfe8823a1940fcde8c77427c8d8001a7dc8a46448193c72f0be8eb6ac` | 166 939 |
+| `congbao-863-864-98-2020-ND-CP.txt` | `dd7a01307010f60bf152e0d47315841befb25f5608a15afa2637e35644a0350a` | 65 965 |
+| `congbao-231-232-17-2022-ND-CP.txt` | `f273b1f01aaff2dce6d6878e7b256ea64157f0b2caecd2195a21dd72302c1b19` | 179 380 |
+| `congbao-233-234-17-2022-ND-CP.txt` | `471be472339eae98b11068fd9785e4a1d845a6c6dce2060b3576331ef6d6d631` | 82 103 |
+| `congbao-375-376-24-2025-ND-CP.txt` | `e3b2d5317dd9e9523af0ae3a0106b7fb57099edb4e12a7e3fc84f1ad309c0e4f` | 82 815 |
+
+**Đã kiểm (2026-11-28):**
+
+- 98/2020: 91 điều (1–91 liên tục, ghép hai phần). Dòng chạy trang có ở mọi trang trừ trang bìa đầu của mỗi phần (94/95, 38/38).
+- **Đối chiếu PDF với `.doc`** (`antiword -m UTF-8.txt`, bỏ khoảng trắng, bỏ dòng chạy trang): trùng khít ở mọi đoạn về rượu đã
+  kiểm: 98/2020 Điều 6, Điều 25–26, Điều 29–30, Điều 89; 17/2022 Điều 3 khoản 3 (sửa Điều 6) và khoản 21 (thay Điều 30), Điều 6;
+  24/2025 từ Điều 2 tới hết Điều 4 khoản 1. Phần còn lại (ngoài cụm rượu) chưa đối chiếu.
+
+---
+
+## Nghị định số 90/2026/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực y tế
+
+Ngày tải: **2026-11-28**. D6 của cụm Level 2 (chế tài cho các hành vi uống, bán, khuyến mại, quảng cáo, tài trợ rượu, bia).
+
+**Tình trạng:** Cổng TTĐT Chính phủ docid 217386 ghi ban hành 30/3/2026; trang Công báo
+`https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2026-nd-cp-469243/63991.htm` (Công báo số 213 ngày 15-04-2026). Điều 115 của
+nghị định: hiệu lực **15/5/2026**; từ ngày đó Nghị định 117/2020/NĐ-CP (xử phạt trong lĩnh vực y tế) và một số điều của 124/2021,
+371/2025 hết hiệu lực. Căn cứ ban hành có Luật 44/2019/QH14. **Chưa rà** văn bản sửa sau ngày ban hành.
+
+| Tệp `data/raw/` | SHA-256 | Kích thước | Ghi chú |
+|---|---|---|---|
+| `congbao-213-90-2026-ND-CP.pdf` — **bản dùng chính** | `84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb` | 1 308 000 byte | 156 trang, có lớp văn bản |
+| `congbao-213-90-2026-ND-CP.docx` | `1d36bfa6e25cd4f36066d59cbe5e1badb8586a94395d860f54f028242aeeb69f` | 163 452 byte | đối chiếu chữ |
+
+**Bản trích xuất** `data/extracted/90-2026-ND-CP.txt`: lệnh
+`pdftotext -enc UTF-8 -layout data/raw/congbao-213-90-2026-ND-CP.pdf data/extracted/90-2026-ND-CP.txt` (pdftotext 4.00),
+SHA-256 `a7167706ae26db2f16b9efeda52f44c446ec748aa1434c36a492d1f65f8f34ab`, 330 863 ký tự, NFC, không có `U+FFFD`.
+
+**Đã kiểm:** 4 chương, **117 điều** đánh số liên tục; 156 dòng chạy trang `CÔNG BÁO/Số 213/Ngày 15-04-2026`. Đối chiếu PDF với
+`.docx` (bỏ khoảng trắng, bỏ dòng chạy trang): **Điều 30 đến hết Điều 37** (các điều về rượu, bia, 6 048 ký tự) và đoạn từ Điều 115 khoản 1 tới câu đầu của Điều 116 trùng
+khít. Phần còn lại chưa đối chiếu.
+
+---
+
+## Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15, đã sửa bởi Luật số 87/2025/QH15
+
+Ngày tải: **2026-11-28**. D0 của cụm Level 2: nguồn của quy tắc xử lý xung đột M1 (Điều 58 khoản 3), M2 (Điều 58 khoản 4), thứ bậc
+văn bản (Điều 4, thay bởi 87/2025 Điều 1 khoản 1), và giới hạn «việc áp dụng pháp luật khác ... do Quốc hội quy định» (Điều 58 khoản 6).
+
+| Văn bản | Trang chính thức | Ban hành / hiệu lực | Công báo |
+|---|---|---|---|
+| 64/2025/QH15 | `https://vanban.chinhphu.vn/?pageid=27160&docid=213327`; `https://congbao.chinhphu.vn/van-ban/luat-so-64-2025-qh15-44584.htm` | 19/02/2025 / **01/4/2025** (Điều 71 khoản 1; trang Công báo ghi hiệu lực 19/02/2025, khác chữ của luật); Luật 80/2015/QH13 hết hiệu lực (Điều 71 khoản 3) | 603 + 604 (26-3-2025) |
+| 87/2025/QH15 | `https://vanban.chinhphu.vn/?pageid=27160&docid=214592`; `https://congbao.chinhphu.vn/van-ban/luat-so-87-2025-qh15-45526.htm` | 25/6/2025 / 01/7/2025 | 955 + 956 (22-7-2025) |
+
+**Chưa rà** văn bản sửa sau 87/2025.
+
+| Tệp `data/raw/` | SHA-256 | Kích thước | Trang |
+|---|---|---|---|
+| `congbao-603-604-64-2025-QH15.pdf` | `d5a4089a09896e990854145e95e79a35b00b161dc915cc5eb195cb3ded1c96fa` | 1 134 687 | 52 |
+| `congbao-603-604-64-2025-QH15.doc` | `ae04cc50bf77779f1242f77edc21d5ce04ae58ba7048409c4d68adae8f987c3b` | 737 280 | — |
+| `congbao-955-956-87-2025-QH15.pdf` | `272f77d4a5993a01e02da769243d0696bff235c503171a7a332c8ed77cefd412` | 308 099 | 14 |
+| `congbao-955-956-87-2025-QH15.doc` | `39648812711046a3fff1bb9f1ff43be157041728fd9b522d2db35a058e0917e2` | 542 208 | — |
+
+**Bản trích xuất** (lệnh `pdftotext -enc UTF-8 -layout data/raw/<tệp>.pdf data/extracted/<số>.txt`, pdftotext 4.00):
+`64-2025-QH15.txt` SHA-256 `0aa5209e0b1b46295151943d17bd5dacfd29dcc0776dacc66d99ecb712e4eda3` (110 486 ký tự);
+`87-2025-QH15.txt` SHA-256 `bcd20f8e85d49f2f5fe4b1264a4263cb2ac3be1258b08346c727c43c68582559` (28 995 ký tự, NFC). Không có `U+FFFD`.
+
+**Đã kiểm:** 64/2025 có 72 điều, 52 dòng chạy trang. **Tạo tác đã biết:** bản trích 64/2025 **không** hoàn toàn NFC: 10 dòng có
+dấu tổ hợp rời, có chỗ đặt sai vị trí (ví dụ dòng 527 «xây dưṇ g luâṭ»), do lớp chữ của chính PDF; không dòng nào thuộc Điều 4,
+58, 71. Đối chiếu PDF với `.doc`: 64/2025 Điều 4, Điều 58, Điều 71 trùng khít; 87/2025 Điều 1 khoản 1 (Điều 4 mới) và câu hiệu lực
+trùng khít.
+
+---
+
+## Nghị quyết số 206/2025/QH15 về cơ chế đặc biệt xử lý khó khăn, vướng mắc do quy định của pháp luật
+
+Ngày tải: **2026-11-28**. D11 của cụm Level 2: **căn cứ** ghi ở đầu Nghị quyết 66.18/2026/NQ-CP; cho Chính phủ ban hành nghị quyết
+«để điều chỉnh một số quy định của luật» trong một thời hạn (Điều 4 khoản 2).
+
+**Tình trạng:** trang Công báo `https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-206-2025-qh15-45220.htm` (Công báo 849 + 850,
+01-7-2025) ghi ban hành 24/06/2025, hiệu lực «24/06/2026». **Chữ của nghị quyết khác:** Điều 7 khoản 1 «có hiệu lực thi hành từ ngày
+được thông qua đến hết ngày 28 tháng 02 năm 2027», và dòng cuối ghi thông qua ngày 24/6/2025. Dùng chữ của văn bản, không dùng
+siêu dữ liệu của trang.
+
+| Tệp `data/raw/` | SHA-256 | Kích thước | Ghi chú |
+|---|---|---|---|
+| `congbao-849-850-206-2025-QH15.pdf` | `6f958ec831a9bcc4708ad93fb8d3372b152cc2e8ba4706abffbe7e2bf828cdd8` | 385 742 | 8 trang, có lớp văn bản |
+| `congbao-849-850-206-2025-QH15.doc` | `b180c9dca0401eb0b58e67e4462882b4e4b04f8387c89358e5b110448e30b1d0` | 491 520 | đối chiếu chữ |
+
+**Bản trích xuất** `data/extracted/206-2025-QH15.txt` (cùng lệnh), SHA-256
+`bb02de095da7b1b10183df352db8fbb2c5d02ac3cdfa75727dda7fcaceb15df0`, 16 789 ký tự, NFC, không có `U+FFFD`.
+
+**Đã kiểm:** 7 điều. Đối chiếu PDF với `.doc` từ Điều 1 tới chữ ký: trùng khít, trừ một ký tự `U+FFFD` mà `antiword` sinh ở chỗ
+xuống dòng trước chữ ký (không phải chữ của văn bản).
+
+**Lưu ý chung về siêu dữ liệu trang:** đã gặp ba trang Công báo có ngày hiệu lực sai so với chữ văn bản (98/2020, 64/2025, 206/2025).
+Ngày hiệu lực vào kho **chỉ** lấy từ điều hiệu lực của chính văn bản, ghi số điều.
