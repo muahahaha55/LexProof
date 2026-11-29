@@ -1,6 +1,6 @@
 # Phiếu nguồn và phiếu duyệt — Level 2 bước S1, cụm rượu, bia
 
-- Module: `LexProof/Laws/Level2Alcohol.lean`, SHA-256 `c33c61555f51a8157702e86a9f5d92269f2bda4aec78203a881da3913980ed74`
+- Module: `LexProof/Laws/Level2Alcohol.lean`, SHA-256 `c33c61555f51a8157702e86a9f5d92269f2bda4aec78203a881da3913980ed74` (tính trên nội dung đọc CRLF thành LF, như `pipeline/report.py`)
 - Trạng thái: **proposed** (AI lập 2026-11-29; chưa ai duyệt)
 - Bản trích xuất được dẫn (SHA-256): `44-2019-QH14.txt` `e0ca5a52…9752`; `64-2025-QH15.txt` `0aa5209e…4eda3`;
   `87-2025-QH15.txt` `bcd20f8e…2559`; `66.18-2026-NQ-CP.txt` `dc1f542b…e19c` (đầy đủ trong `data/README.md`)
