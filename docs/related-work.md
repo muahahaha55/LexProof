@@ -125,6 +125,24 @@ Ký hiệu cột «Với LexProof»: ⇒ ý tưởng dùng được; ≈ trùng 
 
 Cả hai là **NLP thuần**, nhãn lấy từ phán quyết / thẩm định; không có biểu diễn hình thức. Nếu sau này làm Level 2, đây là dữ liệu đối chứng.
 
+#### F2. Thay đổi chuẩn tắc theo thời gian, tạm ngừng, ủy quyền (khảo sát sơ bộ 2026-11-28, cho I1, I2, I4, I5)
+
+Tìm bằng tìm kiếm web và Semantic Scholar; chỉ đọc tóm tắt hay trang giới thiệu. Khảo sát **mỏng**: vài truy vấn, chưa theo trích
+dẫn ngược, chưa đọc toàn văn. Chưa đủ để nhận I1 hay I2 là mới.
+
+| Công trình | Nói gì | Với Level 2 |
+|---|---|---|
+| Governatori, Rotolo. *Changing legal systems: abrogation and annulment, Part I: Revision of defeasible theories*. DEON 2008; *Part II: Temporalised Defeasible Logic* (2008); *Changing legal systems: legal abrogations and annulments in Defeasible Logic*. Logic Journal of the IGPL 18(1) (2010). [doi:10.1093/jigpal/jzp075](https://doi.org/10.1093/jigpal/jzp075) | Mở rộng logic khả bác theo thời gian để biểu diễn bãi bỏ (abrogation) và hủy bỏ (annulment) | Nền lý thuyết gần nhất cho `repeals`, `amends`; phải đối chiếu trước khi viết ADR thiết kế `Core`. Chưa thấy họ xét «tạm ngừng có thời hạn rồi tự khôi phục» như D3 |
+| Palmirani, Ceci. *FrameNet Model of the Suspension of Norms*. Informatica e Diritto 2010 (1–2); Palmirani. *Time Model in Normative Information Systems*. ICAIL 2005 Workshop | Mô hình riêng cho **tạm ngừng** chuẩn tắc; mô hình thời gian (hiệu lực, áp dụng) cho hệ thống thông tin pháp luật | Gần nhất với R4 và I2; cần đọc toàn văn |
+| Palmirani, Vitali và cs. *Legislative Change Management with Akoma-Ntoso*; chuẩn OASIS Akoma Ntoso 1.0 | Đánh dấu XML cho sửa đổi và phiên bản theo thời gian của văn bản | Là chuẩn biểu diễn, không phải kiểm nhất quán; có thể dùng làm định dạng trao đổi siêu dữ liệu D1–D2 (chặng D) |
+| Tamargo và cs. *Time, Defeasible Logic and Belief Revision: Pathways to Legal Dynamics* (2021) | Khảo sát các đặc điểm thời gian của động học pháp luật trong logic khả bác và xét lại niềm tin | Điểm vào để tìm tài liệu khác về norm change |
+| Cymbler, Fabre, Guez. *Temporal Misgrounding in Legal RAG: A Versioned-Corpus Benchmark for French Tax Law*. ICML 2026 (poster) | 32 436 phiên bản điều luật thuế Pháp 1938–2031; LLM không truy hồi đúng phiên bản theo ngày (0% với kho tĩnh); điều kiện theo ngày truy vấn cứu phần lớn | Bằng chứng thực nghiệm rằng **thời điểm** là chỗ LLM hỏng; ủng hộ việc ngày hiệu lực là dữ liệu có nguồn, không để LLM suy |
+
+**Chưa tìm thấy** (trong phạm vi khảo sát mỏng này): công trình kiểm việc văn bản cấp dưới «cài đặt» đúng và đủ các chỗ ủy quyền của
+văn bản cấp trên (I1), hay công trình đưa ra danh sách tình huống đổi kết quả khi một văn bản tạm thời hết hạn, kèm chứng minh danh
+sách đủ (I2). Học thuyết ultra vires (vượt phạm vi ủy quyền) có nhiều bài luật học, không thấy bài hình thức hóa. Cần khảo sát sâu
+hơn (theo trích dẫn của Governatori–Rotolo và Palmirani; LegalRuleML phần thời gian; Catala với ngày hiệu lực) trước khi nhận tính mới.
+
 ### G. Luật tiếng Việt
 
 | Công trình | Nói gì | Với LexProof |

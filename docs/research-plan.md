@@ -76,3 +76,25 @@ Cái mới phải nằm ở: **độ trung thực có bằng chứng**, **xung �
 ## 7. Quyết định đang chờ
 
 Xem [roadmap.md](roadmap.md), mục «Giai đoạn 2», câu Q1–Q5.
+
+## 8. Ý tưởng nghiên cứu cho Level 2 (ứng viên, 2026-11-28)
+
+Định nghĩa Level 2: [ADR-0035](decisions/0035-level-2-definition.md). Dữ liệu: [corpus-level2.md](corpus-level2.md). Các ý tưởng dưới đây
+**chưa đối chiếu tài liệu**; trước khi nhận là mới phải khảo sát ít nhất: logic khả bác có thời gian và thay đổi chuẩn tắc (nhóm
+Governatori, Rotolo), mô hình thời gian của LegalRuleML, cách Catala xử lý ngày hiệu lực. Không phải quyết định.
+Khảo sát sơ bộ đã làm 2026-11-28 ([related-work.md](related-work.md) mục F2): có nền cho bãi bỏ, hủy bỏ (Governatori–Rotolo) và
+tạm ngừng (Palmirani–Ceci); chưa thấy công trình nào cho I1, I2, nhưng khảo sát còn mỏng, chưa đủ để nhận là mới.
+
+| # | Ý tưởng | Vì sao đáng làm | Dữ liệu có sẵn | RQ ứng viên |
+|---|---|---|---|---|
+| I1 | **Luật là giao diện, nghị định là cài đặt.** Atom mà luật để mở cho «Chính phủ quy định» là giao diện ủy quyền; nghị định phải cài đặt đúng giao diện: đủ (không treo, X5), không thừa (không vượt phạm vi, X6), không trái (X2). Kiểm như kiểm kiểu | Chậm ban hành và vượt phạm vi văn bản quy định chi tiết là vấn đề thật của hệ thống pháp luật Việt Nam; công cụ đo được tự động, có chứng minh | Luật 44 có 8 chỗ ủy quyền; 5 atom mở của `Law44` được Nghị định 24 điền (`corpus-level2.md` mục 2) | RQ7: trên N cặp luật – nghị định, bao nhiêu ủy quyền được cài đặt đủ, thiếu, thừa, trái; chuyên gia xác nhận bao nhiêu |
+| I2 | **Hiệu ứng hết hạn (sunset diff).** Khi một văn bản có thời hạn hết hiệu lực, kernel đưa ra danh sách chính xác các tình huống đổi kết quả và chứng minh danh sách đó đủ. Cùng cơ chế với «danh sách tình huống đổi kết quả» của (c), áp cho thời gian thay vì cho phương án sửa | Nghị quyết 66.18 hết hiệu lực sau ngày **28/02/2027**, trong thời gian làm khóa luận: dự báo được kiểm tra bằng sự kiện thật (có văn bản thay thế hay không) | D1, D3 | RQ8: phân tích tác động theo thời gian có chứng minh có khớp với đánh giá của luật sư không |
+| I3 | **Cách đọc ở tầng quy tắc xử lý xung đột.** Mở rộng ∀/∃ theo cách đọc (RQ2) từ nội dung norm lên quy tắc M1–M4: một mâu thuẫn đứng vững dưới mọi cách đọc quy tắc, hay chỉ tồn tại nếu ưu tiên tự khai báo (M4) có giá trị | Chưa thấy công trình nào lượng hóa sự mơ hồ của chính quy tắc xử lý xung đột với chứng minh; dùng lại `pipeline/readings.py` | D1, D3 (X4) | gộp vào RQ2 |
+| I4 | **Lan truyền tạm ngừng qua dẫn chiếu.** Tạm ngừng một đơn vị kéo theo các đơn vị dẫn chiếu tới nó (ví dụ Điều 16 khoản 1 dẫn khoản 4, 5 Điều 15 của Luật 44, mà Điều 15 đang bị Nghị quyết 66.18 tạm ngừng). Kernel tính tập đơn vị và tình huống bị ảnh hưởng | Nhập nhằng loại này người đọc dễ bỏ sót; là X5 có thời gian | D1, D3 | gộp vào RQ1 |
+| I5 | **Định lý trừu tượng hóa thời gian (L2-a)** với atom chuyển tiếp: thời gian liên tục nhưng kiểm hữu hạn mà vẫn đầy đủ | Đóng góp phương pháp, cần cho mọi kết luận Level 2 | — | phần phương pháp |
+| I6 | **Sửa chéo văn bản (c) ở Level 2.** Toán tử: thêm điều khoản bãi bỏ rõ ràng, thêm điều khoản chuyển tiếp, thu hẹp phạm vi ủy quyền, ban hành phần chi tiết còn thiếu; mỗi phương án có chứng minh và danh sách `(tình huống, đoạn thời gian)` đổi kết quả | Nối trọng tâm sửa (ADR-0034) với Level 2 | sau I1, I2 | mở rộng RQ6 |
+| I7 | **Bản đồ chế tài.** Đối chiếu nghị định xử phạt với các norm cấm: cấm mà không phạt, phạt mà không cấm, tại từng thời điểm | Có ích trực tiếp cho luật sư; báo riêng, không phải mâu thuẫn | D6 (chưa tải) | phụ |
+| I8 | **Kiểm văn bản hợp nhất.** Tính văn bản đang có hiệu lực tại `t` từ các quan hệ sửa đổi, so với VBHN chính thức | Dữ liệu rẻ; tìm được lỗi hợp nhất nếu có | VBHN trên Cổng TTĐT Chính phủ | phụ |
+
+**Đề xuất cho khóa luận:** I1 và I2 làm chính (cả hai có dữ liệu thật ngay, và I2 có mốc kiểm chứng ngày 28/02/2027), I3 làm kèm vì
+rẻ, I5 bắt buộc. I4, I6 nếu kịp; I7, I8 để sau.

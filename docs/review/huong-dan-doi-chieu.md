@@ -28,11 +28,20 @@ Ba mục liên quan tới Luật 44/2019/QH14 (chữ đọc được từ PDF ch
 2. Không thực hiện điều kiện quy định tại Điều 15.
 3. Không thực hiện quy định «Đáp ứng quy định tại khoản 4, khoản 5 Điều 15» tại khoản 1 Điều 16.
 
+**Bản có lớp chữ (thêm 2026-11-28):** Công báo số 301 ngày 02-06-2026 đăng toàn văn nghị quyết, 452 trang, tìm được chữ:
+`data/raw/congbao-301-66.18-2026-NQ-CP.pdf` (Điều 7 ở trang 5–6; ba mục về Luật 44 ở trang 35–36; Phụ lục II, hàng 26, ở trang 428).
+Bản này dễ đọc hơn bốn tệp ảnh quét trên Cổng TTĐT Chính phủ.
+
 Nhờ bạn **mở PDF gốc và xác nhận** ba điều chưa chắc:
 
 - **Q8.** Ba mục trên nằm ở phụ lục nào, mục nào? (Một bài trên thuvienphapluat.vn nói Phụ lục I.2, Bộ Công Thương; chưa thấy tận mắt trong PDF.)
 - **Q9.** Ngày bắt đầu của ba mục là 01/7/2026, hay 20/5/2026 (Điều 7 khoản 2 nêu một số phần của Phụ lục I.2 có hiệu lực từ 20/5/2026)?
 - **Q10.** Trong thời gian nghị quyết có hiệu lực, một người bán rượu không có giấy phép (ca C24) có còn bị cấm theo khoản 11 Điều 5 vế đầu không? Cách hiểu của người soạn: không còn bị cấm trong thời gian đó (vì điều kiện giấy phép không được thực hiện), nhưng **chưa kiểm tra tác động lên nghị định xử phạt**.
+- **Q11.** Điều 7 khoản 3 chỉ cho nghị quyết ưu tiên với «quy định về thủ tục hành chính, điều kiện kinh doanh». Mục «không thực hiện» khoản 11 Điều 5 (một điều cấm) có nằm trong phạm vi ưu tiên đó không?
+- **Q12.** Điều 7 khoản 4 cho một quy định của nghị quyết hết hiệu lực sớm khi có văn bản khác «có quy định về thủ tục hành chính liên quan» có hiệu lực trước 28/02/2027. Nếu văn bản mới chỉ sửa **điều kiện kinh doanh** rượu, các mục tạm ngừng về điều kiện có hết hiệu lực sớm không?
+- **Q13.** Tiểu mục 2.3 phần C Phụ lục I.2 «không thực hiện» quy định xử phạt về kinh doanh rượu tại Nghị định 98/2020/NĐ-CP (Điều 6 khoản 5, Điều 25, Điều 26). Trong thời gian nghị quyết có hiệu lực, bán rượu không giấy phép có còn bị xử phạt không? (Lưu ý: nghị quyết **không** nhắc khoản 3 Điều 6 Nghị định 98/2020, mức phạt chung cho kinh doanh ngành, nghề có điều kiện mà không có giấy phép.)
+- **Q14.** Luật Ban hành văn bản quy phạm pháp luật 64/2025/QH15 (sửa bởi 87/2025/QH15), Điều 4 liệt kê hệ thống văn bản; Điều 58 khoản 3 nói văn bản «có hiệu lực pháp lý cao hơn» được áp dụng. Thứ tự các khoản của Điều 4 có phải là thứ bậc dùng cho Điều 58 khoản 3 không? Luật và nghị quyết của Quốc hội (cùng khoản 2) có cùng hiệu lực không? Văn bản: `data/raw/congbao-603-604-64-2025-QH15.pdf`, `data/raw/congbao-955-956-87-2025-QH15.pdf`.
+- **Q15.** Nghị quyết 66.18 ghi căn cứ Nghị quyết 206/2025/QH15 của Quốc hội, mà Điều 4 khoản 2 cho Chính phủ ban hành nghị quyết «để điều chỉnh một số quy định của luật» có thời hạn (`data/raw/congbao-849-850-206-2025-QH15.pdf`). Ba mục «không thực hiện» quy định của Luật 44 có thuộc phạm vi được phép đó không?
 
 Việc quan hệ giữa luật và một nghị quyết có hiệu lực theo thời gian thuộc phạm vi Level 2, chưa làm trong dự án này. Mọi kết quả của công cụ chỉ xét **văn bản luật gốc**.
 
@@ -67,7 +76,7 @@ Tạo tệp `docs/review/ket-qua-doi-chieu-TEN-NGAY.md` (ví dụ `ket-qua-doi-c
 1. Tên người duyệt, ngày.
 2. **Bạn có xem bản nháp của AI trước khi trả lời không?** (có / không / một phần.)
 3. Mục 1: danh sách chỗ lệch chữ (nếu có), tình trạng hiệu lực của luật.
-4. Mục 2: bảng Q1–Q7 và Q8–Q10 (mục Nghị quyết 66.18/2026/NQ-CP) với cách đọc, và «chắc» / «không chắc».
+4. Mục 2: bảng Q1–Q7 và Q8–Q15 (mục Nghị quyết 66.18/2026/NQ-CP) với cách đọc, và «chắc» / «không chắc».
 5. Mục 3 (nếu làm): danh sách `C01 cấm`, `C02 khoản này không điều chỉnh`, ...
 
 Gửi lại tệp này cho người giao repo.

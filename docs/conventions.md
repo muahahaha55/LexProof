@@ -307,3 +307,69 @@ Mọi định lý trong repo chỉ dùng `propext` và `Quot.sound` — còn ch�
 Audit này đang là **thao tác tay**. Tự động hóa nó là FR11 (`LexProof/Cert/`,
 hiện rỗng), và việc đó chỉ có nghĩa sau khi N12 được sửa — vì hiện CI còn không
 build các module cần audit.
+
+---
+
+## 8. Quy trình dữ liệu
+
+Mọi văn bản đi qua cùng một quy trình. Cột «Ai» cho biết bước nào cần người; bước «Người» không được để AI làm thay, và kết quả của
+nó luôn ghi vào một tệp có tên người, ngày, và sha256 của thứ đã duyệt.
+
+Hai vai người, không được trộn:
+
+- **Người duyệt** (ví dụ người đã duyệt bản dịch, bảng thuật ngữ): đối chiếu chữ, quyết cách đọc, duyệt dữ liệu trước khi vào
+  `Laws`. Người duyệt đã thấy bản nháp AI hoặc bản mã hóa nên **không độc lập** với công cụ.
+- **Người gán nhãn độc lập** (A1, A2…): chưa từng xem kho, phiếu duyệt hay bản nháp AI; trả lời ca thử để làm đáp án chuẩn
+  (`docs/review/huong-dan-gan-nhan.md`). Một người đã làm người duyệt thì không làm người gán nhãn, cũng không phân xử bất đồng.
+
+### A. Thu thập (mỗi văn bản)
+
+| # | Bước | Ai | Ra |
+|---|---|---|---|
+| A1 | Xác định văn bản, tình trạng hiệu lực, từ nguồn chính thức (Cổng TTĐT Chính phủ, Công báo); không dùng số hiệu nhớ | AI | dòng trong `docs/corpus-level2.md` |
+| A2 | Tải bản gốc, ưu tiên bản có lớp chữ (Công báo) hơn ảnh quét; ghi sha256, kích thước, URL | AI | `data/raw/` (không bao giờ sửa) |
+| A3 | Trích chữ bằng lệnh ghi lại; kiểm NFC, `U+FFFD` | AI | `data/extracted/` |
+| A4 | Đếm cấu trúc (chương, điều liên tục); ghi tạo tác (dòng chạy trang, lỗi in) | AI | `data/README.md` |
+| A5 | Đối chiếu hai bản chính thức (PDF với `.doc`/`.docx`) ở phần sẽ dùng | AI | `data/README.md` |
+| A6 | Đọc lại trên bản gốc mọi điều sẽ mã hóa; xác nhận tình trạng hiệu lực | **Người duyệt** | `docs/review/ket-qua-doi-chieu-*.md` |
+
+### B. Chuẩn bị mã hóa (mỗi văn bản)
+
+| # | Bước | Ai | Ra |
+|---|---|---|---|
+| B1 | Phân đoạn (`pipeline/segment.py`; hiện chỉ nhận Luật 44, cần mở rộng cho nghị định, nghị quyết có phụ lục) | AI | `data/segmented/` |
+| B2 | Chọn phạm vi: đơn vị nào mã hóa, đơn vị nào `notEncoded` kèm lý do, tham chiếu bằng `ClauseRef` | AI đề xuất, **người duyệt** quyết | phiếu `duyet-phan-loai-khong-ma-hoa*.md` |
+| B3 | Bảng thuật ngữ act, atom (`pipeline/glossary.py`) | AI đề xuất, **người duyệt** `approved` | `data/glossary/` + phiếu |
+
+### C. Dịch và duyệt (ranh giới tin cậy, ADR-0011)
+
+| # | Bước | Ai | Ra |
+|---|---|---|---|
+| C1 | Dịch từng điều (`translate.py`), `check`, `run.py`, dịch ngược | AI | `eval/run/` |
+| C2 | Duyệt bản dịch theo checklist mục 4.2 | **Người duyệt** | phiếu `duyet-ban-dich-*.md` có sha256 |
+| C3 | `promote.py` sinh module `Laws`; `lake build` | AI, kernel kiểm | `LexProof/Laws/` |
+| C4 | Dữ liệu phụ: cạnh kéo theo, norm suy ra, cách đọc (`edges.py`, `derived.py`, `readings.py`) | AI đề xuất, **người duyệt** | `data/edges/`, `data/derived/`, `data/readings/` + phiếu |
+| C5 | Quyết cách đọc chỗ tranh cãi (Q1, Q2…) | **Người duyệt** (nên có hai người, ghi riêng) | `docs/review/` |
+
+### D. Dữ liệu giữa văn bản (Level 2, ADR-0035; định dạng tệp chốt ở ADR thiết kế `Core`)
+
+| # | Bước | Ai | Ra |
+|---|---|---|---|
+| D1 | Siêu dữ liệu văn bản: hình thức, cơ quan, bậc, ngày ban hành, khoảng hiệu lực; hiệu lực theo đơn vị | AI trích từ chữ kèm vị trí, **người duyệt** | nháp ở `corpus-level2.md` mục 1 |
+| D2 | Quan hệ `delegates`, `details`, `amends`, `repeals`, `suspends`, `cites`, mỗi quan hệ có điều khoản nguồn | AI trích, **người duyệt** | nháp ở `corpus-level2.md` mục 2, 5 |
+| D3 | Bảng đồng nhất atom giữa văn bản | AI đề xuất, **người duyệt** (không mặc định theo tên) | chưa có |
+| D4 | Ngày mốc | máy suy từ D1, D2; không nhập tay | chưa có |
+| D5 | Quy tắc M1, M2 từ luật về ban hành văn bản quy phạm pháp luật (D0) | AI tìm nguồn, **người duyệt** | chưa có |
+
+Không mục D nào do LLM suy ra mà không có chữ của văn bản làm nguồn.
+
+### E. Dữ liệu đánh giá
+
+| # | Bước | Ai | Ra |
+|---|---|---|---|
+| E1 | Soạn ca thử, khóa đáp án của AI riêng | AI | `eval/*-cases/`, `docs/review/*-key.md` |
+| E2 | Trả lời ca thử, tự viết ca, tìm mâu thuẫn | **Người gán nhãn độc lập**, ít nhất hai người | `phieu-tinh-huong-A?.md` |
+| E3 | Tính kappa; danh sách bất đồng; hai người gán nhãn thảo luận, giữ nhãn ban đầu | máy tính, **người gán nhãn** thảo luận | `eval/` |
+| E4 | Ca Level 2 từ danh sách điểm giao giữa hai văn bản | AI soạn, **người gán nhãn độc lập** trả lời | chưa có |
+
+Báo cáo (`reports/`) chỉ sinh bằng `python pipeline/report.py`, không sửa tay (mục 6b).

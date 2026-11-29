@@ -54,9 +54,9 @@ Intelligence and Law*, xem [publication-q1.md](publication-q1.md)) và **khóa l
 | # | Đầu mục | Kết quả cần có | Trạng thái |
 |---|---|---|---|
 | 1 | Định vị nghiên cứu và câu hỏi nghiên cứu (RQ) | Một câu tuyên bố đóng góp; RQ1–RQ6; bảng so sánh với L4L, LexGuard, Yadamsuren 2025, Catala | bản nháp: `research-plan.md` |
-| 2 | Level 2: nhiều văn bản | Thứ bậc hiệu lực (cấp trên thắng cấp dưới, sau thắng trước), ngày hiệu lực, dẫn chiếu chéo; định lý liên kết mở rộng | chưa; mở theo ADR-0032 (2026-11-27) |
+| 2 | Level 2: nhiều văn bản | Thứ bậc hiệu lực (cấp trên thắng cấp dưới, sau thắng trước), ngày hiệu lực, dẫn chiếu chéo; định lý liên kết mở rộng | mở theo ADR-0032 (2026-11-27); **định nghĩa ADR-0035** (Accepted, 2026-11-28; FR16); kho văn bản cụm rượu, bia `corpus-level2.md` (2026-11-28): 8 văn bản, bản đồ ủy quyền, 7 loại quan hệ R1–R7; đã vào `data/` (có nguồn chính thức, hai bản đối chiếu): Nghị định 24/2020, Nghị quyết 66.18/2026, Nghị định 105/2017, Nghị định 17/2020, Nghị định 98/2020 (cùng 17/2022, 24/2025), Nghị định 90/2026, Luật 64/2025 (cùng 87/2025), Nghị quyết 206/2025/QH15 |
 | 3 | Mở rộng lõi hình thức | (a) ràng buộc giữa atom, chứng minh phép chiếu vẫn đúng khi có ràng buộc; (b) cách đọc là tham số, kết luận ∀/∃ theo cách đọc; (c) ngữ nghĩa cạnh kéo theo hoàn chỉnh | chưa |
-| 4 | Mở rộng dữ liệu | ≥ 3 văn bản khác lĩnh vực, có nhiều quyền; ≥ 300 khoản qua pipeline; dịch theo lô | chưa; Q3, Q5 đã chốt (ADR-0032, ADR-0033) |
+| 4 | Mở rộng dữ liệu | ≥ 3 văn bản khác lĩnh vực, có nhiều quyền; ≥ 300 khoản qua pipeline; dịch theo lô | Q3, Q5 đã chốt (ADR-0032, ADR-0033); văn bản thứ hai (Nghị định 24/2020) đã tải và kiểm (2026-11-28) |
 | 5 | Ground truth và độ trung thực | ≥ 2 người có chuyên môn luật gán nhãn độc lập, không xem bản nháp AI; kappa; bộ ca chuyên gia (FR12); đồng ý tham gia | có ≥ 2 người (Q2); hướng dẫn `review/huong-dan-gan-nhan.md` và phiếu đồng ý `review/mau-dong-y-tham-gia.md` (2026-11-27); bộ ca `Law44` đợt 1 (70 ca, `eval/law44-cases/`) và phiếu mù `review/phieu-tinh-huong-A1.md`, `-A2.md` (2026-11-28); còn: gửi phiếu, thu nhãn |
 | 6 | Baseline và đánh giá | LLM hỏi thẳng; LLM có bước tự kiểm; LLM + SMT kiểu L4L. Precision/recall trên xung đột gieo vào và thật; chi phí duyệt; thời gian kernel | chưa |
 | 7 | Phát hiện có ý nghĩa | Xung đột hoặc mơ hồ được chuyên gia xác nhận, có trích điều khoản; nếu không có thì kết quả âm có lập luận | chưa |
@@ -64,6 +64,8 @@ Intelligence and Law*, xem [publication-q1.md](publication-q1.md)) và **khóa l
 | 9 | Khóa luận | Báo cáo dự án làm nền, cộng chương cho đầu mục 2, 3, 6; bảo vệ | dàn ý: `thesis-outline.md` |
 | 10 | Sửa bản mã hóa (b) | Vòng sửa Loop A: LLM đề xuất, kernel chứng minh S1 hợp lệ, S2 đúng ca, S3 cục bộ, S4 không lùi, rồi người duyệt; tối đa N vòng (FR4) | chưa; ADR-0034; cần 4 (API) và 5 (nhãn); ADR thiết kế trước |
 | 11 | Đề xuất sửa văn bản (c) | Tập toán tử đóng; mỗi phương án có chứng minh hết xung đột và danh sách tình huống đổi kết quả; luật sư đánh giá (FR15) | chưa; ADR-0034; khảo sát norm change trước, ADR thiết kế trước |
+
+**Làm giàu kho văn bản trước (sửa 2026-11-28).** Level 2 là kiểm chứng và xử lý mâu thuẫn, nhập nhằng giữa các văn bản, nên thiết kế của nó phải rút từ các quan hệ thật giữa văn bản (`corpus-level2.md` mục 3), không đặt ra trước. Vì vậy dựng kho cụm rượu, bia (D1–D8) đi trước ADR thiết kế Level 2, và chạy song song với việc thu nhãn.
 
 **Thứ tự.** Làm ngay và song song: 1 (viết) và 5 (tìm người, chậm nhất, không phụ thuộc mã). Phần kỹ thuật chính: 2 rồi 3;
 Level 2 trước vì là đường ngắn nhất tới một phát hiện thật (ví dụ Luật 44 với nghị định hướng dẫn). Sau đó 4 → 6 → 7 → 8.
@@ -93,8 +95,9 @@ chọn hội nghị hay tạp chí sau. Thông tin ICAIL 2027 giữ ở [publica
 | Khoảng | Việc chính | Đầu mục |
 |---|---|---|
 | 28/11 – 20/12/2026 | Bộ ca `Law44` (FR12) và phiếu tình huống mù cho người gán nhãn; người gán bắt đầu | 5 |
-| 12/2026 | Đường dịch API, chạy thử khoảng 30 khoản (ADR-0033) | 4 |
-| 12/2026 – 01/2027 | ADR thiết kế Level 2 (văn bản, cấp, ngày hiệu lực, quan hệ hướng dẫn, định lý liên kết) | 2 |
+| 28/11 – 31/12/2026 | Kho văn bản Level 2 cụm rượu, bia: tải, kiểm, bản đồ ủy quyền, điểm giao (`corpus-level2.md`) | 2, 4 |
+| 12/2026 | Đường dịch API, chạy thử khoảng 30 khoản (ADR-0033); **tạm hoãn** theo người phụ trách dự án (2026-11-28) | 4 |
+| 12/2026 – 01/2027 | ADR thiết kế Level 2 từ các quan hệ R1–R7 của kho (văn bản, cấp, ngày hiệu lực, quan hệ hướng dẫn, định lý liên kết) | 2 |
 | 01 – 02/2027 | Nhãn chuyên gia vòng 1 xong, kappa; ADR thiết kế sửa bản mã hóa (S1–S4) | 5, 10 |
 | 02 – 04/2027 | Level 2: mã và định lý liên kết; mã hóa nghị định hướng dẫn | 2, 3 |
 | 03 – 04/2027 | Sửa bản mã hóa chạy trên bất đồng thật; luật thứ ba qua API | 10, 4 |

@@ -15,11 +15,20 @@ chosen later. See `docs/publication-q1.md`.
   act and modality, exception that never fires). Reported apart; never part of
   the consistency conclusion; an item without a witness is «unknown», never a
   proven defect.
-- Level 2 (consistency ACROSS documents: hierarchy of legal force, later
-  wins over earlier, effective dates, cross-document references) is open
-  since ADR-0032. Until the linking theorem is extended to it, Level 2
-  results are candidates only, reported apart from Level 1 conclusions.
-  Design the `Core` extension in an ADR before writing code.
+- Level 2 (next level, open since ADR-0032; defined in ADR-0035, Accepted):
+  consistency ACROSS documents, at a point in time. Question: for a situation
+  `s` at time `t`, which norms are in force and apply; if they clash, do the
+  collision rules decide it (M1 higher rank wins, M2 later wins within the
+  same issuer, M3 in-document priority, M4 self-declared priority), and does
+  deciding it expose a cross-document defect (X1 unresolved, X2 hierarchy
+  violation, X3 implicit repeal, X4 collision rules disagree -> unknown,
+  X5 dangling delegation/reference, X6 beyond delegated scope, X7 diverging
+  definitions). Ranks, dates, relations and cross-document atom identity are
+  sourced, human-reviewed data, never inferred by an LLM. The tool never
+  declares a document invalid. Until theorems L2-a (time segmentation),
+  L2-b (projection) and L2-c (resolution) are proven, Level 2 results are
+  candidates only, reported apart from Level 1 conclusions. Design the `Core`
+  extension in an ADR before writing code. Corpus: `docs/corpus-level2.md`.
 - Focus of the project: verification and repair proposals (ADR-0034):
   (b) repair of the encoding, where the kernel proves the patch valid, fixing
   the triggering case, local and non-regressing before a human reviews it;
@@ -76,14 +85,16 @@ file and leave this list as pointers only.
 - `docs/roadmap.md` — goal, progress estimate (%), roadmap steps, parked items.
 - `docs/conventions.md` — standards, repo layout, review checklists, and how to
   run the build and the axiom audit.
+- `docs/corpus-level2.md` — Level 2 corpus (alcohol cluster D0–D11), delegation
+  map, relation kinds R1–R7; AI draft.
 - `docs/related-work.md` — literature survey 2019–2026 (abstracts only) and
   candidate research directions; not a decision.
 - `docs/thesis-outline.md` — outline of the khóa luận (built on the project
   report) and defence slides, each chapter pointing to its sources in the repo.
 - `docs/publication-q1.md` — Q1 journal targets, publication process, and the
   gap between the current evidence and the Q1 bar; not a decision.
-- `docs/research-plan.md` — phase 2: contribution claim, RQ1–RQ4, evaluation
-  design, risks; not a decision. Workstreams and open decisions: `docs/roadmap.md`.
+- `docs/research-plan.md` — phase 2: contribution claim, RQ1–RQ6, evaluation
+  design, risks, Level 2 research ideas I1–I8 (§8); not a decision. Workstreams and open decisions: `docs/roadmap.md`.
 - `docs/report/` — project report (LaTeX + PDF, Level 1) and the shared HLD/LLD
   figures (`fig-*.tex`).
 

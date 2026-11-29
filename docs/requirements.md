@@ -18,8 +18,9 @@ Phân biệt này là có chủ ý: "Implemented" **không** được dùng cho 
 thử. Ví dụ: `docIdsOf` không phụ thuộc thứ tự đầu vào là **Tested một ví dụ**,
 và phép so cạn trên đồ thị 4 đỉnh là **Evaluated**.
 
-Phạm vi: **Level 1** — nhất quán *trong một* văn bản. Level 2 (giữa các văn
-bản, thứ bậc hiệu lực) ngoài phạm vi, xem [ADR-0012](decisions/0012-scope-level1-now.md).
+Phạm vi: **Level 1** — nhất quán *trong một* văn bản ([ADR-0012](decisions/0012-scope-level1-now.md)).
+Level 2 (giữa các văn bản, tại một thời điểm) đã mở ([ADR-0032](decisions/0032-open-level-2.md)) và được
+định nghĩa ở [ADR-0035](decisions/0035-level-2-definition.md); yêu cầu là FR16.
 
 Chi tiết thiết kế: [design-core.md](design-core.md). Ma trận truy vết:
 [traceability.md](traceability.md).
@@ -214,6 +215,18 @@ Chi tiết thiết kế: [design-core.md](design-core.md). Ma trận truy vết:
   phương án không vào `Laws`; kết luận chỉ ở dạng «hết xung đột trên phần đã mã hóa».
 - **Kiểm chứng**: Test trên xung đột gieo (`eval/mutation/`); người có chuyên môn luật đánh giá phương án
 - **Trạng thái**: **Planned** ([ADR-0034](decisions/0034-repair-scope.md)); cần ADR thiết kế trước khi viết mã.
+
+### FR16 — Nhất quán giữa các văn bản tại một thời điểm (Level 2)
+- **Phát biểu**: Với một tập văn bản đã mã hóa kèm siêu dữ liệu đã duyệt (bậc hiệu lực, khoảng hiệu lực, quan hệ giữa văn bản,
+  bảng đồng nhất atom), một tình huống `s` và một thời điểm `t`, hệ thống cho biết norm nào có hiệu lực và áp dụng, quy tắc xử lý
+  xung đột M1–M4 có quyết được xung khắc không, và báo các phát hiện X1–X7; kết quả ba giá trị trong một cửa sổ thời gian W.
+- **Ưu tiên**: Must (giai đoạn 2)
+- **AC**: L2-a, L2-b, L2-c được kernel chứng minh, không `sorry`, `#audit_axioms` qua; trước đó mọi kết quả là «ứng viên», in
+  riêng; X4 cho «không biết» kèm kết luận dưới từng cách đọc; công cụ không tuyên văn bản nào vô hiệu; kết quả Level 1 không đổi;
+  đủ năm điều kiện «Level 2 xong» của ADR-0035 mục 7.
+- **Kiểm chứng**: Proof (L2-a/b/c); Test trên bộ ca Level 2 có nhãn độc lập (như FR12)
+- **Trạng thái**: **Planned** ([ADR-0035](decisions/0035-level-2-definition.md), Accepted 2026-11-28); cần ADR thiết kế `Core`
+  trước khi viết mã. Kho văn bản: [corpus-level2.md](corpus-level2.md).
 
 ## 2. Yêu cầu phi chức năng
 
