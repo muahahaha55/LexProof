@@ -103,7 +103,7 @@ theorem unanchored_today :
 /-- What this module does not encode, and why. -/
 def notEncoded : List (String × String) :=
   [ ("nội dung của các đơn vị nhận (S2b)",
-      "chưa mã hóa Nghị định 24/2020 thành norm; mới kiểm giao diện (ai nhận, nhận atom nào). Ví dụ cần xét ở S2b: Điều 5 khoản 1 chỉ nói rượu, bia dưới 5,5 độ")
+      "ở module này chỉ kiểm giao diện (ai nhận, nhận atom nào); nội dung điền vào 5 atom mở ở `Laws/Level2Fill.lean` (bước S2b)")
   , ("Nghị định 105/2017 (sửa bởi 17/2020) với Luật 44 Điều 15 khoản 5",
       "có thể là văn bản nhận; chưa ghi quan hệ vì chưa ai đọc xác nhận (câu hỏi Q16)")
   , ("văn bản xử phạt với Luật 44 Điều 28 khoản 3",

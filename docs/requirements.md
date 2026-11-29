@@ -228,8 +228,9 @@ Chi tiết thiết kế: [design-core.md](design-core.md). Ma trận truy vết:
 - **Trạng thái**: **Partial** — bước S1 của [ADR-0036](decisions/0036-level-2-core-design.md) (2026-11-29): lát cắt thời gian và
   **L2-a** có định lý (`sliceAt_congr`, `window_complete`, `checkWindow_sound`); ca C24 trên Luật 44 với Nghị quyết 66.18
   (`Laws/Level2Alcohol.lean`), dữ liệu `proposed`. Bước S2 (2026-11-29): X5, X6 trên giao diện ủy quyền Luật 44 với Nghị định
-  24/2020 (`Laws/Level2Delegation.lean`), mỗi loại phát hiện có định lý đặc tả. Chưa có: L2-b, L2-c, xử lý xung đột, X1–X4, X7,
-  nội dung của đơn vị nhận (S2b). Kho văn bản:
+  24/2020 (`Laws/Level2Delegation.lean`), mỗi loại phát hiện có định lý đặc tả. Bước S2b (2026-11-29, bản nháp chưa duyệt): điền nội dung
+  Nghị định 24/2020 vào 5 atom mở, có định lý về nghĩa của việc điền (`conflict_substAll_iff`). Chưa có: L2-b, L2-c, xử lý xung đột,
+  X1–X4, X7. Kho văn bản:
   [corpus-level2.md](corpus-level2.md).
 
 ## 2. Yêu cầu phi chức năng

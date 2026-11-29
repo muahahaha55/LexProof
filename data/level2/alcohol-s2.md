@@ -1,6 +1,6 @@
 # Phiếu nguồn và phiếu duyệt — Level 2 bước S2, giao diện ủy quyền Luật 44 và Nghị định 24/2020
 
-- Module: `LexProof/Laws/Level2Delegation.lean`, SHA-256 `789d524b40da2f6c8b5ba9919fe7e700c5ee59ae6a76ed478f887ab9f2e25141`
+- Module: `LexProof/Laws/Level2Delegation.lean`, SHA-256 `25f7e944f9f1ae0f4792c032fb9bcbcaac8cb48eb30efc0cd0d48408abd9a568`
   (tính trên nội dung đọc CRLF thành LF, như `pipeline/report.py`). Dùng lại dữ liệu bước S1 (`alcohol-s1.md`).
 - Trạng thái: **proposed** (AI lập 2026-11-29; chưa ai duyệt)
 - Bản trích xuất được dẫn: `44-2019-QH14.txt` (SHA-256 `e0ca5a52…9752`), `24-2020-ND-CP.txt` (SHA-256 `94c2b402…adda`)
@@ -71,8 +71,8 @@ Luật 64/2025):
   hay còn cả Nghị định 98/2020/NĐ-CP (phần kinh doanh rượu)?
 - **Q18.** Nghị định 24/2020 Điều 15–25 (trách nhiệm quản lý nhà nước của các bộ, Ủy ban nhân dân) dựa trên chỗ nào của Luật 44, hay
   trên thẩm quyền chung của Chính phủ?
-- Ghi chú cho bước S2b (nội dung): Nghị định 24/2020 Điều 5 khoản 1 và khoản 2 chỉ nói rượu, bia **dưới 5,5 độ**; cần so với phạm vi
-  của Luật 44 Điều 12 khoản 3 khi mã hóa nội dung.
+- Ghi chú (đã xét ở bước S2b, `alcohol-s2b.md`): Nghị định 24/2020 Điều 5 khoản 1 và khoản 2 chỉ nói rượu, bia **dưới 5,5 độ**, khớp
+  tiêu đề Luật 44 Điều 12; khoản 3 nói «dưới 15 độ và bia», khớp câu dẫn chiếu của Luật 44 Điều 13 (Q20).
 
 ## 6. Người duyệt
 

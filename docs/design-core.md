@@ -823,3 +823,18 @@ khớp chỗ giao nào). Cả hai không chặn đơn vị nào và không có m
 **Không được chứng minh / không làm:** «treo» chỉ nói **trong kho**; nội dung của đơn vị nhận (thay atom mở bằng điều kiện của văn
 bản dưới) là bước S2b; không kiểm thẩm quyền chung của cơ quan ban hành. Test: `Verify/DelegationTests.lean`. Module:
 `Laws/Level2Delegation.lean` (`timeline_eq`, `unanchored_today`), phiếu `data/level2/alcohol-s2.md`.
+
+## 24. `Verify/Fill.lean`, `Laws/Level2Fill.lean` — Level 2 bước S2b, điền nội dung văn bản dưới vào atom mở (ADR-0036 mục 3)
+
+| Khai báo | Ngữ nghĩa |
+|---|---|
+| `Cond.subst i d`, `Cond.substAll fs`, `Norm.substAll fs` | thay mọi `.sit i` bằng `d`; nhiều lần điền, trái sang phải; norm chỉ đổi điều kiện và ngoại lệ |
+| `Cond.Linked A π s (i, d)` | liên kết của một lần điền đúng tại `(π, s)`: atom `i` có giá trị của `d` |
+| `eval_subst`, `eval_substAll`, `evalAny_substAll` | ở điểm mà liên kết đúng, điều kiện đã điền có cùng giá trị với điều kiện gốc; đúng cả khi `d` đọc lại chính `.sit i` (điền một phần) |
+| `Norm.applies_substAll`, `conflict_substAll_iff` | ở điểm mà mọi liên kết đúng: norm đã điền áp dụng như norm gốc; hai norm đã điền xung đột khi và chỉ khi hai norm gốc xung đột |
+
+Module `Laws/Level2Fill.lean` (**bản nháp, chưa duyệt**): bảng `Law44.tS ++ tD2` (14 atom của Nghị định 24/2020), 5 lần điền cho 5 atom
+mở; `changed` (đúng 5 norm đổi), `changed_never_conflict` (norm đã điền không xung đột với norm nào, vì mọi norm cùng hành vi là lệnh
+cấm), `cases_pass`, `law44_alone_open` (4 tình huống: Luật 44 một mình thiếu dữ liệu, có nghị định thì quyết được). **Không có**:
+`analyzeP` trên toàn module đã điền (quá chậm: các điều kiện điền làm mỗi cặp đọc thêm nhiều atom); định lý nói các norm không đổi
+trên bảng ghép hành xử như trên bảng `Law44`. Phiếu: `data/level2/alcohol-s2b.md`.

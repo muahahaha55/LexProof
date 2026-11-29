@@ -154,3 +154,8 @@ trả `disagree` khi và chỉ khi hai quy tắc áp dụng được và chọn 
   bảng mục 8: liên kết atom ở bước này chỉ ở mức **giao diện** (đơn vị nhận nêu atom nào nó cho nội dung); `AtomLink` với điều kiện
   `fills : Cond` của văn bản dưới cần mã hóa nội dung Nghị định 24/2020 và người duyệt, nên tách thành **S2b**. Thêm loại báo riêng
   `unanchored` (đơn vị tự nhận là quy định chi tiết mà không khớp chỗ giao nào; không phải X6).
+- **S2b xong 2026-11-29, bản nháp chưa duyệt** (`lake build` xanh, audit qua): `Verify/Fill.lean` (thay atom mở bằng điều kiện, có
+  định lý nghĩa), `Laws/Level2Fill.lean`; phiếu `data/level2/alcohol-s2b.md`. Khác với mục 3: không có kiểu `AtomLink` riêng; liên kết
+  là một lần điền `(chỉ số bộ đọc, điều kiện)` trên bảng ghép `Law44.tS ++ tD2`, và việc dùng lại atom của `Law44` trong điều kiện là
+  dữ liệu cần duyệt. Kiểm toàn module bằng `analyzeP` không xong trong 50 phút; thay bằng `changed_never_conflict`. Phát hiện phụ:
+  bản mã hóa `Law44` có thể bỏ sót việc Điều 13 dẫn chiếu Điều 12 (Q20), ứng viên sửa bản mã hóa, chưa sửa.

@@ -48,6 +48,8 @@ import LexProof.Laws.Level2Alcohol
 import LexProof.Verify.Delegation
 import LexProof.Verify.DelegationTests
 import LexProof.Laws.Level2Delegation
+import LexProof.Verify.Fill
+import LexProof.Laws.Level2Fill
 import LexProof.Verify.Smoke
 import LexProof.Verify.Tests
 
