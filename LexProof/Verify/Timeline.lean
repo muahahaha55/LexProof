@@ -59,6 +59,8 @@ theorem Relation.blocksAt_congr {r : Relation} {u : UnitRef} {k₁ k₂ : Nat}
   | suspends s t i =>
     simp only [Relation.blocksAt]
     rw [Interval.containsKey_congr (i := i) (fun b hb => h b (by simpa [Relation.endpoints] using hb))]
+  | delegates _ _ _ _ => rfl
+  | details _ _ _ => rfl
 
 private theorem any_congr_mem {α : Type} {l : List α} {f g : α → Bool}
     (h : ∀ x ∈ l, f x = g x) : l.any f = l.any g := by
@@ -199,7 +201,8 @@ def validateCorpus (c : Corpus) : List String :=
       | .repeals _ _ d => if d.valid then [] else ["quan hệ bãi bỏ: ngày không hợp lệ"]
       | .suspends _ _ i =>
         (if i.since.valid && i.until?.all Date.valid then [] else ["quan hệ tạm ngừng: ngày không hợp lệ"]) ++
-        (if i.nonempty then [] else ["quan hệ tạm ngừng: khoảng rỗng"]))
+        (if i.nonempty then [] else ["quan hệ tạm ngừng: khoảng rỗng"])
+      | .delegates .. | .details .. => [])
   (dupes.map fun d => s!"{d.id}: mã văn bản trùng") ++ docF ++ relF
 
 end LexProof

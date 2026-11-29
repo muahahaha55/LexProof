@@ -11,9 +11,9 @@ Every value of these types that enters a `Laws` module is sourced data: a docume
 interval and every relation carry the place in a document text that creates them (`SrcRef`). None of it is
 inferred by an LLM (CLAUDE.md, ADR-0035 §2).
 
-S1 implements only the relations needed for time slicing: `repeals` and `suspends`. The other relation kinds
-of ADR-0036 §2 (`delegates`, `details`, `amends`, `cites`, `authorizesOverride`, `declaresPriority`) come with
-steps S2 and S3.
+S1 implements the relations needed for time slicing (`repeals`, `suspends`); S2 adds `delegates` and `details`
+(a law gives the content of some atoms to another issuer; a lower document's unit gives it). `amends`, `cites`,
+`authorizesOverride`, `declaresPriority` come with step S3.
 -/
 
 namespace LexProof
@@ -106,31 +106,52 @@ structure Doc where
   inForceSource : SrcRef
   deriving Repr, DecidableEq
 
-/-- A relation between documents, with the place in a text that creates it. S1 subset (see module doc). -/
+/-- An atom of a document's atom table, by name. -/
+structure AtomRef where
+  doc : DocId
+  name : String
+  deriving Repr, DecidableEq
+
+/-- A relation between documents, with the place in a text that creates it (see module doc for the subset). -/
 inductive Relation
   /-- `target` (and every unit it contains) stops having effect from `since`. -/
   | repeals (src : SrcRef) (target : UnitRef) (since : Date)
   /-- `target` (and every unit it contains) has no effect during `during`, and has effect again after it. -/
   | suspends (src : SrcRef) (target : UnitRef) (during : Interval)
+  /-- Unit `unit` gives issuer `to` the content of `scope` (encoded open atoms of its own document; `[]` when the
+  delegated content has no encoded atom). The unit is the place in the text, so it is the source. -/
+  | delegates (id : String) (unit : UnitRef) (to : IssuerId) (scope : List AtomRef)
+  /-- Unit `unit` of a lower document gives the content of delegation `fills` for `atoms`. `fills = none`: the
+  document says it details the law (its own scope clause) but no delegating unit is identified. -/
+  | details (unit : UnitRef) (fills : Option String) (atoms : List AtomRef)
   deriving Repr, DecidableEq
 
 def Relation.src : Relation → SrcRef
   | .repeals s _ _ => s
   | .suspends s _ _ => s
+  | .delegates _ u _ _ => ⟨u.doc, .unit u.ref⟩
+  | .details u _ _ => ⟨u.doc, .unit u.ref⟩
 
+/-- The unit the relation acts on (for `delegates` and `details`: their own unit). -/
 def Relation.target : Relation → UnitRef
   | .repeals _ t _ => t
   | .suspends _ t _ => t
+  | .delegates _ u _ _ => u
+  | .details u _ _ => u
 
 /-- The keys where the relation can start or stop blocking a unit. -/
 def Relation.endpoints : Relation → List Nat
   | .repeals _ _ d => [d.key]
   | .suspends _ _ i => i.endpoints
+  | .delegates .. => []
+  | .details .. => []
 
 /-- The relation keeps unit `u` from having effect at key `k`. -/
 def Relation.blocksAt (u : UnitRef) (k : Nat) : Relation → Bool
   | .repeals _ t d => t.covers u && decide (d.key ≤ k)
   | .suspends _ t i => t.covers u && i.containsKey k
+  | .delegates .. => false
+  | .details .. => false
 
 /-- A Level 1 norm placed in a unit of a document. `norm` is unchanged. -/
 structure DocNorm where

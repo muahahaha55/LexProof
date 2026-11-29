@@ -45,6 +45,9 @@ import LexProof.Core.Doc
 import LexProof.Verify.Timeline
 import LexProof.Verify.TimelineTests
 import LexProof.Laws.Level2Alcohol
+import LexProof.Verify.Delegation
+import LexProof.Verify.DelegationTests
+import LexProof.Laws.Level2Delegation
 import LexProof.Verify.Smoke
 import LexProof.Verify.Tests
 

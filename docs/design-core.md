@@ -803,3 +803,23 @@ Lớp bọc Level 2 quanh `Norm` không đổi. Chỉ lát cắt thời gian; ch
 **Không được chứng minh:** rằng `Date.key` giữ thứ tự lịch (đúng khi ngày hợp lệ, là điều `validateCorpus` kiểm, nhưng không có định
 lý); rằng dữ liệu văn bản và quan hệ khớp với văn bản thật (trust base; phiếu `data/level2/alcohol-s1.md`). Test:
 `Verify/TimelineTests.lean`. Module: `Laws/Level2Alcohol.lean` (ca C24, `sunset_back`, `slice_known_in_window`).
+
+## 23. `Verify/Delegation.lean`, `Laws/Level2Delegation.lean` — Level 2 bước S2, giao diện ủy quyền (ADR-0036, I1)
+
+`Relation` thêm hai hàm dựng: `delegates id unit to scope` (đơn vị của luật giao cho cơ quan `to` nội dung của các atom mở `scope`)
+và `details unit fills atoms` (đơn vị của văn bản dưới nhận ủy quyền `fills`; `none` khi văn bản tự nói là quy định chi tiết mà không
+khớp chỗ giao nào). Cả hai không chặn đơn vị nào và không có mốc, nên định lý S1 giữ nguyên.
+
+| Khai báo | Ngữ nghĩa |
+|---|---|
+| `Deleg`, `Det`, `Corpus.delegs`, `Corpus.dets` | hai quan hệ dưới dạng bản ghi |
+| `DelegFinding` | `dangling` (X5), `atomUnfilled` (X5), `outsideScope` (X6), `wrongIssuer` (X6), `unknownDeleg` (lỗi dữ liệu), `unanchored` (báo riêng, không phải lỗi), `unknownStatus` |
+| `delegFindingsWith c st`, `delegFindings c k` | phát hiện theo một hàm trạng thái đơn vị; tại khóa ngày `k` hàm đó là `unitInForce c · k` |
+| `mem_dangling_iff` | `dangling id` được báo ⇔ có ủy quyền `id` đang có hiệu lực và không đơn vị nhận nào đang có hiệu lực trỏ tới nó |
+| `mem_outsideScope_iff` | `outsideScope u id a` được báo ⇔ đơn vị nhận `u` đang có hiệu lực, trỏ tới ủy quyền `id` có thật, và đưa ra atom `a` ngoài phạm vi của nó |
+| `delegFindings_congr`, `delegFindings_window` | L2-a mang sang phát hiện: không đổi trong một đoạn; mọi ngày của cửa sổ có phát hiện của một đại diện |
+| `validateDelegations` | mã ủy quyền trùng; atom phạm vi không có trong bảng atom của văn bản |
+
+**Không được chứng minh / không làm:** «treo» chỉ nói **trong kho**; nội dung của đơn vị nhận (thay atom mở bằng điều kiện của văn
+bản dưới) là bước S2b; không kiểm thẩm quyền chung của cơ quan ban hành. Test: `Verify/DelegationTests.lean`. Module:
+`Laws/Level2Delegation.lean` (`timeline_eq`, `unanchored_today`), phiếu `data/level2/alcohol-s2.md`.

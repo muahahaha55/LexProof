@@ -42,6 +42,7 @@ Nhờ bạn **mở PDF gốc và xác nhận** ba điều chưa chắc:
 - **Q13.** Tiểu mục 2.3 phần C Phụ lục I.2 «không thực hiện» quy định xử phạt về kinh doanh rượu tại Nghị định 98/2020/NĐ-CP (Điều 6 khoản 5, Điều 25, Điều 26). Trong thời gian nghị quyết có hiệu lực, bán rượu không giấy phép có còn bị xử phạt không? (Lưu ý: nghị quyết **không** nhắc khoản 3 Điều 6 Nghị định 98/2020, mức phạt chung cho kinh doanh ngành, nghề có điều kiện mà không có giấy phép.)
 - **Q14.** Luật Ban hành văn bản quy phạm pháp luật 64/2025/QH15 (sửa bởi 87/2025/QH15), Điều 4 liệt kê hệ thống văn bản; Điều 58 khoản 3 nói văn bản «có hiệu lực pháp lý cao hơn» được áp dụng. Thứ tự các khoản của Điều 4 có phải là thứ bậc dùng cho Điều 58 khoản 3 không? Luật và nghị quyết của Quốc hội (cùng khoản 2) có cùng hiệu lực không? Văn bản: `data/raw/congbao-603-604-64-2025-QH15.pdf`, `data/raw/congbao-955-956-87-2025-QH15.pdf`.
 - **Q15.** Nghị quyết 66.18 ghi căn cứ Nghị quyết 206/2025/QH15 của Quốc hội, mà Điều 4 khoản 2 cho Chính phủ ban hành nghị quyết «để điều chỉnh một số quy định của luật» có thời hạn (`data/raw/congbao-849-850-206-2025-QH15.pdf`). Ba mục «không thực hiện» quy định của Luật 44 có thuộc phạm vi được phép đó không?
+- **Q16–Q18** (ủy quyền giữa Luật 44 và các nghị định): xem `data/level2/alcohol-s2.md` mục 5.
 
 Việc quan hệ giữa luật và một nghị quyết có hiệu lực theo thời gian thuộc phạm vi Level 2, chưa làm trong dự án này. Mọi kết quả của công cụ chỉ xét **văn bản luật gốc**.
 
@@ -76,7 +77,7 @@ Tạo tệp `docs/review/ket-qua-doi-chieu-TEN-NGAY.md` (ví dụ `ket-qua-doi-c
 1. Tên người duyệt, ngày.
 2. **Bạn có xem bản nháp của AI trước khi trả lời không?** (có / không / một phần.)
 3. Mục 1: danh sách chỗ lệch chữ (nếu có), tình trạng hiệu lực của luật.
-4. Mục 2: bảng Q1–Q7 và Q8–Q15 (mục Nghị quyết 66.18/2026/NQ-CP) với cách đọc, và «chắc» / «không chắc».
+4. Mục 2: bảng Q1–Q7 và Q8–Q18 (mục Nghị quyết 66.18/2026/NQ-CP) với cách đọc, và «chắc» / «không chắc».
 5. Mục 3 (nếu làm): danh sách `C01 cấm`, `C02 khoản này không điều chỉnh`, ...
 
 Gửi lại tệp này cho người giao repo.

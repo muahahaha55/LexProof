@@ -149,3 +149,8 @@ trả `disagree` khi và chỉ khi hai quy tắc áp dụng được và chọn 
   minh trên khóa số của ngày (`Date.key`) với điều kiện «cùng phía mọi mốc» (`SameSegment`); tập đại diện là đầu cửa sổ cộng mọi mốc
   trong cửa sổ (`Window.reps`), không bỏ trùng. Mục III của Nghị quyết 66.18 Phụ lục I.2 Tiểu mục 3.2 phần B (tạm ngừng một cụm từ
   trong khoản 1 Điều 16) không mã hóa được vì `ClauseRef` chưa có đơn vị nhỏ hơn khoản; ghi trong `notEncoded`.
+- **S2 xong 2026-11-29** (`lake build` xanh, audit qua): `delegates`, `details` trong `Relation`; `Verify/Delegation.lean`,
+  `Verify/DelegationTests.lean`, `Laws/Level2Delegation.lean`; phiếu `data/level2/alcohol-s2.md`. Khác với mục 3 và bước S2 trong
+  bảng mục 8: liên kết atom ở bước này chỉ ở mức **giao diện** (đơn vị nhận nêu atom nào nó cho nội dung); `AtomLink` với điều kiện
+  `fills : Cond` của văn bản dưới cần mã hóa nội dung Nghị định 24/2020 và người duyệt, nên tách thành **S2b**. Thêm loại báo riêng
+  `unanchored` (đơn vị tự nhận là quy định chi tiết mà không khớp chỗ giao nào; không phải X6).
