@@ -1,0 +1,155 @@
+import LexProof.Core.Norm
+import LexProof.Core.ClauseRef
+
+/-!
+# Level 2: documents, dates, intervals, relations (ADR-0036, step S1)
+
+Level 2 wraps the Level 1 `Norm` without changing it (ADR-0036, option B). This module only holds
+**data shapes**; the time slicing and its theorem (L2-a) are in `Verify/Timeline.lean`.
+
+Every value of these types that enters a `Laws` module is sourced data: a document's rank, its validity
+interval and every relation carry the place in a document text that creates them (`SrcRef`). None of it is
+inferred by an LLM (CLAUDE.md, ADR-0035 §2).
+
+S1 implements only the relations needed for time slicing: `repeals` and `suspends`. The other relation kinds
+of ADR-0036 §2 (`delegates`, `details`, `amends`, `cites`, `authorizesOverride`, `declaresPriority`) come with
+steps S2 and S3.
+-/
+
+namespace LexProof
+
+namespace Date
+
+/-- A total order key for dates: `year·10000 + month·100 + day`. It orders valid dates correctly
+(month < 100, day < 100); `valid` is what makes that true, and the validator rejects invalid dates. -/
+def key (d : Date) : Nat := d.year * 10000 + d.month * 100 + d.day
+
+def isLeap (y : Nat) : Bool := (y % 4 == 0 && y % 100 != 0) || y % 400 == 0
+
+def daysIn (y m : Nat) : Nat :=
+  match m with
+  | 1 | 3 | 5 | 7 | 8 | 10 | 12 => 31
+  | 4 | 6 | 9 | 11 => 30
+  | 2 => if isLeap y then 29 else 28
+  | _ => 0
+
+/-- A real calendar date. `⟨2026, 2, 29⟩` and `⟨2026, 13, 1⟩` are not. -/
+def valid (d : Date) : Bool :=
+  decide (1 ≤ d.month) && decide (d.month ≤ 12) && decide (1 ≤ d.day) && decide (d.day ≤ daysIn d.year d.month)
+
+end Date
+
+/-- A half-open interval `[since, until?)` of dates; `until? = none` means no end date is known.
+The text form «đến hết ngày D» is recorded in the data as `until? = some (D + 1 day)`, with its source; the
+tool never reads the wording itself. -/
+structure Interval where
+  since : Date
+  until? : Option Date := none
+  deriving Repr, DecidableEq
+
+/-- `k` (a `Date.key`) lies in the interval. -/
+def Interval.containsKey (i : Interval) (k : Nat) : Bool :=
+  decide (i.since.key ≤ k) && (match i.until? with | none => true | some u => !decide (u.key ≤ k))
+
+/-- The keys where membership can change. -/
+def Interval.endpoints (i : Interval) : List Nat := i.since.key :: (i.until?.map Date.key).toList
+
+/-- The interval contains at least one day. -/
+def Interval.nonempty (i : Interval) : Bool :=
+  match i.until? with
+  | none => true
+  | some u => decide (i.since.key < u.key)
+
+abbrev DocId := String
+abbrev IssuerId := String
+
+/-- A place in a document: an article-level unit, or a path inside an annex
+(e.g. `["Phụ lục I.2", "Mục 3", "Tiểu mục 3.2", "B", "I"]`), which `ClauseRef` cannot express. -/
+inductive Loc
+  | unit (r : ClauseRef)
+  | annex (path : List String)
+  deriving Repr, DecidableEq
+
+/-- The place in a text that a datum comes from. -/
+structure SrcRef where
+  doc : DocId
+  loc : Loc
+  deriving Repr, DecidableEq
+
+/-- A unit of a document that norms and relations attach to. -/
+structure UnitRef where
+  doc : DocId
+  ref : ClauseRef
+  deriving Repr, DecidableEq
+
+/-- `t` is `u` or a unit that contains it (an article contains its clauses, a clause its points). -/
+def UnitRef.covers (t u : UnitRef) : Bool :=
+  t.doc == u.doc && (t.ref == u.ref || t.ref.isAncestorOf u.ref)
+
+/-- Review status of a group of Level 2 data. -/
+inductive DataStatus
+  | proposed
+  | reviewed (by_ : String) (on : Date)
+  deriving Repr, DecidableEq
+
+/-- A document of the corpus. `rank`: smaller is higher, taken from the clause of the law on legal documents
+that lists the system of documents (`rankSource`). `inForce`: from the document's own effect clause
+(`inForceSource`), never from web page metadata. -/
+structure Doc where
+  id : DocId
+  docType : DocType
+  issuer : IssuerId
+  rank : Nat
+  rankSource : SrcRef
+  issued : Date
+  inForce : Interval
+  inForceSource : SrcRef
+  deriving Repr, DecidableEq
+
+/-- A relation between documents, with the place in a text that creates it. S1 subset (see module doc). -/
+inductive Relation
+  /-- `target` (and every unit it contains) stops having effect from `since`. -/
+  | repeals (src : SrcRef) (target : UnitRef) (since : Date)
+  /-- `target` (and every unit it contains) has no effect during `during`, and has effect again after it. -/
+  | suspends (src : SrcRef) (target : UnitRef) (during : Interval)
+  deriving Repr, DecidableEq
+
+def Relation.src : Relation → SrcRef
+  | .repeals s _ _ => s
+  | .suspends s _ _ => s
+
+def Relation.target : Relation → UnitRef
+  | .repeals _ t _ => t
+  | .suspends _ t _ => t
+
+/-- The keys where the relation can start or stop blocking a unit. -/
+def Relation.endpoints : Relation → List Nat
+  | .repeals _ _ d => [d.key]
+  | .suspends _ _ i => i.endpoints
+
+/-- The relation keeps unit `u` from having effect at key `k`. -/
+def Relation.blocksAt (u : UnitRef) (k : Nat) : Relation → Bool
+  | .repeals _ t d => t.covers u && decide (d.key ≤ k)
+  | .suspends _ t i => t.covers u && i.containsKey k
+
+/-- A Level 1 norm placed in a unit of a document. `norm` is unchanged. -/
+structure DocNorm where
+  unit : UnitRef
+  norm : Norm
+
+/-- A Level 2 corpus: documents and the relations between them. -/
+structure Corpus where
+  docs : List Doc
+  rels : List Relation
+  deriving Repr
+
+/-- Place the norms of one document. A norm whose `source.article` does not parse to a `ClauseRef`, or whose
+`source.docId` is not `doc`, is not placed and is reported: it is never placed at a guessed unit. -/
+def docNormsOf (doc : DocId) (ns : List Norm) : List DocNorm × List String :=
+  ns.foldr (fun n (acc : List DocNorm × List String) =>
+    if n.source.docId != doc then (acc.1, s!"{n.id}: source.docId «{n.source.docId}» ≠ «{doc}»" :: acc.2)
+    else match parseRef n.source.article with
+      | .ok r => (⟨⟨doc, r⟩, n⟩ :: acc.1, acc.2)
+      | .error e => (acc.1, s!"{n.id}: {e}" :: acc.2)) ([], [])
+
+end LexProof

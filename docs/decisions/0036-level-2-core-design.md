@@ -1,6 +1,6 @@
 # ADR-0036: Thiết kế `Core` cho Level 2 — văn bản, khoảng hiệu lực, quan hệ, quy tắc xử lý xung đột
 
-- **Status**: **Proposed** 2026-11-29 (AI soạn; chờ người phụ trách dự án duyệt; chưa viết mã)
+- **Status**: **Accepted** 2026-11-29 (người phụ trách dự án duyệt cùng ngày; cho tạo `data/level2/`; bước S1 bắt đầu 2026-11-29)
 - **Ngày**: 2026-11-29
 - **Liên quan**: [ADR-0035](0035-level-2-definition.md) (định nghĩa Level 2; ADR này **làm mịn** mục 2 và mục 4 của nó, không sửa chữ),
   [ADR-0007](0007-keep-level2-fields-in-sourceid.md) (trường Level 2 trong `SourceId`), [ADR-0021](0021-integrity-constraint-valid.md)
@@ -141,3 +141,11 @@ trả `disagree` khi và chỉ khi hai quy tắc áp dụng được và chọn 
 - Thêm thư mục dữ liệu Level 2 (ví dụ `data/level2/` cho văn bản, quan hệ, link, nhãn) là **thay đổi cấu trúc thư mục**: hỏi người
   phụ trách trước khi tạo.
 - Chưa giải quyết: lex specialis không có trong D0 Điều 58 nên không là quy tắc; nếu chuyên gia cho là cần, thêm bằng ADR riêng.
+
+## Tiến độ
+
+- **S1 xong 2026-11-29** (`lake build` xanh, `#audit_axioms` qua): `Core/Doc.lean`, `Verify/Timeline.lean`,
+  `Verify/TimelineTests.lean`, `Laws/Level2Alcohol.lean`; phiếu nguồn `data/level2/alcohol-s1.md`. Khác với mục 4: L2-a được chứng
+  minh trên khóa số của ngày (`Date.key`) với điều kiện «cùng phía mọi mốc» (`SameSegment`); tập đại diện là đầu cửa sổ cộng mọi mốc
+  trong cửa sổ (`Window.reps`), không bỏ trùng. Mục III của Nghị quyết 66.18 Phụ lục I.2 Tiểu mục 3.2 phần B (tạm ngừng một cụm từ
+  trong khoản 1 Điều 16) không mã hóa được vì `ClauseRef` chưa có đơn vị nhỏ hơn khoản; ghi trong `notEncoded`.

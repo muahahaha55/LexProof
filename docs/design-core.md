@@ -781,3 +781,25 @@ của một kết quả `.conflicts` thành tiếng Việt (id, tính chất và
 và khoản nguồn; khái niệm mở in riêng; mọi atom khác là tùy ý). Chỉ là in: tính đúng của tình huống do `conflicts_sound`
 bảo đảm, và «atom khác tùy ý» đúng vì hai norm không đọc chúng (`Norm.applies_congr`). Tình huống là cái tìm thấy đầu tiên,
 không phải tình huống nhỏ nhất. Dòng đầu của mỗi cặp bắt đầu bằng «▸» để không lẫn với danh sách cặp «·» mà các công cụ đọc.
+
+## 22. `Core/Doc.lean`, `Verify/Timeline.lean`, `Laws/Level2Alcohol.lean` — Level 2 bước S1 (ADR-0036)
+
+Lớp bọc Level 2 quanh `Norm` không đổi. Chỉ lát cắt thời gian; chưa xử lý xung đột giữa văn bản (S3).
+
+| Khai báo | Ở đâu | Ngữ nghĩa |
+|---|---|---|
+| `Date.key`, `Date.valid` | `Core/Doc.lean` | khóa thứ tự `năm·10000 + tháng·100 + ngày`; ngày có thật (tháng, ngày theo tháng, năm nhuận) |
+| `Interval`, `containsKey`, `endpoints`, `nonempty` | `Core/Doc.lean` | khoảng nửa mở `[since, until?)`; «đến hết ngày D» ghi là `until = D + 1` trong dữ liệu |
+| `Loc`, `SrcRef`, `UnitRef`, `UnitRef.covers` | `Core/Doc.lean` | nơi trong văn bản (đơn vị `ClauseRef` hoặc đường dẫn phụ lục); `covers` = chính nó hoặc đơn vị chứa nó |
+| `Doc`, `DataStatus` | `Core/Doc.lean` | văn bản: cơ quan, bậc (có nguồn), ngày ban hành, khoảng hiệu lực (có nguồn là điều của chính văn bản) |
+| `Relation` (`repeals`, `suspends`), `blocksAt` | `Core/Doc.lean` | tập con S1 của ADR-0036 mục 2 |
+| `DocNorm`, `Corpus`, `docNormsOf` | `Core/Doc.lean` | norm đặt tại đơn vị; norm có nguồn không phân tích được thì báo, không đặt |
+| `Corpus.breakpoints`, `unitInForce`, `sliceAt` | `Verify/Timeline.lean` | mốc; đơn vị có hiệu lực tại khóa `k` (`none` nếu văn bản không có trong kho); lát norm (`none` nếu một đơn vị không biết) |
+| `sliceAt_congr` | `Verify/Timeline.lean` | **L2-a phần 1**: `SameSegment bps k₁ k₂ → sliceAt c k₁ dns = sliceAt c k₂ dns` |
+| `Window.reps`, `window_complete` | `Verify/Timeline.lean` | **L2-a phần 2**: mọi `k` trong cửa sổ cùng đoạn với một đại diện |
+| `checkWindow`, `checkWindow_sound` | `Verify/Timeline.lean` | kiểm `p` trên các đại diện ⇒ `p` đúng mọi ngày của cửa sổ |
+| `validateCorpus` | `Verify/Timeline.lean` | ngày không hợp lệ, khoảng rỗng, mã văn bản trùng, quan hệ hay nguồn bậc trỏ tới văn bản không có |
+
+**Không được chứng minh:** rằng `Date.key` giữ thứ tự lịch (đúng khi ngày hợp lệ, là điều `validateCorpus` kiểm, nhưng không có định
+lý); rằng dữ liệu văn bản và quan hệ khớp với văn bản thật (trust base; phiếu `data/level2/alcohol-s1.md`). Test:
+`Verify/TimelineTests.lean`. Module: `Laws/Level2Alcohol.lean` (ca C24, `sunset_back`, `slice_known_in_window`).

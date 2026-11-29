@@ -225,8 +225,10 @@ Chi tiết thiết kế: [design-core.md](design-core.md). Ma trận truy vết:
   riêng; X4 cho «không biết» kèm kết luận dưới từng cách đọc; công cụ không tuyên văn bản nào vô hiệu; kết quả Level 1 không đổi;
   đủ năm điều kiện «Level 2 xong» của ADR-0035 mục 7.
 - **Kiểm chứng**: Proof (L2-a/b/c); Test trên bộ ca Level 2 có nhãn độc lập (như FR12)
-- **Trạng thái**: **Planned** ([ADR-0035](decisions/0035-level-2-definition.md), Accepted 2026-11-28); cần ADR thiết kế `Core`
-  trước khi viết mã. Kho văn bản: [corpus-level2.md](corpus-level2.md).
+- **Trạng thái**: **Partial** — bước S1 của [ADR-0036](decisions/0036-level-2-core-design.md) (2026-11-29): lát cắt thời gian và
+  **L2-a** có định lý (`sliceAt_congr`, `window_complete`, `checkWindow_sound`); ca C24 trên Luật 44 với Nghị quyết 66.18
+  (`Laws/Level2Alcohol.lean`), dữ liệu `proposed`. Chưa có: L2-b, L2-c, xử lý xung đột, X1–X7. Kho văn bản:
+  [corpus-level2.md](corpus-level2.md).
 
 ## 2. Yêu cầu phi chức năng
 

@@ -41,6 +41,10 @@ import LexProof.Verify.Drafting
 import LexProof.Verify.DraftingTests
 import LexProof.Laws.Law44
 import LexProof.Laws.Law44Drafting
+import LexProof.Core.Doc
+import LexProof.Verify.Timeline
+import LexProof.Verify.TimelineTests
+import LexProof.Laws.Level2Alcohol
 import LexProof.Verify.Smoke
 import LexProof.Verify.Tests
 
