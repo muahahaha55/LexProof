@@ -12,8 +12,8 @@ interval and every relation carry the place in a document text that creates them
 inferred by an LLM (CLAUDE.md, ADR-0035 §2).
 
 S1 implements the relations needed for time slicing (`repeals`, `suspends`); S2 adds `delegates` and `details`
-(a law gives the content of some atoms to another issuer; a lower document's unit gives it). `amends`, `cites`,
-`authorizesOverride`, `declaresPriority` come with step S3.
+(a law gives the content of some atoms to another issuer; a lower document's unit gives it). S3 adds `amends`,
+`authorizesOverride`, `declaresPriority` and `tags` (sourced scope labels of a unit). `cites` is not done yet.
 -/
 
 namespace LexProof
@@ -112,6 +112,10 @@ structure AtomRef where
   name : String
   deriving Repr, DecidableEq
 
+/-- A scope label of a unit («thủ tục hành chính», «điều kiện kinh doanh», «quyền cơ bản của công dân» …).
+Which units carry which label is reviewed data (`Relation.tags`), never decided by the tool. -/
+abbrev DomainTag := String
+
 /-- A relation between documents, with the place in a text that creates it (see module doc for the subset). -/
 inductive Relation
   /-- `target` (and every unit it contains) stops having effect from `since`. -/
@@ -124,6 +128,21 @@ inductive Relation
   /-- Unit `unit` of a lower document gives the content of delegation `fills` for `atoms`. `fills = none`: the
   document says it details the law (its own scope clause) but no delegating unit is identified. -/
   | details (unit : UnitRef) (fills : Option String) (atoms : List AtomRef)
+  /-- `target` (and every unit it contains) is replaced from `since`: the old text stops having effect; the new
+  text is encoded as norms placed at the amending unit `src`. -/
+  | amends (src : SrcRef) (target : UnitRef) (since : Date)
+  /-- Unit `unit` lets issuer `grantee` adjust documents of rank `≥ overRankAtLeast` (rank: smaller is higher)
+  during `window`, except units labelled with a tag in `excluded`; `conditions` are facts outside the texts
+  (e.g. «đã báo cáo Ủy ban Thường vụ Quốc hội») that the tool never checks (example: Nghị quyết 206/2025/QH15
+  Điều 4 khoản 2). -/
+  | authorizesOverride (unit : UnitRef) (grantee : IssuerId) (overRankAtLeast : Nat) (window : Interval)
+      (excluded : List DomainTag) (conditions : List String)
+  /-- Unit `unit` says its document prevails, during `during`, over other documents on units labelled with a tag
+  in `scope`; `basis` lists the documents its own legal-basis clause names (example: Nghị quyết 66.18 Điều 7
+  khoản 3, căn cứ Nghị quyết 206/2025/QH15). -/
+  | declaresPriority (unit : UnitRef) (scope : List DomainTag) (during : Interval) (basis : List DocId)
+  /-- Unit `unit` (and every unit it contains) carries the labels `tags`; `src` is the reviewer's source. -/
+  | tags (src : SrcRef) (unit : UnitRef) (tags : List DomainTag)
   deriving Repr, DecidableEq
 
 def Relation.src : Relation → SrcRef
@@ -131,6 +150,10 @@ def Relation.src : Relation → SrcRef
   | .suspends s _ _ => s
   | .delegates _ u _ _ => ⟨u.doc, .unit u.ref⟩
   | .details u _ _ => ⟨u.doc, .unit u.ref⟩
+  | .amends s _ _ => s
+  | .authorizesOverride u .. => ⟨u.doc, .unit u.ref⟩
+  | .declaresPriority u .. => ⟨u.doc, .unit u.ref⟩
+  | .tags s _ _ => s
 
 /-- The unit the relation acts on (for `delegates` and `details`: their own unit). -/
 def Relation.target : Relation → UnitRef
@@ -138,6 +161,10 @@ def Relation.target : Relation → UnitRef
   | .suspends _ t _ => t
   | .delegates _ u _ _ => u
   | .details u _ _ => u
+  | .amends _ t _ => t
+  | .authorizesOverride u .. => u
+  | .declaresPriority u .. => u
+  | .tags _ u _ => u
 
 /-- The keys where the relation can start or stop blocking a unit. -/
 def Relation.endpoints : Relation → List Nat
@@ -145,6 +172,10 @@ def Relation.endpoints : Relation → List Nat
   | .suspends _ _ i => i.endpoints
   | .delegates .. => []
   | .details .. => []
+  | .amends _ _ d => [d.key]
+  | .authorizesOverride _ _ _ w _ _ => w.endpoints
+  | .declaresPriority _ _ i _ => i.endpoints
+  | .tags .. => []
 
 /-- The relation keeps unit `u` from having effect at key `k`. -/
 def Relation.blocksAt (u : UnitRef) (k : Nat) : Relation → Bool
@@ -152,6 +183,10 @@ def Relation.blocksAt (u : UnitRef) (k : Nat) : Relation → Bool
   | .suspends _ t i => t.covers u && i.containsKey k
   | .delegates .. => false
   | .details .. => false
+  | .amends _ t d => t.covers u && decide (d.key ≤ k)
+  | .authorizesOverride .. => false
+  | .declaresPriority .. => false
+  | .tags .. => false
 
 /-- A Level 1 norm placed in a unit of a document. `norm` is unchanged. -/
 structure DocNorm where

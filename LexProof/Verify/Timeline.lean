@@ -61,6 +61,12 @@ theorem Relation.blocksAt_congr {r : Relation} {u : UnitRef} {k₁ k₂ : Nat}
     rw [Interval.containsKey_congr (i := i) (fun b hb => h b (by simpa [Relation.endpoints] using hb))]
   | delegates _ _ _ _ => rfl
   | details _ _ _ => rfl
+  | amends s t d =>
+    have h1 := h d.key (by simp [Relation.endpoints])
+    simp [Relation.blocksAt, h1]
+  | authorizesOverride _ _ _ _ _ _ => rfl
+  | declaresPriority _ _ _ _ => rfl
+  | tags _ _ _ => rfl
 
 private theorem any_congr_mem {α : Type} {l : List α} {f g : α → Bool}
     (h : ∀ x ∈ l, f x = g x) : l.any f = l.any g := by
@@ -202,7 +208,11 @@ def validateCorpus (c : Corpus) : List String :=
       | .suspends _ _ i =>
         (if i.since.valid && i.until?.all Date.valid then [] else ["quan hệ tạm ngừng: ngày không hợp lệ"]) ++
         (if i.nonempty then [] else ["quan hệ tạm ngừng: khoảng rỗng"])
-      | .delegates .. | .details .. => [])
+      | .amends _ _ d => if d.valid then [] else ["quan hệ sửa đổi: ngày không hợp lệ"]
+      | .authorizesOverride _ _ _ w _ _ | .declaresPriority _ _ w _ =>
+        (if w.since.valid && w.until?.all Date.valid then [] else ["quan hệ ưu tiên: ngày không hợp lệ"]) ++
+        (if w.nonempty then [] else ["quan hệ ưu tiên: khoảng rỗng"])
+      | .delegates .. | .details .. | .tags .. => [])
   (dupes.map fun d => s!"{d.id}: mã văn bản trùng") ++ docF ++ relF
 
 end LexProof

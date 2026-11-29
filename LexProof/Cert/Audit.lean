@@ -50,6 +50,8 @@ import LexProof.Verify.DelegationTests
 import LexProof.Laws.Level2Delegation
 import LexProof.Verify.Fill
 import LexProof.Laws.Level2Fill
+import LexProof.Verify.Resolve
+import LexProof.Verify.ResolveTests
 import LexProof.Verify.Smoke
 import LexProof.Verify.Tests
 

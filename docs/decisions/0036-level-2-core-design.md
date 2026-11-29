@@ -159,3 +159,8 @@ trả `disagree` khi và chỉ khi hai quy tắc áp dụng được và chọn 
   là một lần điền `(chỉ số bộ đọc, điều kiện)` trên bảng ghép `Law44.tS ++ tD2`, và việc dùng lại atom của `Law44` trong điều kiện là
   dữ liệu cần duyệt. Kiểm toàn module bằng `analyzeP` không xong trong 50 phút; thay bằng `changed_never_conflict`. Phát hiện phụ:
   bản mã hóa `Law44` có thể bỏ sót việc Điều 13 dẫn chiếu Điều 12 (Q20), ứng viên sửa bản mã hóa, chưa sửa.
+- **S3 phần chung xong 2026-11-29** (`lake build` xanh, audit qua): `amends`, `authorizesOverride`, `declaresPriority`, `tags` trong
+  `Relation`; `Verify/Resolve.lean` (L2-b, `resolve`, L2-c, X1–X4), `Verify/ResolveTests.lean` (kho tổng hợp). Khác với mục 5: L2-c
+  được phát biểu theo chiều «kết luận ⇒ điều kiện của quy tắc» (một định lý cho mỗi loại), chưa có chiều ngược; khi cả hai bên cùng có
+  M4a thì kết quả là chưa giải quyết (X1); ưu tiên tự khai báo chỉ áp dụng cho đơn vị có nhãn nằm trong phạm vi của nó, đơn vị không
+  nhãn thì không có ưu tiên (fail closed). **Chưa** áp dụng vào kho thật: chờ nhãn đã duyệt và Q11, Q14, Q15.

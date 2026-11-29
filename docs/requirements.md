@@ -229,8 +229,9 @@ Chi tiết thiết kế: [design-core.md](design-core.md). Ma trận truy vết:
   **L2-a** có định lý (`sliceAt_congr`, `window_complete`, `checkWindow_sound`); ca C24 trên Luật 44 với Nghị quyết 66.18
   (`Laws/Level2Alcohol.lean`), dữ liệu `proposed`. Bước S2 (2026-11-29): X5, X6 trên giao diện ủy quyền Luật 44 với Nghị định
   24/2020 (`Laws/Level2Delegation.lean`), mỗi loại phát hiện có định lý đặc tả. Bước S2b (2026-11-29, bản nháp chưa duyệt): điền nội dung
-  Nghị định 24/2020 vào 5 atom mở, có định lý về nghĩa của việc điền (`conflict_substAll_iff`). Chưa có: L2-b, L2-c, xử lý xung đột,
-  X1–X4, X7. Kho văn bản:
+  Nghị định 24/2020 vào 5 atom mở, có định lý về nghĩa của việc điền (`conflict_substAll_iff`). Bước S3 phần chung (2026-11-29): **L2-b**
+  (`crossConflict_iff_slice`), **L2-c** (một định lý cho mỗi loại kết luận), xử lý xung đột M1, M2, M4a, M4b, phát hiện X1–X4, thử trên
+  kho tổng hợp. Chưa có: áp dụng vào kho thật (cần nhãn đã duyệt, Q11, Q14, Q15), X7, `cites`, bộ ca Level 2 có nhãn độc lập. Kho văn bản:
   [corpus-level2.md](corpus-level2.md).
 
 ## 2. Yêu cầu phi chức năng

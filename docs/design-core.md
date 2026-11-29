@@ -838,3 +838,24 @@ mở; `changed` (đúng 5 norm đổi), `changed_never_conflict` (norm đã đi�
 cấm), `cases_pass`, `law44_alone_open` (4 tình huống: Luật 44 một mình thiếu dữ liệu, có nghị định thì quyết được). **Không có**:
 `analyzeP` trên toàn module đã điền (quá chậm: các điều kiện điền làm mỗi cặp đọc thêm nhiều atom); định lý nói các norm không đổi
 trên bảng ghép hành xử như trên bảng `Law44`. Phiếu: `data/level2/alcohol-s2b.md`.
+
+## 25. `Verify/Resolve.lean` — Level 2 bước S3, xung đột giữa văn bản và quy tắc xử lý (ADR-0036 mục 5)
+
+`Relation` thêm `amends` (chặn đơn vị đích từ ngày sửa, như `repeals`), `authorizesOverride` (văn bản cho một cơ quan điều chỉnh văn
+bản bậc thấp hơn hay bằng mình, trong cửa sổ thời gian, trừ lĩnh vực loại trừ, kèm điều kiện ngoài văn bản), `declaresPriority`
+(ưu tiên tự khai báo có phạm vi và văn bản căn cứ), `tags` (nhãn phạm vi của đơn vị, dữ liệu đã duyệt). Mốc thời gian của chúng vào
+`breakpoints`.
+
+| Khai báo | Ngữ nghĩa |
+|---|---|
+| `mem_sliceAt` | một norm thuộc lát tại `k` ⇔ nó là norm của một `DocNorm` có đơn vị đang có hiệu lực |
+| `CrossConflict`, `crossConflict_iff_slice` | **L2-b**: trên một lát biết được, xung đột Level 1 giữa các norm của lát đúng bằng xung đột giữa văn bản |
+| `m4a`, `declares`, `baseRule`, `withM4b`, `resolve` | thứ tự: cùng văn bản → Level 1; thiếu văn bản → `unknown`; M4a (có căn cứ trao quyền) → thắng có điều kiện, hai bên cùng có → chưa giải quyết; còn lại M1, M2; ưu tiên không căn cứ (M4b) chỉ đổi kết quả thành `disagree` (X4) khi nó chọn bên khác |
+| `resolve_m1`, `resolve_m1'`, `resolve_m2`, `resolve_winsCond`, `resolve_disagree`, `resolve_unresolved` | **L2-c**: mỗi kết luận kéo theo đúng điều kiện của quy tắc tạo ra nó |
+| `resolve_congr` | L2-a cho kết luận: không đổi trong một đoạn thời gian |
+| `verdictFindings`, `clashCandidates`, `crossFindings` | X1 chưa giải quyết, X2 vi phạm thứ bậc, X3 thay thế ngầm (M2 mà không có `amends`/`repeals`), X4 bất đồng, thắng có điều kiện, `unknown` |
+
+**Không được chứng minh / không làm:** `clashCandidates` chỉ lọc theo act và modality; việc hai norm cùng áp dụng ở một tình huống
+là câu hỏi Level 1 trên lát (L2-b nói hai câu hỏi trùng nhau). Chiều ngược của L2-c (mọi tình huống thỏa điều kiện quy tắc đều cho
+đúng kết luận đó) chưa phát biểu. `cites`, X5 qua dẫn chiếu theo mô tả, X7 chưa làm. Chưa áp dụng vào kho thật: cần nhãn phạm vi đã
+duyệt và câu trả lời Q11, Q14, Q15. Test: `Verify/ResolveTests.lean` (kho tổng hợp, mỗi quy tắc một ca).
