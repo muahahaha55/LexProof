@@ -62,4 +62,13 @@ example : (docNormsOf "A" [n "x" "Điều 1", n "y" "khoản 2 Điều 1"]).2.le
 /-- A norm of another document is reported, not placed. -/
 example : (docNormsOf "B" [n "x" "Điều 1"]).1 = [] := by decide +kernel
 
+/-- Interval boundaries (added after the mutation run: a one-day shift at the start was caught only by data). -/
+private def iv : Interval := { since := ⟨2026, 7, 1⟩, until? := some ⟨2027, 3, 1⟩ }
+example : iv.containsKey (Date.key ⟨2026, 6, 30⟩) = false := by decide
+example : iv.containsKey (Date.key ⟨2026, 7, 1⟩) = true := by decide
+example : iv.containsKey (Date.key ⟨2027, 2, 28⟩) = true := by decide
+example : iv.containsKey (Date.key ⟨2027, 3, 1⟩) = false := by decide
+/-- No end date: in force from `since` on. -/
+example : ({ since := ⟨2020, 1, 1⟩ } : Interval).containsKey (Date.key ⟨2099, 12, 31⟩) = true := by decide
+
 end LexProof.TimelineTests
