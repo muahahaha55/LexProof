@@ -53,4 +53,6 @@ import LexProof.Verify.Fill
 import LexProof.Laws.Level2Fill
 import LexProof.Verify.Resolve
 import LexProof.Verify.ResolveTests
+import LexProof.Verify.Standing
+import LexProof.Laws.Level2C24
 import LexProof.Cert.Audit

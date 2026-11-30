@@ -1,4 +1,5 @@
 import LexProof.Verify.Resolve
+import LexProof.Verify.Standing
 
 /-!
 # Tests for `Verify/Resolve.lean` (ADR-0036 step S3), on a synthetic corpus
@@ -89,5 +90,28 @@ example : crossFindings c0 k dns =
   decide +kernel
 /-- After `R` expires its norm is not in force: only X2 is left. -/
 example : crossFindings c0 (Date.key ⟨2027, 3, 1⟩) dns = [.hierarchy "D.4" "L.5.11"] := by decide +kernel
+
+/-! ### Standing of a change made by a lower document (`Verify/Standing.lean`) -/
+
+private def susp : Relation :=
+  .suspends ⟨"R", .unit (r 2)⟩ ⟨"L", r 5 (some 11)⟩ { since := ⟨2026, 7, 1⟩, until? := some ⟨2027, 3, 1⟩ }
+private def based : Relation := .basedOn ⟨"R", .preamble⟩ "R" "A"
+/-- A higher document acting on a lower one stands. -/
+example : standing c0 k (.repeals ⟨"L", .unit (r 1)⟩ ⟨"D", r 4⟩ ⟨2022, 1, 1⟩) = .ok := by decide +kernel
+/-- Lower on higher, based on a fitting authorization: stands with its conditions. -/
+example : standing (mk [auth ⟨2027, 3, 1⟩, based, tagL ["đkkd"], susp]) k susp =
+    .authorized ["đã báo cáo Ủy ban Thường vụ Quốc hội"] := by decide +kernel
+/-- … not based on it: unauthorized. -/
+example : standing (mk [auth ⟨2027, 3, 1⟩, tagL ["đkkd"], susp]) k susp = .unauthorized := by decide +kernel
+/-- … target unlabelled: the excluded domains cannot be checked. -/
+example : standing (mk [auth ⟨2027, 3, 1⟩, based, susp]) k susp = .unlabelled := by decide +kernel
+/-- … acting document missing: unknown. -/
+example : standing (mk []) k (.suspends ⟨"Z", .unit (r 1)⟩ ⟨"L", r 5⟩ { since := ⟨2026, 7, 1⟩ }) = .unknown := by
+  decide +kernel
+/-- Under `strict` the unauthorized suspension does not act; under `asStated` it does. -/
+example : unitInForceR (mk [auth ⟨2027, 3, 1⟩, tagL ["đkkd"], susp]) .strict ⟨"L", r 5 (some 11)⟩ k = some true := by
+  decide +kernel
+example : unitInForceR (mk [auth ⟨2027, 3, 1⟩, tagL ["đkkd"], susp]) .asStated ⟨"L", r 5 (some 11)⟩ k = some false := by
+  decide +kernel
 
 end LexProof.ResolveTests

@@ -68,6 +68,8 @@ abbrev IssuerId := String
 inductive Loc
   | unit (r : ClauseRef)
   | annex (path : List String)
+  /-- The preamble: the legal-basis clauses («Căn cứ …») before Điều 1. -/
+  | preamble
   deriving Repr, DecidableEq
 
 /-- The place in a text that a datum comes from. -/
@@ -143,6 +145,9 @@ inductive Relation
   | declaresPriority (unit : UnitRef) (scope : List DomainTag) (during : Interval) (basis : List DocId)
   /-- Unit `unit` (and every unit it contains) carries the labels `tags`; `src` is the reviewer's source. -/
   | tags (src : SrcRef) (unit : UnitRef) (tags : List DomainTag)
+  /-- Document `doc` names `basis` in its legal-basis clause («Căn cứ …») at `src`. Used to tell whether an act of
+  a lower document on a higher one rests on an authorization (`Verify/Standing.lean`). -/
+  | basedOn (src : SrcRef) (doc : DocId) (basis : DocId)
   deriving Repr, DecidableEq
 
 def Relation.src : Relation → SrcRef
@@ -154,6 +159,7 @@ def Relation.src : Relation → SrcRef
   | .authorizesOverride u .. => ⟨u.doc, .unit u.ref⟩
   | .declaresPriority u .. => ⟨u.doc, .unit u.ref⟩
   | .tags s _ _ => s
+  | .basedOn s _ _ => s
 
 /-- The unit the relation acts on (for `delegates` and `details`: their own unit). -/
 def Relation.target : Relation → UnitRef
@@ -165,6 +171,7 @@ def Relation.target : Relation → UnitRef
   | .authorizesOverride u .. => u
   | .declaresPriority u .. => u
   | .tags _ u _ => u
+  | .basedOn _ _ b => ⟨b, { article := 0 }⟩
 
 /-- The keys where the relation can start or stop blocking a unit. -/
 def Relation.endpoints : Relation → List Nat
@@ -176,6 +183,7 @@ def Relation.endpoints : Relation → List Nat
   | .authorizesOverride _ _ _ w _ _ => w.endpoints
   | .declaresPriority _ _ i _ => i.endpoints
   | .tags .. => []
+  | .basedOn .. => []
 
 /-- The relation keeps unit `u` from having effect at key `k`. -/
 def Relation.blocksAt (u : UnitRef) (k : Nat) : Relation → Bool
@@ -187,6 +195,7 @@ def Relation.blocksAt (u : UnitRef) (k : Nat) : Relation → Bool
   | .authorizesOverride .. => false
   | .declaresPriority .. => false
   | .tags .. => false
+  | .basedOn .. => false
 
 /-- A Level 1 norm placed in a unit of a document. `norm` is unchanged. -/
 structure DocNorm where

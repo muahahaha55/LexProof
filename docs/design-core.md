@@ -859,3 +859,20 @@ bản bậc thấp hơn hay bằng mình, trong cửa sổ thời gian, trừ l�
 là câu hỏi Level 1 trên lát (L2-b nói hai câu hỏi trùng nhau). Chiều ngược của L2-c (mọi tình huống thỏa điều kiện quy tắc đều cho
 đúng kết luận đó) chưa phát biểu. `cites`, X5 qua dẫn chiếu theo mô tả, X7 chưa làm. Chưa áp dụng vào kho thật: cần nhãn phạm vi đã
 duyệt và câu trả lời Q11, Q14, Q15. Test: `Verify/ResolveTests.lean` (kho tổng hợp, mỗi quy tắc một ca).
+
+## 26. `Verify/Standing.lean`, `Laws/Level2C24.lean` — tác động của văn bản dưới lên văn bản trên, theo cách đọc
+
+`Relation.basedOn` (căn cứ ban hành) và `Loc.preamble` (phần căn cứ). Bước S1 lấy mọi `suspends`/`repeals`/`amends` đúng như văn
+bản tự nói; khi văn bản tác động có bậc thấp hơn đích, chính việc đó là câu hỏi Level 2.
+
+| Khai báo | Ngữ nghĩa |
+|---|---|
+| `authFor`, `standing`, `Standing` | `ok` (bậc văn bản tác động ≥ bậc đích); `authorized` (có trao quyền khớp: văn bản tác động có căn cứ là văn bản trao quyền, đúng cơ quan, trong cửa sổ, đúng bậc, đích không mang nhãn loại trừ; kèm điều kiện chưa kiểm); `unauthorized`; `unlabelled` (đích không có nhãn nên không kiểm được lĩnh vực loại trừ); `unknown` (thiếu văn bản) |
+| `Reading`, `Reading.effective` | `asStated` (như S1), `authorizedOnly`, `strict` (chỉ M1) |
+| `unitInForceR`, `sliceAtR` | đơn vị có hiệu lực, lát norm, theo một cách đọc; quan hệ không biết làm lát không biết |
+| `unitInForceR_asStated` | cách đọc `asStated` đúng bằng `unitInForce` của S1 |
+| `standing_congr`, `unitInForceR_congr`, `sliceAtR_congr` | L2-a cho mọi cách đọc |
+
+Module `Laws/Level2C24.lean`: Luật 44, Nghị quyết 66.18, Nghị quyết 206/2025/QH15; ba giả định nhãn cho câu hỏi Q15 (`Labels`, **không
+phải dữ liệu**); `c24_table` (3 × 3), `standing_table`, `c24_outside`. Công cụ không chọn ô nào. Phiếu: `data/level2/alcohol-s3.md`.
+Test chung: cuối `Verify/ResolveTests.lean`.

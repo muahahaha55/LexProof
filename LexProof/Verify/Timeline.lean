@@ -67,6 +67,7 @@ theorem Relation.blocksAt_congr {r : Relation} {u : UnitRef} {k₁ k₂ : Nat}
   | authorizesOverride _ _ _ _ _ _ => rfl
   | declaresPriority _ _ _ _ => rfl
   | tags _ _ _ => rfl
+  | basedOn _ _ _ => rfl
 
 private theorem any_congr_mem {α : Type} {l : List α} {f g : α → Bool}
     (h : ∀ x ∈ l, f x = g x) : l.any f = l.any g := by
@@ -212,7 +213,7 @@ def validateCorpus (c : Corpus) : List String :=
       | .authorizesOverride _ _ _ w _ _ | .declaresPriority _ _ w _ =>
         (if w.since.valid && w.until?.all Date.valid then [] else ["quan hệ ưu tiên: ngày không hợp lệ"]) ++
         (if w.nonempty then [] else ["quan hệ ưu tiên: khoảng rỗng"])
-      | .delegates .. | .details .. | .tags .. => [])
+      | .delegates .. | .details .. | .tags .. | .basedOn .. => [])
   (dupes.map fun d => s!"{d.id}: mã văn bản trùng") ++ docF ++ relF
 
 end LexProof

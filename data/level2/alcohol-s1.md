@@ -47,6 +47,12 @@ không nhắc Tiểu mục 3.2.
 - Khi Nghị quyết 66.18 hết hạn, 9 norm trở lại hiệu lực: Điều 5:5.11.i và 8 norm của Điều 15 (`sunset_back`).
 - Đây chỉ là việc norm nào **có hiệu lực**; chưa nói hành vi nào bị cấm hay được phép trong khoảng đó (cần S3).
 
-## 5. Người duyệt
+## 5. Lưu ý thêm 2026-11-30
+
+Các kết quả ở mục 4 coi việc tạm ngừng có hiệu lực **đúng như Nghị quyết 66.18 tự nói** (cách đọc `asStated`). Nghị quyết của Chính
+phủ tác động lên luật chỉ có hiệu lực theo căn cứ trao quyền của Nghị quyết 206/2025/QH15; kết quả theo từng cách đọc ở
+`alcohol-s3.md`. Module của phiếu này không đổi.
+
+## 6. Người duyệt
 
 - Tên: ……………… Ngày: ……………… Đã xem bản nháp của AI trước khi duyệt không: có / không / một phần

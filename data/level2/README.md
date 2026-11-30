@@ -19,3 +19,4 @@ Quy ước:
 | [alcohol-s1.md](alcohol-s1.md) | `LexProof/Laws/Level2Alcohol.lean` | S1: lát cắt thời gian, Luật 44 với Nghị quyết 66.18 |
 | [alcohol-s2.md](alcohol-s2.md) | `LexProof/Laws/Level2Delegation.lean` | S2: giao diện ủy quyền, Luật 44 với Nghị định 24/2020 |
 | [alcohol-s2b.md](alcohol-s2b.md) | `LexProof/Laws/Level2Fill.lean` | S2b: nội dung Nghị định 24/2020 điền vào 5 atom mở (bản dịch, cần duyệt) |
+| [alcohol-s3.md](alcohol-s3.md) | `LexProof/Laws/Level2C24.lean` | S3: ca C24 theo ba cách đọc và ba giả định nhãn (Nghị quyết 206/2025/QH15) |

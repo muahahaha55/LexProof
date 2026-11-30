@@ -231,7 +231,9 @@ Chi tiết thiết kế: [design-core.md](design-core.md). Ma trận truy vết:
   24/2020 (`Laws/Level2Delegation.lean`), mỗi loại phát hiện có định lý đặc tả. Bước S2b (2026-11-29, bản nháp chưa duyệt): điền nội dung
   Nghị định 24/2020 vào 5 atom mở, có định lý về nghĩa của việc điền (`conflict_substAll_iff`). Bước S3 phần chung (2026-11-29): **L2-b**
   (`crossConflict_iff_slice`), **L2-c** (một định lý cho mỗi loại kết luận), xử lý xung đột M1, M2, M4a, M4b, phát hiện X1–X4, thử trên
-  kho tổng hợp. Chưa có: áp dụng vào kho thật (cần nhãn đã duyệt, Q11, Q14, Q15), X7, `cites`, bộ ca Level 2 có nhãn độc lập. Kho văn bản:
+  kho tổng hợp. Ca C24 (2026-11-30): tác động của Nghị quyết 66.18 lên Luật 44 tính theo ba
+  cách đọc và ba giả định nhãn (`Laws/Level2C24.lean`), công cụ không chọn. Chưa có: nhãn đã duyệt (Q11, Q14, Q15), X7, `cites`, bộ ca
+  Level 2 có nhãn độc lập. Kho văn bản:
   [corpus-level2.md](corpus-level2.md).
 
 ## 2. Yêu cầu phi chức năng

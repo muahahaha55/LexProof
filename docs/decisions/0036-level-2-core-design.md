@@ -164,3 +164,8 @@ trả `disagree` khi và chỉ khi hai quy tắc áp dụng được và chọn 
   được phát biểu theo chiều «kết luận ⇒ điều kiện của quy tắc» (một định lý cho mỗi loại), chưa có chiều ngược; khi cả hai bên cùng có
   M4a thì kết quả là chưa giải quyết (X1); ưu tiên tự khai báo chỉ áp dụng cho đơn vị có nhãn nằm trong phạm vi của nó, đơn vị không
   nhãn thì không có ưu tiên (fail closed). **Chưa** áp dụng vào kho thật: chờ nhãn đã duyệt và Q11, Q14, Q15.
+- **Cách đọc cho tác động của văn bản dưới lên văn bản trên, 2026-11-30**: `Verify/Standing.lean`, `Laws/Level2C24.lean`, phiếu
+  `data/level2/alcohol-s3.md`. Mục 4 của ADR này (lát cắt) đã ngầm coi mọi `suspends`/`repeals`/`amends` có hiệu lực như văn bản tự nói;
+  điều đó sai khi văn bản tác động có bậc thấp hơn đích (Nghị quyết 66.18 với Luật 44). Sửa bằng ba cách đọc (`asStated` = S1,
+  `authorizedOnly`, `strict`) tính song song, không chọn; thêm `basedOn` (căn cứ ban hành) để biết việc tác động có dựa trên trao quyền
+  không. Kết quả S1 (`sunset_back`, `c24_*`) giữ nguyên nhưng nay ghi rõ là dưới cách đọc `asStated`.
