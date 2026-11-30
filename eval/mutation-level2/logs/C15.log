@@ -1,0 +1,50 @@
+returncode=1
+⚠ [38/42] Built LexProof.Verify.Fill (792ms)
+warning: LexProof/Verify/Fill.lean:50:41: This simp argument is unused:
+  eval_subst h c
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [subst, eval]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [39/42] Built LexProof.Verify.Delegation (1.1s)
+✔ [40/42] Built LexProof.Verify.DelegationTests (4.8s)
+✔ [41/42] Built LexProof.Laws.Level2Delegation (4.9s)
+✖ [42/42] Building LexProof.Laws.Level2Fill (206s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Laws\Level2Fill.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2Fill.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2Fill.ilean -c D:\LexProof\.lake\build\ir\LexProof\Laws\Level2Fill.c --setup D:\LexProof\.lake\build\ir\LexProof\Laws\Level2Fill.setup.json --json
+error: LexProof/Laws/Level2Fill.lean:102:100: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (List.map (fun x => x.id) (List.filter (fun n => Norm.substAll fills n != n) Law44.norms) =
+          ["Điều 12:12.3.c.ii", "Điều 12:12.3.d", "Điều 12:12.4", "Điều 12:12.5", "Điều 16:16.3"]) =
+      true →
+    decide
+        (List.map (fun x => x.id) (List.filter (fun n => Norm.substAll fills n != n) Law44.norms) =
+          ["Điều 12:12.3.c.ii", "Điều 12:12.3.d", "Điều 12:12.4", "Điều 12:12.5", "Điều 16:16.3"]) =
+      true
+error: LexProof/Laws/Level2Fill.lean:134:98: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (List.map (fun x => x.id) changedNorms =
+          ["Điều 12:12.3.c.ii", "Điều 12:12.3.d", "Điều 12:12.4", "Điều 12:12.5", "Điều 16:16.3"]) =
+      true →
+    decide
+        (List.map (fun x => x.id) changedNorms =
+          ["Điều 12:12.3.c.ii", "Điều 12:12.3.d", "Điều 12:12.4", "Điều 12:12.5", "Điều 16:16.3"]) =
+      true
+error: LexProof/Laws/Level2Fill.lean:205:89: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((results.all fun x => x.outcome == CaseOutcome.pass) = true ∧ results.length = 16) = true →
+    decide ((results.all fun x => x.outcome == CaseOutcome.pass) = true ∧ results.length = 16) = true
+Some required targets logged failures:
+- LexProof.Laws.Level2Fill
+error: build failed

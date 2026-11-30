@@ -1,0 +1,12 @@
+returncode=1
+✔ [37/39] Built LexProof.Verify.Delegation (1.1s)
+✖ [38/39] Building LexProof.Verify.DelegationTests (5.0s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Verify\DelegationTests.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Verify\DelegationTests.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Verify\DelegationTests.ilean -c D:\LexProof\.lake\build\ir\LexProof\Verify\DelegationTests.c --setup D:\LexProof\.lake\build\ir\LexProof\Verify\DelegationTests.setup.json --json
+error: LexProof/Verify/DelegationTests.lean:38:45: Tactic `decide` proved that the proposition
+  delegFindings (mk [Relation.details { doc := "E", ref := r 3 } (some "g") [aA, aB]]) 20210601 =
+    [DelegFinding.wrongIssuer { doc := "E", ref := r 3 } "g" "BT"]
+is false
+✔ [39/39] Built LexProof.Laws.Level2Delegation (5.1s)
+Some required targets logged failures:
+- LexProof.Verify.DelegationTests
+error: build failed

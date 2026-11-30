@@ -1,0 +1,25 @@
+returncode=1
+✔ [29/39] Built LexProof.Core.Doc (1.4s)
+✔ [30/39] Built LexProof.Verify.Timeline (1.0s)
+✖ [31/39] Building LexProof.Verify.TimelineTests (1.7s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Verify\TimelineTests.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Verify\TimelineTests.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Verify\TimelineTests.ilean -c D:\LexProof\.lake\build\ir\LexProof\Verify\TimelineTests.c --setup D:\LexProof\.lake\build\ir\LexProof\Verify\TimelineTests.setup.json --json
+error: LexProof/Verify/TimelineTests.lean:26:49: Tactic `decide` proved that the proposition
+  { year := 2026, month := 2, day := 29 }.valid = false
+is false
+error: LexProof/Verify/TimelineTests.lean:28:49: Tactic `decide` proved that the proposition
+  { year := 2100, month := 2, day := 29 }.valid = false
+is false
+error: LexProof/Verify/TimelineTests.lean:33:49: Tactic `decide` proved that the proposition
+  (validateCorpus cBad).length = 2
+is false
+✔ [32/39] Built LexProof.Verify.Delegation (1.7s)
+✔ [33/39] Built LexProof.Verify.Resolve (1.7s)
+✔ [34/39] Built LexProof.Verify.DelegationTests (854ms)
+✔ [35/39] Built LexProof.Verify.Standing (1.1s)
+✔ [36/39] Built LexProof.Verify.ResolveTests (1.3s)
+✔ [37/39] Built LexProof.Laws.Level2Alcohol (117s)
+✔ [38/39] Built LexProof.Laws.Level2Delegation (5.4s)
+✔ [39/39] Built LexProof.Laws.Level2C24 (40s)
+Some required targets logged failures:
+- LexProof.Verify.TimelineTests
+error: build failed

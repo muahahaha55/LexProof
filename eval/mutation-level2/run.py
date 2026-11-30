@@ -34,7 +34,7 @@ M = [
  ("D8", "LexProof/Laws/Level2Delegation.lean", ".details (u2 5 (some 3)) (some \"L44.12.6\") [atomWarning]", ".details (u2 5 (some 3)) (some \"L44.12.3.c\") [atomWarning]", T),
  ("D9", "LexProof/Laws/Level2Fill.lean", "(lr (openAtoms[0]!), .and lt55 (.and (nd 0) (nd 1)))", "(lr (openAtoms[0]!), .and lt55 (nd 0))", T + ["LexProof.Laws.Level2Fill"]),
 ]
-out = ROOT / "eval/mutation-level2/results.tsv"
+out = ROOT / ("eval/mutation-level2/results.tsv" if not sys.argv[1:] else "eval/mutation-level2/results-rerun.tsv")
 rows = ["id\tfile\tresult\tfirst_error_file\tseconds"]
 only = set(sys.argv[1:])
 for mid, f, old, new, targets in M:
@@ -49,6 +49,8 @@ for mid, f, old, new, targets in M:
     try:
         r = subprocess.run(["lake", "build", *targets], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=1800)
         log = r.stdout + r.stderr
+        (ROOT / "eval/mutation-level2/logs").mkdir(exist_ok=True)
+        (ROOT / f"eval/mutation-level2/logs/{mid}.log").write_text(f"returncode={r.returncode}\n" + log, encoding="utf-8")
         if r.returncode == 0:
             res, ferr = "SURVIVED", "-"
         else:

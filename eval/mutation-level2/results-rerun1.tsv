@@ -1,0 +1,13 @@
+id	file	result	first_error_file	seconds
+C1	LexProof/Core/Doc.lean	KILLED	LexProof/Verify/Timeline.lean	2
+C2	LexProof/Core/Doc.lean	KILLED	LexProof/Verify/Timeline.lean	2
+C16	LexProof/Verify/Timeline.lean	KILLED	LexProof/Verify/TimelineTests.lean	67
+D1	LexProof/Laws/Level2Alcohol.lean	KILLED_BY_PROOF	LexProof/Laws/Level2Alcohol.lean	53
+D2	LexProof/Laws/Level2Alcohol.lean	KILLED_BY_PROOF	LexProof/Laws/Level2Alcohol.lean	43
+D3	LexProof/Laws/Level2Alcohol.lean	KILLED	LexProof/Laws/Level2C24.lean	73
+D4	LexProof/Laws/Level2C24.lean	KILLED_BY_PROOF	LexProof/Laws/Level2C24.lean	135
+D5	LexProof/Laws/Level2C24.lean	KILLED_BY_PROOF	LexProof/Laws/Level2C24.lean	33
+D6	LexProof/Laws/Level2Delegation.lean	KILLED_BY_PROOF	LexProof/Laws/Level2Delegation.lean	35
+D7	LexProof/Laws/Level2Delegation.lean	KILLED_BY_PROOF	LexProof/Laws/Level2Delegation.lean	2
+D8	LexProof/Laws/Level2Delegation.lean	KILLED_BY_PROOF	LexProof/Laws/Level2Delegation.lean	2
+D9	LexProof/Laws/Level2Fill.lean	KILLED_BY_PROOF	LexProof/Laws/Level2Fill.lean	215

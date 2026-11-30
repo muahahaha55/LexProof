@@ -1,0 +1,25 @@
+returncode=1
+✔ [30/39] Built LexProof.Verify.Timeline (904ms)
+✔ [31/39] Built LexProof.Verify.TimelineTests (817ms)
+✔ [32/39] Built LexProof.Verify.Delegation (49s)
+✔ [33/39] Built LexProof.Verify.Resolve (49s)
+✖ [34/39] Building LexProof.Laws.Level2Alcohol (49s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Laws\Level2Alcohol.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2Alcohol.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2Alcohol.ilean -c D:\LexProof\.lake\build\ir\LexProof\Laws\Level2Alcohol.c --setup D:\LexProof\.lake\build\ir\LexProof\Laws\Level2Alcohol.setup.json --json
+error: LexProof/Laws/Level2Alcohol.lean:86:63: Tactic `decide` proved that the proposition
+  hasC24 { year := 2027, month := 2, day := 28 } = some false
+is false
+error: LexProof/Laws/Level2Alcohol.lean:98:80: Tactic `decide` proved that the proposition
+  sunsetBack =
+    some
+      ["Điều 5:5.11.i", "Điều 15:15.1", "Điều 15:15.1.p", "Điều 15:15.2", "Điều 15:15.2.p", "Điều 15:15.3",
+        "Điều 15:15.3.p", "Điều 15:15.4", "Điều 15:15.4.p"]
+is false
+error: LexProof/Laws/Level2Alcohol.lean:105:81: Tactic `decide` proved that the proposition
+  window.reps corpus.breakpoints = [20260101, 20260701, 20270301, 20260701, 20270301, 20260701, 20270301]
+is false
+✔ [36/39] Built LexProof.Verify.DelegationTests (1.0s)
+✔ [37/39] Built LexProof.Verify.Standing (1.0s)
+✔ [39/39] Built LexProof.Verify.ResolveTests (1.3s)
+Some required targets logged failures:
+- LexProof.Laws.Level2Alcohol
+error: build failed

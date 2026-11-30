@@ -1,0 +1,12 @@
+returncode=1
+✔ [36/39] Built LexProof.Verify.Resolve (1.5s)
+✔ [37/39] Built LexProof.Verify.Standing (1.0s)
+✖ [38/39] Building LexProof.Verify.ResolveTests (38s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Verify\ResolveTests.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Verify\ResolveTests.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Verify\ResolveTests.ilean -c D:\LexProof\.lake\build\ir\LexProof\Verify\ResolveTests.c --setup D:\LexProof\.lake\build\ir\LexProof\Verify\ResolveTests.setup.json --json
+error: LexProof/Verify/ResolveTests.lean:105:94: Tactic `decide` proved that the proposition
+  standing (mk [auth { year := 2027, month := 3, day := 1 }, tagL ["đkkd"], susp]) k susp = Standing.unauthorized
+is false
+✔ [39/39] Built LexProof.Laws.Level2C24 (39s)
+Some required targets logged failures:
+- LexProof.Verify.ResolveTests
+error: build failed

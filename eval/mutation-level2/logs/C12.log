@@ -1,0 +1,32 @@
+returncode=1
+✔ [37/39] Built LexProof.Verify.Standing (1.1s)
+✖ [38/39] Building LexProof.Verify.ResolveTests (37s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Verify\ResolveTests.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Verify\ResolveTests.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Verify\ResolveTests.ilean -c D:\LexProof\.lake\build\ir\LexProof\Verify\ResolveTests.c --setup D:\LexProof\.lake\build\ir\LexProof\Verify\ResolveTests.setup.json --json
+error: LexProof/Verify/ResolveTests.lean:113:2: Tactic `decide` proved that the proposition
+  unitInForceR (mk [auth { year := 2027, month := 3, day := 1 }, tagL ["đkkd"], susp]) Reading.strict
+      { doc := "L", ref := r 5 (some 11) } k =
+    some true
+is false
+✖ [39/39] Building LexProof.Laws.Level2C24 (37s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Laws\Level2C24.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2C24.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2C24.ilean -c D:\LexProof\.lake\build\ir\LexProof\Laws\Level2C24.c --setup D:\LexProof\.lake\build\ir\LexProof\Laws\Level2C24.setup.json --json
+error: LexProof/Laws/Level2C24.lean:90:44: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (List.map
+            (fun l => List.map (fun rd => c24 l rd mid) [Reading.asStated, Reading.authorizedOnly, Reading.strict])
+            [Labels.businessOnly, Labels.basicRight, Labels.none_] =
+          [[some false, some false, some true], [some false, some true, some true], [some false, none, some true]]) =
+      true →
+    decide
+        (List.map
+            (fun l => List.map (fun rd => c24 l rd mid) [Reading.asStated, Reading.authorizedOnly, Reading.strict])
+            [Labels.businessOnly, Labels.basicRight, Labels.none_] =
+          [[some false, some false, some true], [some false, some true, some true], [some false, none, some true]]) =
+      true
+Some required targets logged failures:
+- LexProof.Verify.ResolveTests
+- LexProof.Laws.Level2C24
+error: build failed

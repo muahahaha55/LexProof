@@ -1,0 +1,76 @@
+returncode=1
+✔ [29/39] Built LexProof.Core.Doc (1.8s)
+✔ [30/39] Built LexProof.Verify.Timeline (946ms)
+✖ [31/39] Building LexProof.Verify.TimelineTests (123s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Verify\TimelineTests.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Verify\TimelineTests.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Verify\TimelineTests.ilean -c D:\LexProof\.lake\build\ir\LexProof\Verify\TimelineTests.c --setup D:\LexProof\.lake\build\ir\LexProof\Verify\TimelineTests.setup.json --json
+error: LexProof/Verify/TimelineTests.lean:48:75: Tactic `decide` proved that the proposition
+  unitInForce cRep { doc := "A", ref := r 3 (some 2) } 20220101 = some false
+is false
+✔ [32/39] Built LexProof.Verify.Delegation (123s)
+✔ [33/39] Built LexProof.Verify.Resolve (123s)
+✖ [34/39] Building LexProof.Laws.Level2Alcohol (123s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Laws\Level2Alcohol.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2Alcohol.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2Alcohol.ilean -c D:\LexProof\.lake\build\ir\LexProof\Laws\Level2Alcohol.c --setup D:\LexProof\.lake\build\ir\LexProof\Laws\Level2Alcohol.setup.json --json
+error: LexProof/Laws/Level2Alcohol.lean:98:80: Tactic `decide` proved that the proposition
+  sunsetBack =
+    some
+      ["Điều 5:5.11.i", "Điều 15:15.1", "Điều 15:15.1.p", "Điều 15:15.2", "Điều 15:15.2.p", "Điều 15:15.3",
+        "Điều 15:15.3.p", "Điều 15:15.4", "Điều 15:15.4.p"]
+is false
+✖ [36/39] Building LexProof.Verify.DelegationTests (714ms)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Verify\DelegationTests.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Verify\DelegationTests.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Verify\DelegationTests.ilean -c D:\LexProof\.lake\build\ir\LexProof\Verify\DelegationTests.c --setup D:\LexProof\.lake\build\ir\LexProof\Verify\DelegationTests.setup.json --json
+error: LexProof/Verify/DelegationTests.lean:47:2: Tactic `decide` proved that the proposition
+  delegFindings
+      (mk
+        [Relation.repeals { doc := "L", loc := Loc.unit (r 9) } { doc := "L", ref := r 5 }
+            { year := 2020, month := 3, day := 1 }])
+      20200601 =
+    []
+is false
+✔ [37/39] Built LexProof.Verify.Standing (756ms)
+✖ [39/39] Building LexProof.Verify.ResolveTests (1.1s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Verify\ResolveTests.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Verify\ResolveTests.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Verify\ResolveTests.ilean -c D:\LexProof\.lake\build\ir\LexProof\Verify\ResolveTests.c --setup D:\LexProof\.lake\build\ir\LexProof\Verify\ResolveTests.setup.json --json
+error: LexProof/Verify/ResolveTests.lean:64:42: Tactic `decide` proved that the proposition
+  verdictFindings
+      (mk
+        [Relation.amends { doc := "L2", loc := Loc.unit (r 3) } { doc := "L", ref := r 5 }
+            { year := 2023, month := 1, day := 1 }])
+      xL xL2 (resolve (mk []) k xL xL2) =
+    []
+is false
+error: LexProof/Verify/ResolveTests.lean:68:95: Tactic `decide` proved that the proposition
+  resolve c0 k xR xL = Verdict.winsCond Side.first ["đã báo cáo Ủy ban Thường vụ Quốc hội"]
+is false
+error: LexProof/Verify/ResolveTests.lean:69:96: Tactic `decide` proved that the proposition
+  resolve c0 k xL xR = Verdict.winsCond Side.second ["đã báo cáo Ủy ban Thường vụ Quốc hội"]
+is false
+error: LexProof/Verify/ResolveTests.lean:73:47: Tactic `decide` proved that the proposition
+  resolve (mk [auth { year := 2027, month := 3, day := 1 }, decl ["A"], tagL ["đkkd", "quyền cơ bản"]]) k xR xL =
+    Verdict.disagree Side.first (Base.wins Side.second Rule.m1)
+is false
+error: LexProof/Verify/ResolveTests.lean:76:2: Tactic `decide` proved that the proposition
+  resolve (mk [auth { year := 2027, month := 3, day := 1 }, decl [], tagL ["đkkd"]]) k xR xL =
+    Verdict.disagree Side.first (Base.wins Side.second Rule.m1)
+is false
+error: LexProof/Verify/ResolveTests.lean:79:47: Tactic `decide` proved that the proposition
+  resolve (mk [auth { year := 2027, month := 1, day := 1 }, decl ["A"], tagL ["đkkd"]])
+      { year := 2027, month := 1, day := 15 }.key xR xL =
+    Verdict.disagree Side.first (Base.wins Side.second Rule.m1)
+is false
+error: LexProof/Verify/ResolveTests.lean:90:2: Tactic `decide` proved that the proposition
+  crossFindings c0 k dns =
+    [CrossFinding.hierarchy "D.4" "L.5.11",
+      CrossFinding.conditional "R.2" "L.5.11" ["đã báo cáo Ủy ban Thường vụ Quốc hội"]]
+is false
+error: LexProof/Verify/ResolveTests.lean:103:63: Tactic `decide` proved that the proposition
+  standing (mk [auth { year := 2027, month := 3, day := 1 }, based, tagL ["đkkd"], susp]) k susp =
+    Standing.authorized ["đã báo cáo Ủy ban Thường vụ Quốc hội"]
+is false
+error: LexProof/Verify/ResolveTests.lean:105:94: Tactic `decide` proved that the proposition
+  standing (mk [auth { year := 2027, month := 3, day := 1 }, tagL ["đkkd"], susp]) k susp = Standing.unauthorized
+is false
+Some required targets logged failures:
+- LexProof.Verify.TimelineTests
+- LexProof.Laws.Level2Alcohol
+- LexProof.Verify.DelegationTests
+- LexProof.Verify.ResolveTests
+error: build failed

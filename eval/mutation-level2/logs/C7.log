@@ -1,0 +1,101 @@
+returncode=1
+✖ [36/39] Building LexProof.Verify.Resolve (1.7s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Verify\Resolve.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Verify\Resolve.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Verify\Resolve.ilean -c D:\LexProof\.lake\build\ir\LexProof\Verify\Resolve.c --setup D:\LexProof\.lake\build\ir\LexProof\Verify\Resolve.setup.json --json
+error: LexProof/Verify/Resolve.lean:189:8: unsolved goals
+case pos
+dx dy : Doc
+h1 : ¬dx.rank < dy.rank
+h2 : ¬dy.rank < dx.rank
+h3 : (dx.issuer == dy.issuer) = true
+h4 : dy.issued.key < dx.issued.key
+h :
+  (if dx.issued.key < dy.issued.key then Base.wins Side.first Rule.m2
+    else if dx.issued.key < dy.issued.key then Base.wins Side.second Rule.m2 else Base.unresolved) =
+    Base.wins Side.first Rule.m1
+⊢ dx.rank < dy.rank
+warning: LexProof/Verify/Resolve.lean:189:28: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1, h2, h3] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: LexProof/Verify/Resolve.lean:190:76: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1, h2, h3, h5] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: LexProof/Verify/Resolve.lean:201:8: unsolved goals
+case pos
+dx dy : Doc
+h1 : ¬dx.rank < dy.rank
+h2 : ¬dy.rank < dx.rank
+h3 : (dx.issuer == dy.issuer) = true
+h4 : dy.issued.key < dx.issued.key
+h :
+  (if dx.issued.key < dy.issued.key then Base.wins Side.first Rule.m2
+    else if dx.issued.key < dy.issued.key then Base.wins Side.second Rule.m2 else Base.unresolved) =
+    Base.wins Side.second Rule.m1
+⊢ dy.rank < dx.rank
+warning: LexProof/Verify/Resolve.lean:201:28: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1, h2, h3] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: LexProof/Verify/Resolve.lean:202:76: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1, h2, h3, h5] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: LexProof/Verify/Resolve.lean:215:8: unsolved goals
+case pos
+dx dy : Doc
+h1 : ¬dx.rank < dy.rank
+h2 : ¬dy.rank < dx.rank
+h3 : (dx.issuer == dy.issuer) = true
+h4 : ¬dy.issued.key < dx.issued.key
+h5 : dx.issued.key < dy.issued.key
+h : True
+⊢ dx.rank = dy.rank ∧ dx.issuer = dy.issuer ∧ dy.issued.key < dx.issued.key
+warning: LexProof/Verify/Resolve.lean:215:76: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1, h2, h3, h5] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: LexProof/Verify/Resolve.lean:227:8: unsolved goals
+case pos
+dx dy : Doc
+h1 : ¬dx.rank < dy.rank
+h2 : ¬dy.rank < dx.rank
+h3 : (dx.issuer == dy.issuer) = true
+h4 : dy.issued.key < dx.issued.key
+h :
+  (if dx.issued.key < dy.issued.key then Base.wins Side.first Rule.m2
+    else if dx.issued.key < dy.issued.key then Base.wins Side.second Rule.m2 else Base.unresolved) =
+    Base.unresolved
+⊢ dx.rank = dy.rank ∧ (dx.issuer ≠ dy.issuer ∨ dx.issued.key = dy.issued.key)
+warning: LexProof/Verify/Resolve.lean:227:28: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1, h2, h3] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: LexProof/Verify/Resolve.lean:229:30: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1, h2, h3, h5] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Some required targets logged failures:
+- LexProof.Verify.Resolve
+error: build failed

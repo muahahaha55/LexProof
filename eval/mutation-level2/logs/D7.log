@@ -1,0 +1,25 @@
+returncode=1
+✖ [39/39] Building LexProof.Laws.Level2Delegation (2.5s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Laws\Level2Delegation.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2Delegation.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2Delegation.ilean -c D:\LexProof\.lake\build\ir\LexProof\Laws\Level2Delegation.c --setup D:\LexProof\.lake\build\ir\LexProof\Laws\Level2Delegation.setup.json --json
+error: LexProof/Laws/Level2Delegation.lean:96:2: Tactic `decide` proved that the proposition
+  timeline =
+    [(20200101,
+        [DelegFinding.dangling "L44.9.2", DelegFinding.dangling "L44.10.7", DelegFinding.dangling "L44.12.3.c",
+          DelegFinding.dangling "L44.12.6", DelegFinding.dangling "L44.15.5", DelegFinding.dangling "L44.16.3",
+          DelegFinding.dangling "L44.26.3", DelegFinding.dangling "L44.28.3"]),
+      (20250401, [DelegFinding.dangling "L44.15.5", DelegFinding.dangling "L44.28.3"]),
+      (20200101,
+        [DelegFinding.dangling "L44.9.2", DelegFinding.dangling "L44.10.7", DelegFinding.dangling "L44.12.3.c",
+          DelegFinding.dangling "L44.12.6", DelegFinding.dangling "L44.15.5", DelegFinding.dangling "L44.16.3",
+          DelegFinding.dangling "L44.26.3", DelegFinding.dangling "L44.28.3"]),
+      (20260701, [DelegFinding.dangling "L44.28.3"]),
+      (20270301, [DelegFinding.dangling "L44.15.5", DelegFinding.dangling "L44.28.3"]),
+      (20200224, [DelegFinding.dangling "L44.15.5", DelegFinding.dangling "L44.28.3"]),
+      (20260701, [DelegFinding.dangling "L44.28.3"]),
+      (20270301, [DelegFinding.dangling "L44.15.5", DelegFinding.dangling "L44.28.3"]),
+      (20260701, [DelegFinding.dangling "L44.28.3"]),
+      (20270301, [DelegFinding.dangling "L44.15.5", DelegFinding.dangling "L44.28.3"])]
+is false
+Some required targets logged failures:
+- LexProof.Laws.Level2Delegation
+error: build failed

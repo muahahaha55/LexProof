@@ -1,0 +1,18 @@
+returncode=1
+✖ [37/39] Building LexProof.Laws.Level2Alcohol (43s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Laws\Level2Alcohol.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2Alcohol.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2Alcohol.ilean -c D:\LexProof\.lake\build\ir\LexProof\Laws\Level2Alcohol.c --setup D:\LexProof\.lake\build\ir\LexProof\Laws\Level2Alcohol.setup.json --json
+error: LexProof/Laws/Level2Alcohol.lean:85:63: Tactic `decide` proved that the proposition
+  hasC24 { year := 2026, month := 7, day := 1 } = some false
+is false
+error: LexProof/Laws/Level2Alcohol.lean:86:63: Tactic `decide` proved that the proposition
+  hasC24 { year := 2027, month := 2, day := 28 } = some false
+is false
+error: LexProof/Laws/Level2Alcohol.lean:98:80: Tactic `decide` proved that the proposition
+  sunsetBack =
+    some
+      ["Điều 5:5.11.i", "Điều 15:15.1", "Điều 15:15.1.p", "Điều 15:15.2", "Điều 15:15.2.p", "Điều 15:15.3",
+        "Điều 15:15.3.p", "Điều 15:15.4", "Điều 15:15.4.p"]
+is false
+Some required targets logged failures:
+- LexProof.Laws.Level2Alcohol
+error: build failed

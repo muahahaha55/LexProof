@@ -1,0 +1,14 @@
+id	file	result	first_error_file	seconds
+C3	LexProof/Core/Doc.lean	KILLED	LexProof/Verify/TimelineTests.lean	127
+C4	LexProof/Core/Doc.lean	KILLED	LexProof/Verify/TimelineTests.lean	160
+C5	LexProof/Core/Doc.lean	KILLED	LexProof/Verify/TimelineTests.lean	160
+C6	LexProof/Verify/Resolve.lean	KILLED_BY_PROOF	LexProof/Verify/Resolve.lean	127
+C7	LexProof/Verify/Resolve.lean	KILLED_BY_PROOF	LexProof/Verify/Resolve.lean	1
+C8	LexProof/Verify/Resolve.lean	KILLED	LexProof/Verify/ResolveTests.lean	40
+C9	LexProof/Verify/Resolve.lean	KILLED_BY_PROOF	LexProof/Verify/Resolve.lean	1
+C10	LexProof/Verify/Resolve.lean	KILLED_BY_PROOF	LexProof/Verify/Resolve.lean	1
+C11	LexProof/Verify/Standing.lean	KILLED	LexProof/Verify/ResolveTests.lean	41
+C12	LexProof/Verify/Standing.lean	KILLED	LexProof/Verify/ResolveTests.lean	39
+C13	LexProof/Verify/Delegation.lean	KILLED_BY_PROOF	LexProof/Verify/Delegation.lean	41
+C14	LexProof/Verify/Delegation.lean	KILLED	LexProof/Verify/DelegationTests.lean	6
+C15	LexProof/Verify/Fill.lean	KILLED	LexProof/Laws/Level2Fill.lean	207

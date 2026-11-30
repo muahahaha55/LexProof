@@ -1,0 +1,15 @@
+returncode=1
+✖ [36/39] Building LexProof.Verify.Resolve (1.5s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Verify\Resolve.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Verify\Resolve.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Verify\Resolve.ilean -c D:\LexProof\.lake\build\ir\LexProof\Verify\Resolve.c --setup D:\LexProof\.lake\build\ir\LexProof\Verify\Resolve.setup.json --json
+error: LexProof/Verify/Resolve.lean:236:2: unsolved goals
+case h_2.refl
+bx bY : Bool
+b : Base
+h✝ : (bx && !bY) = true
+b✝ : Base
+x✝ : ∀ (rule : Rule), b = Base.wins Side.first rule → False
+⊢ Base.wins Side.first Rule.m1 = b
+error: LexProof/Verify/Resolve.lean:251:6: No goals to be solved
+Some required targets logged failures:
+- LexProof.Verify.Resolve
+error: build failed

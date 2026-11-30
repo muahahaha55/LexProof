@@ -1,0 +1,17 @@
+returncode=1
+✔ [37/39] Built LexProof.Laws.Level2Alcohol (47s)
+✔ [38/39] Built LexProof.Laws.Level2Delegation (26s)
+✖ [39/39] Building LexProof.Laws.Level2C24 (26s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Laws\Level2C24.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2C24.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2C24.ilean -c D:\LexProof\.lake\build\ir\LexProof\Laws\Level2C24.c --setup D:\LexProof\.lake\build\ir\LexProof\Laws\Level2C24.setup.json --json
+error: LexProof/Laws/Level2C24.lean:90:44: Tactic `decide` proved that the proposition
+  List.map (fun l => List.map (fun rd => c24 l rd mid) [Reading.asStated, Reading.authorizedOnly, Reading.strict])
+      [Labels.businessOnly, Labels.basicRight, Labels.none_] =
+    [[some false, some false, some true], [some false, some true, some true], [some false, none, some true]]
+is false
+error: LexProof/Laws/Level2C24.lean:94:82: Tactic `decide` proved that the proposition
+  [standingI Labels.businessOnly mid, standingI Labels.basicRight mid, standingI Labels.none_ mid] =
+    [some (Standing.authorized conditions), some Standing.unauthorized, some Standing.unlabelled]
+is false
+Some required targets logged failures:
+- LexProof.Laws.Level2C24
+error: build failed

@@ -1,0 +1,15 @@
+returncode=1
+✔ [40/42] Built LexProof.Verify.Fill (724ms)
+✔ [41/42] Built LexProof.Laws.Level2Delegation (3.5s)
+✖ [42/42] Building LexProof.Laws.Level2Fill (214s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Laws\Level2Fill.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2Fill.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Laws\Level2Fill.ilean -c D:\LexProof\.lake\build\ir\LexProof\Laws\Level2Fill.c --setup D:\LexProof\.lake\build\ir\LexProof\Laws\Level2Fill.setup.json --json
+error: LexProof/Laws/Level2Fill.lean:205:89: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((results.all fun x => x.outcome == CaseOutcome.pass) = true ∧ results.length = 16) = true →
+    decide ((results.all fun x => x.outcome == CaseOutcome.pass) = true ∧ results.length = 16) = true
+Some required targets logged failures:
+- LexProof.Laws.Level2Fill
+error: build failed

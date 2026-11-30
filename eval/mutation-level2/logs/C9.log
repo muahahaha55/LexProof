@@ -1,0 +1,13 @@
+returncode=1
+✖ [36/39] Building LexProof.Verify.Resolve (1.5s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Verify\Resolve.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Verify\Resolve.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Verify\Resolve.ilean -c D:\LexProof\.lake\build\ir\LexProof\Verify\Resolve.c --setup D:\LexProof\.lake\build\ir\LexProof\Verify\Resolve.setup.json --json
+warning: LexProof/Verify/Resolve.lean:116:47: Variable name `window` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _window
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: LexProof/Verify/Resolve.lean:426:4: No goals to be solved
+Some required targets logged failures:
+- LexProof.Verify.Resolve
+error: build failed

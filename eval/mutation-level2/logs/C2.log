@@ -1,0 +1,24 @@
+returncode=1
+✔ [29/39] Built LexProof.Core.Doc (1.4s)
+✖ [30/39] Building LexProof.Verify.Timeline (858ms)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Verify\Timeline.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Verify\Timeline.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Verify\Timeline.ilean -c D:\LexProof\.lake\build\ir\LexProof\Verify\Timeline.c --setup D:\LexProof\.lake\build\ir\LexProof\Verify\Timeline.setup.json --json
+error: LexProof/Verify/Timeline.lean:49:11: unsolved goals
+case some
+i : Interval
+k₁ k₂ : Nat
+h : ∀ (b : Nat), b ∈ i.endpoints → (b ≤ k₁ ↔ b ≤ k₂)
+h1 : i.since.key ≤ k₁ ↔ i.since.key ≤ k₂
+u : Date
+hu : i.until? = some u
+h2 : u.key ≤ k₁ ↔ u.key ≤ k₂
+⊢ (decide (i.since.key ≤ k₂) && !decide (u.key < k₁)) = (decide (i.since.key ≤ k₂) && !decide (u.key < k₂))
+warning: LexProof/Verify/Timeline.lean:51:14: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Some required targets logged failures:
+- LexProof.Verify.Timeline
+error: build failed

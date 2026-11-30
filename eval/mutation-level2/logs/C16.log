@@ -1,0 +1,19 @@
+returncode=1
+✔ [29/39] Built LexProof.Core.Doc (1.3s)
+✔ [30/39] Built LexProof.Verify.Timeline (879ms)
+✖ [31/39] Building LexProof.Verify.TimelineTests (46s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Verify\TimelineTests.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Verify\TimelineTests.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Verify\TimelineTests.ilean -c D:\LexProof\.lake\build\ir\LexProof\Verify\TimelineTests.c --setup D:\LexProof\.lake\build\ir\LexProof\Verify\TimelineTests.setup.json --json
+error: LexProof/Verify/TimelineTests.lean:38:51: Tactic `decide` proved that the proposition
+  (validateCorpus cEmpty).length = 1
+is false
+✔ [32/39] Built LexProof.Verify.Delegation (46s)
+✔ [33/39] Built LexProof.Verify.Resolve (46s)
+✔ [34/39] Built LexProof.Laws.Level2Alcohol (47s)
+✔ [35/39] Built LexProof.Verify.DelegationTests (1.1s)
+✔ [36/39] Built LexProof.Verify.Standing (1.1s)
+✔ [37/39] Built LexProof.Laws.Level2Delegation (3.3s)
+✔ [38/39] Built LexProof.Verify.ResolveTests (17s)
+✔ [39/39] Built LexProof.Laws.Level2C24 (17s)
+Some required targets logged failures:
+- LexProof.Verify.TimelineTests
+error: build failed

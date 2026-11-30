@@ -1,0 +1,46 @@
+returncode=1
+✖ [34/39] Building LexProof.Verify.Delegation (1.1s)
+trace: .> LEAN_PATH=D:\LexProof\.lake\build\lib\lean c:\Users\Admin\.elan\toolchains\leanprover--lean4---v4.35.0\bin\lean.exe D:\LexProof\LexProof\Verify\Delegation.lean -o D:\LexProof\.lake\build\lib\lean\LexProof\Verify\Delegation.olean -i D:\LexProof\.lake\build\lib\lean\LexProof\Verify\Delegation.ilean -c D:\LexProof\.lake\build\ir\LexProof\Verify\Delegation.c --setup D:\LexProof\.lake\build\ir\LexProof\Verify\Delegation.setup.json --json
+warning: LexProof/Verify/Delegation.lean:70:28: Variable name `st` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _st
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: LexProof/Verify/Delegation.lean:124:12: Function expected at
+  hc.right r hr ?m.126
+but this term has type
+  False
+
+Note: Expected a function because this term is being applied to the argument
+  (by simp [hon])
+error: LexProof/Verify/Delegation.lean:131:18: Application type mismatch: The argument
+  fun r hr hf hon' => hnone r hr ?m.205 ?m.206
+has type
+  ∀ (r : Det) (hr : r ∈ c.dets) (hf : r.fills = some d.id) (hon' : ?m.207 r hr hf), False
+but is expected to have type
+  ∀ (a : Det), a ∈ c.dets → ¬a.fills = some d.id
+in the application
+  ⟨hon, fun r hr hf hon' => hnone r hr ?m.205 ?m.206⟩
+warning: LexProof/Verify/Delegation.lean:122:50: This simp argument is unused:
+  not_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.and_eq_true, isOn, beq_iff_eq, List.isEmpty_iff, receivers, List.filter_eq_nil_iff,
+    Bool.and_eq_true] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: LexProof/Verify/Delegation.lean:130:50: This simp argument is unused:
+  not_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.and_eq_true, isOn, beq_iff_eq, List.isEmpty_iff, receivers, List.filter_eq_nil_iff,
+    Bool.and_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [37/39] Built LexProof.Verify.Standing (1.1s)
+✔ [38/39] Built LexProof.Verify.ResolveTests (40s)
+✔ [39/39] Built LexProof.Laws.Level2C24 (40s)
+Some required targets logged failures:
+- LexProof.Verify.Delegation
+error: build failed
