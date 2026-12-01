@@ -25,6 +25,7 @@ Làm theo thứ tự. Mỗi việc có tệp riêng; kết quả ghi thẳng và
 | R6 | Duyệt **bản dịch S2b** (14 atom của Nghị định 24/2020, 5 điều kiện điền) và trả lời **Q19** | `data/level2/alcohol-s2b.md` | 4 tình huống quảng cáo thành kết quả có dữ liệu đã duyệt | 1,5 giờ |
 | R7 | Trả lời các câu còn lại **Q8–Q10, Q12, Q13** và xem lại **Q1** với chữ Nghị định 105/2017 Điều 4 khoản 2 | `huong-dan-doi-chieu.md` | Q13: chế tài trong ca C24; Q1: có thể là ứng viên sửa `Law44` | 1,5 giờ |
 | R8 | Duyệt bản nháp **kho văn bản** (bảng D0–D11, bản đồ ủy quyền, quan sát mục 5–7) | `docs/corpus-level2.md` | kho Level 2 hết là «bản nháp AI» | 1 giờ |
+| R9 | Chấm **30 dòng mẫu**: Nghị quyết 66.18, 66.19 «không thực hiện» quy định của luật có rơi vào lĩnh vực mà Nghị quyết 206 loại trừ không; và đọc 7 ứng viên U1–U7 (đúng / sai / không chắc) | `phieu-nq66-mau.md`; `data/level2/nq66-ung-vien.md` mục 3 | phép đo đầu tiên trên dữ liệu thật quy mô lớn: độ chính xác của ứng viên và của bộ trích | 1,5 giờ |
 
 Câu hỏi về **cách đọc** (Q11, Q14, Q15, Q19, Q20) nên có **hai người duyệt trả lời riêng**, không trao đổi trước khi cả hai nộp.
 
