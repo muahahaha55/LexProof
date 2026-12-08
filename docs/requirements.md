@@ -235,7 +235,7 @@ Chi tiết thiết kế: [design-core.md](design-core.md). Ma trận truy vết:
   (`crossConflict_iff_slice`), **L2-c** (một định lý cho mỗi loại kết luận), xử lý xung đột M1, M2, M4a, M4b, phát hiện X1–X4, thử trên
   kho tổng hợp. Ca C24 (2026-11-30): tác động của Nghị quyết 66.18 lên Luật 44 tính theo ba
   cách đọc và ba giả định nhãn (`Laws/Level2C24.lean`), công cụ không chọn. Báo cáo Level 2 một cửa vào và L2-c chiều ngược cho M1, M2, M4a
-  (2026-12-08, `Verify/ReportL2.lean`); tạm ngừng một phần (ADR-0037, Proposed; mục III Nghị quyết 66.18). Chưa có: nhãn đã duyệt (Q11, Q14, Q15), X7, `cites`, bộ ca
+  (2026-12-08, `Verify/ReportL2.lean`); tạm ngừng một phần (ADR-0037, Accepted; mục III Nghị quyết 66.18). Chưa có: nhãn đã duyệt (Q11, Q14, Q15), X7, `cites`, bộ ca
   Level 2 có nhãn độc lập. Kho văn bản:
   [corpus-level2.md](corpus-level2.md).
 

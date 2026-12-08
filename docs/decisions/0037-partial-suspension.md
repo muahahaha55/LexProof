@@ -1,6 +1,6 @@
 # ADR-0037: Tạm ngừng một phần của đơn vị (cụm từ bên trong khoản)
 
-- **Status**: **Proposed** 2026-12-08 (mã đã viết theo ADR này trên nhánh `level2-corpus`; nếu bị bác thì gỡ một commit)
+- **Status**: **Accepted** 2026-12-08 (người phụ trách dự án duyệt cùng ngày; mã đã viết trên nhánh `level2-corpus`, commit `5a13055`)
 - **Ngày**: 2026-12-08
 - **Liên quan**: [ADR-0035](0035-level-2-definition.md) mục 7 điều kiện 2 («D3 mã hóa ít nhất ba đơn vị tạm ngừng»),
   [ADR-0036](0036-level-2-core-design.md) §2 (quan hệ) và §4 (lát cắt), bước S2b (`Verify/Fill.lean`).

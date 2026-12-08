@@ -56,6 +56,8 @@ import LexProof.Verify.ResolveTests
 import LexProof.Verify.Standing
 import LexProof.Laws.Level2C24
 import LexProof.Verify.PartSuspend
+import LexProof.Verify.Sunset
+import LexProof.Laws.Level2Sunset
 import LexProof.Verify.ReportL2
 import LexProof.Laws.Level2Report
 import LexProof.Verify.ReportL2Tests

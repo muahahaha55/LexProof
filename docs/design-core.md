@@ -892,7 +892,7 @@ Test chung: cuối `Verify/ResolveTests.lean`.
 **Không có:** chiều ngược cho `disagree` (X4) và `unresolved` (X1). Trên kho rượu, bia chỉ norm của Luật 44 được đặt, nên phần xung đột
 giữa norm là rỗng và báo cáo nói vậy. Test: `Verify/ReportL2Tests.lean`.
 
-## 28. `Verify/PartSuspend.lean` — tạm ngừng một phần của đơn vị (ADR-0037, Proposed)
+## 28. `Verify/PartSuspend.lean` — tạm ngừng một phần của đơn vị (ADR-0037, Accepted)
 
 | Khai báo | Ngữ nghĩa |
 |---|---|
@@ -905,3 +905,14 @@ giữa norm là rỗng và báo cáo nói vậy. Test: `Verify/ReportL2Tests.lea
 
 Dùng ở `Laws/Level2Alcohol.lean` (mục III của Nghị quyết 66.18: `c161_over_time`). **Không có:** cách đọc «chỉ khi có căn cứ», «chặt»
 cho tạm ngừng một phần; kiểm chỉ số atom trong phép thay.
+
+## 29. `Verify/Sunset.lean`, `Laws/Level2Sunset.lean` — hiệu ứng hết hạn (I2, việc A9)
+
+| Khai báo | Ngữ nghĩa |
+|---|---|
+| `appliesId`, `sunsetDiff` | norm id `x` áp dụng tại một điểm; các id có norm khác nhau giữa hai danh sách |
+| `mem_sunsetDiff`, `sunset_frame`, `sunset_complete` | id không được liệt kê thì kết quả không đổi, với **mọi** bảng atom và mọi điểm |
+| `change_iff_added`, `change_iff_removed`, `change_iff_changed` | tập tình huống đổi kết quả chính xác cho từng id được liệt kê |
+| `Level2Sunset.diff_eq`, `shapes`, `c161`, `complete` | Nghị quyết 66.18 hết hạn: đúng 10 id (9 norm trở lại, khoản 1 Điều 16 đổi điều kiện) |
+
+`none` (điều kiện hỏng) được tính là «không áp dụng». Dự đoán bằng chữ và cách đối chiếu: `data/level2/sunset-66-18.md`.
