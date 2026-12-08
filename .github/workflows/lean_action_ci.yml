@@ -38,4 +38,14 @@ jobs:
           git -c core.autocrlf=true checkout -- data/extracted/44-2019-QH14.txt
           python3 -m venv .venv-ci
           .venv-ci/bin/pip install -r pipeline/requirements-dev.txt
-          .venv-ci/bin/python -m pytest pipeline/tests -q
+          # Surface failing tests as annotations: the job log needs a login, annotations do not.
+          set +e
+          .venv-ci/bin/python -m pytest pipeline/tests -q > pytest.log 2>&1
+          status=$?
+          cat pytest.log
+          if [ "$status" -ne 0 ]; then
+            grep -E "^FAILED|^ERROR|^E  " pytest.log | head -9 | while IFS= read -r line; do
+              echo "::error title=pytest::${line:0:400}"
+            done
+          fi
+          exit $status
