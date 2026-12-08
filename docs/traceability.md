@@ -28,7 +28,7 @@ Cột **Lean** ghi khai báo thật trong code; `—` nghĩa là chưa có.
 | FR9 | Tier 4 Phản ví dụ | `Counterexample` (+ `Repr`), `ceOf`, `Result.witness?`, (c) `counterexample_fields_correct` | `smoke_conflict`, `Tests.conflict_reported_with_bad_norm` | Partial *(báo cáo in id hai norm; chưa diễn đạt tình huống; dữ liệu: Implemented, và (c) chứng minh mọi trường khớp; render tiếng Việt: chưa có)* |
 | FR10 | Tier 4 Báo cáo | `Scope`, `scopeOf`; `pipeline/report.py` + `eval/report/Dump.lean` | `smoke_consistent`; `pipeline/tests/test_report.py` (biểu ngữ, mục 6, quét cụm từ, ca lỗi được liệt kê, từ chối `reviewed`, tất định) | **Partial (công cụ, chưa duyệt)** |
 | FR11 | `Cert` audit axiom | `Cert.allowedAxioms`, `Cert.auditedDecls`, lệnh `#audit_axioms` | Chạy trong `lake build` (3118 khai báo); negative test cố định trong CI: `ci/audit-negative.sh` + `ci/audit-negative/BadAxioms.lean` | **Implemented** (audit) + **Tested** (negative test, không phải kernel) |
-| FR12 | Ca chuyên gia | — | — | Planned |
+| FR12 | Ca chuyên gia | `Verify/Cases.lean`, `CasesScoped.lean` | `eval/cases/`, `eval/law44-cases/`, `review/phieu-level2-dot1.md` | Partial *(chưa có nhãn độc lập)* |
 | FR13 | Tier 4 Phiên bản | `SourceId.docId`, `.docType`, `.effective` | — | Planned |
 | FR16 | Level 2 ([ADR-0035](decisions/0035-level-2-definition.md), [ADR-0036](decisions/0036-level-2-core-design.md)); bước S1 | `Doc`, `Interval`, `Relation`, `unitInForce`, `sliceAt`, **L2-a**: `sliceAt_congr`, `window_complete`, `checkWindow_sound`; S2: `delegFindings`, `mem_dangling_iff`, `mem_outsideScope_iff`, `delegFindings_congr`; S2b: `Cond.subst`, `eval_subst`, `conflict_substAll_iff`; S3: **L2-b** `crossConflict_iff_slice`, **L2-c** `resolve_m1`, `resolve_m2`, `resolve_winsCond`, `resolve_disagree`, `resolve_unresolved`, `resolve_congr`; cách đọc: `standing`, `sliceAtR_congr`, `unitInForceR_asStated` | `Verify/TimelineTests.lean`, `Verify/DelegationTests.lean`; `Laws/Level2Alcohol.lean` (`c24_*`, `sunset_back`), `Laws/Level2Delegation.lean` (`timeline_eq`), `Laws/Level2Fill.lean` (`cases_pass`, `changed_never_conflict`), `Verify/ResolveTests.lean`, `Laws/Level2C24.lean` (`c24_table`) | Partial *(S1, S2, S2b bản nháp, S3 phần chung, C24 theo cách đọc; L2-b, L2-c chưa; dữ liệu `proposed`)* |
 
@@ -140,7 +140,7 @@ bằng chứng hiện có, và **giới hạn** của bằng chứng đó.
 |---|---|---|
 | G2.1 | Người duyệt phê duyệt là cổng **duy nhất** vào `Laws` ([ADR-0011](decisions/0011-trust-boundary-human-approval.md)) | Planned *(hiện là quy ước, không cưỡng chế)* |
 | G2.2 | Dịch ngược tiếng Việt để đối chiếu song song (FR5) | **Open** ([ADR-0019](decisions/0019-back-translation-renderer.md)) |
-| G2.3 | Ca kiểm thử chuyên gia, tỉ lệ đạt trước/sau duyệt (FR12, N4) | Planned |
+| G2.3 | Ca kiểm thử chuyên gia, tỉ lệ đạt trước/sau duyệt (FR12, N4) | Partial *(bộ ca và phiếu mù đã có; chưa có nhãn độc lập)* |
 | G2.4 | `Norm` là **dữ liệu**, in được và so sánh được, nên duyệt được bằng mắt ([ADR-0002](decisions/0002-cond-syntax-tree-option-eval.md)) | Implemented |
 | G2.5 | Mọi norm giữ `source.article` (N6) | Implemented *(mức lược đồ)* |
 | G2.6 | `Core/Render.lean` in `Norm` tất định từ dữ liệu Lean; phiếu [review/sale-group-review.md](review/sale-group-review.md) cho nhóm «bán / cung cấp / khuyến mại» (nguyên văn cắt tự động theo số dòng và đối chiếu bằng script) | **Implemented (công cụ)** — *chưa ai duyệt phiếu; không phải bằng chứng faithfulness* |

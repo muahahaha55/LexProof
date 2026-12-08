@@ -183,7 +183,9 @@ Chi tiết thiết kế: [design-core.md](design-core.md). Ma trận truy vết:
 - **Ưu tiên**: Should
 - **AC**: Có tỉ lệ đạt tính được, tách riêng trước và sau khi duyệt.
 - **Kiểm chứng**: Test
-- **Trạng thái**: **Planned** — `eval/` rỗng.
+- **Trạng thái**: **Partial** (2026-12-08). Đã có: bộ chạy ca có định lý (`Verify/Cases.lean`); 37 ca nhóm «bán» (đáp án lấy theo
+  bản nháp AI, không độc lập); 70 ca `Law44` (`eval/law44-cases/`) và 14 ca Level 2 kèm phiếu mù. Chưa có: nhãn độc lập, tỉ lệ đạt
+  theo nhãn chuyên gia.
 
 ### FR13 — Phiên bản văn bản
 - **Phát biểu**: Hệ thống có thể quản lý nhiều phiên bản văn bản theo ngày hiệu lực.
