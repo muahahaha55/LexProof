@@ -876,3 +876,18 @@ bản tự nói; khi văn bản tác động có bậc thấp hơn đích, chín
 Module `Laws/Level2C24.lean`: Luật 44, Nghị quyết 66.18, Nghị quyết 206/2025/QH15; ba giả định nhãn cho câu hỏi Q15 (`Labels`, **không
 phải dữ liệu**); `c24_table` (3 × 3), `standing_table`, `c24_outside`. Công cụ không chọn ô nào. Phiếu: `data/level2/alcohol-s3.md`.
 Test chung: cuối `Verify/ResolveTests.lean`.
+
+## 27. `Verify/ReportL2.lean`, `Laws/Level2Report.lean` — cửa vào và báo cáo Level 2; L2-c chiều ngược
+
+| Khai báo | Ngữ nghĩa |
+|---|---|
+| `L2Input`, `dataFindings`, `analyzeL2` | kiểm dữ liệu trước; kết quả `unknown` / `candidates` / `consistentOn` |
+| `analyzeL2_unknown_of_invalid` | dữ liệu có phát hiện ⇒ `unknown` |
+| `consistentOn_window` | `consistentOn` ⇒ **mọi ngày** của cửa sổ: lát biết được và không phát hiện nào |
+| `crossFindings_congr`, `standingFindings_congr`, `activeStanding_congr`, `dayOf_congr` | L2-a cho cả kết quả |
+| `activeStanding` | chỉ báo tác động lên văn bản bậc cao trong những ngày quan hệ đang chặn đơn vị (lỗi cũ: tạm ngừng 2026 hiện cả ở 2020, thấy khi in báo cáo đầu tiên) |
+| `crossPairs`, `renderL2` | in cửa sổ, trạng thái duyệt, cảnh báo rỗng, phần không mã hóa |
+| `resolve_of_m1`, `resolve_of_m2`, `resolve_of_m4a` (`Verify/Resolve.lean`) | **L2-c chiều ngược**: điều kiện của quy tắc đúng ⇒ đúng kết luận đó (phát biểu cho phía thứ nhất) |
+
+**Không có:** chiều ngược cho `disagree` (X4) và `unresolved` (X1). Trên kho rượu, bia chỉ norm của Luật 44 được đặt, nên phần xung đột
+giữa norm là rỗng và báo cáo nói vậy. Test: `Verify/ReportL2Tests.lean`.

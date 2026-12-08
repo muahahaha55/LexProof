@@ -23,8 +23,8 @@ Một việc chỉ được ✅ khi đạt cột «Xong khi». Việc có mã Le
 |---|---|---|---|---|
 | A0 | Sao lưu: push nhánh, đưa tệp 66.x vào `data/raw/nq66/` | nhánh có trên GitHub, sha256 khớp | — | ✅ 2026-12-08 (`dbe36c2`) |
 | A1 | Sửa tài liệu đã cũ (FR12, tiến độ roadmap) | không còn câu trái với repo | M1 | ⬜ |
-| A2 | Báo cáo Level 2: một cửa vào, kiểm dữ liệu trước, ba giá trị, in cửa sổ thời gian và trạng thái duyệt (điều kiện 5 của ADR-0035) | có định lý «dữ liệu hỏng ⇒ không biết» và «nhất quán ⇒ đúng mọi ngày trong cửa sổ»; in được cho kho rượu, bia | M1 | ⬜ |
-| A3 | L2-c chiều ngược: điều kiện của quy tắc đúng ⇒ kết luận đúng như vậy | định lý kernel cho M1, M2, M4a | M1 | ⬜ |
+| A2 | Báo cáo Level 2: một cửa vào, kiểm dữ liệu trước, ba giá trị, in cửa sổ thời gian và trạng thái duyệt (điều kiện 5 của ADR-0035) | có định lý «dữ liệu hỏng ⇒ không biết» và «nhất quán ⇒ đúng mọi ngày trong cửa sổ»; in được cho kho rượu, bia | M1 | ✅ 2026-12-08 (`Verify/ReportL2.lean`; trên kho rượu, bia phần xung đột giữa norm còn **rỗng**) |
+| A3 | L2-c chiều ngược: điều kiện của quy tắc đúng ⇒ kết luận đúng như vậy | định lý kernel cho M1, M2, M4a | M1 | ✅ 2026-12-08 (X1, X4 chưa có chiều ngược) |
 | A4 | Gói baseline: câu lệnh hỏi thẳng LLM cho ca Level 2 và ca `Law44`, ghi trước khi chạy | tệp câu lệnh có sha256, không lộ đáp án; hướng dẫn chạy tay | M1 | ⬜ |
 | A5 | CI xanh trên nhánh | lần chạy GitHub Actions thành công | M1 | 🟡 |
 | A6 | Bản giới thiệu để gửi người: gói tệp cho từng vai | mỗi vai có danh sách tệp, không lẫn đáp án | M1 | ⬜ |
@@ -66,4 +66,5 @@ Một việc chỉ được ✅ khi đạt cột «Xong khi». Việc có mã Le
 
 ## Nhật ký
 
+- 2026-12-08: A2, A3 xong. Bản in đầu tiên lộ lỗi: tác động của Nghị quyết 66.18 hiện cả ở năm 2020; đã sửa, thêm định lý và ca thử.
 - 2026-12-08: lập plan; push `level2-corpus` (kèm 52 tệp 66.x). Kiểm cùng ngày: `lake build` 118/118, audit 5 188 khai báo, 150 test Python đạt.

@@ -346,6 +346,46 @@ theorem resolve_unresolved {c : Corpus} {k : Nat} {x y : DocNorm} (h : resolve c
   · exact ⟨dx, dy, hdx, hdy, Or.inr (baseRule_unres (withM4b_base hv.symm).symm)⟩
   · exact ⟨dx, dy, hdx, hdy, Or.inl ⟨h1, h2⟩⟩
 
+/-! ## L2-c, converse: when a rule's conditions hold, `resolve` returns that rule's verdict -/
+
+private theorem resolve_eq_base {c : Corpus} {k : Nat} {x y : DocNorm} {dx dy : Doc}
+    (hne : x.unit.doc ≠ y.unit.doc) (hx : c.docOf x.unit.doc = some dx) (hy : c.docOf y.unit.doc = some dy)
+    (h1 : m4a c k x y dx dy = none) (h2 : m4a c k y x dy dx = none) :
+    resolve c k x y = withM4b (declares c k x y) (declares c k y x) (baseRule dx dy) := by
+  have hb : (x.unit.doc == y.unit.doc) = false := by simpa using hne
+  simp only [resolve, hb, Bool.false_eq_true, ↓reduceIte, hx, hy, h1, h2]
+
+private theorem withM4b_first {bx bY : Bool} {r : Rule} (h : bY = true → bx = true) :
+    withM4b bx bY (.wins .first r) = .base (.wins .first r) := by
+  cases bx <;> cases bY <;> simp_all [withM4b]
+
+/-- M1 applies (no authorized override, no bare declaration for the other side only) ⇒ the higher rank wins. -/
+theorem resolve_of_m1 {c : Corpus} {k : Nat} {x y : DocNorm} {dx dy : Doc}
+    (hne : x.unit.doc ≠ y.unit.doc) (hx : c.docOf x.unit.doc = some dx) (hy : c.docOf y.unit.doc = some dy)
+    (h1 : m4a c k x y dx dy = none) (h2 : m4a c k y x dy dx = none)
+    (hd : declares c k y x = true → declares c k x y = true) (hr : dx.rank < dy.rank) :
+    resolve c k x y = .base (.wins .first .m1) := by
+  have hbase : baseRule dx dy = .wins .first .m1 := by simp [baseRule, hr]
+  rw [resolve_eq_base hne hx hy h1 h2, hbase, withM4b_first hd]
+
+/-- M2 applies (same rank and issuer, issued later) ⇒ the later document wins. -/
+theorem resolve_of_m2 {c : Corpus} {k : Nat} {x y : DocNorm} {dx dy : Doc}
+    (hne : x.unit.doc ≠ y.unit.doc) (hx : c.docOf x.unit.doc = some dx) (hy : c.docOf y.unit.doc = some dy)
+    (h1 : m4a c k x y dx dy = none) (h2 : m4a c k y x dy dx = none)
+    (hd : declares c k y x = true → declares c k x y = true)
+    (hr : dx.rank = dy.rank) (hi : dx.issuer = dy.issuer) (ht : dy.issued.key < dx.issued.key) :
+    resolve c k x y = .base (.wins .first .m2) := by
+  have hbase : baseRule dx dy = .wins .first .m2 := by simp [baseRule, hr, hi, ht]
+  rw [resolve_eq_base hne hx hy h1 h2, hbase, withM4b_first hd]
+
+/-- Only one side has a fitting authorization ⇒ it wins, with exactly that authorization's conditions. -/
+theorem resolve_of_m4a {c : Corpus} {k : Nat} {x y : DocNorm} {dx dy : Doc} {cs : List String}
+    (hne : x.unit.doc ≠ y.unit.doc) (hx : c.docOf x.unit.doc = some dx) (hy : c.docOf y.unit.doc = some dy)
+    (h1 : m4a c k x y dx dy = some cs) (h2 : m4a c k y x dy dx = none) :
+    resolve c k x y = .winsCond .first cs := by
+  have hb : (x.unit.doc == y.unit.doc) = false := by simpa using hne
+  simp only [resolve, hb, Bool.false_eq_true, ↓reduceIte, hx, hy, h1, h2]
+
 /-! ## Findings -/
 
 inductive CrossFinding
