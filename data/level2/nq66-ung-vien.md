@@ -9,8 +9,7 @@
   văn bản) và trang «Văn bản loại Nghị quyết» của Công báo (40 trang). Lọc theo số hiệu `66.N/NĂM/NQ-CP`.
 - Kết quả: **26 số hiệu** 66.1/2025 đến 66.26/2026. Công báo có 25 (thiếu **66.21/2026**); Cổng TTĐT có 23 (thiếu 66.3, 66.9, 66.11).
   Bản trên Cổng TTĐT đều là **ảnh quét**; dùng bản Công báo (PDF và Word).
-- Đã tải 52 tệp (55 MB) của 25 nghị quyết; SHA-256 ở mục 5. **Chưa đưa vào `data/raw/`** (chờ người phụ trách cho phép thêm 55 MB vào
-  kho); đang ở thư mục tạm của phiên. Công cụ: `eval/nq66/`.
+- Đã tải 52 tệp (55 MB) của 25 nghị quyết, lưu ở `data/raw/nq66/` (2026-12-08); SHA-256 ở mục 5. Công cụ: `eval/nq66/`.
 - **Hai nghị quyết không trích chữ được tin cậy: 66.23 và 66.24.** Bản Công báo là ảnh có một lớp chữ **không đủ**: lớp chữ của 66.23
   Điều 3 khoản 2 đọc ra «Trường hợp Luật sửa đổi, bổ sung một số điều của Luật Ngân hàng nhằm tháo gỡ vướng mắc …./.» (câu điều kiện
   cụt), cả bản PDF lẫn bản Word đều thế. Xem ảnh trang 7–8 bản ký số thì khoản 2 đầy đủ, nêu rõ các văn bản mà khi có hiệu lực trước
@@ -60,28 +59,28 @@ sửa đổi 118/2025 thay cho Luật 42/2024); (b) nội dung bị «không th�
 
 | Nghị quyết | Trang Công báo | Tệp | SHA-256 | Byte | Ký tự trích được |
 |---|---|---|---|---|---|
-| 66.1/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-661-2025-nq-cp-45652.htm | `2025_1015` | `37928f6e1d1607e47af7e9778f52a56272c1fd26070b79d4ed0160b1651bed83` | 466432 | — |
-| 66.1/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-661-2025-nq-cp-45652.htm | `2025_1015` | `995d92618ef80d742b7265214284f147060e52790ca5391a0df4445dce2bcd64` | 289514 | 6327 |
-| 66.2/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-662-2025-nq-cp-46064.htm | `2025_1301` | `8ad915278193ae611d53da88aacbeac8d7cf769c8a93e0bc7375cefe94c116fb` | 602112 | — |
-| 66.2/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-662-2025-nq-cp-46064.htm | `2025_1301` | `13f6e728dc72a47add8d88150361895c71b1d2de782dc0acd6f1847c761a7021` | 265716 | 16891 |
-| 66.3/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-663-2025-nq-cp-46261.htm | `2025_1411` | `f81f0d2460755917500351bf8348f0504e8267156aa85a328dfaf2d363d7d643` | 571392 | — |
-| 66.3/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-663-2025-nq-cp-46261.htm | `2025_1411` | `2eb57a592358bd1ed8d892b2992e9395f494c60f2a17f3030ca5273cdac969a0` | 308597 | 9922 |
-| 66.4/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-664-2025-nq-cp-46292.htm | `2025_1429` | `8be0ccfd41dc2b8c6195884e115172adf21040dd5f3165b63727ca0d249dadb5` | 166400 | — |
-| 66.4/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-664-2025-nq-cp-46292.htm | `2025_1429` | `177006117606bfc7fbd3848fd34ac986a9102ad0f686359dc0ba8ac2a4f1d13f` | 403248 | 27409 |
-| 66.5/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-665-2025-nq-cp-46443.htm | `2025_1531` | `0bfaac7cf23fde20ac4152c40348ccdb6099530c6d1edf805454dbb9604a302d` | 460800 | — |
-| 66.5/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-665-2025-nq-cp-46443.htm | `2025_1531` | `bd4db12ac4659132ad2469fb9022158e410f7730224680f0395de82fdb7c9054` | 275188 | 2681 |
-| 66.6/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-666-2025-nq-cp-46492.htm | `2025_1551` | `cd9bb516ea073ecc49c1d575817ef32d62fa292631da228c4da45f0adaeedc22` | 497152 | — |
-| 66.6/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-666-2025-nq-cp-46492.htm | `2025_1551` | `dec4e97a72847dfa2026f99be6a7a12a80bdfbf257f84e8f125d390d3c16c049` | 347043 | 6743 |
-| 66.7/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-667-2025-nq-cp-46620.htm | `2025_1627` | `c4c430329be5c384b416a1da1a9be3c0d5449da53012ff6405221126d3f560c0` | 1427456 | — |
-| 66.7/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-667-2025-nq-cp-46620.htm | `2025_1627` | `1598cf53dbfc7b8781bc076e68cfe219eae9342c9773f5729ef653c4acd179f7` | 1199378 | 428993 |
-| 66.7/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-667-2025-nq-cp-46620.htm | `2025_1629` | `a90daa97d898abd5385020e2a7d56671100f88d80d6334d3c56d7a9d57692a15` | 1310208 | — |
-| 66.7/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-667-2025-nq-cp-46620.htm | `2025_1629` | `6a07e2fbd782711f43e57237bace7c5733139d84c74ca08dd2af9755092509fa` | 1040155 | 354114 |
-| 66.8/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-668-2025-nq-cp-46734.htm | `2025_1653` | `2ff50b4591f273e5e9669723fd7e542f7d13800fe2c180f8a207807ff02efc17` | 482304 | — |
-| 66.8/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-668-2025-nq-cp-46734.htm | `2025_1653` | `8dd50e26636357f2a54e11875d7b542c465766a544c2b825cd067d38e4ae8462` | 372336 | 9823 |
-| 66.9/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-669-2025-nq-cp-46762.htm | `2025_1689` | `64ada3c1071d8bcedc55a55330ddfd4e54c78cb47dbf6f0d6db9bf96081cf1a9` | 514560 | — |
-| 66.9/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-669-2025-nq-cp-46762.htm | `2025_1689` | `e7205cd89ff9068ea5e1574c050a4af86ca659ae18fee7ff6fe1b7e9f4e71c23` | 244165 | 6316 |
-| 66.10/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-6610-2025-nq-cp-46842.htm | `2025_1737` | `93848d6a887fbd4a27058b51b172fff7b0f2f685929d88d2f13aaab6591a43f3` | 479232 | — |
-| 66.10/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-6610-2025-nq-cp-46842.htm | `2025_1737` | `75a42554a41b13b7ef7c0e4f73521b79d2c627fbee46b2c5be7ad49cd62b9c3b` | 520224 | 16980 |
+| 66.1/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-661-2025-nq-cp-45652.htm | `2025_1015___1016_66.1-2025-NQ-CP.doc` | `37928f6e1d1607e47af7e9778f52a56272c1fd26070b79d4ed0160b1651bed83` | 466432 | — |
+| 66.1/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-661-2025-nq-cp-45652.htm | `2025_1015___1016_66.1-2025-NQ-CP.pdf` | `995d92618ef80d742b7265214284f147060e52790ca5391a0df4445dce2bcd64` | 289514 | 6327 |
+| 66.2/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-662-2025-nq-cp-46064.htm | `2025_1301___1302_66.2-2025-NQ-CP.doc` | `8ad915278193ae611d53da88aacbeac8d7cf769c8a93e0bc7375cefe94c116fb` | 602112 | — |
+| 66.2/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-662-2025-nq-cp-46064.htm | `2025_1301___1302_66.2-2025-NQ-CP.pdf` | `13f6e728dc72a47add8d88150361895c71b1d2de782dc0acd6f1847c761a7021` | 265716 | 16891 |
+| 66.3/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-663-2025-nq-cp-46261.htm | `2025_1411___1412_663-2025-NQ-CP.doc` | `f81f0d2460755917500351bf8348f0504e8267156aa85a328dfaf2d363d7d643` | 571392 | — |
+| 66.3/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-663-2025-nq-cp-46261.htm | `2025_1411___1412_663-2025-NQ-CP.pdf` | `2eb57a592358bd1ed8d892b2992e9395f494c60f2a17f3030ca5273cdac969a0` | 308597 | 9922 |
+| 66.4/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-664-2025-nq-cp-46292.htm | `2025_1429___1430_66.4-2025-NQ-CP.doc` | `8be0ccfd41dc2b8c6195884e115172adf21040dd5f3165b63727ca0d249dadb5` | 166400 | — |
+| 66.4/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-664-2025-nq-cp-46292.htm | `2025_1429___1430_66.4-2025-NQ-CP.pdf` | `177006117606bfc7fbd3848fd34ac986a9102ad0f686359dc0ba8ac2a4f1d13f` | 403248 | 27409 |
+| 66.5/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-665-2025-nq-cp-46443.htm | `2025_1531___1532_66.5-2025-NQ-CP.doc` | `0bfaac7cf23fde20ac4152c40348ccdb6099530c6d1edf805454dbb9604a302d` | 460800 | — |
+| 66.5/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-665-2025-nq-cp-46443.htm | `2025_1531___1532_66.5-2025-NQ-CP.pdf` | `bd4db12ac4659132ad2469fb9022158e410f7730224680f0395de82fdb7c9054` | 275188 | 2681 |
+| 66.6/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-666-2025-nq-cp-46492.htm | `2025_1551___1552_66.6-2025-NQ-CP.doc` | `cd9bb516ea073ecc49c1d575817ef32d62fa292631da228c4da45f0adaeedc22` | 497152 | — |
+| 66.6/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-666-2025-nq-cp-46492.htm | `2025_1551___1552_66.6-2025-NQ-CP.pdf` | `dec4e97a72847dfa2026f99be6a7a12a80bdfbf257f84e8f125d390d3c16c049` | 347043 | 6743 |
+| 66.7/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-667-2025-nq-cp-46620.htm | `2025_1627___1628_66.7-2025-NQ-CP.doc` | `c4c430329be5c384b416a1da1a9be3c0d5449da53012ff6405221126d3f560c0` | 1427456 | — |
+| 66.7/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-667-2025-nq-cp-46620.htm | `2025_1627___1628_66.7-2025-NQ-CP.pdf` | `1598cf53dbfc7b8781bc076e68cfe219eae9342c9773f5729ef653c4acd179f7` | 1199378 | 428993 |
+| 66.7/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-667-2025-nq-cp-46620.htm | `2025_1629___1630_66.7-2025-NQ-CP.doc` | `a90daa97d898abd5385020e2a7d56671100f88d80d6334d3c56d7a9d57692a15` | 1310208 | — |
+| 66.7/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-667-2025-nq-cp-46620.htm | `2025_1629___1630_66.7-2025-NQ-CP.pdf` | `6a07e2fbd782711f43e57237bace7c5733139d84c74ca08dd2af9755092509fa` | 1040155 | 354114 |
+| 66.8/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-668-2025-nq-cp-46734.htm | `2025_1653___1654_66.8-2025-NQ-CP.doc` | `2ff50b4591f273e5e9669723fd7e542f7d13800fe2c180f8a207807ff02efc17` | 482304 | — |
+| 66.8/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-668-2025-nq-cp-46734.htm | `2025_1653___1654_66.8-2025-NQ-CP.pdf` | `8dd50e26636357f2a54e11875d7b542c465766a544c2b825cd067d38e4ae8462` | 372336 | 9823 |
+| 66.9/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-669-2025-nq-cp-46762.htm | `2025_1689___1690_66.9-2025-NQ-CP.doc` | `64ada3c1071d8bcedc55a55330ddfd4e54c78cb47dbf6f0d6db9bf96081cf1a9` | 514560 | — |
+| 66.9/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-669-2025-nq-cp-46762.htm | `2025_1689___1690_66.9-2025-NQ-CP.pdf` | `e7205cd89ff9068ea5e1574c050a4af86ca659ae18fee7ff6fe1b7e9f4e71c23` | 244165 | 6316 |
+| 66.10/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-6610-2025-nq-cp-46842.htm | `2025_1737___1738_66.10-2025-NQ-CP.doc` | `93848d6a887fbd4a27058b51b172fff7b0f2f685929d88d2f13aaab6591a43f3` | 479232 | — |
+| 66.10/2025/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-6610-2025-nq-cp-46842.htm | `2025_1737___1738_66.10-2025-NQ-CP.pdf` | `75a42554a41b13b7ef7c0e4f73521b79d2c627fbee46b2c5be7ad49cd62b9c3b` | 520224 | 16980 |
 | 66.11/2026/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-6611-2026-nq-cp-468596.htm | `2026_26_66.11_2026_NQ-CP.docx` | `5866549b31d6fee2615886a8cbd666d5a4139d4deb99a1898a9292bb2049a724` | 32203 | — |
 | 66.11/2026/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-6611-2026-nq-cp-468596.htm | `2026_26_66.11_2026_NQ-CP.pdf` | `5ae5c44a447bebc604d6784b17f47d0b37e7aa5db33ff8026e898b291383b7ec` | 300530 | 4958 |
 | 66.12/2026/NQ-CP | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-6612-2026-nq-cp-468869.htm | `2026_96_66.12_2026_NQ-CP.docx` | `70a020390ffbaab4870f2f778419bb8b02e86dd0bb3b94eaa611d40db34aaf83` | 51025 | — |
