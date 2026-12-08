@@ -32,7 +32,8 @@ def input : L2Input :=
   , placementErrors := Alcohol.placed.2
   , window := { start := ⟨2020, 1, 1⟩, stop := ⟨2028, 1, 1⟩ }
   , status := .proposed
-  , notEncoded := Alcohol.notEncoded ++ Delegation.notEncoded }
+  , notEncoded := Alcohol.notEncoded ++ Delegation.notEncoded
+  , partReadings := Alcohol.partReadings }
 
 theorem data_valid : dataFindings input = [] := by decide +kernel
 
@@ -42,7 +43,7 @@ theorem vacuous_for_norms : crossPairs input.norms = 0 := by decide +kernel
 /-- The suspensions of Nghị quyết 66.18 are reported only while they act: not the day before, not after. -/
 theorem standing_only_while_acting :
     (([⟨2020, 1, 1⟩, ⟨2026, 6, 30⟩, ⟨2026, 7, 1⟩, ⟨2027, 2, 28⟩, ⟨2027, 3, 1⟩] : List Date).map fun d =>
-      (dayOf input d.key).standing.length) = [0, 0, 2, 2, 0] := by decide +kernel
+      (dayOf input d.key).standing.length) = [0, 0, 3, 3, 0] := by decide +kernel
 
 def report : List String := renderL2 input
 

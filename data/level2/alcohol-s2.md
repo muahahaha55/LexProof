@@ -1,6 +1,6 @@
 # Phiếu nguồn và phiếu duyệt — Level 2 bước S2, giao diện ủy quyền Luật 44 và Nghị định 24/2020
 
-- Module: `LexProof/Laws/Level2Delegation.lean`, SHA-256 `25f7e944f9f1ae0f4792c032fb9bcbcaac8cb48eb30efc0cd0d48408abd9a568`
+- Module: `LexProof/Laws/Level2Delegation.lean`, SHA-256 `cb19b6bf470a45c84612d123e947a3e980a4bfd54d3cf0377fae854d58c7d3e7`
   (tính trên nội dung đọc CRLF thành LF, như `pipeline/report.py`). Dùng lại dữ liệu bước S1 (`alcohol-s1.md`).
 - Trạng thái: **proposed** (AI lập 2026-11-29; chưa ai duyệt)
 - Bản trích xuất được dẫn: `44-2019-QH14.txt` (SHA-256 `e0ca5a52…9752`), `24-2020-ND-CP.txt` (SHA-256 `94c2b402…adda`)

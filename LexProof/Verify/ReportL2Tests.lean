@@ -37,4 +37,20 @@ private def sus : Relation :=
 example : ([20210601, 20220601, 20230601].map fun k => (dayOf (inp [sus] [xL]) k).standing.length) = [0, 1, 0] := by
   decide +kernel
 
+/-! Part suspension (ADR-0037): the lower document drops the words of atom 0 from the higher one's clause in 2022. -/
+private def sp : Relation :=
+  .suspendsPart ⟨"D", .unit (r 2)⟩ ⟨"L", r 1⟩ { since := ⟨2022, 1, 1⟩, until? := some ⟨2023, 1, 1⟩ } "cụm từ"
+private def xLc : DocNorm := ⟨⟨"L", r 1⟩, { nrm "L1" .prohibition with condition := .and (.sit 0) (.sit 1) }⟩
+private def rd : List PartReading := [{ target := ⟨"L", r 1⟩, phrase := "cụm từ", fills := [(0, .tt)] }]
+/-- No reading for the phrase: unknown, not silently ignored. -/
+example : analyzeL2 (inp [sp] [xLc]) = .unknown (dataFindings (inp [sp] [xLc])) := by decide +kernel
+example : (dataFindings (inp [sp] [xLc])).length = 1 := by decide +kernel
+/-- With the reading: the clause reads `tt ∧ atom 1` only during 2022, and the norm is never dropped. -/
+example : ([20210601, 20220601, 20230601].map fun k =>
+    (sliceAtP (inp [sp] [xLc]).corpus rd k [xLc]).map (·.map (·.condition))) =
+    [some [.and (.sit 0) (.sit 1)], some [.and .tt (.sit 1)], some [.and (.sit 0) (.sit 1)]] := by decide +kernel
+/-- The lower document acting on the higher one is reported, and only in 2022. -/
+example : ([20210601, 20220601, 20230601].map fun k =>
+    (dayOf { inp [sp] [xLc] with partReadings := rd } k).standing.length) = [0, 1, 0] := by decide +kernel
+
 end LexProof.ReportL2Tests

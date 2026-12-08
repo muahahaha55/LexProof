@@ -19,7 +19,7 @@ Làm theo thứ tự. Mỗi việc có tệp riêng; kết quả ghi thẳng và
 |---|---|---|---|---|
 | R1 | Trả lời **Q15, Q11** (Nghị quyết 66.18 có được tạm ngừng Luật 44 Điều 5 khoản 11 không: phạm vi ưu tiên, phạm vi được trao quyền của Nghị quyết 206) | `huong-dan-doi-chieu.md` mục Nghị quyết 66.18; bảng ở `data/level2/alcohol-s3.md` mục 4 | bảng C24 từ 9 ô còn 1 hàng; chạy S3 trên kho thật | 1 giờ |
 | R2 | Trả lời **Q14** (thứ bậc văn bản theo Luật 64/2025 Điều 4) và **Q20** (Điều 13 có kéo Điều 12 sang rượu 5,5–15 độ không) | như trên; `data/level2/alcohol-s2b.md` mục 4 | Q14: dữ liệu bậc hết `proposed`; Q20: quyết có sửa bản mã hóa `Law44` không | 1 giờ |
-| R3 | Duyệt phiếu nguồn **S1** (9 dòng: ngày, bậc, hai quan hệ tạm ngừng) | `data/level2/alcohol-s1.md` | dữ liệu thời gian của C24 thành đã duyệt | 30 phút |
+| R3 | Duyệt phiếu nguồn **S1** (11 dòng: ngày, bậc, ba quan hệ tạm ngừng và cách đọc mục III) | `data/level2/alcohol-s1.md` | dữ liệu thời gian của C24 thành đã duyệt | 30 phút |
 | R4 | Duyệt phiếu nguồn **S3** (Nghị quyết 206: hiệu lực, trao quyền, 5 lĩnh vực loại trừ, căn cứ) | `data/level2/alcohol-s3.md` | cùng R1 | 30 phút |
 | R5 | Duyệt phiếu nguồn **S2** (8 chỗ Luật 44 giao Chính phủ, các đơn vị nhận trong Nghị định 24/2020) và trả lời **Q16–Q18** | `data/level2/alcohol-s2.md` | X5, X6 thành kết quả có dữ liệu đã duyệt | 45 phút |
 | R6 | Duyệt **bản dịch S2b** (14 atom của Nghị định 24/2020, 5 điều kiện điền) và trả lời **Q19** | `data/level2/alcohol-s2b.md` | 4 tình huống quảng cáo thành kết quả có dữ liệu đã duyệt | 1,5 giờ |

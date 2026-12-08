@@ -68,6 +68,7 @@ theorem Relation.blocksAt_congr {r : Relation} {u : UnitRef} {k₁ k₂ : Nat}
   | declaresPriority _ _ _ _ => rfl
   | tags _ _ _ => rfl
   | basedOn _ _ _ => rfl
+  | suspendsPart _ _ _ _ => rfl
 
 private theorem any_congr_mem {α : Type} {l : List α} {f g : α → Bool}
     (h : ∀ x ∈ l, f x = g x) : l.any f = l.any g := by
@@ -209,6 +210,10 @@ def validateCorpus (c : Corpus) : List String :=
       | .suspends _ _ i =>
         (if i.since.valid && i.until?.all Date.valid then [] else ["quan hệ tạm ngừng: ngày không hợp lệ"]) ++
         (if i.nonempty then [] else ["quan hệ tạm ngừng: khoảng rỗng"])
+      | .suspendsPart _ _ i ph =>
+        (if i.since.valid && i.until?.all Date.valid then [] else ["quan hệ tạm ngừng một phần: ngày không hợp lệ"]) ++
+        (if i.nonempty then [] else ["quan hệ tạm ngừng một phần: khoảng rỗng"]) ++
+        (if ph.isEmpty then ["quan hệ tạm ngừng một phần: cụm từ rỗng"] else [])
       | .amends _ _ d => if d.valid then [] else ["quan hệ sửa đổi: ngày không hợp lệ"]
       | .authorizesOverride _ _ _ w _ _ | .declaresPriority _ _ w _ =>
         (if w.since.valid && w.until?.all Date.valid then [] else ["quan hệ ưu tiên: ngày không hợp lệ"]) ++

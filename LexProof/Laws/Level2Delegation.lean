@@ -92,6 +92,7 @@ theorem timeline_eq : timeline =
     , (20260701, [.dangling "L44.28.3"]), (20270301, [.dangling "L44.15.5", .dangling "L44.28.3"])
     , (20200224, [.dangling "L44.15.5", .dangling "L44.28.3"])
     , (20260701, [.dangling "L44.28.3"]), (20270301, [.dangling "L44.15.5", .dangling "L44.28.3"])
+    , (20260701, [.dangling "L44.28.3"]), (20270301, [.dangling "L44.15.5", .dangling "L44.28.3"])
     , (20260701, [.dangling "L44.28.3"]), (20270301, [.dangling "L44.15.5", .dangling "L44.28.3"]) ] := by
   decide +kernel
 

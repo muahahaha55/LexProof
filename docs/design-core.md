@@ -891,3 +891,17 @@ Test chung: cuối `Verify/ResolveTests.lean`.
 
 **Không có:** chiều ngược cho `disagree` (X4) và `unresolved` (X1). Trên kho rượu, bia chỉ norm của Luật 44 được đặt, nên phần xung đột
 giữa norm là rỗng và báo cáo nói vậy. Test: `Verify/ReportL2Tests.lean`.
+
+## 28. `Verify/PartSuspend.lean` — tạm ngừng một phần của đơn vị (ADR-0037, Proposed)
+
+| Khai báo | Ngữ nghĩa |
+|---|---|
+| `Relation.suspendsPart` (`Core/Doc.lean`) | cụm từ trong một đơn vị không có hiệu lực trong một khoảng; đơn vị vẫn có hiệu lực (`blocksAt` sai) |
+| `Relation.actsAt`, `actsAt_congr` | quan hệ đang tác động tại `k`; `activeStanding` dùng nó thay `blocksAt` |
+| `PartReading`, `partsAt`, `partFills`, `applyParts`, `sliceAtP` | đọc norm của đơn vị bị tạm ngừng một phần bằng phép thay atom; thiếu cách đọc ⇒ `none` |
+| `missingReadings` | phát hiện dữ liệu; `analyzeL2` trả «không biết» |
+| `partsAt_congr`, `applyParts_congr`, `sliceAtP_congr` | L2-a giữ nguyên |
+| `applyParts_of_no_parts`, `applyParts_keeps`, `applyParts_isSome` | không gì tác động ⇒ không đổi; giữ đơn vị, id, act, modality; đủ cách đọc ⇒ không bao giờ «không biết» |
+
+Dùng ở `Laws/Level2Alcohol.lean` (mục III của Nghị quyết 66.18: `c161_over_time`). **Không có:** cách đọc «chỉ khi có căn cứ», «chặt»
+cho tạm ngừng một phần; kiểm chỉ số atom trong phép thay.

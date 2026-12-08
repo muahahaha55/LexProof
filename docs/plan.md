@@ -22,13 +22,13 @@ Một việc chỉ được ✅ khi đạt cột «Xong khi». Việc có mã Le
 | Mã | Việc | Xong khi | Mốc | Trạng thái |
 |---|---|---|---|---|
 | A0 | Sao lưu: push nhánh, đưa tệp 66.x vào `data/raw/nq66/` | nhánh có trên GitHub, sha256 khớp | — | ✅ 2026-12-08 (`dbe36c2`) |
-| A1 | Sửa tài liệu đã cũ (FR12, tiến độ roadmap) | không còn câu trái với repo | M1 | ⬜ |
+| A1 | Sửa tài liệu đã cũ (FR12, tiến độ roadmap) | không còn câu trái với repo | M1 | ✅ 2026-12-08 |
 | A2 | Báo cáo Level 2: một cửa vào, kiểm dữ liệu trước, ba giá trị, in cửa sổ thời gian và trạng thái duyệt (điều kiện 5 của ADR-0035) | có định lý «dữ liệu hỏng ⇒ không biết» và «nhất quán ⇒ đúng mọi ngày trong cửa sổ»; in được cho kho rượu, bia | M1 | ✅ 2026-12-08 (`Verify/ReportL2.lean`; trên kho rượu, bia phần xung đột giữa norm còn **rỗng**) |
 | A3 | L2-c chiều ngược: điều kiện của quy tắc đúng ⇒ kết luận đúng như vậy | định lý kernel cho M1, M2, M4a | M1 | ✅ 2026-12-08 (X1, X4 chưa có chiều ngược) |
 | A4 | Gói baseline: câu lệnh hỏi thẳng LLM cho ca Level 2 và ca `Law44`, ghi trước khi chạy | tệp câu lệnh có sha256, không lộ đáp án; hướng dẫn chạy tay | M1 | ✅ 2026-12-08 (`eval/baseline/`); **chưa chạy** (H8) |
 | A5 | CI xanh trên nhánh | lần chạy GitHub Actions thành công | M1 | ✅ 2026-12-08 (`177a243`). CI đỏ từ 25/11: clone nông làm test tra lịch sử bảng thuật ngữ hỏng |
 | A6 | Bản giới thiệu để gửi người: gói tệp cho từng vai | mỗi vai có danh sách tệp, không lẫn đáp án | M1 | ✅ 2026-12-08 (`python eval/packets/build.py` → `eval/packets/out/`) |
-| A7 | Mã hóa đơn vị nhỏ hơn khoản (mục III của Nghị quyết 66.18), đủ ≥ 3 đơn vị tạm ngừng | điều kiện 2 của ADR-0035 (phần mã) | M4 | ⬜ |
+| A7 | Mã hóa đơn vị nhỏ hơn khoản (mục III của Nghị quyết 66.18), đủ ≥ 3 đơn vị tạm ngừng | điều kiện 2 của ADR-0035 (phần mã) | M4 | 🟡 mã xong 2026-12-08 theo [ADR-0037](decisions/0037-partial-suspension.md); chờ bạn duyệt ADR (P7) và Phong duyệt phiếu S1 (H3) |
 | A8 | `cites` và X7 (định nghĩa lệch) | có phát hiện, ca thử | sau M4 | ⬜ |
 | A9 | Dự đoán trước ngày 28/02/2027: tình huống nào đổi kết quả khi 66.x hết hạn (I2) | ghi và commit trước 28/02/2027 | M5 | ⬜ |
 | A10 | ADR thiết kế sửa bản mã hóa (S1–S4) và đề xuất sửa văn bản | ADR được duyệt trước khi viết mã | M4 | ⬜ |
@@ -43,6 +43,7 @@ Một việc chỉ được ✅ khi đạt cột «Xong khi». Việc có mã Le
 | P4 | Quyết gộp `level2-corpus` vào `main` (pull request) | M1 | ⏸ |
 | P5 | Dịch qua API: tiếp tục hoãn hay làm | M4 | ⏸ |
 | P6 | Đồng tác giả | trước khi nộp bài | ⏸ |
+| P7 | Duyệt ADR-0037 (tạm ngừng một phần) | M4 | ⏸ |
 
 ## Người duyệt và người gán nhãn
 
@@ -67,6 +68,7 @@ Một việc chỉ được ✅ khi đạt cột «Xong khi». Việc có mã Le
 
 ## Nhật ký
 
+- 2026-12-08: A7 phần mã: `suspendsPart` + cách đọc bằng phép thay atom; mục III của Nghị quyết 66.18 vào kho, kho có 3 đơn vị tạm ngừng. Bản in báo cáo Level 2 nay có 3 tác động lên văn bản bậc cao trong 01/7/2026–28/02/2027.
 - 2026-12-08: A4, A6 xong. CI xanh trở lại (A5); `main` còn đỏ cho tới khi gộp nhánh (P4).
 - 2026-12-08: A2, A3 xong. Bản in đầu tiên lộ lỗi: tác động của Nghị quyết 66.18 hiện cả ở năm 2020; đã sửa, thêm định lý và ca thử.
 - 2026-12-08: lập plan; push `level2-corpus` (kèm 52 tệp 66.x). Kiểm cùng ngày: `lake build` 118/118, audit 5 188 khai báo, 150 test Python đạt.

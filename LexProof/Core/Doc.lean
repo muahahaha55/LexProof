@@ -148,6 +148,9 @@ inductive Relation
   /-- Document `doc` names `basis` in its legal-basis clause («Căn cứ …») at `src`. Used to tell whether an act of
   a lower document on a higher one rests on an authorization (`Verify/Standing.lean`). -/
   | basedOn (src : SrcRef) (doc : DocId) (basis : DocId)
+  /-- The words `phrase` inside `target` have no effect during `during`; the unit itself stays in force. How the
+  norms of `target` read without the phrase is an encoding datum (`Verify/PartSuspend.lean`, ADR-0037). -/
+  | suspendsPart (src : SrcRef) (target : UnitRef) (during : Interval) (phrase : String)
   deriving Repr, DecidableEq
 
 def Relation.src : Relation → SrcRef
@@ -160,6 +163,7 @@ def Relation.src : Relation → SrcRef
   | .declaresPriority u .. => ⟨u.doc, .unit u.ref⟩
   | .tags s _ _ => s
   | .basedOn s _ _ => s
+  | .suspendsPart s _ _ _ => s
 
 /-- The unit the relation acts on (for `delegates` and `details`: their own unit). -/
 def Relation.target : Relation → UnitRef
@@ -172,6 +176,7 @@ def Relation.target : Relation → UnitRef
   | .declaresPriority u .. => u
   | .tags _ u _ => u
   | .basedOn _ _ b => ⟨b, { article := 0 }⟩
+  | .suspendsPart _ t _ _ => t
 
 /-- The keys where the relation can start or stop blocking a unit. -/
 def Relation.endpoints : Relation → List Nat
@@ -184,6 +189,7 @@ def Relation.endpoints : Relation → List Nat
   | .declaresPriority _ _ i _ => i.endpoints
   | .tags .. => []
   | .basedOn .. => []
+  | .suspendsPart _ _ i _ => i.endpoints
 
 /-- The relation keeps unit `u` from having effect at key `k`. -/
 def Relation.blocksAt (u : UnitRef) (k : Nat) : Relation → Bool
@@ -196,6 +202,13 @@ def Relation.blocksAt (u : UnitRef) (k : Nat) : Relation → Bool
   | .declaresPriority .. => false
   | .tags .. => false
   | .basedOn .. => false
+  | .suspendsPart .. => false
+
+/-- The relation acts on its target at `k` (a repeal or amendment from its date, a suspension inside its interval). -/
+def Relation.actsAt (k : Nat) : Relation → Bool
+  | .repeals _ _ d | .amends _ _ d => decide (d.key ≤ k)
+  | .suspends _ _ i | .suspendsPart _ _ i _ => i.containsKey k
+  | _ => false
 
 /-- A Level 1 norm placed in a unit of a document. `norm` is unchanged. -/
 structure DocNorm where

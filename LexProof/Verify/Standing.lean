@@ -48,7 +48,7 @@ def authFor (c : Corpus) (k : Nat) (ds dt : Doc) (t : UnitRef) : Option (List St
 
 /-- Standing of a relation at `k`. Only `repeals`, `suspends`, `amends` can be other than `ok`. -/
 def standing (c : Corpus) (k : Nat) : Relation → Standing
-  | .repeals s t _ | .suspends s t _ | .amends s t _ =>
+  | .repeals s t _ | .suspends s t _ | .amends s t _ | .suspendsPart s t _ _ =>
     match c.docOf s.doc, c.docOf t.doc with
     | some ds, some dt =>
       if ds.rank ≤ dt.rank then .ok

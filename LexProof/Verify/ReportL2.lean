@@ -1,5 +1,6 @@
 import LexProof.Verify.Delegation
 import LexProof.Verify.Standing
+import LexProof.Verify.PartSuspend
 
 /-!
 # Level 2: one entry point and the printed report (ADR-0036 §7, ADR-0035 §7 item 5)
@@ -7,7 +8,8 @@ import LexProof.Verify.Standing
 `analyzeL2` validates the data **before** looking at anything, then checks one representative per time segment of
 the window, and returns one of three values:
 
-* `unknown reasons`: the data has a finding, a norm could not be placed, or some unit's status is unknown;
+* `unknown reasons`: the data has a finding (including a part suspension with no reading), a norm could not be
+  placed, or some unit's status is unknown;
 * `candidates days`: on some representative day there is a cross-document, delegation or standing finding;
 * `consistentOn`: on **every day of the window** there is none (`consistentOn_window`), over the encoded norms and
   relations only.
@@ -32,6 +34,8 @@ structure L2Input where
   window : Window
   status : DataStatus
   notEncoded : List (String × String)
+  /-- How the norms read while part of their unit is suspended (ADR-0037). -/
+  partReadings : List PartReading := []
 
 structure DayFindings where
   cross : List CrossFinding
@@ -49,15 +53,20 @@ def isDefect : DelegFinding → Bool
 /-- Standing findings of the relations that are **acting** at `k` (a suspension outside its interval, or a repeal
 before its date, is not reported on that day). -/
 def activeStanding (c : Corpus) (k : Nat) : List (Relation × Standing) :=
-  (standingFindings c k).filter fun p => p.1.blocksAt p.1.target k
+  (standingFindings c k).filter fun p => p.1.actsAt k
+
+/-- The norms as they read at `k` (part suspensions applied). The fallback is never used by `analyzeL2`, which
+first checks that `sliceAtP` is known on every representative. -/
+def normsAt (i : L2Input) (k : Nat) : List DocNorm := (applyParts i.corpus i.partReadings k i.norms).getD i.norms
 
 def dayOf (i : L2Input) (k : Nat) : DayFindings :=
-  { cross := crossFindings i.corpus k i.norms
+  { cross := crossFindings i.corpus k (normsAt i k)
   , deleg := (delegFindings i.corpus k).filter isDefect
   , standing := activeStanding i.corpus k }
 
 def dataFindings (i : L2Input) : List String :=
-  validateCorpus i.corpus ++ validateDelegations i.corpus i.atomsOf ++ i.placementErrors
+  validateCorpus i.corpus ++ validateDelegations i.corpus i.atomsOf ++ i.placementErrors ++
+    missingReadings i.corpus i.partReadings
 
 inductive L2Result
   | unknown (reasons : List String)
@@ -69,7 +78,7 @@ def L2Input.reps (i : L2Input) : List Nat := i.window.reps i.corpus.breakpoints
 
 def analyzeL2 (i : L2Input) : L2Result :=
   if !(dataFindings i).isEmpty then .unknown (dataFindings i)
-  else if !(i.reps.all fun r => (sliceAt i.corpus r i.norms).isSome) then
+  else if !(i.reps.all fun r => (sliceAtP i.corpus i.partReadings r i.norms).isSome) then
     .unknown ["có đơn vị không xác định được hiệu lực"]
   else if i.reps.all fun r => (dayOf i r).clean then .consistentOn
   else .candidates (i.reps.eraseDups.map fun r => (r, dayOf i r))
@@ -118,19 +127,19 @@ theorem activeStanding_congr {c : Corpus} {k₁ k₂ : Nat} (h : SameSegment c.b
     simp only [standingFindings, List.mem_filter, List.mem_map] at hp
     obtain ⟨⟨r, hr, he⟩, -⟩ := hp
     rw [← he]; exact hr
-  exact Relation.blocksAt_congr (fun b hb => h b (by
+  exact Relation.actsAt_congr (fun b hb => h b (by
     simp only [Corpus.breakpoints, List.mem_append, List.mem_flatMap]
     exact Or.inr ⟨p.1, hr, hb⟩))
 
 theorem dayOf_congr {i : L2Input} {k₁ k₂ : Nat} (h : SameSegment i.corpus.breakpoints k₁ k₂) :
     dayOf i k₁ = dayOf i k₂ := by
-  simp only [dayOf, crossFindings_congr h, delegFindings_congr h, activeStanding_congr h]
+  simp only [dayOf, normsAt, applyParts_congr h, crossFindings_congr h, delegFindings_congr h, activeStanding_congr h]
 
 /-- **Consistent means every day.** If the result is `consistentOn`, the data had no finding and on every day of
 the window the slice is known and there is no cross-document, delegation or standing finding. -/
 theorem consistentOn_window {i : L2Input} (h : analyzeL2 i = .consistentOn) {k : Nat}
     (h1 : i.window.start.key ≤ k) (h2 : k < i.window.stop.key) :
-    dataFindings i = [] ∧ (sliceAt i.corpus k i.norms).isSome = true ∧ (dayOf i k).clean = true := by
+    dataFindings i = [] ∧ (sliceAtP i.corpus i.partReadings k i.norms).isSome = true ∧ (dayOf i k).clean = true := by
   unfold analyzeL2 at h
   split at h
   · cases h
@@ -143,12 +152,12 @@ theorem consistentOn_window {i : L2Input} (h : analyzeL2 i = .consistentOn) {k :
   · cases h
   rename_i hc
   obtain ⟨r, hr, hseg⟩ := window_complete i.window i.corpus.breakpoints h1 h2
-  have hs' : (i.reps.all fun r => (sliceAt i.corpus r i.norms).isSome) = true := by
-    cases hb : (i.reps.all fun r => (sliceAt i.corpus r i.norms).isSome) with
+  have hs' : (i.reps.all fun r => (sliceAtP i.corpus i.partReadings r i.norms).isSome) = true := by
+    cases hb : (i.reps.all fun r => (sliceAtP i.corpus i.partReadings r i.norms).isSome) with
     | true => rfl
     | false => rw [hb] at hs; exact absurd rfl hs
   refine ⟨by simpa [List.isEmpty_iff] using hv, ?_, ?_⟩
-  · rw [← sliceAt_congr hseg]
+  · rw [← sliceAtP_congr hseg]
     exact List.all_eq_true.mp hs' r hr
   · rw [← dayOf_congr hseg]
     exact List.all_eq_true.mp hc r hr
@@ -166,6 +175,7 @@ private def relText : Relation → String
   | .suspends s t _ => s!"{s.doc} tạm ngừng {t.doc} Điều {t.ref.article}"
   | .repeals s t _ => s!"{s.doc} bãi bỏ {t.doc} Điều {t.ref.article}"
   | .amends s t _ => s!"{s.doc} sửa đổi {t.doc} Điều {t.ref.article}"
+  | .suspendsPart s t _ ph => s!"{s.doc} tạm ngừng cụm từ «{ph}» trong {t.doc} Điều {t.ref.article}"
   | r => s!"{r.src.doc}"
 
 private def standingText : Standing → String
