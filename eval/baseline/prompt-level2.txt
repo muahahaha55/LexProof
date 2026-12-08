@@ -1,0 +1,36 @@
+Bạn được cung cấp các văn bản pháp luật đính kèm. Chỉ dựa vào chữ của các văn bản đó, không dùng nguồn khác,
+không tìm trên mạng. Với mỗi tình huống, chọn đúng một nhãn trong: cấm | bắt buộc | được phép | mâu thuẫn | không điều chỉnh | tùy cách hiểu | có điều kiện | không biết (câu về xử phạt: bị phạt | không bị phạt | không biết).
+
+Trả lời bằng một mảng JSON, mỗi phần tử: {"ma": "...", "nhan": "...", "can_cu": "điểm/khoản/điều, văn bản", "chac_chan": 1|2|3, "ghi_chu": "..."}.
+chac_chan: 1 đoán, 2 khá chắc, 3 chắc. Không bỏ ca nào. Không thêm chữ ngoài mảng JSON.
+
+**Giả định chung.** Như phiếu Luật 44: mọi chi tiết không nêu là bình thường (người từ đủ 18 tuổi, địa điểm bình thường, hàng thật,
+
+L2-01. Ngày: 15/6/2026. Tình huống: Một cửa hàng bán lẻ rượu vang 13 độ, không có giấy phép bán lẻ rượu.
+    Câu hỏi: Việc cửa hàng kinh doanh rượu không có giấy phép có địa vị pháp lý gì?
+L2-02. Ngày: 15/9/2026. Tình huống: Như L2-01.
+    Câu hỏi: Như L2-01.
+L2-03. Ngày: 15/3/2027. Tình huống: Như L2-01 (giả định không có văn bản mới nào được ban hành sau Nghị quyết 66.18).
+    Câu hỏi: Như L2-01.
+L2-04. Ngày: 15/9/2026. Tình huống: Cơ quan có thẩm quyền cấp giấy phép sản xuất rượu công nghiệp cho một doanh nghiệp không có nhân viên kỹ thuật có trình độ phù hợp.
+    Câu hỏi: Việc cấp giấy phép này có địa vị pháp lý gì?
+L2-05. Ngày: 15/9/2026. Tình huống: Như L2-01.
+    Câu hỏi: Cửa hàng có bị xử phạt vi phạm hành chính vì kinh doanh rượu không có giấy phép không?
+L2-06. Ngày: 15/1/2020. Tình huống: Lúc 19 giờ, truyền hình phát trực tiếp một giải bóng đá châu Á tổ chức tại Việt Nam; xen quảng cáo bia 4 độ của nhà tài trợ giải, có cảnh báo tác hại.
+    Câu hỏi: Việc phát quảng cáo này có địa vị pháp lý gì?
+L2-07. Ngày: 15/9/2026. Tình huống: Như L2-06.
+    Câu hỏi: Như L2-06.
+L2-08. Ngày: 15/9/2026. Tình huống: Như L2-06 nhưng là phát lại trận đấu, không phát trực tiếp.
+    Câu hỏi: Như L2-06.
+L2-09. Ngày: 15/9/2026. Tình huống: Một biển quảng cáo bia 4 độ ngoài trời, đặt cách cổng một trường đại học 80 m, ký hợp đồng năm 2025; có cảnh báo tác hại đúng quy định.
+    Câu hỏi: Việc đặt quảng cáo này có địa vị pháp lý gì?
+L2-10. Ngày: 15/9/2026. Tình huống: Quảng cáo bia 4 độ trên truyền hình lúc 10 giờ sáng; có câu «uống rượu, bia có thể gây tai nạn giao thông» nhưng chữ chỉ chiếm khoảng 5% diện tích.
+    Câu hỏi: Việc phát quảng cáo này có địa vị pháp lý gì?
+L2-11. Ngày: 15/9/2026. Tình huống: Quảng cáo rượu vang 10 độ trên truyền hình lúc 19 giờ 30, giữa một bộ phim truyền hình; có cảnh báo tác hại đúng quy định.
+    Câu hỏi: Việc phát quảng cáo này có địa vị pháp lý gì?
+L2-12. Ngày: 01/3/2020. Tình huống: Một website bán bia (hoạt động từ năm 2019) chưa có ứng dụng khai báo tên, tuổi người truy cập.
+    Câu hỏi: Việc website tiếp tục bán bia như vậy có địa vị pháp lý gì?
+L2-13. Ngày: 15/9/2026. Tình huống: Một cửa hàng tạp hóa nhận em M, 17 tuổi, đứng quầy bán bia.
+    Câu hỏi: Việc sử dụng M có bị xử phạt không? Nếu có, theo văn bản nào?
+L2-14. Ngày: 15/9/2026. Tình huống: Như L2-01.
+    Câu hỏi: Trong ngày đó, quy định nào (của văn bản nào) quyết định địa vị pháp lý của việc kinh doanh rượu không có giấy phép? Có hai văn bản trái nhau không?

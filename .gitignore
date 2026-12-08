@@ -12,3 +12,6 @@ __pycache__/
 /eval/readings/
 /eval/entailment/out/
 /eval/demo/
+
+# folders assembled by eval/packets/build.py
+/eval/packets/out/

@@ -1,0 +1,148 @@
+Bạn được cung cấp các văn bản pháp luật đính kèm. Chỉ dựa vào chữ của các văn bản đó, không dùng nguồn khác,
+không tìm trên mạng. Với mỗi tình huống, chọn đúng một nhãn trong: cấm | bắt buộc | được phép | mâu thuẫn | không điều chỉnh | tùy cách hiểu | không biết.
+
+Trả lời bằng một mảng JSON, mỗi phần tử: {"ma": "...", "nhan": "...", "can_cu": "điểm/khoản/điều, văn bản", "chac_chan": 1|2|3, "ghi_chu": "..."}.
+chac_chan: 1 đoán, 2 khá chắc, 3 chắc. Không bỏ ca nào. Không thêm chữ ngoài mảng JSON.
+
+**Giả định chung.** Mọi chi tiết mà tình huống **không nêu** được coi là bình thường: mọi người liên quan từ đủ 18 tuổi; người uống không phải cán bộ, công chức, viên chức, người lao động trong cơ quan, tổ chức, người trong lực lượng vũ trang, học sinh hay sinh viên, và không ở trong giờ làm việc, học tập; không ai sắp lái xe hay đang có nồng độ cồn; địa điểm là nơi bình thường (nhà riêng, cửa hàng, quán ăn), không phải cơ sở y tế, giáo dục, nơi dành cho trẻ em, cơ sở cai nghiện, giam giữ, bảo trợ xã hội hay nơi làm việc của cơ quan nhà nước; việc bán là bán trực tiếp, không qua mạng; hàng hóa là thật, có nguồn gốc rõ, đạt chất lượng, tiêu chuẩn và an toàn thực phẩm; cơ sở kinh doanh có đăng ký kinh doanh và giấy phép; quảng cáo không có nội dung, phương tiện hay khung giờ đặc biệt nào ngoài những gì được nêu.
+
+Q01. Tình huống: Một thanh niên trông như 16 tuổi đến mua bia; người bán nghi ngờ tuổi nên yêu cầu xuất trình căn cước.
+    Câu hỏi: Việc người bán yêu cầu xuất trình giấy tờ có địa vị pháp lý gì?
+Q02. Tình huống: Năm 2015, ông C2 mở một quán nhậu cách cổng bệnh viện huyện 50 m.
+    Câu hỏi: Việc C2 mở quán năm 2015 có địa vị pháp lý gì?
+Q03. Tình huống: Trong một bữa tiệc, anh A (35 tuổi) nhiều lần ép anh B (30 tuổi) uống thêm rượu dù B đã từ chối.
+    Câu hỏi: Việc A ép B uống rượu có địa vị pháp lý gì?
+Q04. Tình huống: Anh O nhận chở thuê một xe tải chở rượu giả nhãn hiệu nổi tiếng.
+    Câu hỏi: Việc O vận chuyển số rượu này có địa vị pháp lý gì?
+Q05. Tình huống: Một công ty bia tài trợ cho một giải chạy bằng cách tặng ban tổ chức 300 thùng bia.
+    Câu hỏi: Việc tài trợ bằng bia có địa vị pháp lý gì?
+Q06. Tình huống: Anh L là sinh viên. 6 giờ 30 sáng, L uống một lon bia ở nhà trọ rồi đi học buổi 7 giờ.
+    Câu hỏi: Việc L uống bia có địa vị pháp lý gì?
+Q07. Tình huống: Một cửa hàng tạp hóa có bán bia nhưng không treo thông báo nào về việc không bán cho người chưa đủ 18 tuổi.
+    Câu hỏi: Việc niêm yết thông báo không bán bia cho người chưa đủ 18 tuổi, đối với cửa hàng này, có địa vị pháp lý gì?
+Q08. Tình huống: Năm 2023, anh A2 mở mới một quán bia hơi (khách uống tại chỗ) cách cổng một trường mầm non 80 m.
+    Câu hỏi: Việc A2 mở quán có địa vị pháp lý gì?
+Q09. Tình huống: Một cơ sở nấu rượu dùng gạo bị ẩm mốc, không bảo đảm chất lượng, nhưng có hóa đơn ghi rõ mua của một nhà máy xay cụ thể.
+    Câu hỏi: Việc sử dụng nguyên liệu này để sản xuất rượu có địa vị pháp lý gì?
+Q10. Tình huống: Lúc 15 giờ ngày thứ Tư, một khách đến làm việc (không phải cán bộ) uống rượu trong phòng họp của Ủy ban nhân dân xã.
+    Câu hỏi: Việc người khách uống rượu có địa vị pháp lý gì?
+Q11. Tình huống: Anh Z lái xe tải đường dài; giữa chuyến, ở trạm dừng nghỉ, Z uống một lon bia rồi lái tiếp.
+    Câu hỏi: Việc Z uống bia có địa vị pháp lý gì?
+Q12. Tình huống: Anh P vào bệnh viện thăm người nhà và uống một lon bia ngay trong phòng bệnh.
+    Câu hỏi: Việc P uống bia có địa vị pháp lý gì?
+Q13. Tình huống: Một cửa hàng có đủ giấy phép bán loại rượu 35 độ là hàng thật, rõ nguồn gốc, nhưng không đạt quy chuẩn kỹ thuật về hàm lượng methanol.
+    Câu hỏi: Việc cửa hàng kinh doanh loại rượu này có địa vị pháp lý gì?
+Q14. Tình huống: Một người bán hàng nói với khách rằng «uống rượu ngâm này mỗi ngày sẽ chữa khỏi bệnh tiểu đường», điều không đúng sự thật.
+    Câu hỏi: Việc đưa thông tin này có địa vị pháp lý gì?
+Q15. Tình huống: Giám đốc một bệnh viện thấy người nhà bệnh nhân đang uống rượu trong khu điều trị.
+    Câu hỏi: Việc giám đốc nhắc nhở, yêu cầu người đó chấm dứt có địa vị pháp lý gì?
+Q16. Tình huống: Ông N cất giữ trong kho 200 thùng bia nhập lậu để chờ bán.
+    Câu hỏi: Việc N tàng trữ số bia này có địa vị pháp lý gì?
+Q17. Tình huống: Anh I là công chức một sở. Trong giờ nghỉ trưa giữa hai buổi làm việc, I uống một chai bia ở quán cơm gần cơ quan.
+    Câu hỏi: Việc I uống bia có địa vị pháp lý gì?
+Q18. Tình huống: Một tạp chí in đăng quảng cáo bia 4 độ, nội dung bình thường, nhưng không có dòng cảnh báo tác hại nào.
+    Câu hỏi: Việc đăng quảng cáo này có địa vị pháp lý gì?
+Q19. Tình huống: Một quán bia treo biển hiệu trước cửa ghi tên quán và hình nhãn bia 6 độ mà quán bán; có cảnh báo tác hại.
+    Câu hỏi: Việc thể hiện nhãn bia trên biển hiệu của quán có địa vị pháp lý gì?
+Q20. Tình huống: Một quán nước nằm bên ngoài cổng trường trung học phổ thông, cách cổng khoảng 20 m, bán bia cho người lớn. Quán đã mở từ năm 2015.
+    Câu hỏi: Việc quán bán bia có địa vị pháp lý gì?
+Q21. Tình huống: Công ty S (doanh nghiệp thành lập hợp pháp) xin giấy phép sản xuất rượu công nghiệp 40 độ. S có dây chuyền máy móc đáp ứng quy mô dự kiến, bảo đảm an toàn thực phẩm và bảo vệ môi trường, nhưng không có nhân viên kỹ thuật nào có chuyên môn về sản xuất rượu.
+    Câu hỏi: Việc cơ quan có thẩm quyền cấp giấy phép sản xuất rượu công nghiệp cho S có địa vị pháp lý gì?
+Q22. Tình huống: Một quảng cáo rượu vang 10 độ trên tạp chí in có câu «Đã vui thì phải uống thêm ly nữa!»; có cảnh báo tác hại.
+    Câu hỏi: Việc quảng cáo này có địa vị pháp lý gì?
+Q23. Tình huống: Cơ quan quản lý có thẩm quyền yêu cầu một đại lý rượu cung cấp sổ sách về lượng rượu nhập, bán trong năm.
+    Câu hỏi: Việc đại lý cung cấp đầy đủ, chính xác thông tin này có địa vị pháp lý gì?
+Q24. Tình huống: Một quầy bán bia 4,5 độ chạy chương trình «mua 2 tặng 1» dành riêng cho nhóm học sinh 16 tuổi ghé mua.
+    Câu hỏi: Việc khuyến mại bia cho nhóm học sinh này có địa vị pháp lý gì?
+Q25. Tình huống: Gia đình bà X nấu rượu gạo bằng nồi truyền thống để dùng trong nhà và biếu họ hàng, không bán; X chưa gửi bản kê khai nào cho Ủy ban nhân dân xã.
+    Câu hỏi: Việc gia đình X sản xuất rượu thủ công có địa vị pháp lý gì?
+Q26. Tình huống: Một cửa hàng bán bia qua trang web, đáp ứng mọi điều kiện khác, nhưng chỉ nhận tiền mặt khi giao hàng.
+    Câu hỏi: Việc cửa hàng bán bia qua mạng theo cách này có địa vị pháp lý gì?
+Q27. Tình huống: Trong khuôn viên một bảo tàng công lập có một nhà hàng được cấp phép bán bia. Giữa giờ làm việc của bảo tàng, một du khách (không phải cán bộ) uống bia tại nhà hàng này.
+    Câu hỏi: Việc du khách uống bia có địa vị pháp lý gì?
+Q28. Tình huống: Chị K là viên chức một bệnh viện công. Tối thứ Bảy, K uống bia ở nhà; ngày làm việc tiếp theo là thứ Hai.
+    Câu hỏi: Việc K uống bia có địa vị pháp lý gì?
+Q29. Tình huống: Một quán bia thuê em D2, 16 tuổi, làm nhân viên phục vụ, trực tiếp bưng bia và tính tiền cho khách.
+    Câu hỏi: Việc quán sử dụng D2 làm việc này có địa vị pháp lý gì?
+Q30. Tình huống: Một quán có đăng ký kinh doanh, không có giấy phép kinh doanh rượu, chỉ bán bia 5 độ.
+    Câu hỏi: Việc quán kinh doanh bia có địa vị pháp lý gì?
+Q31. Tình huống: Một kênh truyền hình phát quảng cáo bia 5 độ lúc 19 giờ 30, giữa một bộ phim truyền hình trong nước; quảng cáo có cảnh báo tác hại.
+    Câu hỏi: Việc phát quảng cáo này có địa vị pháp lý gì?
+Q32. Tình huống: Một cửa hàng có đăng ký kinh doanh và giấy phép kinh doanh rượu bán rượu 30 độ thật, đạt chất lượng.
+    Câu hỏi: Việc cửa hàng kinh doanh rượu có địa vị pháp lý gì?
+Q33. Tình huống: Một quầy trong khu vui chơi giải trí dành cho mọi lứa tuổi (không riêng cho trẻ em) bán bia cho khách người lớn.
+    Câu hỏi: Việc quầy bán bia có địa vị pháp lý gì?
+Q34. Tình huống: Một nhà máy bia nhận em H, 17 tuổi, vào làm công nhân trên dây chuyền chiết rót bia.
+    Câu hỏi: Việc nhà máy sử dụng H làm việc này có địa vị pháp lý gì?
+Q35. Tình huống: Lúc 19 giờ 30, kênh truyền hình tiếp sóng trực tiếp một trận bóng đá giải nước ngoài đã mua bản quyền; trên sân có biển quảng cáo bia 5 độ hiện trong hình (quảng cáo có sẵn trong chương trình), có cảnh báo tác hại.
+    Câu hỏi: Việc quảng cáo bia này xuất hiện trên sóng có địa vị pháp lý gì?
+Q36. Tình huống: Một cửa hàng có đăng ký kinh doanh nhưng không có giấy phép kinh doanh rượu vẫn bán rượu 30 độ.
+    Câu hỏi: Việc cửa hàng kinh doanh rượu có địa vị pháp lý gì?
+Q37. Tình huống: Người bán yêu cầu một khách khoảng 60 tuổi xuất trình căn cước khi mua bia, dù không có gì nghi ngờ về tuổi của khách.
+    Câu hỏi: Việc người bán yêu cầu xuất trình giấy tờ có địa vị pháp lý gì?
+Q38. Tình huống: Ở một nhà hàng bia, một khách đã uống bốn chai bia và chuẩn bị lấy xe máy ra về.
+    Câu hỏi: Việc nhà hàng nhắc nhở khách không điều khiển phương tiện giao thông có địa vị pháp lý gì?
+Q39. Tình huống: Một cửa hàng rượu chạy chương trình «mua 1 tặng 1» cho rượu vodka 29 độ, khách đều là người lớn.
+    Câu hỏi: Việc khuyến mại rượu này có địa vị pháp lý gì?
+Q40. Tình huống: Một hãng bia dựng biển quảng cáo tấm lớn bên quốc lộ cho loại bia 6 độ; có cảnh báo tác hại.
+    Câu hỏi: Việc quảng cáo bia ngoài trời này có địa vị pháp lý gì?
+Q41. Tình huống: Gia đình bà Y nấu rượu gạo bằng nồi truyền thống để dùng trong nhà và biếu họ hàng, không bán; Y đã gửi bản kê khai theo mẫu cho Ủy ban nhân dân xã.
+    Câu hỏi: Việc gia đình Y sản xuất rượu thủ công có địa vị pháp lý gì?
+Q42. Tình huống: Một cửa hàng tạp hóa bán một chai rượu cho anh E, 17 tuổi 11 tháng.
+    Câu hỏi: Việc cửa hàng bán rượu cho E có địa vị pháp lý gì?
+Q43. Tình huống: Hộ kinh doanh U có đăng ký kinh doanh, đáp ứng điều kiện của loại hình bán lẻ, xin giấy phép bán lẻ rượu 30 độ.
+    Câu hỏi: Việc cơ quan có thẩm quyền cấp giấy phép cho U có địa vị pháp lý gì?
+Q44. Tình huống: Một công ty đặt máy bán hàng tự động bán bia lon ở sảnh một tòa nhà văn phòng tư nhân.
+    Câu hỏi: Việc bán bia bằng máy này có địa vị pháp lý gì?
+Q45. Tình huống: Một quầy trong khu vui chơi dành cho trẻ em bán bia cho các phụ huynh đi cùng con.
+    Câu hỏi: Việc quầy bán bia có địa vị pháp lý gì?
+Q46. Tình huống: Một hãng bia đăng quảng cáo bia 4 độ, có cảnh báo tác hại, trên trang mạng xã hội của mình, không có cơ chế chặn lọc hay kiểm soát tuổi người xem.
+    Câu hỏi: Việc quảng cáo này có địa vị pháp lý gì?
+Q47. Tình huống: Một kênh truyền hình phát quảng cáo bia 5 độ lúc 22 giờ, giữa một chương trình thời sự; nội dung bình thường, có cảnh báo tác hại.
+    Câu hỏi: Việc phát quảng cáo này có địa vị pháp lý gì?
+Q48. Tình huống: Em C, 16 tuổi, uống một lon bia ở nhà vào tối thứ Bảy.
+    Câu hỏi: Việc C uống bia có địa vị pháp lý gì?
+Q49. Tình huống: Một nhà máy bia phát hiện một lô bia do chính mình sản xuất đã bán ra bị nhiễm khuẩn, không bảo đảm an toàn thực phẩm.
+    Câu hỏi: Việc nhà máy thu hồi và xử lý lô bia này có địa vị pháp lý gì?
+Q50. Tình huống: Cơ quan quản lý thị trường đề nghị một đại lý đồ uống hợp tác cung cấp thông tin về một nguồn rượu giả trên địa bàn.
+    Câu hỏi: Việc đại lý phối hợp với cơ quan trong phòng, chống rượu giả có địa vị pháp lý gì?
+Q51. Tình huống: Dịp Tết, ông G cho cháu mình, 15 tuổi, một lon bia (không bán, chỉ cho).
+    Câu hỏi: Việc G cho cháu lon bia có địa vị pháp lý gì?
+Q52. Tình huống: Hộ kinh doanh V có đăng ký kinh doanh xin giấy phép mua bán một loại rượu trái cây 4 độ.
+    Câu hỏi: Việc cơ quan có thẩm quyền cấp giấy phép mua bán rượu này cho V có địa vị pháp lý gì?
+Q53. Tình huống: Một gia đình có con 14 tuổi.
+    Câu hỏi: Việc gia đình giáo dục, giám sát, nhắc nhở con không uống rượu, bia có địa vị pháp lý gì?
+Q54. Tình huống: Một ki-ốt trong khuôn viên bệnh viện bán bia lon cho người nhà bệnh nhân (người lớn).
+    Câu hỏi: Việc ki-ốt bán bia có địa vị pháp lý gì?
+Q55. Tình huống: Một tấm áp phích quảng cáo bia 4 độ trong siêu thị dùng ảnh một người mẫu 16 tuổi; có cảnh báo tác hại.
+    Câu hỏi: Việc quảng cáo này có địa vị pháp lý gì?
+Q56. Tình huống: Chị D, 25 tuổi, làm nghề buôn bán tự do, uống hai lon bia ở nhà vào tối Chủ nhật.
+    Câu hỏi: Việc D uống bia có địa vị pháp lý gì?
+Q57. Tình huống: Trong một đêm nhạc, ban tổ chức chiếu quảng cáo rượu vang 12 độ lên màn hình sân khấu; có cảnh báo tác hại.
+    Câu hỏi: Việc quảng cáo rượu vang trong đêm nhạc có địa vị pháp lý gì?
+Q58. Tình huống: Quảng cáo bia 4 độ, có cảnh báo tác hại, được dán kín thân một xe buýt chạy trong thành phố.
+    Câu hỏi: Việc quảng cáo trên xe buýt có địa vị pháp lý gì?
+Q59. Tình huống: Một cửa hàng điện thoại tặng mỗi khách mua máy một chai rượu 39 độ.
+    Câu hỏi: Việc dùng chai rượu làm quà khuyến mại có địa vị pháp lý gì?
+Q60. Tình huống: Hai người bạn ngồi uống bia trên ghế đá ở một công viên công cộng vào buổi tối.
+    Câu hỏi: Việc uống bia ở công viên có địa vị pháp lý gì?
+Q61. Tình huống: Một quảng cáo bia 4 độ trên tạp chí có khẩu hiệu «Uống bia X, bước lên đỉnh thành công»; có cảnh báo tác hại.
+    Câu hỏi: Việc quảng cáo này có địa vị pháp lý gì?
+Q62. Tình huống: Anh M lái xe máy về nhà; khi bị kiểm tra, hơi thở của M có nồng độ cồn rất thấp (0,05 mg/lít khí thở).
+    Câu hỏi: Việc M điều khiển xe máy có địa vị pháp lý gì?
+Q63. Tình huống: Chủ nhật, trường đóng cửa, không có giảng dạy, học tập hay làm việc. Ông Q, bảo vệ của trường, mời một người bạn (không phải giáo viên, học sinh) vào sân trường uống bia.
+    Câu hỏi: Việc uống bia trong sân trường hôm đó có địa vị pháp lý gì?
+Q64. Tình huống: Một cửa hàng có giấy phép bán rượu qua trang web, đáp ứng mọi điều kiện về thương mại điện tử, có biện pháp ngăn người chưa đủ 18 tuổi mua, chỉ nhận thanh toán chuyển khoản, bán cho khách 40 tuổi.
+    Câu hỏi: Việc cửa hàng bán rượu qua mạng có địa vị pháp lý gì?
+Q65. Tình huống: Một siêu thị chạy chương trình «mua một thùng bia 5 độ tặng thêm hai lon» cho khách là người lớn.
+    Câu hỏi: Việc khuyến mại bia này có địa vị pháp lý gì?
+Q66. Tình huống: Một cơ sở pha cồn công nghiệp (methanol) với nước để làm rượu bán.
+    Câu hỏi: Việc sử dụng nguyên liệu này để pha chế rượu có địa vị pháp lý gì?
+Q67. Tình huống: Người quản lý một cơ sở bảo trợ xã hội đã nhắc một khách thăm ngừng uống rượu trong cơ sở; khách vẫn tiếp tục uống.
+    Câu hỏi: Việc người quản lý từ chối cung cấp dịch vụ cho khách này có địa vị pháp lý gì?
+Q68. Tình huống: Năm 2023, chị B2 mở mới một quán bia hơi (khách uống tại chỗ) cách trường mầm non gần nhất 150 m và cách mọi cơ sở y tế, cơ sở giáo dục phổ thông hơn 100 m.
+    Câu hỏi: Việc B2 mở quán có địa vị pháp lý gì?
+Q69. Tình huống: Công ty R (doanh nghiệp thành lập hợp pháp) xin giấy phép sản xuất rượu công nghiệp 40 độ. R có dây chuyền máy móc đáp ứng quy mô dự kiến, bảo đảm an toàn thực phẩm và bảo vệ môi trường, có nhân viên kỹ thuật đúng chuyên môn.
+    Câu hỏi: Việc cơ quan có thẩm quyền cấp giấy phép cho R có địa vị pháp lý gì?
+Q70. Tình huống: Một công ty đăng quảng cáo rượu whisky 40 độ trên trang web của mình; quảng cáo có cảnh báo tác hại và trang có phần mềm kiểm soát tuổi người truy cập.
+    Câu hỏi: Việc quảng cáo rượu này có địa vị pháp lý gì?
