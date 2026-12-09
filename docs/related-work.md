@@ -165,6 +165,23 @@ hơn (theo trích dẫn của Governatori–Rotolo và Palmirani; LegalRuleML ph
 | Manrique, Szeider. *LeanCSP*. 2026. [arXiv:2607.28459](https://arxiv.org/abs/2607.28459); Fichte, Szeider. *count-catcher*. 2026. [arXiv:2610.36196](https://arxiv.org/abs/2610.36196) | Chứng nhận trong Lean kết quả của bộ giải ràng buộc / đếm mô hình. | ⇒ count-catcher: đếm **số tình huống** có xung đột — một thước đo «độ lớn của mâu thuẫn» có chứng chỉ. Cùng lưu ý chính sách. |
 | Tan, Heule, Myreen. *cake_lpr*. TACAS 2021. [doi:10.1007/978-3-030-72013-1_12](https://doi.org/10.1007/978-3-030-72013-1_12) | Bộ kiểm chứng chỉ SAT đã kiểm chứng tới mã máy (CakeML). | ≈ ADR-0020 (tìm kiếm không tin cậy, kernel kiểm chứng chỉ). |
 
+### I. Thay đổi chuẩn tắc và sửa xung đột (khảo sát 2026-12-09, cho ADR-0038; chỉ tóm tắt, chưa đọc toàn văn)
+
+| Công trình | Nội dung (theo tóm tắt) | Liên hệ |
+|---|---|---|
+| Alchourrón, Makinson. *Hierarchies of Regulations and their Logic*. Trong *New Studies in Deontic Logic*, Springer 1981. [doi:10.1007/978-94-009-8484-4_5](https://doi.org/10.1007/978-94-009-8484-4_5) | Đặt thứ tự bộ phận trên một bộ quy phạm để gỡ mâu thuẫn và bãi bỏ mơ hồ | ⇒ toán tử thêm ưu tiên C1, C2 |
+| Alchourrón, Gärdenfors, Makinson. *On the Logic of Theory Change: Partial Meet Contraction and Revision Functions*. JSL 50(2), 1985. [jstor 2274239](https://www.jstor.org/stable/2274239) | Tiên đề và hàm rút gọn/xét lại «thay đổi ít nhất» (AGM) | Ta không chọn một kết quả tối thiểu; chỉ chứng minh «thành công» và đo phần đổi |
+| Boella, Pigozzi, van der Torre. *Normative Framework for Normative System Change*. AAMAS 2009; *AGM Contraction and Revision of Rules*. JoLLI 2016. [doi:10.1007/s10849-016-9244-9](https://doi.org/10.1007/s10849-016-9244-9) | Chuyển AGM sang luật dạng cặp (input/output logic); xét tiên đề nào còn đúng cho norm | Nền cho câu hỏi «toán tử sửa của ta thỏa tiên đề nào» (chưa làm) |
+| Maranhão. Toán tử xét lại «refinement»: thêm ngoại lệ vào quy tắc khi giải thích luật (theo trích dẫn trong các bài về defeasibility; chưa tìm được bản gốc) | Sửa bằng thêm ngoại lệ thay vì bỏ quy tắc | ⇒ toán tử C3, C4 |
+| Vasconcelos, Kollingbaum, Norman. *Normative conflict resolution in multi-agent systems*. AAMAS Journal 2009 | Phát hiện xung đột trực tiếp, gián tiếp; gỡ bằng «thu hẹp» (curtail) phạm vi biến của norm trên vùng xung đột | ⇒ C3, C4, C5; họ tự chọn cách gỡ, ta liệt kê |
+| Santos và cs. *Detection and Resolution of Normative Conflicts in Multi-agent Systems: a Literature Survey* (2017) | Khảo sát cách phát hiện và gỡ xung đột chuẩn tắc | Điểm vào để tìm thêm |
+| Governatori, Rotolo, Olivieri, Scannapieco. *Legal contractions: a logical analysis*. ICAIL 2013. [doi:10.1145/2514601.2514609](https://doi.org/10.1145/2514601.2514609) | Mô hình rút gọn pháp lý trong một biến thể Defeasible Deontic Logic | Level 2 (I6), không thuộc ADR-0038 |
+| Olson và cs. *A Defeasible Deontic Calculus for Resolving Norm Conflicts*. 2024. [arXiv:2407.04869](https://arxiv.org/abs/2407.04869) | Tự động gỡ một dòng xung đột chuẩn tắc liên tục bằng thừa kế khả bác | Gỡ tự động, có chọn; khác mục tiêu «không chọn» của ta |
+
+Nhận xét: các công trình trên **chọn** hoặc **đặc trưng** một phép sửa; chưa thấy công trình nào sinh nhiều phương án sửa văn bản, mỗi
+phương án kèm chứng minh kernel và danh sách chính xác tình huống đổi kết quả. Khảo sát còn mỏng (chỉ tóm tắt, tìm bằng công cụ
+tìm kiếm), chưa đủ để nhận là mới.
+
 ## 3. LexProof đứng ở đâu
 
 Theo abstract (không phải đánh giá đầy đủ từng hệ thống):

@@ -32,7 +32,7 @@ Một việc chỉ được ✅ khi đạt cột «Xong khi». Việc có mã Le
 | A8 | `cites` và X7 (định nghĩa lệch) | có phát hiện, ca thử | sau M4 | ⬜ |
 | A9 | Dự đoán trước ngày 28/02/2027: tình huống nào đổi kết quả khi 66.x hết hạn (I2) | ghi và commit trước 28/02/2027 | M5 | ✅ 2026-12-08 dự đoán đã ghi (`data/level2/sunset-66-18.md`, định lý `Level2Sunset.complete`); đối chiếu sau 01/3/2027 là A11, H9 |
 | A11 | Đối chiếu dự đoán A9 với văn bản thật (bước 1–2 phần 3 của `sunset-66-18.md`) | phần 5 điền xong, sai được phân loại | sau M5 | ⬜ (từ 01/3/2027) |
-| A10 | ADR thiết kế sửa bản mã hóa (S1–S4) và đề xuất sửa văn bản | ADR được duyệt trước khi viết mã | M4 | ⬜ |
+| A10 | ADR thiết kế sửa bản mã hóa (S1–S4) và đề xuất sửa văn bản | ADR được duyệt trước khi viết mã | M4 | 🟡 2026-12-09 [ADR-0038](decisions/0038-repair-design.md) Proposed, kèm khảo sát `related-work.md` mục I; chờ duyệt (P8) |
 
 ## Người phụ trách dự án
 
@@ -45,6 +45,7 @@ Một việc chỉ được ✅ khi đạt cột «Xong khi». Việc có mã Le
 | P5 | Dịch qua API: tiếp tục hoãn hay làm | M4 | ⏸ |
 | P6 | Đồng tác giả | trước khi nộp bài | ⏸ |
 | P7 | Duyệt ADR-0037 (tạm ngừng một phần) | M4 | ✅ 2026-12-08 |
+| P8 | Duyệt ADR-0038 (thiết kế sửa (b), (c)) | M4 | ⏸ |
 
 ## Người duyệt và người gán nhãn
 
@@ -70,6 +71,7 @@ Một việc chỉ được ✅ khi đạt cột «Xong khi». Việc có mã Le
 
 ## Nhật ký
 
+- 2026-12-09: A10: ADR-0038 (Proposed) và khảo sát thay đổi chuẩn tắc (ADR-0034 đòi khảo sát trước khi thiết kế (c)).
 - 2026-12-08: ADR-0037 được duyệt. A9: dự đoán hết hạn Nghị quyết 66.18 ghi trước, kernel chứng minh danh sách 10 norm đổi là đủ (trên bản mã hóa, cách đọc «như văn bản ghi»).
 - 2026-12-08: A7 phần mã: `suspendsPart` + cách đọc bằng phép thay atom; mục III của Nghị quyết 66.18 vào kho, kho có 3 đơn vị tạm ngừng. Bản in báo cáo Level 2 nay có 3 tác động lên văn bản bậc cao trong 01/7/2026–28/02/2027.
 - 2026-12-08: A4, A6 xong. CI xanh trở lại (A5); `main` còn đỏ cho tới khi gộp nhánh (P4).

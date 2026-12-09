@@ -53,6 +53,7 @@ Một quyết định có thể `Accepted` mà vẫn `Planned`: đã chốt làm
 | [0035](0035-level-2-definition.md) | Định nghĩa Level 2 (Accepted): câu hỏi tại thời điểm và tình huống, đầu vào có nguồn, quy tắc M1–M4, phát hiện X1–X7, ba định lý L2-a/b/c, điều kiện «Level 2 xong» |
 | [0036](0036-level-2-core-design.md) | Thiết kế `Core` cho Level 2 (Accepted): lớp bọc `DocNorm` quanh `Norm` không đổi, khoảng hiệu lực theo đơn vị, quan hệ có nguồn (thêm `authorizesOverride`, ưu tiên có phạm vi), lát cắt thời gian, thứ tự M3 > M4a > M1 > M2, M4b → X4; bước S1–S4 |
 | [0037](0037-partial-suspension.md) | Tạm ngừng một phần của đơn vị (Accepted): quan hệ `suspendsPart`, cách đọc là phép thay atom có duyệt; thiếu cách đọc ⇒ không biết |
+| [0038](0038-repair-design.md) | Thiết kế sửa bản mã hóa (b) và đề xuất sửa văn bản (c), Level 1 (Proposed): so sánh phiên bản có chứng minh, kiểm tăng dần, S1–S4 thành một hàm kiểm có định lý, toán tử C1–C8 không xếp hạng |
 | [0026](0026-promote-reviewed-translation.md) | Đưa bản dịch đã duyệt vào `Laws` qua phiếu ghim sha256; module có định lý kernel; build hỏng thì hoàn tác |
 | [0025](0025-run-command-draft-path.md) | Một lệnh cho đường nháp: gộp bản dịch đã kiểm, chạy Lean, báo cáo nháp vào `eval/run/` |
 | [0024](0024-translation-manual-paste.md) | Bước dịch dán tay: LLM trả JSON, `check` từ chối bịa trích dẫn và khoản bị bỏ, bản nháp Lean nằm ngoài `Laws` |
