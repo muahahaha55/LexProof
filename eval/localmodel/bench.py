@@ -45,11 +45,12 @@ def main(argv=None):
     ap.add_argument("--plain", action="store_true")
     ap.add_argument("--think", choices=["on", "off"], help="reasoning mode of the model (left to the model if absent)")
     ap.add_argument("--schema", action="store_true", help="constrained decoding with the JSON Schema of outschema.py")
+    ap.add_argument("--label", default="", help="appended to the mode, e.g. «v2» for a new schema version")
     a = ap.parse_args(argv)
     seg = T.load_segmented(DOC)
     G, g, rel = T.load_glossary(DOC)
     think = None if a.think is None else a.think == "on"
-    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "")
+    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "") + ("-" + a.label if a.label else "")
     out_dir = os.path.join(HERE, "out", re.sub(r"[^\w.-]", "_", a.model) + tag)
     os.makedirs(out_dir, exist_ok=True)
     res_path = os.path.join(HERE, "results.tsv")
