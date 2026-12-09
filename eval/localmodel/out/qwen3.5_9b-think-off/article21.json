@@ -1,0 +1,79 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 21,
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [
+      {
+        "id": "thuc_hien_bien_phap_phong_ngua_phat_hien_ngan_chan_nguoi_dieu_khien_phuong_tien_van_tai_uong_ruou_bia",
+        "gloss": "chủ động thực hiện biện pháp phòng ngừa, phát hiện, ngăn chặn người điều khiển phương tiện vận tải uống rượu, bia ngay trước và trong khi tham gia giao thông",
+        "sources": ["Điều 21 khoản 2"]
+      }
+    ],
+    "atoms": []
+  },
+  "norms": [
+    {
+      "id": "21.1",
+      "modality": "prohibition",
+      "act": "uong_ruou_bia",
+      "condition": {
+        "sit": "trong_gio_lam_viec_hoc_tap"
+      },
+      "exceptions": [],
+      "source": "Điều 21 khoản 1",
+      "quote": "Người điều khiển phương tiện giao thông không uống rượu, bia trước và trong khi tham gia giao thông.",
+      "references": [
+        "Điều 5 khoản 6"
+      ]
+    },
+    {
+      "id": "21.2",
+      "modality": "obligation",
+      "act": "thuc_hien_bien_phap_phong_ngua_phat_hien_ngan_chan_nguoi_dieu_khien_phuong_tien_van_tai_uong_ruou_bia",
+      "condition": {
+        "sit": "true"
+      },
+      "exceptions": [],
+      "source": "Điều 21 khoản 2",
+      "quote": "Người đứng đầu cơ sở kinh doanh vận tải, chủ phương tiện giao thông vận tải có trách nhiệm chủ động thực hiện biện pháp phòng ngừa, phát hiện, ngăn chặn người điều khiển phương tiện vận tải uống rượu, bia ngay trước và trong khi tham gia giao thông.",
+      "references": []
+    },
+    {
+      "id": "21.3",
+      "modality": "obligation",
+      "act": "true",
+      "condition": {
+        "sit": "co_nong_do_con_trong_mau_hoac_hoi_tho"
+      },
+      "exceptions": [],
+      "source": "Điều 21 khoản 3",
+      "quote": "Cơ quan, người có thẩm quyền có trách nhiệm kiểm tra nồng độ cồn trong máu, hơi thở của người điều khiển phương tiện giao thông đang tham gia giao thông hoặc gây ra tai nạn giao thông.",
+      "references": []
+    },
+    {
+      "id": "21.4",
+      "modality": "obligation",
+      "act": "true",
+      "condition": {
+        "sit": "true"
+      },
+      "exceptions": [],
+      "source": "Điều 21 khoản 4",
+      "quote": "Bộ Giao thông vận tải có trách nhiệm xây dựng nội dung và tổ chức việc đào tạo về phòng, chống tác hại của rượu, bia trong chương trình đào tạo cấp bằng, chứng chỉ, giấy phép điều khiển phương tiện giao thông thuộc phạm vi quản lý.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 21 khoản 1: Áp dụng từ ngữ 'trước và trong khi' để mã hóa là điều kiện 'trong_gio_lam_viec_hoc_tap' (bao gồm cả thời điểm trước giờ làm việc/học tập) dựa trên quy tắc mở rộng khái niệm thời gian hoạt động của người điều khiển.",
+    "Điều 21 khoản 3: Hành vi kiểm tra nồng độ cồn được mã hóa là một nghĩa vụ bắt buộc ('obligation') khi có sự kiện 'co_nong_do_con_trong_mau_hoac_hoi_tho' (người điều khiển có nồng độ cồn), dù văn bản dùng từ 'có trách nhiệm' cho cả hai trường hợp đang tham gia hoặc gây tai nạn. Ở đây, ta tập trung vào điều kiện thực tế là người đó có cồn trong cơ thể.",
+    "Điều 21 khoản 4: Đây là một nghĩa vụ hành chính của Bộ Giao thông vận tải, không áp dụng trực tiếp lên các chủ thể kinh doanh hay người dân như các khoản trước, nên 'act' được đặt là 'true' (hành động chung) và không gắn với act cụ thể nào trong bảng thuật ngữ."
+  ]
+}

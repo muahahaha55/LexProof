@@ -1,0 +1,87 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 34,
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [
+      {
+        "id": "gia_duc_giam_sat_nhac_nho_thanh_vien_chua_du_18_khong_uong_ruou_bia",
+        "gloss": "giáo dục, giám sát, nhắc nhở thành viên chưa đủ 18 tuổi không uống rượu, bia",
+        "sources": ["Điều 34 khoản 1"]
+      },
+      {
+        "id": "hieu_dong_vien_nhac_nho_han_che_uong_ruou_bia",
+        "gloss": "động viên, giúp đỡ người nghiện rượu, bia trong gia đình cai nghiện rượu, bia; hạn chế uống rượu, bia của các thành viên khác trong gia đình",
+        "sources": ["Điều 34 khoản 1"]
+      },
+      {
+        "id": "huong_dan_ky_nang_tu_choi_uong_ruou_bia_va_xu_ly_nguoi_say_nghien",
+        "gloss": "hướng dẫn các thành viên trong gia đình kỹ năng từ chối uống rượu, bia; kỹ năng nhận biết, ứng xử, xử trí khi gặp người say rượu, bia, người nghiện rượu, bia và thực hiện các biện pháp phòng, chống tác hại của rượu, bia",
+        "sources": ["Điều 34 khoản 2"]
+      },
+      {
+        "id": "tham_gia_voi_co_quan_to_chuc_cong_dong_phong_chong_tac_hai_ruou_bia",
+        "gloss": "tham gia với các cơ quan, tổ chức và cộng đồng thực hiện phòng, chống tác hại của rượu, bia",
+        "sources": ["Điều 34 khoản 3"]
+      }
+    ],
+    "atoms": []
+  },
+  "norms": [
+    {
+      "id": "34.1.a",
+      "modality": "obligation",
+      "act": "gia_duc_giam_sat_nhac_nho_thanh_vien_chua_du_18_khong_uong_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 34 khoản 1",
+      "quote": "Giáo dục, giám sát, nhắc nhở thành viên chưa đủ 18 tuổi không uống rượu, bia",
+      "references": []
+    },
+    {
+      "id": "34.1.b",
+      "modality": "obligation",
+      "act": "hieu_dong_vien_nhac_nho_han_che_uong_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 34 khoản 1",
+      "quote": "các thành viên khác trong gia đình hạn chế uống rượu, bia; động viên, giúp đỡ người nghiện rượu, bia trong gia đình cai nghiện rượu, bia",
+      "references": []
+    },
+    {
+      "id": "34.2",
+      "modality": "obligation",
+      "act": "huong_dan_ky_nang_tu_choi_uong_ruou_bia_va_xu_ly_nguoi_say_nghien",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 34 khoản 2",
+      "quote": "Hướng dẫn các thành viên trong gia đình kỹ năng từ chối uống rượu, bia; kỹ năng nhận biết, ứng xử, xử trí khi gặp người say rượu, bia, người nghiện rượu, bia và thực hiện các biện pháp phòng, chống tác hại của rượu, bia.",
+      "references": []
+    },
+    {
+      "id": "34.3",
+      "modality": "obligation",
+      "act": "tham_gia_voi_co_quan_to_chuc_cong_dong_phong_chong_tac_hai_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 34 khoản 3",
+      "quote": "Tham gia với các cơ quan, tổ chức và cộng đồng thực hiện phòng, chống tác hại của rượu, bia.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 34 khoản 1 liệt kê ba hành động bắt buộc: (a) giáo dục/giám sát/nhắc nhở thành viên <18 tuổi; (b) hạn chế uống/người nghiện cai nghiện cho các thành viên khác. Tôi đã tách thành hai mục norms để phản ánh rõ ràng hai nhóm đối tượng và hành vi khác biệt này.",
+    "Điều 34 khoản 2 yêu cầu hướng dẫn kỹ năng cho tất cả thành viên gia đình. Đây là một nghĩa vụ chung, không có ngoại lệ cụ thể trong văn bản.",
+    "Điều 34 khoản 3 yêu cầu tham gia với cơ quan/tổ chức/cộng đồng. Đây là nghĩa vụ chung.",
+    "Không có tiêu đề điều nào chỉ rõ tính chất (cấm/bắt buộc) áp dụng cho toàn điều, vì nội dung các khoản đã nêu rõ 'Giáo dục', 'Hướng dẫn', 'Tham gia' đều mang tính bắt buộc (obligation).",
+    "Các khái niệm như 'thành viên chưa đủ 18 tuổi', 'người nghiện rượu, bia' được hiểu theo nghĩa thông thường hoặc có thể cần định nghĩa chi tiết hơn trong các văn bản hướng dẫn, nhưng tại Điều 34 không có định nghĩa cụ thể nên để nguyên trong quote.",
+    "Không sử dụng các atom từ bảng thuật ngữ cho các khái niệm về tuổi (tuoi_nguoi_nhan) hay địa điểm (dia_diem...) vì Điều 34 nói chung về 'thành viên gia đình' và không giới hạn hành vi tại một địa điểm cụ thể nào như Điều 19 hay 32."
+  ]
+}

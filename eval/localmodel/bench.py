@@ -42,10 +42,13 @@ def main(argv=None):
     ap.add_argument("model")
     ap.add_argument("--articles", default=",".join(str(a) for a in ACCEPTED))
     ap.add_argument("--plain", action="store_true")
+    ap.add_argument("--think", choices=["on", "off"], help="reasoning mode of the model (left to the model if absent)")
     a = ap.parse_args(argv)
     seg = T.load_segmented(DOC)
     G, g, rel = T.load_glossary(DOC)
-    out_dir = os.path.join(HERE, "out", re.sub(r"[^\w.-]", "_", a.model) + ("-plain" if a.plain else ""))
+    think = None if a.think is None else a.think == "on"
+    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think)
+    out_dir = os.path.join(HERE, "out", re.sub(r"[^\w.-]", "_", a.model) + tag)
     os.makedirs(out_dir, exist_ok=True)
     res_path = os.path.join(HERE, "results.tsv")
     new = not os.path.exists(res_path)
@@ -56,14 +59,14 @@ def main(argv=None):
             prompt = T.make_prompt(seg, n, None if a.plain else (g, rel))
             t0 = time.time()
             try:
-                answer = LM.generate(a.model, prompt)
+                answer = LM.generate(a.model, prompt, think=think)
             except Exception as e:   # noqa: BLE001 - recorded, the run goes on
                 answer = "LỖI: %r" % e
             secs = time.time() - t0
             with open(os.path.join(out_dir, "article%d.json" % n), "w", encoding="utf-8", newline="\n") as f:
                 f.write(answer)
             row = {"json_ok": 0, "check": "", "norms": "", "same_s": "", "same_r": ""}
-            ref = json.load(open(os.path.join(ROOT, "eval", "translate", ACCEPTED[n] + ".json"), encoding="utf-8"))
+            ref = json.load(open(os.path.join(ROOT, "eval", "translate", ACCEPTED[n] + ".llm.json"), encoding="utf-8"))
             try:
                 d = parse(answer)
                 row["json_ok"] = 1
@@ -77,7 +80,7 @@ def main(argv=None):
             except (ValueError, AttributeError, KeyError, TypeError) as e:
                 row["check"] = "lỗi: %s" % type(e).__name__
             res.write("%s\t%s\t%s\t%d\t%.0f\t%s\t%s\t%s\t%d\t%s\t%s\n" % (
-                datetime.date.today().isoformat(), a.model, "plain" if a.plain else "glossary", n, secs, row["json_ok"],
+                datetime.date.today().isoformat(), a.model, ("plain" if a.plain else "glossary") + tag.replace("-plain", ""), n, secs, row["json_ok"],
                 row["check"], row["norms"], len(ref["norms"]), row["same_s"], row["same_r"]))
             res.flush()
             print("Điều %d: %.0fs, json %s, check %s, norm %s/%d, giống (chặt/nới) %s/%s" % (

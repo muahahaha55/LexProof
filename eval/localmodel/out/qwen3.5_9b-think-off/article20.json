@@ -1,0 +1,68 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 20,
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [
+      {
+        "id": "phoi_hop_phong_chong_ruou_bia_gia_nhap_lau",
+        "gloss": "phối hợp, tham gia với cơ quan có thẩm quyền trong phòng, chống rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ",
+        "sources": ["Điều 20 khoản 2"]
+      }
+    ],
+    "atoms": []
+  },
+  "norms": [
+    {
+      "id": "20.1",
+      "modality": "prohibition",
+      "act": null,
+      "condition": {
+        "or": [
+          {"sit": "ruou_bia_gia"},
+          {"sit": "ruou_bia_khong_bao_dam_chat_luong"},
+          {"sit": "ruou_bia_khong_bao_dam_an_toan_thuc_pham"},
+          {"sit": "ruou_bia_nhap_lau"},
+          {"sit": "ruou_bia_khong_ro_nguon_goc_xuat_xu"}
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": []
+    },
+    {
+      "id": "20.2",
+      "modality": "obligation",
+      "act": "phoi_hop_phong_chong_ruou_bia_gia_nhap_lau",
+      "condition": {"sit": "true"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 2",
+      "quote": "Tổ chức, cá nhân có trách nhiệm phối hợp, tham gia với cơ quan có thẩm quyền trong phòng, chống rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ.",
+      "references": []
+    },
+    {
+      "id": "20.3",
+      "modality": "permission",
+      "act": null,
+      "condition": {"sit": "true"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 3",
+      "quote": "Bộ Công Thương, Bộ Y tế, trong phạm vi nhiệm vụ, quyền hạn của mình, hướng dẫn việc bổ sung chất chỉ thị màu vào các sản phẩm cồn không dùng trong thực phẩm để phân biệt với cồn thực phẩm và phòng ngừa pha chế rượu từ sản phẩm cồn không được phép dùng trong thực phẩm.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 20 khoản 1: Mã hóa thành lệnh cấm (prohibition) đối với các hành vi liên quan đến rượu/bia giả, không đảm bảo chất lượng, an toàn thực phẩm hoặc nhập lậu. Hành vi 'bị tịch thu' được hiểu là hậu quả pháp lý của việc vi phạm các điều kiện trong 'condition'.",
+    "Điều 20 khoản 3: Mặc dù nội dung là 'hướng dẫn', nhưng trong ngữ cảnh luật, đây là quy định về thẩm quyền và nhiệm vụ của Bộ Công Thương/Bộ Y tế. Không có hành vi cụ thể nào trong bảng thuật ngữ phù hợp để gán cho 'act' ở đây (không phải bán, cung cấp, quảng cáo...), nên để null.",
+    "Các khái niệm mở như 'chất chỉ thị màu', 'sản phẩm cồn không dùng trong thực phẩm' không được mã hóa thành atom mới vì chúng là đối tượng của hành động hướng dẫn chứ không phải trạng thái cần kiểm tra logic trực tiếp từ văn bản này, hoặc đã nằm trong các định nghĩa chung khác.",
+    "Không có khoản 4 trong Điều 20 của văn bản gốc được cung cấp trong prompt, nên không mã hóa."
+  ]
+}

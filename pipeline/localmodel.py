@@ -30,10 +30,14 @@ def status():
     return "Ollama đang chạy; model: %s" % (", ".join(ms) if ms else "chưa có (chạy «ollama pull <tên model>»)")
 
 
-def generate(model, prompt, timeout=1800):
-    """One answer, deterministic settings, JSON mode. Returns the raw text."""
-    body = json.dumps({"model": model, "prompt": prompt, "stream": False, "format": "json",
-                       "options": {"temperature": 0, "num_ctx": 16384}}).encode("utf-8")
+def generate(model, prompt, timeout=3600, think=None):
+    """One answer, deterministic settings, JSON mode. Returns the raw text. `think`: True/False to switch the reasoning
+    mode of a model that has one (Qwen3.5); None leaves the field out (a model without it rejects the field)."""
+    req_body = {"model": model, "prompt": prompt, "stream": False, "format": "json",
+                "options": {"temperature": 0, "num_ctx": 16384}}
+    if think is not None:
+        req_body["think"] = think
+    body = json.dumps(req_body).encode("utf-8")
     req = urllib.request.Request(BASE + "/api/generate", data=body, headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode("utf-8"))["response"]

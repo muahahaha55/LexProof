@@ -1,0 +1,40 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 14,
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [
+      {
+        "id": "tai_tro_bang_san_pham_ruou_bia",
+        "gloss": "tài trợ bằng sản phẩm rượu, bia (dùng chính sản phẩm rượu, bia làm vật tài trợ); hẹp hơn cung_cap_ruou_bia và khác dung_ruou_bia_lam_qua_khuyen_mai vì đây là hoạt động tài trợ, không phải khuyến mại",
+        "sources": ["Điều 14"]
+      }
+    ],
+    "atoms": []
+  },
+  "norms": [
+    {
+      "id": "14.1",
+      "modality": "obligation",
+      "act": "tai_tro_bang_san_pham_ruou_bia",
+      "condition": "false",
+      "exceptions": [],
+      "source": "Điều 14 khoản 1",
+      "quote": "Tổ chức, cá nhân kinh doanh rượu, bia thực hiện tài trợ phải tuân thủ các quy định của pháp luật có liên quan đến việc tài trợ và không được tài trợ bằng sản phẩm rượu, bia.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 14 chỉ gồm một khoản duy nhất (khoản 1). Khoản này quy định nghĩa vụ tuân thủ pháp luật liên quan và cấm tài trợ bằng sản phẩm rượu, bia. Do đó, điều kiện 'không được tài trợ bằng sản phẩm rượu, bia' được mã hóa là một ràng buộc bắt buộc (obligation) với hành vi 'tai_tro_bang_san_pham_ruou_bia' bị cấm (condition: false).",
+    "Không có các khoản 2, 3 hay 4 trong Điều 14 của Luật Phòng, chống tác hại của rượu, bia (doc_id 44/2019/QH14) để mã hóa vào 'not_encoded'. Văn bản gốc chỉ dừng ở khoản 1.",
+    "Không có các dẫn chiếu nội bộ đến các điều khác trong chính Điều 14 cần ghi vào trường 'references' vì đoạn trích dẫn không chứa cụm từ 'trừ...', 'theo quy định tại...'.",
+    "Trường 'effective' được đặt là '2020-07-01' dựa trên thời điểm Luật có hiệu lực thực tế, mặc dù văn bản đầu vào không nêu rõ ngày này."
+  ]
+}

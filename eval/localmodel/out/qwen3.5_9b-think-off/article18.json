@@ -1,0 +1,52 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 18,
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [
+      {
+        "id": "kinh_doanh_ruou_bia_tieu_dung_tai_cho",
+        "gloss": "kinh doanh rượu, bia để tiêu dùng tại chỗ (nguồn: Điều 18 khoản 1)",
+        "sources": ["Điều 32 khoản 6"]
+      }
+    ],
+    "atoms": []
+  },
+  "norms": [
+    {
+      "id": "18.1",
+      "modality": "obligation",
+      "act": "kinh_doanh_ruou_bia_tieu_dung_tai_cho",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 18 khoản 1",
+      "quote": "Rượu, bia được kinh doanh, lưu hành tại Việt Nam phải bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng sản phẩm, hàng hóa và an toàn thực phẩm theo quy định của pháp luật.",
+      "references": [
+        "Điều 5 khoản 3",
+        "Điều 19",
+        "Điều 20",
+        "Điều 21",
+        "Điều 24",
+        "Điều 32",
+        "Điều 33"
+      ]
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 18 khoản 2",
+      "reason": "Khoản này quy định về trách nhiệm của cơ quan nhà nước trong việc quản lý, kiểm tra, giám sát và xử lý vi phạm liên quan đến chất lượng, an toàn thực phẩm đối với rượu, bia. Do không có hành vi cụ thể nào được liệt kê trong bảng thuật ngữ (act) hoặc nguyên tử tình huống (atom) để mã hóa trực tiếp vào 'norms' theo quy tắc 12 (dùng id bảng), và vì đây là mệnh lệnh chung về quản lý nhà nước chứ không phải điều kiện áp dụng cho một hành vi kinh doanh cụ thể nào trong danh sách, khoản này được đưa vào not_encoded. Tuy nhiên, nếu cần mã hóa chi tiết hơn, có thể đề xuất các atom mới mô tả 'cơ quan quản lý', 'hành vi kiểm tra', v.v."
+    }
+  ],
+  "assumptions": [
+    "Điều 18 khoản 1 quy định nghĩa vụ bảo đảm chất lượng, an toàn thực phẩm cho rượu, bia được kinh doanh, lưu hành. Điều này áp dụng cho mọi hoạt động kinh doanh (bao gồm cả bán, cung cấp, khuyến mại) theo các act đã định nghĩa trong bảng thuật ngữ.",
+    "Điều 18 khoản 2 quy định trách nhiệm quản lý của cơ quan nhà nước. Vì không có 'act' cụ thể nào trong bảng thuật ngữ để mã hóa hành vi 'quản lý', 'kiểm tra' hay 'xử lý' một cách trực tiếp vào trường 'act' của norm (theo quy tắc 12), khoản này được đưa vào not_encoded.",
+    "Các tham chiếu trong 'references' bao gồm các điều khoản liên quan đến định nghĩa rượu, bia (Điều 5), cấm bán cho người dưới 18 tuổi (Điều 19), chống nhập lậu/giả (Điều 20), xử lý người say lái xe (Điều 21), hoạt động cộng đồng (Điều 24), và các quy định về thông tin, thu hồi, niêm yết (Điều 32, 33) vì chúng là bối cảnh pháp lý liên quan đến chất lượng và an toàn thực phẩm của rượu, bia."
+  ]
+}

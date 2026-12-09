@@ -1,0 +1,94 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 17,
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [
+      {
+        "id": "co_ban_ke_khai_gui_ubnd_cap_xa_ve_san_xuat_ruou_thu_cong",
+        "gloss": "có bản kê khai gửi Ủy ban nhân dân cấp xã về lượng rượu được sản xuất, phạm vi sử dụng, cam kết bảo đảm an toàn thực phẩm và không bán rượu ra thị trường theo mẫu do Bộ trưởng Bộ Công Thương quy định",
+        "sources": ["Điều 17 khoản 1"]
+      }
+    ],
+    "atoms": [
+      {
+        "id": "san_xuat_ruou_thu_cong_khong_muc_dich_kinh_doanh",
+        "kind": "situation",
+        "domain": "bool",
+        "gloss": "sản xuất rượu thủ công không nhằm mục đích kinh doanh (chủ thể là hộ gia đình, cá nhân)",
+        "sources": ["Điều 17 khoản 1"]
+      },
+      {
+        "id": "gui_ubnd_cap_xa_ke_khai_san_xuat_ruou_thu_cong",
+        "kind": "situation",
+        "domain": "bool",
+        "gloss": "Ủy ban nhân dân cấp xã nhận được bản kê khai về sản xuất rượu thủ công không nhằm mục đích kinh doanh",
+        "sources": ["Điều 17 khoản 1"]
+      },
+      {
+        "id": "ubnd_cap_xa_huong_dan_an_toan_thuc_pham_san_xuat_ruou_thu_cong",
+        "kind": "situation",
+        "domain": "bool",
+        "gloss": "Ủy ban nhân dân các cấp hướng dẫn việc thực hiện quy định về an toàn thực phẩm đối với sản xuất rượu thủ công không nhằm mục đích kinh doanh",
+        "sources": ["Điều 17 khoản 2"]
+      },
+      {
+        "id": "bao_cao_san_luong_va_an_toan_thuc_pham_san_xuat_ruou_thu_cong",
+        "kind": "situation",
+        "domain": "bool",
+        "gloss": "Ủy ban nhân dân báo cáo sản lượng và tình hình bảo đảm an toàn thực phẩm đối với sản xuất rượu thủ công không nhằm mục đích kinh doanh trên địa bàn",
+        "sources": ["Điều 17 khoản 2"]
+      }
+    ]
+  },
+  "norms": [
+    {
+      "id": "17.1.a",
+      "modality": "obligation",
+      "act": "co_ban_ke_khai_gui_ubnd_cap_xa_ve_san_xuat_ruou_thu_cong",
+      "condition": {
+        "sit": "san_xuat_ruou_thu_cong_khong_muc_dich_kinh_doanh"
+      },
+      "exceptions": [],
+      "source": "Điều 17 khoản 1",
+      "quote": "Hộ gia đình, cá nhân sản xuất rượu thủ công không nhằm mục đích kinh doanh phải có bản kê khai gửi Ủy ban nhân dân cấp xã về lượng rượu được sản xuất, phạm vi sử dụng, cam kết bảo đảm an toàn thực phẩm và không bán rượu ra thị trường theo mẫu do Bộ trưởng Bộ Công Thương quy định.",
+      "references": []
+    },
+    {
+      "id": "17.1.b",
+      "modality": "permission",
+      "act": null,
+      "condition": {
+        "sit": "san_xuat_ruou_thu_cong_khong_muc_dich_kinh_doanh"
+      },
+      "exceptions": [],
+      "source": "Điều 17 khoản 1",
+      "quote": "Việc kê khai không phải nộp phí, lệ phí.",
+      "references": []
+    },
+    {
+      "id": "17.2.a",
+      "modality": "obligation",
+      "act": "ubnd_cap_xa_huong_dan_an_toan_thuc_pham_san_xuat_ruou_thu_cong",
+      "condition": {
+        "sit": "san_xuat_ruou_thu_cong_khong_muc_dich_kinh_doanh"
+      },
+      "exceptions": [],
+      "source": "Điều 17 khoản 2",
+      "quote": "Ủy ban nhân dân các cấp hướng dẫn việc thực hiện các quy định của pháp luật về an toàn thực phẩm; báo cáo sản lượng và tình hình bảo đảm an toàn thực phẩm đối với sản xuất rượu thủ công không nhằm mục đích kinh doanh trên địa bàn.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 17 khoản 1 áp dụng cho chủ thể là hộ gia đình, cá nhân sản xuất rượu thủ công không nhằm mục đích kinh doanh. Hành vi bắt buộc là nộp kê khai (không phải cấp phép).",
+    "Điều 17 khoản 2 quy định nghĩa vụ của Ủy ban nhân dân các cấp trong việc hướng dẫn và báo cáo về lĩnh vực này.",
+    "Không có điều kiện ngoại lệ nào được nêu rõ trong Điều 17."
+  ]
+}

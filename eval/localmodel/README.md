@@ -29,3 +29,27 @@ bản dịch mà người duyệt đã chấp nhận? Kết quả quyết địn
 ## Kết quả
 
 `results.tsv` (mỗi lần chạy thêm dòng), câu trả lời thô ở `out/<model>/`.
+
+### Lần 1: Qwen3.5-9B (`qwen3.5:9b`, Q4_K_M), không bật suy nghĩ, 2026-12-09
+
+Chạy trên RTX 4050 Laptop 6 GB (một phần chạy CPU). Ghi chú: Điều 13 chạy riêng trước để đo thời gian (lần đầu hỏng vì đường dẫn
+trong bộ đo, câu trả lời được sinh lại một lần duy nhất sau khi sửa); 14 điều còn lại chạy một lượt.
+
+| Chỉ số | Giá trị |
+|---|---|
+| JSON đọc được | 15/15 |
+| Qua `translate.check` | **4/15** (Điều 10, 16, 33, 34) |
+| Norm giống bản đã duyệt (chặt = nới) | **2/77** (cả hai ở Điều 33); trên 4 điều qua `check`: 2/19 norm đã duyệt, 2/21 norm model sinh |
+| Thời gian | 89–431 giây mỗi điều; tổng khoảng 57 phút |
+
+Lỗi `check` hay gặp nhất (đếm theo loại): act không phải snake_case không dấu (17), dùng atom không có trong bảng hay đề xuất (10+),
+đề xuất mục mới mà miền giá trị sai (7), đề xuất lại id đã có trong bảng (5), dẫn chiếu đơn vị không có (3), trích dẫn không nguyên văn.
+
+Hai lỗi nghĩa đáng ghi (bản qua `check` vẫn sai):
+
+- Điều 16: model mã hóa **nghĩa vụ phải bán** qua thương mại điện tử khi đủ điều kiện, đúng cách đọc mà bản đã duyệt ghi rõ là sai nghĩa
+  (điều kiện để được bán, không phải nghĩa vụ bán).
+- Điều 34: gần đúng nhưng đặt tên hành vi mới thay vì dùng id của bảng thuật ngữ (một id còn gõ sai), nên `compare` coi là khác.
+
+Đọc: chưa fine-tune và không suy nghĩ, model này **chưa dùng được** làm cách dịch mặc định: 11/15 điều bị máy từ chối, và trong 4 điều
+qua được thì có điều sai nghĩa. Chưa đo: chế độ suy nghĩ; Claude với cùng câu lệnh hiện tại (để có mốc so).

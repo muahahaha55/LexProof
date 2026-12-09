@@ -1,0 +1,101 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 16,
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [
+      {
+        "id": "ban_ruou_bia_thuong_mai_dien_tu",
+        "gloss": "bán rượu, bia theo hình thức thương mại điện tử (bao gồm cả trao đổi có trả tiền)",
+        "sources": ["Điều 16 tiêu đề"]
+      }
+    ],
+    "atoms": []
+  },
+  "norms": [
+    {
+      "id": "16.1",
+      "modality": "obligation",
+      "act": "ban_ruou_bia_thuong_mai_dien_tu",
+      "condition": {
+        "and": [
+          {"sit": "ban_theo_hinh_thuc_thuong_mai_dien_tu"},
+          {"sit": "dap_ung_quy_dinh_dieu_15_khoan_4_5_va_dieu_18"},
+          {"sit": "dap_ung_dieu_kien_phap_luat_thuong_mai_dien_tu"}
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 16 khoản 1",
+      "quote": "Đáp ứng quy định tại khoản 4, khoản 5 Điều 15 và Điều 18 của Luật này.",
+      "references": [
+        "Điều 16 khoản 2",
+        "Điều 16 khoản 3"
+      ]
+    },
+    {
+      "id": "16.2",
+      "modality": "obligation",
+      "act": "ban_ruou_bia_thuong_mai_dien_tu",
+      "condition": {
+        "and": [
+          {"sit": "ban_theo_hinh_thuc_thuong_mai_dien_tu"},
+          {"sit": "dap_ung_quy_dinh_dieu_15_khoan_4_5_va_dieu_18"}
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 16 khoản 2",
+      "quote": "Đáp ứng điều kiện theo quy định của pháp luật về thương mại điện tử.",
+      "references": []
+    },
+    {
+      "id": "16.3",
+      "modality": "obligation",
+      "act": "ban_ruou_bia_thuong_mai_dien_tu",
+      "condition": {
+        "and": [
+          {"sit": "ban_theo_hinh_thuc_thuong_mai_dien_tu"},
+          {"sit": "dap_ung_quy_dinh_dieu_15_khoan_4_5_va_dieu_18"}
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 16 khoản 3",
+      "quote": "Thực hiện biện pháp theo quy định của Chính phủ để ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia.",
+      "references": []
+    },
+    {
+      "id": "16.4",
+      "modality": "obligation",
+      "act": "ban_ruou_bia_thuong_mai_dien_tu",
+      "condition": {
+        "and": [
+          {"sit": "ban_theo_hinh_thuc_thuong_mai_dien_tu"},
+          {"sit": "dap_ung_quy_dinh_dieu_15_khoan_4_5_va_dieu_18"}
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 16 khoản 4",
+      "quote": "Áp dụng hình thức thanh toán không dùng tiền mặt.",
+      "references": []
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 16 tiêu đề",
+      "reason": "Tiêu đề xác định phạm vi áp dụng của các khoản dưới đây đối với hành vi bán rượu, bia theo hình thức thương mại điện tử."
+    }
+  ],
+  "assumptions": [
+    "Điều 16 khoản 1 yêu cầu đáp ứng Điều 15 khoản 4, Điều 15 khoản 5 và Điều 18. Trong lược đồ JSON, tôi mã hóa điều kiện này bằng atom 'dap_ung_quy_dinh_dieu_15_khoan_4_5_va_dieu_18' để tránh phân rã quá mức các điều kiện phụ thuộc vào văn bản khác.",
+    "Điều 16 khoản 2 yêu cầu đáp ứng pháp luật về thương mại điện tử. Đây là khái niệm mở, không có định nghĩa cụ thể trong Luật này, nên tôi sử dụng atom 'dap_ung_dieu_kien_phap_luat_thuong_mai_dien_tu' (kind: parameter) để biểu thị điều kiện phụ thuộc bên ngoài.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi theo quy định của Chính phủ. Đây cũng là khái niệm mở, tôi sử dụng atom 'thuc_hien_bien_phap_ngan_nguoi_chua_du_18_tiep_can_mua_ruou_bia' (kind: parameter).",
+    "Điều 16 khoản 4 yêu cầu thanh toán không dùng tiền mặt. Tôi sử dụng atom 'ap_dung_thanh_toan_khong_dung_tien_mat'.",
+    "Tất cả các khoản của Điều 16 đều là các điều kiện bắt buộc (obligation) để được coi là bán rượu, bia theo hình thức thương mại điện tử hợp pháp. Không có trường hợp ngoại lệ nào được nêu trong chính Điều 16.",
+    "Các dẫn chiếu 'Điều 15', 'Điều 18' trong quote và references được giữ nguyên văn bản như trong luật, không thay đổi số thứ tự khoản nếu luật gốc chỉ nói chung chung, nhưng ở đây tôi trích dẫn cụ thể các khoản được nhắc đến trong điều kiện của khoản 1."
+  ]
+}

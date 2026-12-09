@@ -1,0 +1,158 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 19,
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [
+      {
+        "id": "ban_ruou_bia_tai_dia_diem_cua_co_so_y_te",
+        "gloss": "bán rượu, bia tại cơ sở y tế (hành vi bị cấm theo Điều 19 khoản 1)",
+        "sources": ["Điều 19 khoản 1"]
+      },
+      {
+        "id": "ban_ruou_bia_tai_dia_diem_cua_co_so_giao_duc",
+        "gloss": "bán rượu, bia tại cơ sở giáo dục (hành vi bị cấm theo Điều 19 khoản 2)",
+        "sources": ["Điều 19 khoản 2"]
+      },
+      {
+        "id": "ban_ruou_bia_tai_dia_diem_cham_soc_vui_choi",
+        "gloss": "bán rượu, bia tại cơ sở/khu vực chăm sóc, nuôi dưỡng, vui chơi, giải trí dành cho người chưa đủ 18 tuổi (hành vi bị cấm theo Điều 19 khoản 3)",
+        "sources": ["Điều 19 khoản 3"]
+      },
+      {
+        "id": "ban_ruou_bia_tai_dia_diem_cai_nghien_giam_giu",
+        "gloss": "bán rượu, bia tại cơ sở cai nghiện, giáo dục bắt buộc, trường giáo dưỡng, cơ sở giam giữ (hành vi bị cấm theo Điều 19 khoản 4)",
+        "sources": ["Điều 19 khoản 4"]
+      },
+      {
+        "id": "ban_ruou_bia_tai_dia_diem_bao_tro_xa_hoi",
+        "gloss": "bán rượu, bia tại cơ sở bảo trợ xã hội (hành vi bị cấm theo Điều 19 khoản 5)",
+        "sources": ["Điều 19 khoản 5"]
+      },
+      {
+        "id": "ban_ruou_bia_tai_noi_lam_viec_co_quan",
+        "gloss": "bán rượu, bia tại nơi làm việc của cơ quan nhà nước, tổ chức chính trị... (hành vi bị cấm theo Điều 19 khoản 6)",
+        "sources": ["Điều 19 khoản 6"]
+      }
+    ],
+    "atoms": [
+      {
+        "id": "dia_diem_cua_co_so_y_te",
+        "kind": "situation",
+        "gloss": "địa điểm là cơ sở y tế (nguồn: Điều 19 khoản 1)",
+        "sources": ["Điều 19 khoản 1"]
+      },
+      {
+        "id": "dia_diem_cua_co_so_giao_duc",
+        "kind": "situation",
+        "gloss": "địa điểm là cơ sở giáo dục (nguồn: Điều 19 khoản 2)",
+        "sources": ["Điều 19 khoản 2"]
+      },
+      {
+        "id": "dia_diem_cham_soc_vui_choi",
+        "kind": "situation",
+        "gloss": "địa điểm là cơ sở, khu vực chăm sóc, nuôi dưỡng, vui chơi, giải trí dành cho người chưa đủ 18 tuổi (nguồn: Điều 19 khoản 3)",
+        "sources": ["Điều 19 khoản 3"]
+      },
+      {
+        "id": "dia_diem_cai_nghien_giam_giu",
+        "kind": "situation",
+        "gloss": "địa điểm là cơ sở cai nghiện, giáo dục bắt buộc, trường giáo dưỡng, cơ sở giam giữ (nguồn: Điều 19 khoản 4)",
+        "sources": ["Điều 19 khoản 4"]
+      },
+      {
+        "id": "dia_diem_bao_tro_xa_hoi",
+        "kind": "situation",
+        "gloss": "địa điểm là cơ sở bảo trợ xã hội (nguồn: Điều 19 khoản 5)",
+        "sources": ["Điều 19 khoản 5"]
+      },
+      {
+        "id": "dia_diem_noi_lam_viec_co_quan",
+        "kind": "situation",
+        "gloss": "địa điểm là nơi làm việc của cơ quan nhà nước, tổ chức chính trị... (nguồn: Điều 19 khoản 6)",
+        "sources": ["Điều 19 khoản 6"]
+      },
+      {
+        "id": "dia_diem_duoc_phep_kinh_doanh",
+        "kind": "situation",
+        "gloss": "địa điểm được phép kinh doanh rượu, bia (ngoại lệ của Điều 19 khoản 6)",
+        "sources": ["Điều 19 khoản 6"]
+      }
+    ]
+  },
+  "norms": [
+    {
+      "id": "19.1",
+      "modality": "prohibition",
+      "act": "ban_ruou_bia_tai_dia_diem_cua_co_so_y_te",
+      "condition": {"sit": "dia_diem_cua_co_so_y_te"},
+      "exceptions": [],
+      "source": "Điều 19 khoản 1",
+      "quote": "Cơ sở y tế.",
+      "references": []
+    },
+    {
+      "id": "19.2",
+      "modality": "prohibition",
+      "act": "ban_ruou_bia_tai_dia_diem_cua_co_so_giao_duc",
+      "condition": {"sit": "dia_diem_cua_co_so_giao_duc"},
+      "exceptions": [],
+      "source": "Điều 19 khoản 2",
+      "quote": "Cơ sở giáo dục.",
+      "references": []
+    },
+    {
+      "id": "19.3",
+      "modality": "prohibition",
+      "act": "ban_ruou_bia_tai_dia_diem_cham_soc_vui_choi",
+      "condition": {"sit": "dia_diem_cham_soc_vui_choi"},
+      "exceptions": [],
+      "source": "Điều 19 khoản 3",
+      "quote": "Cơ sở, khu vực chăm sóc, nuôi dưỡng, vui chơi, giải trí dành cho người chưa đủ 18 tuổi.",
+      "references": []
+    },
+    {
+      "id": "19.4",
+      "modality": "prohibition",
+      "act": "ban_ruou_bia_tai_dia_diem_cai_nghien_giam_giu",
+      "condition": {"sit": "dia_diem_cai_nghien_giam_giu"},
+      "exceptions": [],
+      "source": "Điều 19 khoản 4",
+      "quote": "Cơ sở cai nghiện, cơ sở giáo dục bắt buộc, trường giáo dưỡng, cơ sở giam giữ phạm nhân và cơ sở giam giữ khác.",
+      "references": []
+    },
+    {
+      "id": "19.5",
+      "modality": "prohibition",
+      "act": "ban_ruou_bia_tai_dia_diem_bao_tro_xa_hoi",
+      "condition": {"sit": "dia_diem_bao_tro_xa_hoi"},
+      "exceptions": [],
+      "source": "Điều 19 khoản 5",
+      "quote": "Cơ sở bảo trợ xã hội.",
+      "references": []
+    },
+    {
+      "id": "19.6",
+      "modality": "prohibition",
+      "act": "ban_ruou_bia_tai_noi_lam_viec_co_quan",
+      "condition": {"sit": "dia_diem_noi_lam_viec_co_quan"},
+      "exceptions": [{"sit": "dia_diem_duoc_phep_kinh_doanh"}],
+      "source": "Điều 19 khoản 6",
+      "quote": "Nơi làm việc của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, đơn vị sự nghiệp công lập, trừ địa điểm được phép kinh doanh rượu, bia.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 19 quy định các địa điểm cấm bán rượu, bia. Mỗi khoản liệt kê một loại địa điểm cụ thể là một điều kiện đủ để áp dụng lệnh cấm.",
+    "Khoản 6 có mệnh đề 'trừ', được mã hóa thành ngoại lệ (exception) trong norm 19.6.",
+    "Các hành vi khác như cung cấp, khuyến mại tại các địa điểm này cũng bị cấm theo logic của luật và bảng thuật ngữ đã định nghĩa, nhưng Điều 19 cụ thể chỉ dùng từ 'bán'.",
+    "Không có ngoại lệ nào khác ngoài khoản 6 được ghi rõ trong văn bản Điều 19."
+  ]
+}
