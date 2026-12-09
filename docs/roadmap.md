@@ -1,5 +1,7 @@
 # Lộ trình và tiến độ
 
+**Level 2 tạm dừng từ 2026-12-09 tới 01/01/2027; tới ngày đó chỉ làm Level 1** (xem [plan.md](plan.md)).
+
 **Trạng thái từng đầu việc theo dõi ở [plan.md](plan.md)** (từ 2026-12-08). Tệp này giữ mục tiêu và đầu mục dài hạn; phần trăm tiến độ
 dưới đây là số cũ của Level 1 (2026-11-27), không tính FR16.
 

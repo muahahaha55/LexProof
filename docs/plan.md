@@ -6,6 +6,10 @@ của người ở `review/viec-can-nguoi.md`.
 Trạng thái: ⬜ chưa làm · 🟡 đang làm · ✅ xong · ⏸ chờ (người, hoặc quyết định) · ❌ bỏ.
 Một việc chỉ được ✅ khi đạt cột «Xong khi». Việc có mã Lean phải qua `lake build` (gồm hai audit).
 
+> **2026-12-09: Level 2 TẠM DỪNG tới 01/01/2027** (quyết định của người phụ trách dự án). Tới ngày đó chỉ làm Level 1 (mục «Level 1:
+> tập trung tới 01/01/2027»). Việc Level 2 ghi «⏸ L2»: không làm, không gửi phiếu Level 2 cho người. Ngày 01/01/2027 xem lại mốc M4.
+> Ngoại lệ: A9 đã ghi xong; A11, H9 vốn chỉ làm sau 01/3/2027.
+
 ## Mốc
 
 | Mốc | Ngày | Cần xong |
@@ -13,7 +17,8 @@ Một việc chỉ được ✅ khi đạt cột «Xong khi». Việc có mã Le
 | M1 Level 2 phần máy | 20/12/2026 | A1–A6 |
 | M2 Gửi tài liệu cho người | 15/12/2026 | P1–P3 |
 | M3 Nhãn vòng 1 | 15/01/2027 | H1–H5 |
-| M4 «Level 2 xong» (ADR-0035 mục 7) | 15/02/2027 | A7, H6–H7 |
+| L1 Level 1 làm tốt (mục riêng) | 31/12/2026 | B1–B5 |
+| M4 «Level 2 xong» (ADR-0035 mục 7) | ~~15/02/2027~~ xem lại 01/01/2027 | A7, H6–H7 |
 | M5 Nghị quyết 66.x hết hạn: so dự đoán với thực tế | 01/3/2027 | A9 |
 | M6 Nộp khóa luận | cuối 06/2027 | T1–T3 |
 
@@ -28,11 +33,26 @@ Một việc chỉ được ✅ khi đạt cột «Xong khi». Việc có mã Le
 | A4 | Gói baseline: câu lệnh hỏi thẳng LLM cho ca Level 2 và ca `Law44`, ghi trước khi chạy | tệp câu lệnh có sha256, không lộ đáp án; hướng dẫn chạy tay | M1 | ✅ 2026-12-08 (`eval/baseline/`); **chưa chạy** (H8) |
 | A5 | CI xanh trên nhánh | lần chạy GitHub Actions thành công | M1 | ✅ 2026-12-08 (`177a243`). CI đỏ từ 25/11: clone nông làm test tra lịch sử bảng thuật ngữ hỏng |
 | A6 | Bản giới thiệu để gửi người: gói tệp cho từng vai | mỗi vai có danh sách tệp, không lẫn đáp án | M1 | ✅ 2026-12-08 (`python eval/packets/build.py` → `eval/packets/out/`) |
-| A7 | Mã hóa đơn vị nhỏ hơn khoản (mục III của Nghị quyết 66.18), đủ ≥ 3 đơn vị tạm ngừng | điều kiện 2 của ADR-0035 (phần mã) | M4 | 🟡 mã xong 2026-12-08 theo [ADR-0037](decisions/0037-partial-suspension.md) (Accepted); chờ Phong duyệt phiếu S1 (H3) |
-| A8 | `cites` và X7 (định nghĩa lệch) | có phát hiện, ca thử | sau M4 | ⬜ |
+| A7 | Mã hóa đơn vị nhỏ hơn khoản (mục III của Nghị quyết 66.18), đủ ≥ 3 đơn vị tạm ngừng | điều kiện 2 của ADR-0035 (phần mã) | M4 | 🟡 mã xong 2026-12-08 theo [ADR-0037](decisions/0037-partial-suspension.md) (Accepted); chờ Phong duyệt phiếu S1 (H3) · ⏸ L2 |
+| A8 | `cites` và X7 (định nghĩa lệch) | có phát hiện, ca thử | sau M4 | ⬜ · ⏸ L2 |
 | A9 | Dự đoán trước ngày 28/02/2027: tình huống nào đổi kết quả khi 66.x hết hạn (I2) | ghi và commit trước 28/02/2027 | M5 | ✅ 2026-12-08 dự đoán đã ghi (`data/level2/sunset-66-18.md`, định lý `Level2Sunset.complete`); đối chiếu sau 01/3/2027 là A11, H9 |
 | A11 | Đối chiếu dự đoán A9 với văn bản thật (bước 1–2 phần 3 của `sunset-66-18.md`) | phần 5 điền xong, sai được phân loại | sau M5 | ⬜ (từ 01/3/2027) |
 | A10 | ADR thiết kế sửa bản mã hóa (S1–S4) và đề xuất sửa văn bản | ADR được duyệt trước khi viết mã | M4 | 🟡 2026-12-09 [ADR-0038](decisions/0038-repair-design.md) Proposed, kèm khảo sát `related-work.md` mục I; chờ duyệt (P8) |
+
+## Level 1: tập trung tới 01/01/2027 (đề xuất 2026-12-09, chờ bạn chốt thứ tự)
+
+Ba điểm yếu đã thấy (2026-12-09): (1) chưa có bản để người dùng thử; (2) kết luận «nhất quán» trên Luật 44 gần như rỗng: 37/41 hành vi
+chỉ có norm cấm, 4 hành vi còn lại là cặp «cấm khi thiếu / được phép khi đủ» của Điều 15; (3) hai việc cùng nghĩa mà mang tên hành vi
+khác nhau thì máy không thấy (đột biến M7a, M7b).
+
+| Mã | Việc | Xong khi | Trạng thái |
+|---|---|---|---|
+| B1 | Bản dùng thử: `lexproof ask` hỏi một tình huống (chọn sự kiện từ bảng atom đã duyệt) → norm áp dụng, nguồn, xung đột, «ngoài phạm vi», «không biết», trạng thái duyệt; nút xuất chứng minh kernel. Không LLM, không phải chatbot | chạy được 37 ca nhóm «bán» và 70 ca `Law44` qua công cụ, kết quả khớp bộ chạy ca có định lý | ⬜ |
+| B2 | Văn bản thứ hai cho Level 1: một luật có nhiều quyền, nghĩa vụ (quyết định Q5 ngày 27/11, chưa chọn). AI đề xuất 3 ứng viên kèm số norm cho phép/bắt buộc ước tính; bạn chọn (P9) | đã chọn, đã tải bản Công báo, đã tách điều khoản | ⬜ |
+| B3 | Điểm mù tên hành vi: danh mục hành vi (D49) và đề xuất cạnh kéo theo cho mọi cặp hành vi gần nghĩa; đo lại trên mutant M7a, M7b | số mutant M7 bị bắt trước/sau, có cạnh chờ duyệt | ⬜ |
+| B4 | Dịch ngược tiếng Việt từ norm để người duyệt đối chiếu (FR5, G2.2 đang Open) | phiếu duyệt in câu dịch ngược cạnh chữ luật | ⬜ |
+| B5 | Cổng duyệt cưỡng chế (G2.1): `promote` từ chối norm không có phiếu đã duyệt khớp sha256 | test chứng tỏ bản chưa duyệt bị từ chối | ⬜ |
+| B6 | ADR-0038 (sửa (b), (c)): làm sau B2, khi có xung đột thật để sửa | — | ⏸ P8 |
 
 ## Người phụ trách dự án
 
@@ -46,17 +66,18 @@ Một việc chỉ được ✅ khi đạt cột «Xong khi». Việc có mã Le
 | P6 | Đồng tác giả | trước khi nộp bài | ⏸ |
 | P7 | Duyệt ADR-0037 (tạm ngừng một phần) | M4 | ✅ 2026-12-08 |
 | P8 | Duyệt ADR-0038 (thiết kế sửa (b), (c)) | M4 | ⏸ |
+| P9 | Chọn văn bản thứ hai cho Level 1 (B2) | L1 | ⏸ |
 
 ## Người duyệt và người gán nhãn
 
 | Mã | Việc (mã chi tiết trong `viec-can-nguoi.md`) | Mốc | Trạng thái |
 |---|---|---|---|
-| H1 | Q11, Q15 (chặn ca C24) — R1 | M3 | ⏸ |
-| H2 | Q14, Q20 — R2 | M3 | ⏸ |
-| H3 | Duyệt phiếu nguồn S1, S2, S2b, S3 — R3–R6 | M3 | ⏸ |
-| H4 | Chấm 30 dòng mẫu và 7 ứng viên 66.x — R9 | M3 | ⏸ |
+| H1 | Q11, Q15 (chặn ca C24) — R1 | M3 | ⏸ L2 |
+| H2 | Q14, Q20 — R2 | M3 | ⏸ L2 |
+| H3 | Duyệt phiếu nguồn S1, S2, S2b, S3 — R3–R6 | M3 | ⏸ L2 |
+| H4 | Chấm 30 dòng mẫu và 7 ứng viên 66.x — R9 | M3 | ⏸ L2 |
 | H5 | Gán nhãn 70 ca `Law44` (hai người) — A-1 | M3 | ⏸ |
-| H6 | Gán nhãn 14 ca Level 2 — A-3 | M4 | ⏸ |
+| H6 | Gán nhãn 14 ca Level 2 — A-3 | M4 | ⏸ L2 |
 | H7 | Thảo luận bất đồng, kappa — A-4 | M4 | ⏸ |
 | H9 | Người học luật chấm bảng dự đoán hết hạn (bước 3, `data/level2/sunset-66-18.md`) | sau M5 | ⏸ (từ 01/3/2027) |
 | H8 | Chạy baseline LLM theo `eval/baseline/README.md` (người không phải AI đang viết repo) | M3 | ⏸ |
@@ -71,6 +92,7 @@ Một việc chỉ được ✅ khi đạt cột «Xong khi». Việc có mã Le
 
 ## Nhật ký
 
+- 2026-12-09: người phụ trách dự án tạm dừng Level 2 tới 01/01/2027, tập trung Level 1. Thêm mục B1–B6, mốc L1; đánh dấu ⏸ L2.
 - 2026-12-09: A10: ADR-0038 (Proposed) và khảo sát thay đổi chuẩn tắc (ADR-0034 đòi khảo sát trước khi thiết kế (c)).
 - 2026-12-08: ADR-0037 được duyệt. A9: dự đoán hết hạn Nghị quyết 66.18 ghi trước, kernel chứng minh danh sách 10 norm đổi là đủ (trên bản mã hóa, cách đọc «như văn bản ghi»).
 - 2026-12-08: A7 phần mã: `suspendsPart` + cách đọc bằng phép thay atom; mục III của Nghị quyết 66.18 vào kho, kho có 3 đơn vị tạm ngừng. Bản in báo cáo Level 2 nay có 3 tác động lên văn bản bậc cao trong 01/7/2026–28/02/2027.
