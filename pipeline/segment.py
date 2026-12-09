@@ -32,6 +32,11 @@ ARTICLE = re.compile(r"^\s+Điều (\d+)\.\s+(\S.*)$")
 CLAUSE = re.compile(r"^\s+(\d+)\.\s+\S")
 POINT = re.compile(r"^\s+([a-zđ])\)\s+\S")
 CLOSING = re.compile(r"^\s+Luật này được Quốc hội")
+# Generic patterns for documents uploaded through the web system (ADR-0039): any Công báo running header, and the usual
+# closing lines of a law, a decree or a circular. Luật 44 keeps the pinned patterns above.
+RUNNING_PAGE_GENERIC = re.compile(r"^\x0c?\s*(?:\d+\s+)?CÔNG BÁO/Số [^/]+/Ngày \d{1,2}-\d{1,2}-\d{4}(?:\s+\d+)?\s*$")
+SECTION = re.compile(r"^\s*Mục (\d+)\s*$")
+CLOSING_GENERIC = re.compile(r"^\s*(?:Luật này được Quốc hội|Pháp lệnh này được|Nơi nhận:|TM\. |KT\. )")
 
 ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
 
@@ -50,14 +55,20 @@ def read_lines(path):
     return hashlib.sha256(raw).hexdigest(), text.split("\r\n") if "\r\n" in text else text.split("\n")
 
 
-def segment(lines):
-    """Returns the document dict. `lines[i-1]` is line i."""
+def segment(lines, running=None, closing_pat=None, chapterless=False, sections=False):
+    """Returns the document dict. `lines[i-1]` is line i. `running`, `closing_pat`: the patterns of the running page header and
+    of the first line after the last article (default: the pinned ones of Luật 44). `chapterless`: a document with no
+    «Chương» gets one pseudo-chapter (id "") at its first article. `sections`: «Mục N» lines and the uppercase title after
+    them are section headings (no node is made for a section)."""
+    running = running or RUNNING_PAGE
+    closing_re = closing_pat or CLOSING
     cls = {}                      # line number -> class
     chapters, articles = [], []
     cur_ch = cur_art = cur_cl = cur_pt = None
     title_mode = False            # inside the (uppercase) title of a chapter
     head_cont = False             # directly after an article heading line
     closing = False
+    section_mode = False
     stray_paragraphs = 0          # indented, unnumbered paragraphs inside a clause/point
 
     def own(node, n):
@@ -69,9 +80,9 @@ def segment(lines):
             cls[n] = "blank"; head_cont = False
             continue
         if closing:
-            cls[n] = "running_page" if RUNNING_PAGE.match(line) else "signature"
+            cls[n] = "running_page" if running.match(line) else "signature"
             continue
-        if RUNNING_PAGE.match(line):
+        if running.match(line):
             cls[n] = "running_page"; head_cont = False
             continue
         if cur_ch is None and STAMP.match(line):
@@ -86,9 +97,19 @@ def segment(lines):
             title_mode = True; head_cont = False
             cls[n] = "chapter_heading"
             continue
+        if cur_ch is None and chapterless and ARTICLE.match(line):
+            cur_ch = {"id": "", "number": 0, "title_lines": [], "heading_lines": [], "title": "", "articles": []}
+            chapters.append(cur_ch)
         if cur_ch is None:
             cls[n] = "preamble"
             continue
+        if sections and SECTION.match(line):
+            cls[n] = "section_heading"; section_mode = True; title_mode = False; head_cont = False
+            continue
+        if sections and section_mode and s.isupper():
+            cls[n] = "section_heading"
+            continue
+        section_mode = False
         if title_mode and s.isupper():
             cur_ch["heading_lines"].append(n); cur_ch["title_lines"].append(s)
             cls[n] = "chapter_heading"
@@ -112,7 +133,7 @@ def segment(lines):
             cls[n] = "article_heading"
             continue
         head_cont = False
-        if CLOSING.match(line):
+        if closing_re.match(line):
             closing = True
             cls[n] = "signature"
             continue

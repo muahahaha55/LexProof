@@ -177,13 +177,16 @@ def glossary_lines(g, rel):
     return lines
 
 
-def make_prompt(seg, article, glossary=None):
+def make_prompt(seg, article, glossary=None, title=None, doc_id=None):
+    """`title`, `doc_id`: for a document other than Luật 44 (web system, ADR-0039); the defaults keep the Luật 44 prompt."""
     art = next((a for a in seg["articles"] if a["number"] == article), None)
     if art is None:
         raise SystemExit("văn bản không có Điều %d" % article)
+    title = title or "Luật Phòng, chống tác hại của rượu, bia"
+    doc_id = doc_id or seg["input"].get("doc_id", "44/2019/QH14")
     lines = ["Bạn là bộ dịch điều khoản luật Việt Nam thành DỮ LIỆU JSON cho một bộ kiểm tra nhất quán. Kết quả của bạn sẽ được",
              "kiểm tra tự động rồi được một người đọc đối chiếu với luật; bạn không được tin cậy.", "",
-             "Văn bản: %s (doc_id %s). Chỉ dùng chữ dưới đây." % ("Luật Phòng, chống tác hại của rượu, bia", seg["input"].get("doc_id", "44/2019/QH14")), "",
+             "Văn bản: %s (doc_id %s). Chỉ dùng chữ dưới đây." % (title, doc_id), "",
              "### %s. %s" % (art["id"], art["title"])]
     if art["lead_in"]:
         lines.append("[đoạn dẫn, tham chiếu «%s»] %s" % (art["id"], norm_ws(art["lead_in"]["text"])))
@@ -192,7 +195,8 @@ def make_prompt(seg, article, glossary=None):
         for p in c["points"]:
             lines.append("  [%s] %s" % (p["id"], norm_ws(p["text"])))
     if glossary is None:
-        lines += ["", "### Lược đồ JSON", SCHEMA.replace("@N@", str(article)), "", "### Quy tắc", RULES]
+        schema = SCHEMA.replace("@N@", str(article)).replace('"doc_id": "44/2019/QH14"', '"doc_id": "%s"' % doc_id)
+        lines += ["", "### Lược đồ JSON", schema, "", "### Quy tắc", RULES]
     else:
         g, rel = glossary
         lines += [""] + glossary_lines(g, rel)

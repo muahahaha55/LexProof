@@ -15,3 +15,6 @@ __pycache__/
 
 # folders assembled by eval/packets/build.py
 /eval/packets/out/
+
+# work files of the local web system (pipeline/web.py)
+/eval/web/

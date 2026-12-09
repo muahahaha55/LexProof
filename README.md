@@ -42,6 +42,7 @@ người học luật (FR12); Level 2 (nhiều văn bản, thứ bậc hiệu l�
 
 ```
 lake build                              # kernel kiểm mọi định lý, audit axiom, audit đóng gói (~5–6 phút lần đầu)
+python pipeline/web.py                  # hệ thống web trên máy: http://127.0.0.1:8765 (tải luật lên, tách, dịch, kiểm; ADR-0039)
 python pipeline/demo.py                 # một lệnh: build, báo cáo, gieo xung đột, cạnh, cách đọc, lỗi soạn thảo
 python pipeline/demo.py --no-build      # như trên, dùng bản đã build
 python pipeline/report.py --module law44 --status draft     # sinh báo cáo vào reports/

@@ -326,7 +326,8 @@ def render(doc, seg, extracted_ok, accepted, refused, info, merged, lean, lean_p
         if merged["not_encoded"]:
             w("")
     w("**Không xét**: văn bản khác (nghị định, nghị quyết, luật khác) có thể làm một khoản tạm không được thực hiện hoặc thay đổi; "
-      "đó là Level 2, chưa làm. Ví dụ đã biết: Nghị quyết 66.18/2026/NQ-CP (xem `docs/review/huong-dan-doi-chieu.md`).")
+      "đó là Level 2, chưa làm." + (" Ví dụ đã biết: Nghị quyết 66.18/2026/NQ-CP (xem `docs/review/huong-dan-doi-chieu.md`)."
+                                   if doc == "44/2019/QH14" else ""))
     w("")
     if refused:
         w("## 3. Bản dịch bị từ chối")
