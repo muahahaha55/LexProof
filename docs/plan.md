@@ -48,7 +48,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 | Mã | Việc | Xong khi | Trạng thái |
 |---|---|---|---|
 | W1 | Hệ thống web ([ADR-0039](decisions/0039-local-web-system.md)), phần (i): tải lên PDF/.docx/.txt, tách chung, dịch dán tay, `check`, Lean bản nháp, báo cáo | chạy hết đường trên một văn bản ngoài Luật 44; test | ✅ 2026-12-09 (`pipeline/web.py`; thử trên Nghị định 105/2017: 41 điều, S1–S5 đạt) |
-| W2 | Phần (ii): model mở chạy trên máy qua Ollama; đo trên 15 điều đã duyệt bằng `translate.py compare` | có số đo khớp chặt/nới so với bản tay | 🟡 lần 1 xong 2026-12-09 (Qwen3.5-9B, không suy nghĩ): qua `check` 4/15 điều, giống bản đã duyệt 2/77 norm (`eval/localmodel/README.md`). Còn: chế độ suy nghĩ; mốc Claude cùng câu lệnh |
+| W2 | Phần (ii): model mở chạy trên máy qua Ollama; đo trên 15 điều đã duyệt bằng `translate.py compare` | có số đo khớp chặt/nới so với bản tay | 🟡 lần 4 xong 2026-12-10 (Qwen3.5-9B, lược đồ v3 + vòng sửa): qua `check` 8/15 điều, giống bản đã duyệt 13/77 norm, 196 phút (`eval/localmodel/README.md`). Còn: bước 3 (ví dụ mẫu, quy tắc từ người duyệt); chế độ suy nghĩ; mốc Claude cùng câu lệnh |
 | W3 | Phần (iii): duyệt trên web (chấp nhận/bác từng norm, lý do, người duyệt) → phiếu đúng định dạng `promote.py` → `promote` | một văn bản thử đi từ tải lên tới báo cáo đã duyệt | ✅ 2026-12-09: chạy hết đường trên Nghị định 105/2017 với bản dịch thử (`lake build`, định lý `consistent`, `no_conflict`), rồi gỡ khỏi thư viện vì bản dịch là bản thử; 6 test mới |
 | B1 | Bản dùng thử: `lexproof ask` hỏi một tình huống (chọn sự kiện từ bảng atom đã duyệt) → norm áp dụng, nguồn, xung đột, «ngoài phạm vi», «không biết», trạng thái duyệt; nút xuất chứng minh kernel. Không LLM, không phải chatbot | chạy được 37 ca nhóm «bán» và 70 ca `Law44` qua công cụ, kết quả khớp bộ chạy ca có định lý | ⬜ |
 | B2 | Văn bản thứ hai cho Level 1: một luật có nhiều quyền, nghĩa vụ (quyết định Q5 ngày 27/11, chưa chọn). AI đề xuất 3 ứng viên kèm số norm cho phép/bắt buộc ước tính; bạn chọn (P9) | đã chọn, đã tải bản Công báo, đã tách điều khoản | ⬜ |
@@ -95,6 +95,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 
 ## Nhật ký
 
+- 2026-12-10: W2 lần 4 (lược đồ v3 + vòng sửa theo `check`, tối đa 3 vòng): qua `check` 3 → 8/15, norm giống bản đã duyệt 10 → 13/77, nhưng 196 phút. Vòng sửa ngừng tiến bộ sau 1–2 vòng; lỗi còn lại là atom tự đặt và trích dẫn không nguyên văn. Điều 16 vẫn sai nghĩa.
 - 2026-12-09: W2 lần 2, 3 (lược đồ JSON v1, v2): norm giống bản đã duyệt 2 → 10/77, nhưng số điều qua `check` vẫn 3–4/15; lỗi còn lại cần bước 2 (vòng sửa theo `check`). Hai lỗi lược đồ của AI đã ghi.
 - 2026-12-09: W2 lần 1: Qwen3.5-9B không suy nghĩ chưa dùng được làm cách dịch mặc định (4/15 qua `check`, 2/77 norm giống bản đã duyệt).
 - 2026-12-09: chốt model mở Qwen3.5-9B cho W2 (thay Qwen2.5-7B tôi chọn ban đầu). Nếu cần GPU lớn (fine-tune), người phụ trách có RTX PRO 6000 trên Kaggle Competitions.

@@ -1,0 +1,104 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 10,
+  "norms": [
+    {
+      "id": "10.1",
+      "modality": "prohibition",
+      "act": "uong_ruou_bia",
+      "condition": {"sit": "dia_diem_co_so_y_te"},
+      "exceptions": [],
+      "source": "Điều 10 khoản 1",
+      "quote": "Cơ sở y tế.",
+      "references": []
+    },
+    {
+      "id": "10.2",
+      "modality": "prohibition",
+      "act": "uong_ruou_bia",
+      "condition": {"and": [
+        {"sit": "dia_diem_co_so_giao_duc"},
+        {"sit": "trong_thoi_gian_giang_day_hoc_tap_lam_viec_cua_co_so_giao_duc"}
+      ]},
+      "exceptions": [],
+      "source": "Điều 10 khoản 2",
+      "quote": "Cơ sở giáo dục trong thời gian giảng dạy, học tập, làm việc.",
+      "references": []
+    },
+    {
+      "id": "10.3",
+      "modality": "prohibition",
+      "act": "uong_ruou_bia",
+      "condition": {"sit": "dia_diem_cham_soc_vui_choi"},
+      "exceptions": [],
+      "source": "Điều 10 khoản 3",
+      "quote": "Cơ sở, khu vực chăm sóc, nuôi dưỡng, vui chơi, giải trí dành cho người chưa đủ 18 tuổi.",
+      "references": []
+    },
+    {
+      "id": "10.4",
+      "modality": "prohibition",
+      "act": "uong_ruou_bia",
+      "condition": {"sit": "dia_diem_cai_nghien_giam_giu"},
+      "exceptions": [],
+      "source": "Điều 10 khoản 4",
+      "quote": "Cơ sở cai nghiện, cơ sở giáo dục bắt buộc, trường giáo dưỡng, cơ sở giam giữ phạm nhân và cơ sở giam giữ khác.",
+      "references": []
+    },
+    {
+      "id": "10.5",
+      "modality": "prohibition",
+      "act": "uong_ruou_bia",
+      "condition": {"sit": "dia_diem_bao_tro_xa_hoi"},
+      "exceptions": [],
+      "source": "Điều 10 khoản 5",
+      "quote": "Cơ sở bảo trợ xã hội.",
+      "references": []
+    },
+    {
+      "id": "10.6",
+      "modality": "prohibition",
+      "act": "uong_ruou_bia",
+      "condition": {"and": [
+        {"sit": "dia_diem_noi_lam_viec_co_quan"},
+        {"sit": "trong_thoi_gian_lam_viec_cua_co_quan_to_chuc"}
+      ]},
+      "exceptions": [{"sit": "dia_diem_duoc_phep_kinh_doanh"}],
+      "source": "Điều 10 khoản 6",
+      "quote": "Nơi làm việc của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, đơn vị sự nghiệp công lập trong thời gian làm việc, trừ địa điểm được phép kinh doanh rượu, bia.",
+      "references": []
+    },
+    {
+      "id": "10.7",
+      "modality": "prohibition",
+      "act": "uong_ruou_bia",
+      "condition": {"sit": "dia_diem_co_so_y_te"},
+      "exceptions": [],
+      "source": "Điều 10 khoản 7",
+      "quote": "Các địa điểm công cộng theo quy định của Chính phủ.",
+      "references": []
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 10 khoản 7",
+      "reason": "Khoản này chỉ nêu 'theo quy định của Chính phủ' mà không liệt kê cụ thể các địa điểm trong văn bản luật. Theo quy tắc 6 và 15, không tự đoán danh sách các địa điểm công cộng đó nên để nguyên trong not_encoded hoặc assumptions. Tuy nhiên, vì yêu cầu là mã hóa toàn bộ điều nếu có thể, và đây là một lệnh cấm rõ ràng dựa trên quy định bên ngoài, tôi sẽ đưa vào not_encoded với lý do thiếu thông tin cụ thể trong văn bản luật này."
+    }
+  ],
+  "assumptions": [
+    "Điều 10 khoản 7: Văn bản luật không liệt kê cụ thể các địa điểm công cộng nào bị cấm, mà chỉ nói 'theo quy định của Chính phủ'. Do đó, điều kiện cho lệnh cấm này phụ thuộc vào văn bản dưới (quy định của Chính phủ) chứ không nằm trong phạm vi kiểm tra trực tiếp của JSON này. Tôi sẽ để khoản này trong not_encoded hoặc assumptions nếu cần làm rõ nguồn gốc danh sách địa điểm.",
+    "Điều 10 khoản 6: Có ngoại lệ 'trừ địa điểm được phép kinh doanh rượu, bia'. Điều này có nghĩa là tại các cơ quan nhà nước, nếu đó là địa điểm được phép kinh doanh rượu bia (ví dụ quán cà phê trong tòa nhà), thì việc uống rượu bia không bị cấm theo khoản này. Tôi đã mã hóa điều kiện ngoại lệ này.",
+    "Điều 10 khoản 2: Cụm từ 'trong thời gian giảng dạy, học tập, làm việc' được hiểu là thời điểm hành vi xảy ra trùng với hoạt động chính của cơ sở giáo dục đó, không phải chỉ là bất kỳ lúc nào trong ngày."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

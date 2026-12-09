@@ -1,0 +1,121 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 15,
+  "norms": [
+    {
+      "id": "15.1",
+      "modality": "obligation",
+      "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+      "condition": {
+        "and": [
+          {"sit": "do_con_nguong_5_5", "value": "từ 5,5 độ trở lên"},
+          {"sit": "chu_the_la_doanh_nghiep_thanh_lap_hop_phap"},
+          {"sit": "day_chuyen_thiet_bi_quy_trinh_dap_ung_quy_mo_du_kien"},
+          {"sit": "bao_dam_dieu_kien_an_toan_thuc_pham"},
+          {"sit": "bao_dam_dieu_kien_bao_ve_moi_truong"},
+          {"sit": "nhan_vien_ky_thuat_trinh_do_phu_hop"}
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 15 khoản 1",
+      "quote": "1. Điều kiện cấp phép sản xuất rượu công nghiệp có độ cồn từ 5,5 độ trở lên bao gồm: a) Doanh nghiệp được thành lập theo quy định của pháp luật; b) Có dây chuyền máy móc, thiết bị công nghiệp, quy trình công nghệ sản xuất rượu đáp ứng quy mô dự kiến sản xuất; c) Bảo đảm điều kiện về an toàn thực phẩm và bảo vệ môi trường theo quy định của pháp luật; d) Có nhân viên kỹ thuật có trình độ, chuyên môn phù hợp với ngành, nghề sản xuất rượu.",
+      "references": ["Điều 15 khoản 3"]
+    },
+    {
+      "id": "15.2",
+      "modality": "obligation",
+      "act": "cap_phep_san_xuat_ruou_thu_cong",
+      "condition": {
+        "and": [
+          {"sit": "do_con_nguong_5_5", "value": "từ 5,5 độ trở lên"},
+          {"sit": "muc_dich_kinh_doanh"},
+          {"not": {"sit": "san_xuat_ruou_thu_cong"}},
+          {"sit": "chu_the_la_dn_htx_lhhtx_hkd_thanh_lap_hop_phap"},
+          {"sit": "bao_dam_dieu_kien_an_toan_thuc_pham"}
+        ]
+      },
+      "exceptions": [
+        {"sit": "san_xuat_ruou_thu_cong"}
+      ],
+      "source": "Điều 15 khoản 2",
+      "quote": "2. Điều kiện cấp phép sản xuất rượu thủ công có độ cồn từ 5,5 độ trở lên nhằm mục đích kinh doanh, trừ trường hợp quy định tại khoản 3 Điều này, bao gồm: a) Doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã hoặc hộ kinh doanh được thành lập theo quy định của pháp luật; b) Bảo đảm điều kiện về an toàn thực phẩm theo quy định của pháp luật.",
+      "references": ["Điều 15 khoản 3"]
+    },
+    {
+      "id": "15.3",
+      "modality": "obligation",
+      "act": "san_xuat_ruou_thu_cong",
+      "condition": {
+        "and": [
+          {"sit": "do_con_nguong_5_5", "value": "từ 5,5 độ trở lên"},
+          {"sit": "ban_cho_co_so_co_giay_phep_de_che_bien_lai"},
+          {"sit": "chu_the_la_ho_gia_dinh_ca_nhan"},
+          {"sit": "co_hop_dong_mua_ban_voi_co_so_co_giay_phep"},
+          {"sit": "co_dang_ky_voi_ubnd_cap_xa"},
+          {"sit": "bao_dam_dieu_kien_an_toan_thuc_pham"}
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 15 khoản 3",
+      "quote": "3. Điều kiện đối với hộ gia đình, cá nhân sản xuất rượu thủ công có độ cồn từ 5,5 độ trở lên bán cho cơ sở có giấy phép sản xuất rượu để chế biến lại bao gồm: a) Có hợp đồng mua bán với cơ sở có giấy phép sản xuất rượu và có đăng ký với Ủy ban nhân dân cấp xã nơi có cơ sở sản xuất; b) Bảo đảm điều kiện về an toàn thực phẩm theo quy định của pháp luật.",
+      "references": []
+    },
+    {
+      "id": "15.4",
+      "modality": "obligation",
+      "act": "cap_phep_mua_ban_ruou",
+      "condition": {
+        "and": [
+          {"sit": "do_con_nguong_5_5", "value": "từ 5,5 độ trở lên"},
+          {"sit": "co_dang_ky_kinh_doanh"},
+          {"sit": "dap_ung_dieu_kien_theo_loai_hinh_mua_ban_ruou"}
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 15 khoản 4",
+      "quote": "4. Điều kiện cấp phép mua bán rượu có độ cồn từ 5,5 độ trở lên bao gồm: a) Đăng ký kinh doanh theo quy định của pháp luật; b) Đáp ứng điều kiện theo từng loại hình mua bán rượu.",
+      "references": []
+    },
+    {
+      "id": "15.5",
+      "modality": "permission",
+      "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+      "condition": {
+        "sit": "do_con_nguong_5_5",
+        "value": "dưới 5,5 độ"
+      },
+      "exceptions": [],
+      "source": "Điều 15 khoản 5",
+      "quote": "5. Chính phủ quy định chi tiết Điều này và quy định việc quản lý kinh doanh rượu có độ cồn dưới 5,5 độ.",
+      "references": []
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 15 khoản 2",
+      "reason": "Khoản này nêu điều kiện cho việc 'cấp phép sản xuất rượu thủ công nhằm mục đích kinh doanh'. Việc mã hóa ở norm 15.2 đã bao gồm điều kiện cấp phép. Trường hợp ngoại lệ 'trừ trường hợp quy định tại khoản 3' được xử lý bằng cách đặt hành vi 'san_xuat_ruou_thu_cong' (khoản 3) làm exception cho norm này, đồng thời khoản 3 là một loại hình đặc biệt không cần giấy phép cấp theo nghĩa thông thường mà chỉ cần đăng ký."
+    },
+    {
+      "clause": "Điều 15 khoản 5",
+      "reason": "Khoản này giao quyền quy định chi tiết cho Chính phủ. Trong ngữ cảnh kiểm tra nhất quán, điều này thường được hiểu là các hành vi kinh doanh rượu dưới 5,5 độ không nằm trong phạm vi áp dụng trực tiếp của các điều kiện cấp phép cụ thể nêu ở khoản 1-4, hoặc tuân theo văn bản dưới luật chưa được đưa vào bộ dữ liệu. Do đó, nó được mã hóa như một quy định cho phép/quản lý riêng biệt dựa trên độ cồn."
+    }
+  ],
+  "assumptions": [
+    "Điều kiện cấp phép trong Điều 15 được hiểu là các điều kiện bắt buộc phải có để thực hiện hành vi (modality: obligation).",
+    "Khoản 3 Điều 15 quy định về 'hộ gia đình, cá nhân' sản xuất rượu thủ công bán cho cơ sở có giấy phép. Hành vi này được coi là 'san_xuat_ruou_thu_cong' nhưng không cần 'cap_phep_san_xuat_ruou_thu_cong' theo nghĩa cấp phép kinh doanh thông thường, mà chỉ cần đăng ký (co_dang_ky_voi_ubnd_cap_xa).",
+    "Khoản 4 Điều 15 quy định về điều kiện 'cấp phép mua bán rượu'. Điều này khác với 'kinh_doanh_ruou_bia' nói chung vì yêu cầu cụ thể là có giấy phép.",
+    "Khoản 5 Điều 15 đề cập đến việc quản lý kinh doanh rượu dưới 5,5 độ. Vì luật không nêu điều kiện cấp phép cụ thể cho nhóm này trong chính văn bản này mà giao cho Chính phủ, nên nó được xử lý như một trường hợp ngoại lệ hoặc quy định riêng biệt so với các nhóm rượu từ 5,5 độ trở lên.",
+    "Các khái niệm mở như 'đáp ứng quy mô dự kiến sản xuất' và 'phù hợp với ngành, nghề' được mã hóa là tham số (parameter) để không tự quyết định giá trị đúng/sai."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 20,
+  "norms": [
+    {
+      "id": "20.1",
+      "modality": "prohibition",
+      "act": "thu_hoi_xu_ly_ruou_bia",
+      "condition": {"sit": "ruou_bia_gia"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": ["Điều 5 khoản 12"]
+    },
+    {
+      "id": "20.2",
+      "modality": "prohibition",
+      "act": "thu_hoi_xu_ly_ruou_bia",
+      "condition": {"sit": "ruou_bia_nhap_lau"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": ["Điều 5 khoản 12"]
+    },
+    {
+      "id": "20.3",
+      "modality": "prohibition",
+      "act": "thu_hoi_xu_ly_ruou_bia",
+      "condition": {"sit": "ruou_bia_khong_bao_dam_chat_luong"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": ["Điều 5 khoản 12"]
+    },
+    {
+      "id": "20.4",
+      "modality": "prohibition",
+      "act": "thu_hoi_xu_ly_ruou_bia",
+      "condition": {"sit": "ruou_bia_khong_ro_nguon_goc_xuat_xu"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": ["Điều 5 khoản 12"]
+    },
+    {
+      "id": "20.5",
+      "modality": "prohibition",
+      "act": "thu_hoi_xu_ly_ruou_bia",
+      "condition": {"sit": "ruou_bia_khong_bao_dam_an_toan_thuc_pham"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": ["Điều 5 khoản 12"]
+    },
+    {
+      "id": "20.6",
+      "modality": "obligation",
+      "act": "phoi_hop_tham_gia_voi_co_quan_phong_chong_ruou_bia_gia_nhap_lau",
+      "condition": {"sit": "true"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 2",
+      "quote": "Tổ chức, cá nhân có trách nhiệm phối hợp, tham gia với cơ quan có thẩm quyền trong phòng, chống rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ.",
+      "references": []
+    },
+    {
+      "id": "20.7",
+      "modality": "permission",
+      "act": "huong_dan_bon_chiti_sach_mau_vao_san_pham_con",
+      "condition": {"sit": "true"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 3",
+      "quote": "Bộ Công Thương, Bộ Y tế, trong phạm vi nhiệm vụ, quyền hạn của mình, hướng dẫn việc bổ sung chất chỉ thị màu vào các sản phẩm cồn không dùng trong thực phẩm để phân biệt với cồn thực phẩm và phòng ngừa pha chế rượu từ sản phẩm cồn không được phép dùng trong thực phẩm.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 20 khoản 1 liệt kê 5 loại rượu, bia bị xử lý. Mỗi loại là một điều kiện riêng biệt dẫn đến cùng một hậu quả (tịch thu, xử lý). Do đó, tôi tách ra thành các mục norms có id khác nhau (20.1 đến 20.5) để mã hóa từng trường hợp cụ thể.",
+    "Điều 20 khoản 2 là nghĩa vụ chung cho mọi tổ chức, cá nhân. Tôi sử dụng act 'phoi_hop_tham_gia_voi_co_quan_phong_chong_ruou_bia_gia_nhap_lau' (có sẵn trong bảng thuật ngữ) với điều kiện 'true' để biểu thị sự bắt buộc này.",
+    "Điều 20 khoản 3 là quyền hạn của Bộ Công Thương và Bộ Y tế. Tôi đề xuất act mới 'huong_dan_bon_chiti_sach_mau_vao_san_pham_con' trong glossary_proposals để mã hóa chính xác hành động được nêu trong luật, thay vì dùng act không liên quan.",
+    "Trong JSON trả về, tôi đã sử dụng các id từ bảng thuật ngữ (glossary) cho tất cả các trường hợp có sẵn. Các trường hợp 'true' là điều kiện logic chung, không phải atom tình huống cụ thể theo định nghĩa của lược đồ (vì lược đồ yêu cầu 'sit' là id của atom). Tuy nhiên, dựa trên quy tắc COND ::= \"",
+    "Điều 20 khoản 1 và khoản 3 đều sử dụng từ ngữ chung chung ('pháp luật', 'quy định') để chỉ các văn bản dưới luật hoặc quy trình cụ thể mà không nêu rõ điều kiện logic cụ thể trong chính Điều 20 này, nên tôi mã hóa toàn bộ nội dung của khoản đó vào 'condition' và để 'exceptions' rỗng.",
+    "Điều 20 khoản 3 đề cập đến việc 'hướng dẫn', đây là một hành động quản lý nhà nước (permission/obligation tùy ngữ cảnh), được mã hóa với modality 'permission' vì nó trao quyền hạn cho Bộ Công Thương và Bộ Y tế."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [
+      {
+        "id": "huong_dan_bon_chiti_sach_mau_vao_san_pham_con",
+        "gloss": "hướng dẫn việc bổ sung chất chỉ thị màu vào các sản phẩm cồn không dùng trong thực phẩm để phân biệt với cồn thực phẩm và phòng ngừa pha chế rượu từ sản phẩm cồn không được phép dùng trong thực phẩm",
+        "sources": ["Điều 20 khoản 3"]
+      }
+    ],
+    "atoms": []
+  }
+}

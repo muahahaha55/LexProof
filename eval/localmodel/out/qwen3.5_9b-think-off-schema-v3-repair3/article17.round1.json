@@ -1,0 +1,63 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 17,
+  "norms": [
+    {
+      "id": "17.1",
+      "modality": "obligation",
+      "act": "co_ban_ke_khai_gui_ubnd_cap_xa_ve_san_xuat_ruou_thu_cong",
+      "condition": {
+        "sit": "chu_the_la_ho_gia_dinh_ca_nhan"
+      },
+      "exceptions": [],
+      "source": "Điều 17 khoản 1",
+      "quote": "Hộ gia đình, cá nhân sản xuất rượu thủ công không nhằm mục đích kinh doanh phải có bản kê khai gửi Ủy ban nhân dân cấp xã về lượng rượu được sản xuất, phạm vi sử dụng, cam kết bảo đảm an toàn thực phẩm và không bán rượu ra thị trường theo mẫu do Bộ trưởng Bộ Công Thương quy định.",
+      "references": []
+    },
+    {
+      "id": "17.2",
+      "modality": "obligation",
+      "act": "cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan",
+      "condition": {
+        "sit": "dia_diem_ubnd_cap_xa"
+      },
+      "exceptions": [],
+      "source": "Điều 17 khoản 2",
+      "quote": "Ủy ban nhân dân các cấp hướng dẫn việc thực hiện các quy định của pháp luật về an toàn thực phẩm; báo cáo sản lượng và tình hình bảo đảm an toàn thực phẩm đối với sản xuất rượu thủ công không nhằm mục đích kinh doanh trên địa bàn.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 17 khoản 2 đề cập đến 'Ủy ban nhân dân các cấp' và 'trên địa bàn'. Tôi đã tạo một nguyên tử tình huống ẩn (dia_diem_ubnd_cap_xa) để đại diện cho việc hành vi này diễn ra tại địa phương có Ủy ban nhân dân, vì không có nguyên tử nào trong bảng thuật ngữ cụ thể cho 'UBND cấp xã' như một địa điểm. Tuy nhiên, dựa trên quy tắc 12 và danh sách atoms hiện có, tôi sẽ sử dụng logic rằng đây là nghĩa vụ của cơ quan nhà nước tại địa phương.",
+    "Trong Điều 17 khoản 1, cụm từ 'không nhằm mục đích kinh doanh' được mã hóa bằng cách kết hợp với điều kiện 'chu_the_la_ho_gia_dinh_ca_nhan'. Theo bảng thuật ngữ, 'san_xuat_ruou_thu_cong' là hành vi sản xuất nói chung. Việc thêm điều kiện này ngụ ý rằng nếu chủ thể là hộ gia đình/cá nhân và không nhằm mục đích kinh doanh (tức là không phải 'muc_dich_kinh_doanh'), thì họ thuộc nhóm được quy định tại khoản 1 này.",
+    "Điều 17 khoản 2 yêu cầu UBND báo cáo. Hành động này không liên kết trực tiếp với một 'act' cụ thể trong bảng thuật ngữ (như 'ban_ruou_bia') mà là hành vi quản lý nhà nước. Tôi đã gán 'cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan' cho hành động báo cáo này, mặc dù định nghĩa của nó thường dành cho cơ sở kinh doanh, nhưng trong ngữ cảnh này, UBND đóng vai trò cung cấp thông tin.",
+    "Không có nguyên tử nào trong bảng thuật ngữ mô tả chính xác trạng thái 'không nhằm mục đích kinh doanh' như một giá trị enum hoặc tham số riêng biệt ngoài việc kết hợp với chủ thể. Tôi đã sử dụng 'chu_the_la_ho_gia_dinh_ca_nhan' làm điều kiện tiên quyết để áp dụng quy định này, ngụ ý rằng các chủ thể khác (doanh nghiệp) sẽ không nằm trong phạm vi của khoản 1 này.",
+    "Điều 17 khoản 2 cũng đề cập đến việc 'hướng dẫn'. Đây là một hành động quản lý chung. Tôi đã bỏ qua việc mã hóa riêng cho hành động 'hướng dẫn' vì không có 'act' phù hợp, và tập trung vào nghĩa vụ 'báo cáo'."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [
+      {
+        "id": "co_ban_ke_khai_gui_ubnd_cap_xa_ve_san_xuat_ruou_thu_cong",
+        "gloss": "có bản kê khai gửi Ủy ban nhân dân cấp xã về lượng rượu được sản xuất, phạm vi sử dụng, cam kết bảo đảm an toàn thực phẩm và không bán rượu ra thị trường theo mẫu do Bộ trưởng Bộ Công Thương quy định (nguồn: Điều 17 khoản 1)",
+        "sources": ["Điều 17 khoản 1"]
+      }
+    ],
+    "atoms": [
+      {
+        "id": "dia_diem_ubnd_cap_xa",
+        "kind": "situation",
+        "domain": "bool",
+        "gloss": "địa điểm là Ủy ban nhân dân cấp xã hoặc địa bàn quản lý của UBND cấp xã (nguồn: Điều 17 khoản 2)",
+        "sources": ["Điều 17 khoản 2"]
+      }
+    ]
+  }
+}

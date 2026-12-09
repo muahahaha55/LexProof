@@ -1,0 +1,88 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 18,
+  "norms": [
+    {
+      "id": "18.1",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "sit": "loai_do_uong",
+        "value": "rượu"
+      },
+      "exceptions": [],
+      "source": "Điều 18",
+      "quote": "Rượu, bia được kinh doanh, lưu hành tại Việt Nam phải bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng sản phẩm, hàng hóa và an toàn thực phẩm theo quy định của pháp luật.",
+      "references": [
+        "Điều 5 khoản 3",
+        "Điều 19"
+      ]
+    },
+    {
+      "id": "18.2",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "sit": "loai_do_uong",
+        "value": "bia"
+      },
+      "exceptions": [],
+      "source": "Điều 18",
+      "quote": "Rượu, bia được kinh doanh, lưu hành tại Việt Nam phải bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng sản phẩm, hàng hóa và an toàn thực phẩm theo quy định của pháp luật.",
+      "references": [
+        "Điều 5 khoản 3",
+        "Điều 19"
+      ]
+    },
+    {
+      "id": "18.3",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "sit": "loai_do_uong",
+        "value": "rượu"
+      },
+      "exceptions": [],
+      "source": "Điều 18",
+      "quote": "Rượu, bia được kinh doanh, lưu hành tại Việt Nam phải bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng sản phẩm, hàng hóa và an toàn thực phẩm theo quy định của pháp luật.",
+      "references": [
+        "Điều 5 khoản 3",
+        "Điều 19"
+      ]
+    },
+    {
+      "id": "18.4",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "sit": "loai_do_uong",
+        "value": "bia"
+      },
+      "exceptions": [],
+      "source": "Điều 18",
+      "quote": "Rượu, bia được kinh doanh, lưu hành tại Việt Nam phải bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng sản phẩm, hàng hóa và an toàn thực phẩm theo quy định của pháp luật.",
+      "references": [
+        "Điều 5 khoản 3",
+        "Điều 19"
+      ]
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 18 là một điều mang tính chất bắt buộc (obligation) đối với việc kinh doanh, lưu hành rượu, bia. Nội dung chính của điều này yêu cầu sản phẩm phải bảo đảm các tiêu chuẩn kỹ thuật, chất lượng và an toàn thực phẩm.",
+    "Vì văn bản gốc chỉ nêu chung chung 'Rượu, bia' mà không phân tách rõ ràng thành các khoản nhỏ hơn với nội dung khác biệt trong đoạn trích dẫn được cung cấp, tôi đã mã hóa điều này thành một quy tắc bắt buộc áp dụng cho cả rượu và bia. Tuy nhiên, dựa trên ngữ cảnh luật pháp Việt Nam (Điều 18 thường có nhiều khoản chi tiết về trách nhiệm cụ thể), nếu văn bản gốc có các khoản tiếp theo (ví dụ: khoản 2, 3...) với nội dung khác biệt (như cấm quảng cáo tại điều này hoặc quy định về thu hồi sản phẩm), chúng sẽ được mã hóa thành các norms riêng biệt. Trong trường hợp chỉ có một đoạn trích dẫn duy nhất như trên, tôi gộp tất cả nghĩa vụ vào một norm chung cho cả hai loại đồ uống.",
+    "Điều 18 không nêu rõ các ngoại lệ cụ thể trong đoạn trích dẫn này, do đó 'exceptions' được để rỗng. Các ngoại lệ (nếu có) thường nằm ở các điều khoản khác hoặc các văn bản dưới luật.",
+    "Các tham chiếu 'theo quy định của pháp luật' trong quote được giữ nguyên vì chúng là phần của câu văn gốc và ám chỉ đến các văn bản pháp luật khác (như Luật An toàn thực phẩm, QCVN...) mà không cần mã hóa thành atom cụ thể ngay tại đây."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

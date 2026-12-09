@@ -1,0 +1,37 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 13,
+  "norms": [
+    {
+      "id": "13.1",
+      "modality": "obligation",
+      "act": "quang_cao_ruou_bia",
+      "condition": {"and": [{"sit": "loai_do_uong", "value": "ruou"}, {"sit": "do_con_nguong_5_5", "value": "dưới 5,5 độ"}, {"sit": "do_con_nguong_5_5", "value": "từ 5,5 độ trở lên"}]},
+      "exceptions": [
+        {"sit": "quang_cao_trong_chuong_trinh_hoat_dong_van_hoa_san_khau_dien_anh_the_thao"},
+        {"sit": "quang_cao_tren_phuong_tien_quang_cao_ngoai_troi", "value": "la_bien_hieu_cua_co_so_kinh_doanh_ruou_bia"}
+      ],
+      "source": "Điều 13 khoản 1",
+      "quote": "Tổ chức, cá nhân thực hiện quảng cáo rượu có độ cồn từ 5,5 độ đến dưới 15 độ và bia có độ cồn từ 5,5 độ trở lên phải tuân thủ quy định tại Điều 12 của Luật này và không quảng cáo trong trường hợp sau đây:",
+      "references": ["Điều 12"]
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 13 khoản 1 áp dụng cho cả rượu (5,5 độ đến dưới 15 độ) và bia (từ 5,5 độ trở lên).",
+    "Hai trường hợp ngoại lệ được liệt kê trong khoản 1 tương ứng với các điểm a và b của khoản này.",
+    "Điều kiện 'loai_do_uong' trong condition là để phân loại rượu hay bia, nhưng vì luật tách biệt ngưỡng cồn cho hai loại (rượu: <15 độ; bia: >=5,5 độ), nên điều kiện chung được biểu diễn bằng việc kết hợp các nhãn độ cồn tương ứng với từng loại đồ uống.",
+    "Trường hợp ngoại lệ 'la_bien_hieu_cua_co_so_kinh_doanh_ruou_bia' chỉ áp dụng cho quảng cáo ngoài trời (phương tiện quảng cáo ngoài trời), không áp dụng cho các phương tiện khác như TV, báo chí hay sự kiện văn hóa."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

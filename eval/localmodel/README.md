@@ -118,3 +118,49 @@ một phần qua số phát hiện ở vòng 0.
 Dự đoán: JSON đọc được 15/15; qua `check` từ 8/15 trở lên; số norm giống bản đã duyệt tăng nhưng dưới 40/77, vì vòng sửa sửa lỗi
 hình thức chứ không sửa cách đọc (Điều 16 nhiều khả năng vẫn «bắt buộc bán»). Thời gian 1,5–3 giờ.
 
+
+**Kết quả lần 4** (2026-12-10, một đợt, không ngắt):
+
+| Chỉ số | Lần 1 | Lần 2 (lược đồ v1) | Lần 3 (lược đồ v2) | Lần 4 (lược đồ v3 + sửa) |
+|---|---|---|---|---|
+| JSON đọc được | 15/15 | 12/15 | 14/15 | **15/15** |
+| Qua `check` | 4/15 | 3/15 | 3/15 | **8/15** (10, 14, 16, 17, 18, 19, 33, 34) |
+| Norm giống bản đã duyệt (chặt = nới) | 2/77 | 10/77 | 10/77 | **13/77** |
+| Thời gian | 58 phút | 88 phút | 67 phút | **196 phút** |
+
+Số phát hiện của `check` qua từng vòng (`out/qwen3.5_9b-think-off-schema-v3-repair3/rounds.tsv`):
+
+| Điều | Vòng 0 | 1 | 2 | 3 | Thời gian (s) |
+|---|---|---|---|---|---|
+| 5 | 15 | 13 | 1 | 1 | 2451 |
+| 10 | 0 | | | | 211 |
+| 12 | 4 | 4 | 4 | 4 | 1904 |
+| 13 | 5 | 5 | 5 | 5 | 548 |
+| 14 | 0 | | | | 104 |
+| 15 | 8 | 6 | 6 | 6 | 1335 |
+| 16 | 0 | | | | 164 |
+| 17 | 3 | 0 | | | 344 |
+| 18 | 0 | | | | 171 |
+| 19 | 0 | | | | 155 |
+| 20 | 11 | 6 | 2 | 2 | 1065 |
+| 21 | 4 | 4 | 4 | 4 | 824 |
+| 32 | 9 | 9 | 9 | 9 | 1664 |
+| 33 | 1 | 0 | | | 390 |
+| 34 | 3 | 0 | | | 459 |
+
+Dự đoán đúng ba trên bốn: JSON 15/15, qua `check` 8/15 (đúng ngưỡng), norm giống 13/77 (dưới 40). Sai về thời gian: 3 giờ 16 phút,
+quá mức trên 3 giờ, vì mỗi vòng sửa của điều dài mất 6–10 phút trên máy này.
+
+- Phần của lược đồ v3 (vòng 0): 5/15 điều qua ngay (lần 3: 3/15). Phần của vòng sửa: thêm 3 điều (17, 33, 34), mỗi điều chỉ cần
+  một vòng. Tổng phát hiện giảm từ 63 (vòng 0) còn 31 (cuối).
+- Vòng sửa dừng tiến bộ sau 1–2 vòng: ở Điều 5, 12, 13, 21, 32 câu trả lời vòng 3 giống hệt vòng 2 (cùng byte). Vòng thứ 3 không
+  sửa thêm gì trong lần chạy này; giới hạn 2 vòng sẽ cho cùng kết quả với ít thời gian hơn.
+- Lỗi còn lại ở 7 điều chưa qua (31 phát hiện): atom không có trong bảng thuật ngữ hay đề xuất (nhiều nhất, gồm cả `{"sit": "true"}`
+  thay cho `"true"`), trích dẫn không nguyên văn (model rút gọn bằng «…» hay viết lại), atom bool thiếu «value», nhãn không có trong
+  miền. Model thấy phát hiện nhưng không tự sửa được loại lỗi này.
+- Điều 16 vẫn mã hóa «bắt buộc bán» (4 norm `obligation ban_ruou_bia`), như dự đoán: vòng sửa không sửa cách đọc. Điều 14, 16, 17,
+  18 qua `check` nhưng 0 norm giống bản đã duyệt: qua `check` không có nghĩa là đúng.
+
+Kết luận bước 2: vòng sửa có ích nhưng nhỏ (+3 điều) và chậm. Model 9B chạy trên máy này chưa dùng được làm cách dịch mặc định; bản
+dịch của nó chỉ là bản nháp cho người duyệt. Việc tiếp là bước 3 (ví dụ mẫu và quy tắc từ quyết định của người duyệt), và giới hạn 2
+vòng sửa.

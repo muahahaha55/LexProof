@@ -1,0 +1,95 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 21,
+  "norms": [
+    {
+      "id": "21.1",
+      "modality": "prohibition",
+      "act": "uong_ruou_bia",
+      "condition": {
+        "sit": "trong_gio_lam_viec_hoc_tap",
+        "value": "true"
+      },
+      "exceptions": [],
+      "source": "Điều 21 khoản 1",
+      "quote": "Người điều khiển phương tiện giao thông không uống rượu, bia trước và trong khi tham gia giao thông.",
+      "references": [ "Điều 5 khoản 6" ]
+    },
+    {
+      "id": "21.1_alt",
+      "modality": "prohibition",
+      "act": "uong_ruou_bia",
+      "condition": {
+        "sit": "trong_gio_lam_viec_hoc_tap",
+        "value": "false"
+      },
+      "exceptions": [],
+      "source": "Điều 21 khoản 1",
+      "quote": "Người điều khiển phương tiện giao thông không uống rượu, bia trước và trong khi tham gia giao thông.",
+      "references": [ "Điều 5 khoản 6" ]
+    },
+    {
+      "id": "21.2",
+      "modality": "obligation",
+      "act": "thuc_hien_bien_phap_phong_ngua_phat_hien_ngan_chan_nguoi_dieu_khien_phuong_tien_van_tai_uong_ruou_bia",
+      "condition": {
+        "sit": "dia_diem_co_so_giao_thong"
+      },
+      "exceptions": [],
+      "source": "Điều 21 khoản 2",
+      "quote": "Người đứng đầu cơ sở kinh doanh vận tải, chủ phương tiện giao thông vận tải có trách nhiệm chủ động thực hiện biện pháp phòng ngừa, phát hiện, ngăn chặn người điều khiển phương tiện vận tải uống rượu, bia ngay trước và trong khi tham gia giao thông.",
+      "references": []
+    },
+    {
+      "id": "21.3",
+      "modality": "obligation",
+      "act": "cung_cap_thong_tin_ve_anh_huong_suc_khoe_cua_ruou_bia",
+      "condition": {
+        "sit": "co_nong_do_con_trong_mau_hoac_hoi_tho"
+      },
+      "exceptions": [],
+      "source": "Điều 21 khoản 3",
+      "quote": "Cơ quan, người có thẩm quyền có trách nhiệm kiểm tra nồng độ cồn trong máu, hơi thở của người điều khiển phương tiện giao thông đang tham gia giao thông hoặc gây ra tai nạn giao thông.",
+      "references": []
+    },
+    {
+      "id": "21.4",
+      "modality": "obligation",
+      "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+      "condition": {
+        "sit": "dia_diem_co_quan_giao_thong_van_tai"
+      },
+      "exceptions": [],
+      "source": "Điều 21 khoản 4",
+      "quote": "Bộ Giao thông vận tải có trách nhiệm xây dựng nội dung và tổ chức việc đào tạo về phòng, chống tác hại của rượu, bia trong chương trình đào tạo cấp bằng, chứng chỉ, giấy phép điều khiển phương tiện giao thông thuộc phạm vi quản lý.",
+      "references": []
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 21 khoản 4",
+      "reason": "Không có act cụ thể trong bảng thuật ngữ cho việc 'xây dựng nội dung đào tạo' hoặc 'cấp bằng/chứng chỉ'. Việc này là nhiệm vụ hành chính của Bộ GTVT, không phải một hành vi kinh doanh hay cung cấp dịch vụ được định nghĩa trong Act. Do đó, norm này được mã hóa với act chung 'to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia' và điều kiện là địa điểm liên quan đến giao thông vận tải (giả định dựa trên ngữ cảnh quản lý)."
+    }
+  ],
+  "assumptions": [
+    "Điều 21 khoản 1 áp dụng cho mọi người điều khiển phương tiện, bất kể thời gian cụ thể, nhưng 'trước và trong khi' được mã hóa thành hai trường hợp: uống trước giờ làm việc/học tập (ngay trước) và uống trong giờ làm việc/học tập. Tuy nhiên, luật không phân biệt rõ ràng giữa 'ngay trước' và 'trong', nên tôi sử dụng tham số mở 'ngay_truoc_gio_lam_viec_hoc_tap' để bao quát cả hai trạng thái thời gian liên quan đến hoạt động chính thức.",
+    "Điều 21 khoản 4 đề cập đến 'Bộ Giao thông vận tải'. Tôi đã thêm một atom giả định 'dia_diem_co_quan_giao_thong_van_tai' (không có trong danh sách Act/Situation ban đầu) để đại diện cho ngữ cảnh nơi Bộ GTVT thực hiện nhiệm vụ, vì không có act cụ thể nào cho việc 'xây dựng chương trình đào tạo'."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [
+      {
+        "id": "dia_diem_co_quan_giao_thong_van_tai",
+        "gloss": "địa điểm là cơ quan quản lý giao thông vận tải (Bộ GTVT)",
+        "sources": ["Điều 21 khoản 4"]
+      }
+    ],
+    "atoms": []
+  }
+}

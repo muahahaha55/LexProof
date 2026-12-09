@@ -1,0 +1,38 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 14,
+  "norms": [
+    {
+      "id": "14.1",
+      "modality": "obligation",
+      "act": "tai_tro_bang_san_pham_ruou_bia",
+      "condition": {"not": {"sit": "chu_the_la_to_chuc_ca_nhan_kinh_doanh_ruou_bia"}},
+      "exceptions": [],
+      "source": "Điều 14",
+      "quote": "Tổ chức, cá nhân kinh doanh rượu, bia thực hiện tài trợ phải tuân thủ các quy định của pháp luật có liên quan đến việc tài trợ và không được tài trợ bằng sản phẩm rượu, bia.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 14 chỉ gồm một khoản duy nhất (khoản 1). Tiêu đề điều xác định chủ thể là 'Tổ chức, cá nhân kinh doanh rượu, bia'.",
+    "Nội dung khoản 1 quy định hai mệnh lệnh: (1) Phải tuân thủ pháp luật liên quan đến tài trợ; (2) Cấm tài trợ bằng sản phẩm rượu, bia.",
+    "Mệnh lệnh cấm 'không được tài trợ bằng sản phẩm rượu, bia' được mã hóa thành một điều kiện bắt buộc (modality: obligation) đối với hành vi 'tai_tro_bang_san_pham_ruou_bia'.",
+    "Điều kiện áp dụng cho mệnh lệnh này là chủ thể phải là 'Tổ chức, cá nhân kinh doanh rượu, bia' (chu_the_la_to_chuc_ca_nhan_kinh_doanh_ruou_bia). Nếu không phải chủ thể này, điều khoản này không áp dụng (hoặc áp dụng theo các quy định khác của luật về tài trợ nói chung).",
+    "Không có ngoại lệ nào được nêu trong chính Điều 14.",
+    "Mệnh lệnh 'tuân thủ các quy định của pháp luật có liên quan đến việc tài trợ' là một mệnh lệnh chung, không cụ thể hóa thành hành vi mới trong bảng thuật ngữ hiện có, nên không mã hóa riêng mà để trong mô tả điều kiện hoặc assumptions nếu cần chi tiết hơn.",
+    "Không có khoản 2, 3, 4 trong Điều 14 của Luật này (các khoản sau thuộc các điều khác hoặc không tồn tại trong văn bản gốc).",
+    "Các khái niệm mở như 'pháp luật có liên quan' được để nguyên và không tự định nghĩa giá trị."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}
