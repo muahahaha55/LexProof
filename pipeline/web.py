@@ -35,6 +35,7 @@ import segment as SEG       # noqa: E402
 import translate as T       # noqa: E402
 import run as RUN           # noqa: E402
 import localmodel as LM     # noqa: E402
+import promote as P         # noqa: E402
 
 ROOT = T.ROOT
 WORK = os.path.join(ROOT, "eval", "web")
@@ -340,6 +341,94 @@ def load_seg(slug):
         return json.load(f)
 
 
+# ------------------------------------------------------------------ review (ADR-0039 part iii)
+
+def review_path(slug, n):
+    return os.path.join(doc_dir(slug), "review", "article%d.md" % n)
+
+
+def fill_sheet(sheet, data, form):
+    """The sheet of `promote.make_sheet` with the boxes ticked from the web form. Rows the form left open stay open, so
+    `promote.sheet_problems` reports them."""
+    lines = sheet.split("\n")
+    for i, line in enumerate(lines):
+        m = re.match(r"^\| ([NAX]):(.+?) \|", line)
+        if line.startswith("Người duyệt:"):
+            lines[i] = "Người duyệt: " + P.esc(form.get("reviewer", "").strip())
+        elif line.startswith("Ngày duyệt (YYYY-MM-DD):"):
+            lines[i] = "Ngày duyệt (YYYY-MM-DD): " + form.get("date", "").strip()
+        elif m:
+            kind, key = m.group(1), m.group(2).replace("\\|", "|")
+            choice = form.get("%s:%s" % (kind, key))
+            reason = P.esc(form.get("why:%s:%s" % (kind, key), "").strip())
+            if kind == "N" and choice in ("0", "1"):
+                ticks = "☒ Chấp nhận<br>☐ Bác" if choice == "0" else "☐ Chấp nhận<br>☒ Bác"
+                lines[i] = line.replace("☐ Chấp nhận<br>☐ Bác |  |", "%s | %s |" % (ticks, reason if choice == "1" else ""))
+            elif kind == "A" and choice in ("0", "1"):
+                lines[i] = line.replace("☐ Chấp nhận<br>☐ Bác |", ("☒ Chấp nhận<br>☐ Bác |" if choice == "0" else "☐ Chấp nhận<br>☒ Bác |"))
+            elif kind == "X" and choice in ("0", "1"):
+                lines[i] = line.replace("☐ Đồng ý để ngoài<br>☐ Không đồng ý |",
+                                        ("☒ Đồng ý để ngoài<br>☐ Không đồng ý |" if choice == "0" else "☐ Đồng ý để ngoài<br>☒ Không đồng ý |"))
+    return "\n".join(lines)
+
+
+def save_review(slug, n, form):
+    """Writes the filled sheet; returns the problems `promote.sheet_problems` finds (empty: ready to promote)."""
+    tr = translation_path(slug, n)
+    with open(tr, encoding="utf-8") as f:
+        data = json.load(f)
+    text = fill_sheet(P.make_sheet(tr, data), data, form)
+    rp = review_path(slug, n)
+    os.makedirs(os.path.dirname(rp), exist_ok=True)
+    with open(rp, "w", encoding="utf-8", newline="\n") as f:
+        f.write(text)
+    problems, dec = P.sheet_problems(data, tr, P.parse_sheet(text))
+    st = article_status(slug, n) or {}
+    save_json(rp + ".status", {"problems": problems, "sha256": P.sha_lf(rp)})
+    # every decision is kept: the data for a later fine-tune and for «acceptance rate by translation source»
+    log_event(slug, {"article": n, "event": "review", "origin": st.get("origin"), "translation_sha256": st.get("sha256"),
+                     "reviewer": form.get("reviewer", "").strip(), "accepted": [i for i, _ in dec["accepted"]],
+                     "rejected": dec["rejected"], "problems": len(problems)})
+    return problems
+
+
+def review_status(slug, n):
+    rp = review_path(slug, n)
+    if not os.path.exists(rp + ".status"):
+        return None
+    with open(rp + ".status", encoding="utf-8") as f:
+        st = json.load(f)
+    # a sheet about an older translation is void (sha256 check of promote.py)
+    return st if os.path.exists(translation_path(slug, n)) else None
+
+
+def module_name(slug):
+    return "Web" + "".join(x[:1].upper() + x[1:].lower() for x in slug.split("-") if x)
+
+
+def promote_job(slug):
+    seg = load_seg(slug)
+    pairs = [(translation_path(slug, a["number"]), review_path(slug, a["number"])) for a in seg["articles"]
+             if (review_status(slug, a["number"]) or {}).get("problems") == []]
+    if not pairs:
+        raise ValueError("chưa có phiếu duyệt nào hoàn chỉnh")
+    name = module_name(slug)
+    try:
+        target, _ = P.promote(name, pairs)
+    except SystemExit as e:
+        raise ValueError(str(e))
+    tmp = os.path.join(doc_dir(slug), "runs", "_report_%s.lean" % name)
+    os.makedirs(os.path.dirname(tmp), exist_ok=True)
+    with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+        f.write("import LexProof.Laws.%s\n#eval LexProof.Laws.%s.report.forM IO.println\n" % (name, name))
+    r = subprocess.run(["lake", "env", "lean", tmp], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+    out = os.path.join(doc_dir(slug), "runs", "da-duyet-%s.txt" % datetime.date.today().isoformat())
+    with open(out, "w", encoding="utf-8", newline="\n") as f:
+        f.write(r.stdout + r.stderr)
+    log_event(slug, {"event": "promote", "module": rel(target), "articles": len(pairs)})
+    return {"module": rel(target), "report": rel(out), "articles": len(pairs)}
+
+
 # ------------------------------------------------------------------ HTML
 
 CSS = """body{font-family:system-ui,Segoe UI,sans-serif;max-width:1100px;margin:24px auto;padding:0 16px;color:#1d1d1f;line-height:1.5}
@@ -443,7 +532,7 @@ def doc_page(slug):
     if bad:
         body += "<details><summary>Chi tiết kiểm tách chưa đạt</summary><pre>%s</pre></details>" % E(json.dumps(bad, ensure_ascii=False, indent=1)[:6000])
     rows = []
-    ok_count = 0
+    ok_count = reviewed = 0
     for a in seg["articles"]:
         st = article_status(slug, a["number"])
         if st is None:
@@ -454,16 +543,35 @@ def doc_page(slug):
             ok_count += 1
             s = '<span class=ok>qua kiểm tra</span> <span class=muted>(%s)</span>' % E(st["origin"])
         ncl = len(a["clauses"])
-        rows.append('<tr><td><a href="/d/%s/a/%d">%s</a></td><td>%s</td><td>%d</td><td>%s</td></tr>'
-                    % (slug, a["number"], E(a["id"]), E(a["title"]), ncl, s))
-    body += "<h2>Các điều</h2><table><tr><th>Điều</th><th>Tên</th><th>Khoản</th><th>Bản dịch</th></tr>%s</table>" % "".join(rows)
+        rv = review_status(slug, a["number"]) if st and not st["findings"] else None
+        if st is None or st["findings"]:
+            r = ""
+        elif rv is None:
+            r = '<a href="/d/%s/r/%d">duyệt</a>' % (slug, a["number"])
+        elif rv["problems"]:
+            r = '<a href="/d/%s/r/%d" class=warn>phiếu chưa xong (%d)</a>' % (slug, a["number"], len(rv["problems"]))
+        else:
+            reviewed += 1
+            r = '<a href="/d/%s/r/%d" class=ok>đã duyệt</a>' % (slug, a["number"])
+        rows.append('<tr><td><a href="/d/%s/a/%d">%s</a></td><td>%s</td><td>%d</td><td>%s</td><td>%s</td></tr>'
+                    % (slug, a["number"], E(a["id"]), E(a["title"]), ncl, s, r))
+    body += ("<h2>Các điều</h2><table><tr><th>Điều</th><th>Tên</th><th>Khoản</th><th>Bản dịch</th><th>Duyệt</th></tr>%s</table>"
+             % "".join(rows))
     body += ('<h2>Kiểm bằng Lean</h2><p>%d điều qua kiểm tra. <form class=inline method=post action="/d/%s/lean">'
              '<button %s>Chạy Lean trên các điều đã qua kiểm tra</button></form></p>') % (ok_count, slug, "" if ok_count else "disabled")
+    name = module_name(slug)
+    if os.path.exists(os.path.join(P.LAWS, name + ".lean")):
+        body += "<h2>Đã vào thư viện</h2><p class=ok>Module <code>LexProof/Laws/%s.lean</code>: kernel đã kiểm khi build.</p>" % E(name)
+    else:
+        body += ('<h2>Đưa vào thư viện</h2><p>%d điều có phiếu duyệt hoàn chỉnh. Bước này ghi <code>LexProof/Laws/%s.lean</code>, '
+                 'thêm import, chạy <code>lake build</code> (kernel kiểm định lý; vài phút); lỗi thì hoàn tác. Commit là việc của bạn.</p>'
+                 '<form method=post action="/d/%s/promote"><button %s>Đưa các điều đã duyệt vào thư viện</button></form>') % (
+            reviewed, E(name), slug, "" if reviewed else "disabled")
     runs = os.path.join(doc_dir(slug), "runs")
     if os.path.isdir(runs):
-        reps = sorted(f for f in os.listdir(runs) if f.endswith(".md"))
+        reps = sorted(f for f in os.listdir(runs) if f.endswith(".md") or f.startswith("da-duyet-"))
         if reps:
-            body += "<p>Báo cáo: %s</p>" % " · ".join('<a href="/d/%s/report/%s">%s</a>' % (slug, E(r), E(r)) for r in reps)
+            body += "<h2>Báo cáo</h2><p>%s</p>" % " · ".join('<a href="/d/%s/report/%s">%s</a>' % (slug, E(r), E(r)) for r in reps)
     return page(m["title"], body)
 
 
@@ -505,6 +613,61 @@ def article_page(slug, n, msg=""):
     else:
         body += "<h2>Cách 2: model chạy trên máy</h2><p class=muted>%s</p>" % E(LM.status())
     return page(art["id"], body)
+
+
+def unit_text(seg, ref):
+    try:
+        r = T.parse_ref(ref)
+        return T.norm_ws(T.unit_text(seg, r) or "") if r else ""
+    except Exception:   # noqa: BLE001 - a reference the segmenter does not know: shown as missing
+        return ""
+
+
+def review_page(slug, n, msg=""):
+    m = register(slug)
+    st = article_status(slug, n)
+    if st is None or st["findings"]:
+        return page("Chưa duyệt được", '<p>Điều %d chưa có bản dịch qua kiểm tra. <a href="/d/%s/a/%d">Quay lại</a></p>' % (n, slug, n))
+    with open(translation_path(slug, n), encoding="utf-8") as f:
+        data = json.load(f)
+    seg = load_seg(slug)
+    rv = review_status(slug, n)
+    body = '<p><a href="/d/%s">← %s</a></p><h1>Duyệt Điều %d</h1>%s' % (slug, E(m["doc_id"]), n, msg)
+    body += ("<p>Bản dịch do <b>%s</b> làm (sha256 %s…). Đọc từng norm cạnh chữ của luật. Bác thì phải ghi lý do: norm bị bác "
+             "được ghi là «không mã hóa» kèm lý do. Bác một giả định hay một khoản để ngoài thì bản dịch phải làm lại.</p>") % (
+        E(st["origin"]), st["sha256"][:16])
+    if rv and rv["problems"]:
+        body += "<div class=banner>Phiếu lần trước chưa xong:<ul>%s</ul></div>" % "".join("<li>%s</li>" % E(x) for x in rv["problems"])
+    elif rv:
+        body += "<p class=ok>Phiếu đã hoàn chỉnh. Gửi lại sẽ thay phiếu cũ.</p>"
+    radio = lambda key, labels: " ".join('<label><input type=radio name="%s" value=%d required> %s</label>' % (E(key), i, lab)
+                                         for i, lab in enumerate(labels))
+    body += '<form method=post action="/d/%s/r/%d">' % (slug, n)
+    body += ('<p>Người duyệt: <input name=reviewer required> Ngày duyệt: <input name=date value="%s" required></p>'
+             % datetime.date.today().isoformat())
+    body += "<h2>Norm</h2><table><tr><th>Norm</th><th>Chữ của luật</th><th>Bản dịch nói</th><th>Quyết định</th></tr>"
+    for x in data["norms"]:
+        ex = "; ".join(P.words(e) for e in x["exceptions"]) or "không"
+        body += ("<tr><td>%s<br><span class=muted>%s</span></td><td class=law>%s<br><b>Trích:</b> «%s»</td>"
+                 "<td><b>%s</b> hành vi <code>%s</code><br>áp dụng khi: %s<br>ngoại lệ: %s</td><td>%s<br>"
+                 '<input name="why:N:%s" placeholder="lý do nếu bác" size=28></td></tr>') % (
+            E(x["id"]), E(x["source"]), E(unit_text(seg, x["source"])), E(x["quote"]), P.MOD[x["modality"]], E(x["act"]),
+            E(P.words(x["condition"])), E(ex), radio("N:" + x["id"], ["Chấp nhận", "Bác"]), E(x["id"]))
+    body += "</table>"
+    atoms = data["atoms"].get("situation", []) + data["atoms"].get("parameters", [])
+    if atoms:
+        body += "<details><summary>Atom bản dịch dùng (%d)</summary><ul>%s</ul></details>" % (
+            len(atoms), "".join("<li><code>%s</code> (%s): %s</li>" % (E(a["name"]), E(a["source"]),
+                                "đúng/sai" if a["domain"] == "bool" else E(" | ".join(b["label"] for b in a["domain"])))
+                                for a in atoms))
+    body += "<h2>Giả định</h2><table>"
+    for i, a in enumerate(data["assumptions"], 1):
+        body += "<tr><td>A:%d</td><td>%s</td><td>%s</td></tr>" % (i, E(a), radio("A:%d" % i, ["Chấp nhận", "Bác"]))
+    body += "</table><h2>Khoản để ngoài</h2><table>"
+    for i, e in enumerate(data["not_encoded"], 1):
+        body += "<tr><td>%s</td><td>%s</td><td>%s</td></tr>" % (E(e["clause"]), E(e["reason"]), radio("X:%d" % i, ["Đồng ý để ngoài", "Không đồng ý"]))
+    body += "</table><p><button>Lưu phiếu duyệt</button></p></form>"
+    return page("Duyệt Điều %d" % n, body)
 
 
 def job_page(jid, back):
@@ -586,6 +749,16 @@ class Handler(BaseHTTPRequestHandler):
                     return self.send_html(jp)
             r = article_page(slug, n)
             return self.send_html(r) if r else self.send_html(page("Không có", "<p>Không có điều này</p>"), 404)
+        m = re.match(r"^/d/([\w-]+)/r/(\d+)$", p)
+        if m and os.path.isdir(doc_dir(m.group(1))):
+            return self.send_html(review_page(m.group(1), int(m.group(2))))
+        m = re.match(r"^/d/([\w-]+)/promote$", p)
+        if m and "job" in q:
+            slug = m.group(1)
+            jp = job_page(q["job"][0], "/d/%s" % slug)
+            if jp:
+                return self.send_html(jp)
+            return self.redirect("/d/%s" % slug)
         m = re.match(r"^/d/([\w-]+)/lean$", p)
         if m and "job" in q:
             slug = m.group(1)
@@ -595,13 +768,14 @@ class Handler(BaseHTTPRequestHandler):
             with JOBS_LOCK:
                 res = JOBS[q["job"][0]]["result"]
             return self.redirect("/d/%s/report/%s" % (slug, os.path.basename(res["report"])))
-        m = re.match(r"^/d/([\w-]+)/report/([\w.-]+\.md)$", p)
+        m = re.match(r"^/d/([\w-]+)/report/([\w.-]+\.(?:md|txt))$", p)
         if m:
             path = os.path.join(doc_dir(m.group(1)), "runs", m.group(2))
             if os.path.exists(path):
                 with open(path, encoding="utf-8") as f:
                     md = f.read()
-                return self.send_html(page(m.group(2), '<p><a href="/d/%s">← quay lại văn bản</a></p>%s' % (m.group(1), md_to_html(md))))
+                shown = md_to_html(md) if path.endswith(".md") else "<pre>%s</pre>" % E(md)
+                return self.send_html(page(m.group(2), '<p><a href="/d/%s">← quay lại văn bản</a></p>%s' % (m.group(1), shown)))
         self.send_html(page("Không có", "<p>Không có trang này. <a href='/'>Trang chủ</a></p>"), 404)
 
     def route_post(self, p):
@@ -620,6 +794,18 @@ class Handler(BaseHTTPRequestHandler):
                 return self.redirect("/d/%s/a/%d" % (slug, n))
             jid = start_job("dịch Điều %d bằng %s" % (n, f.get("model")), lambda: model_job(slug, n, f.get("model")))
             return self.redirect("/d/%s/a/%d?job=%s" % (slug, n, jid))
+        m = re.match(r"^/d/([\w-]+)/r/(\d+)$", p)
+        if m and os.path.isdir(doc_dir(m.group(1))):
+            slug, n = m.group(1), int(m.group(2))
+            problems = save_review(slug, n, self.form())
+            if problems:
+                return self.send_html(review_page(slug, n, '<p class=bad>Phiếu chưa xong (%d vấn đề), xem bên dưới.</p>' % len(problems)))
+            return self.redirect("/d/%s" % slug)
+        m = re.match(r"^/d/([\w-]+)/promote$", p)
+        if m and os.path.isdir(doc_dir(m.group(1))):
+            slug = m.group(1)
+            jid = start_job("đưa %s vào thư viện (lake build)" % slug, lambda: promote_job(slug))
+            return self.redirect("/d/%s/promote?job=%s" % (slug, jid))
         m = re.match(r"^/d/([\w-]+)/lean$", p)
         if m and os.path.isdir(doc_dir(m.group(1))):
             slug = m.group(1)

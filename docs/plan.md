@@ -49,7 +49,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 |---|---|---|---|
 | W1 | Hệ thống web ([ADR-0039](decisions/0039-local-web-system.md)), phần (i): tải lên PDF/.docx/.txt, tách chung, dịch dán tay, `check`, Lean bản nháp, báo cáo | chạy hết đường trên một văn bản ngoài Luật 44; test | ✅ 2026-12-09 (`pipeline/web.py`; thử trên Nghị định 105/2017: 41 điều, S1–S5 đạt) |
 | W2 | Phần (ii): model mở chạy trên máy qua Ollama; đo trên 15 điều đã duyệt bằng `translate.py compare` | có số đo khớp chặt/nới so với bản tay | 🟡 đang cài Ollama |
-| W3 | Phần (iii): duyệt trên web (chấp nhận/bác từng norm, lý do, người duyệt) → phiếu đúng định dạng `promote.py` → `promote` | một văn bản thử đi từ tải lên tới báo cáo đã duyệt | ⬜ |
+| W3 | Phần (iii): duyệt trên web (chấp nhận/bác từng norm, lý do, người duyệt) → phiếu đúng định dạng `promote.py` → `promote` | một văn bản thử đi từ tải lên tới báo cáo đã duyệt | ✅ 2026-12-09: chạy hết đường trên Nghị định 105/2017 với bản dịch thử (`lake build`, định lý `consistent`, `no_conflict`), rồi gỡ khỏi thư viện vì bản dịch là bản thử; 6 test mới |
 | B1 | Bản dùng thử: `lexproof ask` hỏi một tình huống (chọn sự kiện từ bảng atom đã duyệt) → norm áp dụng, nguồn, xung đột, «ngoài phạm vi», «không biết», trạng thái duyệt; nút xuất chứng minh kernel. Không LLM, không phải chatbot | chạy được 37 ca nhóm «bán» và 70 ca `Law44` qua công cụ, kết quả khớp bộ chạy ca có định lý | ⬜ |
 | B2 | Văn bản thứ hai cho Level 1: một luật có nhiều quyền, nghĩa vụ (quyết định Q5 ngày 27/11, chưa chọn). AI đề xuất 3 ứng viên kèm số norm cho phép/bắt buộc ước tính; bạn chọn (P9) | đã chọn, đã tải bản Công báo, đã tách điều khoản | ⬜ |
 | B3 | Điểm mù tên hành vi: danh mục hành vi (D49) và đề xuất cạnh kéo theo cho mọi cặp hành vi gần nghĩa; đo lại trên mutant M7a, M7b | số mutant M7 bị bắt trước/sau, có cạnh chờ duyệt | ⬜ |
@@ -95,6 +95,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 
 ## Nhật ký
 
+- 2026-12-09: W3 xong: duyệt trên web ghi phiếu đúng định dạng `promote.py`; mỗi quyết định duyệt được lưu (dữ liệu cho fine-tune sau này). `promote` nhận văn bản khác Luật 44.
 - 2026-12-09: ADR-0039 (Accepted): hệ thống web trên máy. W1 xong; bộ tách nhận mẫu chung (không đổi kết quả của Luật 44, có test).
 - 2026-12-09: người phụ trách dự án tạm dừng Level 2 tới 01/01/2027, tập trung Level 1. Thêm mục B1–B6, mốc L1; đánh dấu ⏸ L2.
 - 2026-12-09: A10: ADR-0038 (Proposed) và khảo sát thay đổi chuẩn tắc (ADR-0034 đòi khảo sát trước khi thiết kế (c)).

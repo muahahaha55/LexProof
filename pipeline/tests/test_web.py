@@ -91,6 +91,49 @@ class WebTests(unittest.TestCase):
         findings, _ = W.save_translation(slug, 2, "không phải JSON", "test")
         self.assertTrue(findings)
 
+    def translated(self):
+        slug = self.upload("luat.txt", LAW.encode("utf-8"))
+        tr = {"doc_id": "1/2027/QH99", "doc_type": "law", "effective": "2027-01-01", "article": 2,
+              "atoms": {"situation": [{"name": "nguoi_mua_chua_du_18", "source": "Điều 2 khoản 1", "domain": "bool"}],
+                        "parameters": []},
+              "norms": [{"id": "2.1", "modality": "prohibition", "act": "ban_hang", "condition": {"sit": "nguoi_mua_chua_du_18"},
+                         "exceptions": [], "source": "Điều 2 khoản 1", "quote": "Bán hàng cho người chưa đủ 18 tuổi.",
+                         "references": []}],
+              "not_encoded": [{"clause": "Điều 2 khoản 2", "reason": "thử"}], "assumptions": ["thử"]}
+        findings, _ = W.save_translation(slug, 2, json.dumps(tr, ensure_ascii=False), "test")
+        self.assertEqual(findings, [])
+        return slug
+
+    def test_review_complete_and_incomplete(self):
+        slug = self.translated()
+        form = {"reviewer": "Người thử", "date": "2026-12-09", "N:2.1": "1", "why:N:2.1": "", "A:1": "0", "X:1": "0"}
+        problems = W.save_review(slug, 2, form)
+        self.assertTrue(any("lý do" in p for p in problems), problems)   # rejected without a reason
+        form["why:N:2.1"] = "đọc sai | chủ thể"
+        self.assertEqual(W.save_review(slug, 2, form), ["không có norm nào được chấp nhận"])   # reason ok, nothing left
+        self.assertIn(r"đọc sai \| chủ thể", open(W.review_path(slug, 2), encoding="utf-8").read())
+        form["N:2.1"] = "0"
+        self.assertEqual(W.save_review(slug, 2, form), [])
+        self.assertEqual(W.review_status(slug, 2)["problems"], [])
+        form["A:1"] = "1"                                                # a rejected assumption voids the sheet
+        self.assertTrue(W.save_review(slug, 2, form))
+        del form["X:1"]                                                  # a row left open is reported
+        self.assertTrue(any("X:1" in p for p in W.save_review(slug, 2, form)))
+
+    def test_sheet_void_after_new_translation(self):
+        slug = self.translated()
+        form = {"reviewer": "Người thử", "date": "2026-12-09", "N:2.1": "0", "A:1": "0", "X:1": "0"}
+        self.assertEqual(W.save_review(slug, 2, form), [])
+        with open(W.translation_path(slug, 2), encoding="utf-8") as f:
+            d = json.load(f)
+        d["assumptions"] = ["thử", "thêm"]
+        W.save_translation(slug, 2, json.dumps(d, ensure_ascii=False), "test")
+        sheet = W.P.parse_sheet(open(W.review_path(slug, 2), encoding="utf-8").read())
+        self.assertTrue(W.P.sheet_problems(d, W.translation_path(slug, 2), sheet)[0])   # sha256 no longer matches
+
+    def test_module_name_is_lean_ident(self):
+        self.assertRegex(W.module_name("105-2017-ND-CP"), r"^[A-Z][A-Za-z0-9]*$")
+
     def test_markdown_escapes_html(self):
         self.assertNotIn("<script>", W.md_to_html("# <script>x</script>\n| a | <b> |"))
 

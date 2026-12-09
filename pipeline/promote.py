@@ -378,10 +378,15 @@ def promote(name, pairs, build=True, covers=None):
     target = os.path.join(LAWS, name + ".lean")
     if os.path.exists(target):
         raise SystemExit("đã có %s; không ghi đè" % RUN.rel(target))
-    seg = T.load_segmented("44/2019/QH14")
+    # the document of the first translation (Luật 44 unless a web upload, ADR-0039); every pair must be of it
+    doc_id = json.load(open(pairs[0][0], encoding="utf-8"))["doc_id"] if pairs else "44/2019/QH14"
+    seg = T.load_segmented(doc_id)
     accepted, reviews, problems, seen = [], [], [], set()
     for tr, sh in pairs:
         data = json.load(open(tr, encoding="utf-8"))
+        if data.get("doc_id") != doc_id:
+            problems.append("%s: doc_id «%s» khác «%s»" % (RUN.rel(tr), data.get("doc_id"), doc_id))
+            continue
         fs = T.check(data)
         if fs:
             problems += ["%s: bản dịch có %d phát hiện của `check`: %s" % (RUN.rel(tr), len(fs), fs[0])]
