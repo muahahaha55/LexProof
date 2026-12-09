@@ -53,3 +53,12 @@ Hai lỗi nghĩa đáng ghi (bản qua `check` vẫn sai):
 
 Đọc: chưa fine-tune và không suy nghĩ, model này **chưa dùng được** làm cách dịch mặc định: 11/15 điều bị máy từ chối, và trong 4 điều
 qua được thì có điều sai nghĩa. Chưa đo: chế độ suy nghĩ; Claude với cùng câu lệnh hiện tại (để có mốc so).
+
+### Lần 2 (ghi trước khi chạy, 2026-12-09): như lần 1, thêm ràng buộc đầu ra bằng lược đồ JSON
+
+Chỉ đổi **một** thứ so với lần 1: `--schema` (`pipeline/outschema.py`): hành vi, atom phải là snake_case không dấu; nguồn và khoản
+để ngoài phải là đơn vị có thật của điều đang dịch; số hiệu, loại văn bản, số điều, bảng thuật ngữ cố định. Lược đồ được test là
+nhận mọi bản đã duyệt (`pipeline/tests/test_outschema.py`). Câu lệnh, model, nhiệt độ, chế độ suy nghĩ (tắt) giữ nguyên.
+
+Dự đoán: số điều qua `check` tăng (lỗi hình thức chiếm phần lớn lỗi lần 1); số norm giống bản đã duyệt tăng ít, vì lược đồ không sửa
+lỗi nghĩa và không ép dùng id của bảng thuật ngữ (một tên snake_case mới vẫn hợp lệ theo lược đồ).

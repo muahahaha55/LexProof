@@ -1,0 +1,85 @@
+# -*- coding: utf-8 -*-
+"""The answer schema (outschema.py) must accept every translation the reviewer accepted: it may only rule out what
+`translate.check` would refuse by form."""
+import json
+import os
+import re
+import sys
+import unittest
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(HERE))
+import translate as T     # noqa: E402
+import outschema as OS    # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(HERE))
+ACCEPTED = {5: "article5.glossary-3", 10: "article10.glossary", 12: "article12.glossary", 13: "article13.glossary",
+            14: "article14.glossary", 15: "article15.glossary-2", 16: "article16.glossary", 17: "article17.glossary",
+            18: "article18.glossary", 19: "article19.glossary", 20: "article20.glossary", 21: "article21.glossary",
+            32: "article32.glossary-2", 33: "article33.glossary", 34: "article34.glossary"}
+
+
+def errors(v, s, root, path="$"):
+    """Validator for the subset of JSON Schema outschema.py uses."""
+    if "$ref" in s:
+        return errors(v, root["$defs"][s["$ref"].split("/")[-1]], root, path)
+    if "anyOf" in s:
+        return [] if any(not errors(v, x, root, path) for x in s["anyOf"]) else ["%s: no anyOf branch" % path]
+    out = []
+    if "const" in s and v != s["const"]:
+        out.append("%s: %r != %r" % (path, v, s["const"]))
+    if "enum" in s and v not in s["enum"]:
+        out.append("%s: %r not in enum" % (path, v))
+    t = s.get("type")
+    if t == "string":
+        if not isinstance(v, str):
+            return out + ["%s: not a string" % path]
+        if "pattern" in s and not re.search(s["pattern"], v):
+            out.append("%s: %r !~ %s" % (path, v, s["pattern"]))
+    if t == "array":
+        if not isinstance(v, list):
+            return out + ["%s: not an array" % path]
+        if len(v) < s.get("minItems", 0) or len(v) > s.get("maxItems", 10 ** 9):
+            out.append("%s: bad length %d" % (path, len(v)))
+        for i, x in enumerate(v):
+            out += errors(x, s.get("items", {}), root, "%s[%d]" % (path, i))
+    if t == "object":
+        if not isinstance(v, dict):
+            return out + ["%s: not an object" % path]
+        out += ["%s: missing %s" % (path, k) for k in s.get("required", []) if k not in v]
+        for k, x in v.items():
+            if k in s.get("properties", {}):
+                out += errors(x, s["properties"][k], root, "%s.%s" % (path, k))
+            elif s.get("additionalProperties") is False:
+                out.append("%s: extra key %s" % (path, k))
+    return out
+
+
+class OutSchemaTests(unittest.TestCase):
+    def test_accepted_translations_fit(self):
+        seg = T.load_segmented("44/2019/QH14")
+        _, _, rel = T.load_glossary("44/2019/QH14")
+        for n, name in ACCEPTED.items():
+            with open(os.path.join(ROOT, "eval", "translate", name + ".llm.json"), encoding="utf-8") as f:
+                d = json.load(f)
+            d.setdefault("glossary_proposals", {"acts": [], "atoms": []})
+            d["glossary_proposals"].setdefault("acts", [])
+            d["glossary_proposals"].setdefault("atoms", [])
+            s = OS.schema(seg, n, "44/2019/QH14", "law", rel)
+            self.assertEqual(errors(d, s, s), [], "Điều %d" % n)
+
+    def test_rules_out_form_errors(self):
+        seg = T.load_segmented("44/2019/QH14")
+        _, _, rel = T.load_glossary("44/2019/QH14")
+        s = OS.schema(seg, 14, "44/2019/QH14", "law", rel)
+        bad_act = {"id": "14.1", "modality": "prohibition", "act": "tài_trợ", "condition": "true", "exceptions": [],
+                   "source": "Điều 14 khoản 1", "quote": "x", "references": []}
+        self.assertTrue(errors(bad_act, s["properties"]["norms"]["items"], s))
+        bad_unit = dict(bad_act, act="tai_tro", source="Điều 14 khoản 9")
+        self.assertTrue(errors(bad_unit, s["properties"]["norms"]["items"], s))
+        ok = dict(bad_act, act="tai_tro", source="Điều 14")
+        self.assertEqual(errors(ok, s["properties"]["norms"]["items"], s), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

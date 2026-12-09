@@ -22,6 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, "pipeline"))
 import translate as T      # noqa: E402
 import localmodel as LM    # noqa: E402
+import outschema as OS     # noqa: E402
 
 # the translation of each article that went into LexProof/Laws (named in the module headers)
 ACCEPTED = {5: "article5.glossary-3", 10: "article10.glossary", 12: "article12.glossary", 13: "article13.glossary",
@@ -43,11 +44,12 @@ def main(argv=None):
     ap.add_argument("--articles", default=",".join(str(a) for a in ACCEPTED))
     ap.add_argument("--plain", action="store_true")
     ap.add_argument("--think", choices=["on", "off"], help="reasoning mode of the model (left to the model if absent)")
+    ap.add_argument("--schema", action="store_true", help="constrained decoding with the JSON Schema of outschema.py")
     a = ap.parse_args(argv)
     seg = T.load_segmented(DOC)
     G, g, rel = T.load_glossary(DOC)
     think = None if a.think is None else a.think == "on"
-    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think)
+    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "")
     out_dir = os.path.join(HERE, "out", re.sub(r"[^\w.-]", "_", a.model) + tag)
     os.makedirs(out_dir, exist_ok=True)
     res_path = os.path.join(HERE, "results.tsv")
@@ -59,7 +61,8 @@ def main(argv=None):
             prompt = T.make_prompt(seg, n, None if a.plain else (g, rel))
             t0 = time.time()
             try:
-                answer = LM.generate(a.model, prompt, think=think)
+                fmt = OS.schema(seg, n, DOC, "law", None if a.plain else rel) if a.schema else "json"
+                answer = LM.generate(a.model, prompt, think=think, fmt=fmt)
             except Exception as e:   # noqa: BLE001 - recorded, the run goes on
                 answer = "LỖI: %r" % e
             secs = time.time() - t0
