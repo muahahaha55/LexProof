@@ -1,0 +1,60 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 14,
+  "norms": [
+    {
+      "id": "14.1",
+      "modality": "obligation",
+      "act": "tai_tro_bang_san_pham_ruou_bia",
+      "condition": {"not": {"sit": "chu_the_la_to_chuc_ca_nhan_kinh_doanh_ruou_bia"}},
+      "exceptions": [],
+      "source": "Điều 14 khoản 1 điểm b nhánh (ii)",
+      "quote": "không được tài trợ bằng sản phẩm rượu, bia",
+      "references": ["Điều 5 khoản 9"]
+    },
+    {
+      "id": "14.2",
+      "modality": "obligation",
+      "act": "tai_tro_bang_san_pham_ruou_bia",
+      "condition": {"not": {"sit": "chu_the_la_to_chuc_ca_nhan_kinh_doanh_ruou_bia"}},
+      "exceptions": [],
+      "source": "Điều 14 khoản 1 điểm b nhánh (ii)",
+      "quote": "không được tài trợ bằng sản phẩm rượu, bia",
+      "references": ["Điều 5 khoản 9"]
+    },
+    {
+      "id": "14.3",
+      "modality": "obligation",
+      "act": "tai_tro_bang_san_pham_ruou_bia",
+      "condition": {"not": {"sit": "chu_the_la_to_chuc_ca_nhan_kinh_doanh_ruou_bia"}},
+      "exceptions": [],
+      "source": "Điều 14 khoản 1 điểm b nhánh (ii)",
+      "quote": "không được tài trợ bằng sản phẩm rượu, bia",
+      "references": ["Điều 5 khoản 9"]
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 14 khoản 1 điểm a nhánh (i)",
+      "reason": "Khoản này quy định về việc tuân thủ các quy định pháp luật có liên quan đến việc tài trợ. Đây là điều kiện chung, không tạo ra một hành vi cụ thể mới trong bảng thuật ngữ hiện có nên được bỏ qua hoặc mã hóa dưới dạng tham số nếu cần thiết cho ngữ cảnh rộng hơn, nhưng theo yêu cầu chỉ dùng chữ dưới đây và bảng đã có, ta sẽ không thêm atom mới cho khái niệm trừu tượng này."
+    }
+  ],
+  "assumptions": [
+    "Điều 14 khoản 1 quy định hai mệnh lệnh: (a) tuân thủ pháp luật liên quan đến tài trợ; (b) cấm tài trợ bằng sản phẩm rượu, bia. Mệnh lệnh (a) là điều kiện chung áp dụng cho mọi hành vi tài trợ, không tạo ra một 'act' cụ thể mới nên không mã hóa thành norm riêng mà coi là tiền đề. Mệnh lệnh (b) được mã hóa thành các norm với act là 'tai_tro_bang_san_pham_ruou_bia'.",
+    "Điều kiện của mệnh lệnh cấm tài trợ bằng sản phẩm rượu, bia là chủ thể phải là tổ chức hoặc cá nhân kinh doanh rượu, bia (theo Điều 14 tiêu đề). Nếu chủ thể không kinh doanh rượu, bia thì hành vi tài trợ bằng sản phẩm đó không bị cấm bởi điều này (có thể hợp pháp nếu tuân thủ luật khác), nhưng vì bảng thuật ngữ chỉ có 'chu_the_la_to_chuc_ca_nhan_kinh_doanh_ruou_bia' với giá trị true/false, nên logic được xây dựng là: CẤM khi (Chủ thể kinh doanh rượu bia) AND (Tài trợ bằng sản phẩm).",
+    "Trong bảng thuật ngữ, 'tai_tro_bang_san_pham_ruou_bia' được định nghĩa là hoạt động tài trợ dùng chính sản phẩm làm vật tài trợ. Điều này khác với 'dung_ruou_bia_lam_qua_khuyen_mai' (khuyến mại) và 'cung_cap_ruou_bia' (cung cấp).",
+    "Không có trường hợp ngoại lệ cụ thể nào được nêu trong Điều 14 khoản 1 cho việc cấm tài trợ bằng sản phẩm rượu, bia.",
+    "Điều 14 không đề cập đến việc thu hồi hay xử lý hành vi vi phạm tại khoản này (khác với Điều 32), nên không có norm nào liên quan đến 'thu_hoi_xu_ly_ruou_bia' trong điều này."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

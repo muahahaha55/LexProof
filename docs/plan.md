@@ -95,6 +95,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 
 ## Nhật ký
 
+- 2026-12-09: W2 lần 2, 3 (lược đồ JSON v1, v2): norm giống bản đã duyệt 2 → 10/77, nhưng số điều qua `check` vẫn 3–4/15; lỗi còn lại cần bước 2 (vòng sửa theo `check`). Hai lỗi lược đồ của AI đã ghi.
 - 2026-12-09: W2 lần 1: Qwen3.5-9B không suy nghĩ chưa dùng được làm cách dịch mặc định (4/15 qua `check`, 2/77 norm giống bản đã duyệt).
 - 2026-12-09: chốt model mở Qwen3.5-9B cho W2 (thay Qwen2.5-7B tôi chọn ban đầu). Nếu cần GPU lớn (fine-tune), người phụ trách có RTX PRO 6000 trên Kaggle Competitions.
 - 2026-12-09: W3 xong: duyệt trên web ghi phiếu đúng định dạng `promote.py`; mỗi quyết định duyệt được lưu (dữ liệu cho fine-tune sau này). `promote` nhận văn bản khác Luật 44.

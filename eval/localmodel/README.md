@@ -84,3 +84,24 @@ lược đồ không chặn được: atom không có trong bảng hay đề xu�
 của điều + 3), số dẫn chiếu mỗi norm (8), số giả định (30). Test: lược đồ v2 vẫn nhận mọi bản đã duyệt. Dự đoán: JSON đọc được
 15/15; qua `check` nhiều hơn lần 2 nhưng vẫn dưới một nửa, vì lỗi atom không tồn tại cần bước 2 (vòng sửa theo `check`).
 
+**Kết quả lần 3** (chạy làm hai đợt vì phiên làm việc bị ngắt: 11 điều rồi 4 điều; không điều nào chạy lại):
+
+| Chỉ số | Lần 1 | Lần 2 (lược đồ v1) | Lần 3 (lược đồ v2) |
+|---|---|---|---|
+| JSON đọc được | 15/15 | 12/15 | **14/15** |
+| Qua `check` | 4/15 | 3/15 | **3/15** (10, 16, 19) |
+| Norm giống bản đã duyệt | 2/77 | 10/77 | **10/77** |
+| Thời gian | 58 phút | 88 phút | 67 phút |
+
+Dự đoán đúng một nửa: JSON đọc được tăng (vòng lặp ở Điều 14, 18 hết) nhưng chưa đủ 15/15, và số điều qua `check` không tăng.
+
+- Điều 5 vẫn bị cắt: model sinh tới 45 norm (bản đã duyệt có 19), chạm giới hạn của lược đồ v2 (quá rộng cho điều dài), rồi hết
+  ngữ cảnh 16 384 token. Lỗi cấu hình của bộ đo, không sửa giữa lần chạy.
+- Lỗi lược đồ còn sót: mẫu «nhánh» cho mọi số khoản, điểm, nên model viết «Điều 14 khoản 1 điểm b nhánh (ii)», đơn vị không có (7 lần).
+- Lỗi còn lại lược đồ không chặn được: atom không có trong bảng hay đề xuất, atom bool có «value», trùng id norm, đoạn dẫn chưa tính,
+  trích dẫn không nguyên văn. Đây là việc của bước 2 (đưa phát hiện của `check` lại cho model).
+
+Kết luận bước 1: lược đồ giúp **những điều qua được** khớp bản đã duyệt hơn (Điều 10, 19: 5/6 norm), nhưng một mình nó không tăng số
+điều qua `check`. Việc tiếp: lược đồ v3 (mẫu «nhánh» chỉ trên đơn vị có thật, giới hạn số norm chặt hơn, ngữ cảnh lớn hơn cho điều
+dài), rồi bước 2.
+

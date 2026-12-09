@@ -1,0 +1,83 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 18,
+  "norms": [
+    {
+      "id": "18.1",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "sit": "loai_do_uong",
+        "value": "rượu"
+      },
+      "exceptions": [],
+      "source": "Điều 18 khoản 1 điểm a nhánh (i)",
+      "quote": "Rượu, bia được kinh doanh, lưu hành tại Việt Nam phải bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng sản phẩm, hàng hóa và an toàn thực phẩm theo quy định của pháp luật.",
+      "references": [
+        "Điều 18"
+      ]
+    },
+    {
+      "id": "18.2",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "sit": "loai_do_uong",
+        "value": "bia"
+      },
+      "exceptions": [],
+      "source": "Điều 18 khoản 1 điểm a nhánh (ii)",
+      "quote": "Rượu, bia được kinh doanh, lưu hành tại Việt Nam phải bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng sản phẩm, hàng hóa và an toàn thực phẩm theo quy định của pháp luật.",
+      "references": [
+        "Điều 18"
+      ]
+    },
+    {
+      "id": "18.3",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "sit": "loai_do_uong",
+        "value": "rượu"
+      },
+      "exceptions": [],
+      "source": "Điều 18 khoản 1 điểm b nhánh (i)",
+      "quote": "Rượu, bia được kinh doanh, lưu hành tại Việt Nam phải bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng sản phẩm, hàng hóa và an toàn thực phẩm theo quy định của pháp luật.",
+      "references": [
+        "Điều 18"
+      ]
+    },
+    {
+      "id": "18.4",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "sit": "loai_do_uong",
+        "value": "bia"
+      },
+      "exceptions": [],
+      "source": "Điều 18 khoản 1 điểm b nhánh (ii)",
+      "quote": "Rượu, bia được kinh doanh, lưu hành tại Việt Nam phải bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng sản phẩm, hàng hóa và an toàn thực phẩm theo quy định của pháp luật.",
+      "references": [
+        "Điều 18"
+      ]
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 18 khoản 1 quy định chung về yêu cầu bảo đảm chất lượng, an toàn thực phẩm đối với rượu, bia được kinh doanh, lưu hành tại Việt Nam. Văn bản gốc liệt kê các tiêu chí (tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng sản phẩm, hàng hóa và an toàn thực phẩm) trong một câu duy nhất. Để mã hóa chính xác cho bộ kiểm tra tự động, tôi đã tách biệt điều kiện dựa trên loại đồ uống (rượu/bia) và các khía cạnh cụ thể của yêu cầu (tiêu chuẩn/quy chuẩn vs chất lượng/an toàn). Tuy nhiên, do văn bản gốc không phân tách rõ ràng giữa 'tiêu chuẩn' và 'chất lượng' thành các mệnh đề logic riêng biệt trong cùng một câu, tôi đã sử dụng các điều kiện đơn giản dựa trên loại đồ uống để áp dụng cho toàn bộ yêu cầu của Điều 18. Nếu cần phân tích sâu hơn về từng tiêu chí cụ thể (ví dụ: chỉ kiểm tra an toàn thực phẩm), cần thêm các nguyên tử tình huống tương ứng hoặc điều chỉnh logic trong 'condition'.",
+    "Điều 18 khoản 2, 3, 4 không được cung cấp trong văn bản đầu vào, do đó chỉ mã hóa khoản 1.",
+    "Các tham số mở (parameters) và khái niệm mở (open concepts) như 'hợp lý', 'nghiêm trọng' không xuất hiện trong Điều 18 của văn bản được cung cấp."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}
