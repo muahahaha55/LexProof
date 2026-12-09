@@ -1,0 +1,88 @@
+# -*- coding: utf-8 -*-
+"""W2 (ADR-0039): how well does a model running on this machine translate the 15 reviewed articles of Luật 44?
+UNTRUSTED measurement tool. Read README.md (written before the first run) for what is measured and why.
+
+    python eval/localmodel/bench.py MODEL [--articles 5,19] [--plain]
+
+For each article: the same prompt the repo gives an LLM (glossary mode, as for the reviewed translations; `--plain`:
+no glossary), one answer at temperature 0, `translate.check`, and, when check passes, `translate.compare` (strict and
+relaxed) with the translation the reviewer accepted. Writes out/<model>/articleN.json (raw answer) and appends to
+results.tsv.
+"""
+import argparse
+import datetime
+import json
+import os
+import re
+import sys
+import time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(HERE))
+sys.path.insert(0, os.path.join(ROOT, "pipeline"))
+import translate as T      # noqa: E402
+import localmodel as LM    # noqa: E402
+
+# the translation of each article that went into LexProof/Laws (named in the module headers)
+ACCEPTED = {5: "article5.glossary-3", 10: "article10.glossary", 12: "article12.glossary", 13: "article13.glossary",
+            14: "article14.glossary", 15: "article15.glossary-2", 16: "article16.glossary", 17: "article17.glossary",
+            18: "article18.glossary", 19: "article19.glossary", 20: "article20.glossary", 21: "article21.glossary",
+            32: "article32.glossary-2", 33: "article33.glossary", 34: "article34.glossary"}
+DOC = "44/2019/QH14"
+
+
+def parse(text):
+    m = re.search(r"\{.*\}", text, re.S)
+    return json.loads(m.group(0) if m else text)
+
+
+def main(argv=None):
+    sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("model")
+    ap.add_argument("--articles", default=",".join(str(a) for a in ACCEPTED))
+    ap.add_argument("--plain", action="store_true")
+    a = ap.parse_args(argv)
+    seg = T.load_segmented(DOC)
+    G, g, rel = T.load_glossary(DOC)
+    out_dir = os.path.join(HERE, "out", re.sub(r"[^\w.-]", "_", a.model) + ("-plain" if a.plain else ""))
+    os.makedirs(out_dir, exist_ok=True)
+    res_path = os.path.join(HERE, "results.tsv")
+    new = not os.path.exists(res_path)
+    with open(res_path, "a", encoding="utf-8", newline="\n") as res:
+        if new:
+            res.write("date\tmodel\tmode\tarticle\tseconds\tjson_ok\tcheck_findings\tnorms\taccepted_norms\tsame_strict\tsame_relaxed\n")
+        for n in [int(x) for x in a.articles.split(",")]:
+            prompt = T.make_prompt(seg, n, None if a.plain else (g, rel))
+            t0 = time.time()
+            try:
+                answer = LM.generate(a.model, prompt)
+            except Exception as e:   # noqa: BLE001 - recorded, the run goes on
+                answer = "LỖI: %r" % e
+            secs = time.time() - t0
+            with open(os.path.join(out_dir, "article%d.json" % n), "w", encoding="utf-8", newline="\n") as f:
+                f.write(answer)
+            row = {"json_ok": 0, "check": "", "norms": "", "same_s": "", "same_r": ""}
+            ref = json.load(open(os.path.join(ROOT, "eval", "translate", ACCEPTED[n] + ".json"), encoding="utf-8"))
+            try:
+                d = parse(answer)
+                row["json_ok"] = 1
+                fs = T.check(d)
+                row["check"] = len(fs)
+                row["norms"] = len(d.get("norms", []))
+                if not fs and not a.plain:
+                    mine, theirs = T.materialize(d), T.materialize(ref)
+                    row["same_s"] = len(T.compare(mine, theirs)["same"])
+                    row["same_r"] = len(T.compare(mine, theirs, relaxed=True)["same"])
+            except (ValueError, AttributeError, KeyError, TypeError) as e:
+                row["check"] = "lỗi: %s" % type(e).__name__
+            res.write("%s\t%s\t%s\t%d\t%.0f\t%s\t%s\t%s\t%d\t%s\t%s\n" % (
+                datetime.date.today().isoformat(), a.model, "plain" if a.plain else "glossary", n, secs, row["json_ok"],
+                row["check"], row["norms"], len(ref["norms"]), row["same_s"], row["same_r"]))
+            res.flush()
+            print("Điều %d: %.0fs, json %s, check %s, norm %s/%d, giống (chặt/nới) %s/%s" % (
+                n, secs, row["json_ok"], row["check"], row["norms"], len(ref["norms"]), row["same_s"], row["same_r"]))
+
+
+if __name__ == "__main__":
+    main()
