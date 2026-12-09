@@ -28,10 +28,17 @@ def ref_schema(units, article=None):
 
 
 def schema(seg, article, doc_id, doc_type, glossary_rel=None):
-    """Schema for the answer to `translate.make_prompt` (glossary mode when `glossary_rel` is given)."""
+    """Schema for the answer to `translate.make_prompt` (glossary mode when `glossary_rel` is given).
+
+    v2 (after run 2): `references` take only legal units (no «nhánh», no «tiêu đề», as `translate.check` wants), and the
+    lists have an upper bound, so a model cannot loop on new norms until the context is full (run 2: three answers cut
+    off that way)."""
     import translate as T   # noqa: E402 - local import keeps this module importable alone
     own = ref_schema(article_refs(seg, article), article)
-    anyref = ref_schema(T.unit_ids(seg) + ["Điều %d tiêu đề" % a["number"] for a in seg["articles"]])
+    anyref = {"enum": T.unit_ids(seg)}
+    art = next(a for a in seg["articles"] if a["number"] == article)
+    units = 1 + sum(1 + len(c["points"]) for c in art["clauses"])
+    cap = 3 * units + 3                      # the accepted translations have at most 19 norms for 14 units (Điều 5)
     cond = {"anyOf": [
         {"enum": ["true", "false"]},
         {"type": "object", "properties": {"sit": SNAKE, "value": TEXT}, "required": ["sit"], "additionalProperties": False},
@@ -49,14 +56,14 @@ def schema(seg, article, doc_id, doc_type, glossary_rel=None):
             "properties": {"id": TEXT, "modality": {"enum": ["prohibition", "obligation", "permission"]}, "act": SNAKE,
                            "condition": {"$ref": "#/$defs/cond"},
                            "exceptions": {"type": "array", "items": {"$ref": "#/$defs/cond"}},
-                           "source": own, "quote": TEXT, "references": {"type": "array", "items": anyref}}}
+                           "source": own, "quote": TEXT, "references": {"type": "array", "items": anyref, "maxItems": 8}}}
     props = {"doc_id": {"const": doc_id}, "doc_type": {"const": doc_type},
              "effective": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}, "article": {"const": article},
-             "norms": {"type": "array", "items": norm},
-             "not_encoded": {"type": "array", "items": {"type": "object", "additionalProperties": False,
+             "norms": {"type": "array", "items": norm, "maxItems": cap},
+             "not_encoded": {"type": "array", "maxItems": cap, "items": {"type": "object", "additionalProperties": False,
                                                        "required": ["clause", "reason"],
                                                        "properties": {"clause": own, "reason": TEXT}}},
-             "assumptions": {"type": "array", "items": TEXT}}
+             "assumptions": {"type": "array", "items": TEXT, "maxItems": 30}}
     required = ["doc_id", "doc_type", "effective", "article", "atoms", "norms", "not_encoded", "assumptions"]
     if glossary_rel is None:
         atom = {"type": "object", "additionalProperties": False, "required": ["name", "source", "domain"],

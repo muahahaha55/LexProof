@@ -62,3 +62,25 @@ nhận mọi bản đã duyệt (`pipeline/tests/test_outschema.py`). Câu lện
 
 Dự đoán: số điều qua `check` tăng (lỗi hình thức chiếm phần lớn lỗi lần 1); số norm giống bản đã duyệt tăng ít, vì lược đồ không sửa
 lỗi nghĩa và không ép dùng id của bảng thuật ngữ (một tên snake_case mới vẫn hợp lệ theo lược đồ).
+
+**Kết quả lần 2:**
+
+| Chỉ số | Lần 1 | Lần 2 (lược đồ) |
+|---|---|---|
+| JSON đọc được | 15/15 | **12/15** |
+| Qua `check` | 4/15 | **3/15** (Điều 10, 16, 19) |
+| Norm giống bản đã duyệt | 2/77 | **10/77** (Điều 10: 5/6, Điều 19: 5/6) |
+| Thời gian | 58 phút | 88 phút |
+
+Dự đoán sai một nửa: số điều qua `check` **không** tăng. Nguyên nhân là lỗi của lược đồ (do AI viết repo), không phải của model:
+ba câu trả lời (Điều 5, 14, 18) bị cắt giữa chừng vì model lặp sinh norm mới (Điều 14 tới norm «14.48» cho một khoản) tới hết ngữ
+cảnh. Lược đồ v1 không giới hạn số norm, và cho «nhánh (…)» trong `references`, mà `check` không nhận. Lỗi còn lại chủ yếu là lỗi
+lược đồ không chặn được: atom không có trong bảng hay đề xuất, atom bool có «value», trùng id norm, trích dẫn không nguyên văn.
+Điều 16 vẫn mã hóa «bắt buộc bán» (sai nghĩa như lần 1).
+
+### Lần 3 (ghi trước khi chạy, 2026-12-09): lược đồ v2
+
+Đổi so với lần 2: `references` chỉ nhận đơn vị luật (không «nhánh», «tiêu đề»); giới hạn số norm và số mục để ngoài (3 × số đơn vị
+của điều + 3), số dẫn chiếu mỗi norm (8), số giả định (30). Test: lược đồ v2 vẫn nhận mọi bản đã duyệt. Dự đoán: JSON đọc được
+15/15; qua `check` nhiều hơn lần 2 nhưng vẫn dưới một nửa, vì lỗi atom không tồn tại cần bước 2 (vòng sửa theo `check`).
+

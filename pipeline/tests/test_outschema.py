@@ -77,6 +77,9 @@ class OutSchemaTests(unittest.TestCase):
         self.assertTrue(errors(bad_act, s["properties"]["norms"]["items"], s))
         bad_unit = dict(bad_act, act="tai_tro", source="Điều 14 khoản 9")
         self.assertTrue(errors(bad_unit, s["properties"]["norms"]["items"], s))
+        bad_ref = dict(bad_act, act="tai_tro", source="Điều 14", references=["Điều 5 khoản 9 nhánh (ii)"])
+        self.assertTrue(errors(bad_ref, s["properties"]["norms"]["items"], s))
+        self.assertLessEqual(s["properties"]["norms"]["maxItems"], 30)
         ok = dict(bad_act, act="tai_tro", source="Điều 14")
         self.assertEqual(errors(ok, s["properties"]["norms"]["items"], s), [])
 

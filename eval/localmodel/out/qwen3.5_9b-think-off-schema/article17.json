@@ -1,0 +1,56 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 17,
+  "norms": [
+    {
+      "id": "17.1",
+      "modality": "obligation",
+      "act": "co_ban_ke_khai_gui_ubnd_cap_xa_ve_san_xuat_ruou_thu_cong",
+      "condition": {
+        "sit": "chu_the_la_ho_gia_dinh_ca_nhan",
+        "value": "true"
+      },
+      "exceptions": [],
+      "source": "Điều 17 khoản 1",
+      "quote": "Hộ gia đình, cá nhân sản xuất rượu thủ công không nhằm mục đích kinh doanh phải có bản kê khai gửi Ủy ban nhân dân cấp xã về lượng rượu được sản xuất, phạm vi sử dụng, cam kết bảo đảm an toàn thực phẩm và không bán rượu ra thị trường theo mẫu do Bộ trưởng Bộ Công Thương quy định.",
+      "references": []
+    },
+    {
+      "id": "17.2",
+      "modality": "obligation",
+      "act": "cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan",
+      "condition": {
+        "sit": "dia_diem_ubnd_cap_xa"
+      },
+      "exceptions": [],
+      "source": "Điều 17 khoản 2",
+      "quote": "Ủy ban nhân dân các cấp hướng dẫn việc thực hiện các quy định của pháp luật về an toàn thực phẩm; báo cáo sản lượng và tình hình bảo đảm an toàn thực phẩm đối với sản xuất rượu thủ công không nhằm mục đích kinh doanh trên địa bàn.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 17 khoản 2 đề cập đến 'Ủy ban nhân dân các cấp' và việc họ 'báo cáo'. Trong lược đồ, tôi đã sử dụng một tình huống giả định 'dia_diem_ubnd_cap_xa' (không có trong danh sách atoms gốc) để đại diện cho ngữ cảnh nơi hành vi báo cáo này diễn ra, vì không có atom nào mô tả chính xác chủ thể 'Ủy ban nhân dân cấp xã' đang thực hiện hành động báo cáo. Nếu cần chính xác tuyệt đối theo bảng thuật ngữ hiện có, khoản này có thể được xem là một mệnh lệnh nội bộ của cơ quan nhà nước mà không áp dụng cho các act/situation tiêu chuẩn khác.",
+    "Điều 17 khoản 1 yêu cầu 'không bán rượu ra thị trường'. Điều này tương ứng với việc chủ thể chỉ sản xuất để sử dụng trong phạm vi gia đình hoặc trao đổi phi thương mại, khác biệt với 'kinh_doanh_ruou_bia' hay 'ban_ruou_bia'.",
+    "Trong 'condition' của norm 17.1, tôi đã sử dụng atom 'chu_the_la_ho_gia_dinh_ca_nhan' vì điều khoản này chỉ áp dụng cho hộ gia đình và cá nhân sản xuất rượu thủ công không nhằm mục đích kinh doanh (theo Điều 15 khoản 3). Nếu chủ thể là doanh nghiệp hoặc có giấy phép, họ sẽ tuân theo các quy định khác."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": [
+      {
+        "id": "dia_diem_ubnd_cap_xa",
+        "kind": "situation",
+        "domain": "bool",
+        "gloss": "địa điểm là Ủy ban nhân dân cấp xã (chủ thể thực hiện báo cáo và hướng dẫn)",
+        "sources": ["Điều 17 khoản 2"]
+      }
+    ]
+  }
+}

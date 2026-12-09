@@ -1,0 +1,94 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 20,
+  "norms": [
+    {
+      "id": "20.1",
+      "modality": "prohibition",
+      "act": "ruou_bia_gia",
+      "condition": {"sit": "ruou_bia_gia"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": ["Điều 5 khoản 12 nhánh (i)", "Điều 5 khoản 12 nhánh (ii)"]
+    },
+    {
+      "id": "20.1",
+      "modality": "prohibition",
+      "act": "ruou_bia_khong_bao_dam_chat_luong",
+      "condition": {"sit": "ruou_bia_khong_bao_dam_chat_luong"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": ["Điều 5 khoản 12 nhánh (i)"]
+    },
+    {
+      "id": "20.1",
+      "modality": "prohibition",
+      "act": "ruou_bia_khong_bao_dam_an_toan_thuc_pham",
+      "condition": {"sit": "ruou_bia_khong_bao_dam_an_toan_thuc_pham"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": ["Điều 5 khoản 12 nhánh (i)"]
+    },
+    {
+      "id": "20.1",
+      "modality": "prohibition",
+      "act": "ruou_bia_nhap_lau",
+      "condition": {"sit": "ruou_bia_nhap_lau"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": ["Điều 5 khoản 12 nhánh (ii)"]
+    },
+    {
+      "id": "20.1",
+      "modality": "prohibition",
+      "act": "ruou_bia_khong_ro_nguon_goc_xuat_xu",
+      "condition": {"sit": "ruou_bia_khong_ro_nguon_goc_xuat_xu"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": ["Điều 5 khoản 12 nhánh (i)"]
+    },
+    {
+      "id": "20.2",
+      "modality": "obligation",
+      "act": "phoi_hop_tham_gia_voi_co_quan_phong_chong_ruou_bia_gia_nhap_lau",
+      "condition": {"sit": "true"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 2",
+      "quote": "Tổ chức, cá nhân có trách nhiệm phối hợp, tham gia với cơ quan có thẩm quyền trong phòng, chống rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ.",
+      "references": []
+    },
+    {
+      "id": "20.3",
+      "modality": "obligation",
+      "act": "cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan",
+      "condition": {"sit": "true"},
+      "exceptions": [],
+      "source": "Điều 20 khoản 3",
+      "quote": "Bộ Công Thương, Bộ Y tế, trong phạm vi nhiệm vụ, quyền hạn của mình, hướng dẫn việc bổ sung chất chỉ thị màu vào các sản phẩm cồn không dùng trong thực phẩm để phân biệt với cồn thực phẩm và phòng ngừa pha chế rượu từ sản phẩm cồn không được phép dùng trong thực phẩm.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 20 khoản 1 liệt kê các loại rượu, bia bị xử lý (giả, không đảm bảo chất lượng, an toàn thực phẩm, nhập lậu, không rõ nguồn gốc). Mỗi loại được mã hóa thành một hành vi riêng biệt với act tương ứng để kiểm tra từng trường hợp cụ thể.",
+    "Điều 20 khoản 3 đề cập đến việc 'hướng dẫn' và 'phòng ngừa'. Hành động cụ thể của cơ quan quản lý (Bộ Công Thương, Bộ Y tế) được ánh xạ vào act 'cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan' vì đây là hoạt động cung cấp hướng dẫn/thông tin cho các cơ sở kinh doanh hoặc liên quan đến quy định về sản phẩm.",
+    "Các khái niệm mở như 'chất chỉ thị màu', 'sản phẩm cồn không dùng trong thực phẩm' được coi là tham số nội bộ của quá trình xử lý hoặc không cần mã hóa thành atom riêng biệt vì chúng là đối tượng của hành động hướng dẫn, không phải là tình huống pháp lý trực tiếp cần kiểm tra ở cấp độ điều khoản này.",
+    "Không có ngoại lệ (exceptions) rõ ràng trong Điều 20 được nêu ra dưới dạng điều kiện loại trừ cụ thể cho các hành vi bị cấm hoặc bắt buộc trong văn bản gốc."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

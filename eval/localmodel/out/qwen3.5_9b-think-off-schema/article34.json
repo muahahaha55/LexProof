@@ -1,0 +1,72 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-07-01",
+  "article": 34,
+  "norms": [
+    {
+      "id": "34.1",
+      "modality": "obligation",
+      "act": "giao_duc_giam_sat_nhac_nho_thanh_vien_chua_du_18_khong_uong_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 34 khoản 1",
+      "quote": "Giáo dục, giám sát, nhắc nhở thành viên chưa đủ 18 tuổi không uống rượu, bia",
+      "references": []
+    },
+    {
+      "id": "34.1",
+      "modality": "obligation",
+      "act": "huong_dan_thanh_vien_gia_dinh_ky_nang_tu_choi_uong_ung_xu_nguoi_say_nghien",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 34 khoản 1",
+      "quote": "hướng dẫn các thành viên trong gia đình kỹ năng từ chối uống rượu, bia; kỹ năng nhận biết, ứng xử, xử trí khi gặp người say rượu, bia, người nghiện rượu, bia và thực hiện các biện pháp phòng, chống tác hại của rượu, bia",
+      "references": []
+    },
+    {
+      "id": "34.1",
+      "modality": "obligation",
+      "act": "gia_dinh_tham_gia_cung_co_quan_to_chuc_cong_dong_phong_chong_tac_hai_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 34 khoản 1",
+      "quote": "động viên, giúp đỡ người nghiện rượu, bia trong gia đình cai nghiện rượu, bia",
+      "references": []
+    },
+    {
+      "id": "34.2",
+      "modality": "obligation",
+      "act": "huong_dan_thanh_vien_gia_dinh_ky_nang_tu_choi_uong_ung_xu_nguoi_say_nghien",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 34 khoản 2",
+      "quote": "Hướng dẫn các thành viên trong gia đình kỹ năng từ chối uống rượu, bia; kỹ năng nhận biết, ứng xử, xử trí khi gặp người say rượu, bia, người nghiện rượu, bia và thực hiện các biện pháp phòng, chống tác hại của rượu, bia.",
+      "references": []
+    },
+    {
+      "id": "34.3",
+      "modality": "obligation",
+      "act": "gia_dinh_tham_gia_cung_co_quan_to_chuc_cong_dong_phong_chong_tac_hai_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 34 khoản 3",
+      "quote": "Tham gia với các cơ quan, tổ chức và cộng đồng thực hiện phòng, chống tác hại của rượu, bia.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 34 khoản 1 được chia thành ba nghĩa vụ riêng biệt: (1) giáo dục/giám sát/nhắc nhở trẻ dưới 18 tuổi không uống; (2) hướng dẫn kỹ năng từ chối/xử lý cho các thành viên gia đình; (3) động viên giúp đỡ người nghiện trong gia đình cai nghiện. Tất cả đều là nghĩa vụ bắt buộc ('obligation') đối với gia đình.",
+    "Điều 34 khoản 2 và 3 cũng được mã hóa như các nghĩa vụ bắt buộc tương ứng với nội dung của chúng, trùng lặp một phần với các hành vi đã định nghĩa trong bảng thuật ngữ để đảm bảo tính nhất quán."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}
