@@ -21,10 +21,14 @@ def article_refs(seg, article):
     return out
 
 
-def ref_schema(units, article=None):
-    branch = {"type": "string",
-              "pattern": "^Điều %s khoản [0-9]+( điểm [a-zđ])? nhánh \\((i|ii|iii|iv|v|vi)\\)$" % (article or "[0-9]+")}
-    return {"anyOf": [{"enum": units}, branch]}
+BRANCHES = ("i", "ii", "iii", "iv")
+
+
+def ref_schema(units):
+    """A unit of the article, or a branch («nhánh (i)», project notation) of one of its clauses or points (v3: only of a
+    unit that exists; v2 allowed any number, and the model wrote branches of points that do not exist)."""
+    branches = ["%s nhánh (%s)" % (u, b) for u in units if " khoản " in u for b in BRANCHES]
+    return {"enum": units + branches}
 
 
 def schema(seg, article, doc_id, doc_type, glossary_rel=None):
@@ -32,13 +36,14 @@ def schema(seg, article, doc_id, doc_type, glossary_rel=None):
 
     v2 (after run 2): `references` take only legal units (no «nhánh», no «tiêu đề», as `translate.check` wants), and the
     lists have an upper bound, so a model cannot loop on new norms until the context is full (run 2: three answers cut
-    off that way)."""
+    off that way). v3 (after run 3): branches only of existing units; the bound is 2 × units + 2 (v2: 3 × units + 3 let
+    Điều 5 reach 45 norms and run out of context)."""
     import translate as T   # noqa: E402 - local import keeps this module importable alone
-    own = ref_schema(article_refs(seg, article), article)
+    own = ref_schema(article_refs(seg, article))
     anyref = {"enum": T.unit_ids(seg)}
     art = next(a for a in seg["articles"] if a["number"] == article)
     units = 1 + sum(1 + len(c["points"]) for c in art["clauses"])
-    cap = 3 * units + 3                      # the accepted translations have at most 19 norms for 14 units (Điều 5)
+    cap = 2 * units + 2                      # the accepted translations have at most 19 norms for 14 units (Điều 5)
     cond = {"anyOf": [
         {"enum": ["true", "false"]},
         {"type": "object", "properties": {"sit": SNAKE, "value": TEXT}, "required": ["sit"], "additionalProperties": False},

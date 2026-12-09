@@ -80,6 +80,8 @@ class OutSchemaTests(unittest.TestCase):
         bad_ref = dict(bad_act, act="tai_tro", source="Điều 14", references=["Điều 5 khoản 9 nhánh (ii)"])
         self.assertTrue(errors(bad_ref, s["properties"]["norms"]["items"], s))
         self.assertLessEqual(s["properties"]["norms"]["maxItems"], 30)
+        ghost = dict(bad_act, act="tai_tro", source="Điều 14 khoản 1 điểm b nhánh (ii)")   # run 3: a point that does not exist
+        self.assertTrue(errors(ghost, s["properties"]["norms"]["items"], s))
         ok = dict(bad_act, act="tai_tro", source="Điều 14")
         self.assertEqual(errors(ok, s["properties"]["norms"]["items"], s), [])
 

@@ -37,6 +37,18 @@ def parse(text):
     return json.loads(m.group(0) if m else text)
 
 
+def findings(answer):
+    """What the repair loop shows the model: the findings of `translate.check`, or why the JSON could not be read."""
+    try:
+        d = parse(answer)
+    except ValueError as e:
+        return ["JSON không đọc được hoặc bị cắt (%s): viết gọn hơn, không lặp norm" % e]
+    try:
+        return T.check(d)
+    except (AttributeError, KeyError, TypeError) as e:
+        return ["JSON không đúng lược đồ: %r" % e]
+
+
 def main(argv=None):
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
@@ -46,11 +58,12 @@ def main(argv=None):
     ap.add_argument("--think", choices=["on", "off"], help="reasoning mode of the model (left to the model if absent)")
     ap.add_argument("--schema", action="store_true", help="constrained decoding with the JSON Schema of outschema.py")
     ap.add_argument("--label", default="", help="appended to the mode, e.g. «v2» for a new schema version")
+    ap.add_argument("--repair", type=int, default=0, help="rounds of «here is what check said, fix it» (step 2)")
     a = ap.parse_args(argv)
     seg = T.load_segmented(DOC)
     G, g, rel = T.load_glossary(DOC)
     think = None if a.think is None else a.think == "on"
-    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "") + ("-" + a.label if a.label else "")
+    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "") + ("-" + a.label if a.label else "") + ("-repair%d" % a.repair if a.repair else "")
     out_dir = os.path.join(HERE, "out", re.sub(r"[^\w.-]", "_", a.model) + tag)
     os.makedirs(out_dir, exist_ok=True)
     res_path = os.path.join(HERE, "results.tsv")
@@ -61,11 +74,17 @@ def main(argv=None):
         for n in [int(x) for x in a.articles.split(",")]:
             prompt = T.make_prompt(seg, n, None if a.plain else (g, rel))
             t0 = time.time()
+            history = []
             try:
                 fmt = OS.schema(seg, n, DOC, "law", None if a.plain else rel) if a.schema else "json"
-                answer = LM.generate(a.model, prompt, think=think, fmt=fmt)
+                answer, history = LM.translate_with_repair(a.model, prompt, findings, rounds=a.repair, think=think, fmt=fmt)
             except Exception as e:   # noqa: BLE001 - recorded, the run goes on
                 answer = "LỖI: %r" % e
+            for i, (ans, fs) in enumerate(history):
+                with open(os.path.join(out_dir, "article%d.round%d.json" % (n, i)), "w", encoding="utf-8", newline="\n") as f:
+                    f.write(ans)
+            with open(os.path.join(out_dir, "rounds.tsv"), "a", encoding="utf-8", newline="\n") as f:
+                f.write("%d\t%s\n" % (n, "\t".join(str(len(fs)) for _, fs in history)))
             secs = time.time() - t0
             with open(os.path.join(out_dir, "article%d.json" % n), "w", encoding="utf-8", newline="\n") as f:
                 f.write(answer)

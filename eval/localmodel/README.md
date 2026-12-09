@@ -105,3 +105,16 @@ Kết luận bước 1: lược đồ giúp **những điều qua được** kh�
 điều qua `check`. Việc tiếp: lược đồ v3 (mẫu «nhánh» chỉ trên đơn vị có thật, giới hạn số norm chặt hơn, ngữ cảnh lớn hơn cho điều
 dài), rồi bước 2.
 
+### Lần 4 (ghi trước khi chạy, 2026-12-09): lược đồ v3 + vòng sửa theo `check` (bước 1 hoàn chỉnh + bước 2)
+
+Đổi so với lần 3: (a) lược đồ v3: «nhánh» chỉ trên khoản, điểm có thật; giới hạn số norm và mục để ngoài 2 × số đơn vị + 2;
+(b) ngữ cảnh 32 768 token (lần 1–3: 16 384); (c) vòng sửa: nếu JSON không đọc được hay `check` có phát hiện, đưa lại cho model câu
+trả lời trước và đúng danh sách phát hiện, tối đa 3 vòng (`localmodel.translate_with_repair`). Vòng sửa không tự sửa câu trả lời; chỉ
+cho model xem bộ kiểm nói gì. Kết quả tính trên câu trả lời cuối; số phát hiện từng vòng ghi ở `out/.../rounds.tsv`.
+
+Hai thay đổi (lược đồ v3, vòng sửa) chạy cùng một lần nên không tách được phần đóng góp của từng cái; phần của lược đồ v3 xem được
+một phần qua số phát hiện ở vòng 0.
+
+Dự đoán: JSON đọc được 15/15; qua `check` từ 8/15 trở lên; số norm giống bản đã duyệt tăng nhưng dưới 40/77, vì vòng sửa sửa lỗi
+hình thức chứ không sửa cách đọc (Điều 16 nhiều khả năng vẫn «bắt buộc bán»). Thời gian 1,5–3 giờ.
+
