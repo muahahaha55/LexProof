@@ -207,3 +207,32 @@ Dự đoán đúng một trên năm: norm giống 24/77 (trong khoảng 20–35)
 
 Kết luận bước 3: ví dụ mẫu giúp rõ về độ giống (13 → 24/77) nhưng ít về số điều qua `check` (8 → 9) và không sửa được cách đọc
 sai của Điều 16. Model 9B trên máy này vẫn chưa đạt ngưỡng đề xuất cho cách dịch mặc định (≥ 12/15 qua `check`, ≥ 40/77 giống).
+
+### Lần 6 trở đi (ghi trước khi chạy, 2026-12-10): model qua OpenRouter (API trả phí)
+
+Mục đích: biết giới hạn ở lần 1–5 là do **model 9B** hay do **cách làm** (câu lệnh, lược đồ, vòng sửa). Gọi qua
+`localmodel.generate_openrouter` (model ghi «openrouter:<id>»): nhiệt độ 0; lược đồ v3 gửi dạng structured output, thử chế độ
+strict trước, nhà cung cấp từ chối thì một lần không strict (ghi ở `usage.tsv`, cột schema); chỉ nhà cung cấp không lưu, không
+huấn luyện trên dữ liệu (`data_collection: deny`) và hỗ trợ định dạng yêu cầu (`require_parameters`). Key chỉ đọc từ biến môi
+trường `OPENROUTER_API_KEY`. Chi phí do OpenRouter báo, ghi theo từng lần gọi ở `usage.tsv`; `--max-usd` (mặc định 2) dừng
+trước điều kế tiếp khi vượt.
+
+Cấu hình chung cho mọi model: như lần 5, đổi duy nhất **quy tắc v2** (quy tắc C nói thêm atom tham số dùng `param`):
+
+`python eval/localmodel/bench.py openrouter:<id> --think off --schema --label v3 --repair 2 --fewshot 2 --rules 2`
+
+Thứ tự chạy (rẻ → đắt), dừng khi một model đạt ngưỡng cách dịch mặc định (≥ 12/15 qua `check` **và** ≥ 40/77 norm giống):
+
+1. `qwen/qwen3.5-9b` (đối chứng: cùng model với máy này). Dự đoán: qua `check` và độ giống trong khoảng ±2 điều, ±5 norm so
+   với lần 5; lệch hơn thì cách gọi API hay lượng tử hóa làm lệch phép đo, và các lần sau phải so với đối chứng này chứ không
+   với lần 5. Phần do quy tắc v2 không tách được khỏi phần do API: chấp nhận, vì mục đích là đối chứng cho các lần sau.
+2. `openai/gpt-oss-120b`, `deepseek/deepseek-v4.1-flash`, `qwen/qwen3.8-27b`. Dự đoán: ít nhất một model đạt ≥ 12/15 qua
+   `check`; độ giống 30–50/77.
+3. Chỉ khi bước 2 chưa đạt ngưỡng: một model lớn (`anthropic/claude-sonnet-5.5` hoặc `openai/gpt-5.6-terra`).
+
+**Thiên lệch đã biết:** 15 bản dịch đáp án đều do Claude soạn rồi người duyệt chấp nhận. Model Claude dễ «giống» đáp án vì
+cùng văn phong. Không chọn model chỉ theo độ giống; nếu model Claude dẫn đầu thì kết quả đó được ghi kèm thiên lệch này, và
+phép đo quyết định là tỉ lệ norm người duyệt chấp nhận trên văn bản thứ hai (91/2025/QH15).
+
+Ước tính chi phí (giá OpenRouter ngày 2026-12-10, khoảng 0,8 triệu token vào, 0,2 triệu ra mỗi lần): bước 1 dưới 0,1 USD;
+bước 2 khoảng 0,05–0,4 USD mỗi model; bước 3 khoảng 2–4 USD.

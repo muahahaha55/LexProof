@@ -1,8 +1,10 @@
 # -*- coding: utf-8 -*-
 """Client for a model running on this machine through Ollama (ADR-0039). UNTRUSTED: its answer is a draft that goes
 through `translate.check` and a reviewer like any other translation. Standard library only (urllib).
+Also OpenRouter (paid API) for a model named «openrouter:<id>»: same answer contract, see `generate_openrouter`.
 """
 import json
+import os
 import urllib.error
 import urllib.request
 
@@ -30,7 +32,68 @@ def status():
     return "Ollama đang chạy; model: %s" % (", ".join(ms) if ms else "chưa có (chạy «ollama pull <tên model>»)")
 
 
+OPENROUTER = "https://openrouter.ai/api/v1/chat/completions"
+USAGE = []   # one dict per OpenRouter call: model, tokens, cost (USD) as reported by OpenRouter, schema mode
+
+
 def generate(model, prompt, timeout=3600, think=None, fmt="json", num_ctx=32768):
+    """One answer. `model` «openrouter:<id>» goes to OpenRouter (paid API, `generate_openrouter`); any other name to the
+    local Ollama (`generate_ollama`)."""
+    if model.startswith("openrouter:"):
+        return generate_openrouter(model.split(":", 1)[1], prompt, timeout=min(timeout, 900), think=think, fmt=fmt)
+    return generate_ollama(model, prompt, timeout=timeout, think=think, fmt=fmt, num_ctx=num_ctx)
+
+
+def _post(url, body, key, timeout):
+    req = urllib.request.Request(url, data=json.dumps(body).encode("utf-8"), headers={
+        "Content-Type": "application/json", "Authorization": "Bearer " + key, "X-Title": "LexProof"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def generate_openrouter(model, prompt, timeout=900, think=None, fmt="json"):
+    """One answer from OpenRouter at temperature 0. The key is read from the environment variable OPENROUTER_API_KEY
+    only (never from a file of the repo). Providers that may store or train on the prompt are refused
+    (`data_collection: deny`), and only providers that support the requested output format are used
+    (`require_parameters`). A JSON Schema is sent as structured output, strict first; if the provider refuses strict
+    mode the call is repeated once non-strict, and USAGE records which one was used."""
+    key = os.environ.get("OPENROUTER_API_KEY")
+    if not key:
+        raise RuntimeError("chưa có biến môi trường OPENROUTER_API_KEY")
+    body = {"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 0,
+            "usage": {"include": True}, "provider": {"data_collection": "deny", "require_parameters": True}}
+    if think is not None:
+        body["reasoning"] = {"enabled": bool(think)}
+    modes = ["json"]
+    if isinstance(fmt, dict):
+        modes = ["strict", "loose"]
+    elif fmt == "json":
+        body["response_format"] = {"type": "json_object"}
+    for mode in modes:
+        if isinstance(fmt, dict):
+            body["response_format"] = {"type": "json_schema",
+                                       "json_schema": {"name": "translation", "strict": mode == "strict", "schema": fmt}}
+        try:
+            r = _post(OPENROUTER, body, key, timeout)
+        except urllib.error.HTTPError as e:
+            if mode == "strict" and e.code == 400:
+                continue
+            raise RuntimeError("OpenRouter %d: %s" % (e.code, e.read().decode("utf-8", "replace")[:500]))
+        if "error" in r:
+            raise RuntimeError("OpenRouter: %s" % json.dumps(r["error"], ensure_ascii=False)[:500])
+        u = r.get("usage") or {}
+        USAGE.append({"model": model, "prompt_tokens": u.get("prompt_tokens"), "completion_tokens": u.get("completion_tokens"),
+                      "cost": u.get("cost"), "schema": mode, "provider": r.get("provider")})
+        return r["choices"][0]["message"]["content"] or ""
+    raise RuntimeError("không nhà cung cấp nào nhận lược đồ JSON cho model «%s»" % model)
+
+
+def spent():
+    """USD reported by OpenRouter for the calls of this process."""
+    return sum(u["cost"] or 0 for u in USAGE)
+
+
+def generate_ollama(model, prompt, timeout=3600, think=None, fmt="json", num_ctx=32768):
     """One answer, deterministic settings, JSON mode. Returns the raw text. `think`: True/False to switch the reasoning
     mode of a model that has one (Qwen3.5); None leaves the field out (a model without it rejects the field). `fmt`: "json", or
     a JSON Schema the answer must follow (constrained decoding, `outschema.py`)."""
@@ -88,6 +151,15 @@ E. «X phải bảo đảm / phải đáp ứng Y» khi X là một hoạt độ
    nghĩa vụ phải làm X. «obligation» chỉ cho một việc phải làm tự nó (như ví dụ Điều 34).
 F. Mỗi «id» norm chỉ dùng một lần. Điều có đoạn dẫn thì đoạn dẫn phải có norm hoặc mục «not_encoded» tham chiếu tới điều.
 """
+
+# v2 (after run 5): rule C also covers parameters. In run 5 the model used the right glossary id of a PARAMETER atom with
+# «sit», so `check` reported it as an unknown situation atom (Điều 12, 15). v1 is kept unchanged so run 5 can be redone.
+STEP3_RULES_V2 = STEP3_RULES.replace(
+    "C. Atom «bool»: viết {\"sit\": \"ten\"}, không có «value»; phủ định bằng {\"not\": {...}}. Atom có nhãn: «value» là đúng một nhãn của nó.",
+    "C. Atom tình huống: {\"sit\": \"ten\"}; atom THAM SỐ (khái niệm mở, «kind»: «parameter» trong bảng hay đề xuất): {\"param\": \"ten\"}, KHÔNG\n"
+    "   bao giờ {\"sit\": …}. Atom «bool»: không có «value»; phủ định bằng {\"not\": {...}}. Atom có nhãn: «value» là đúng một nhãn của nó.")
+assert STEP3_RULES_V2 != STEP3_RULES
+RULES_BY_VERSION = {"1": STEP3_RULES, "2": STEP3_RULES_V2}
 
 EXAMPLE_ORDER = (18, 34, 14, 20)   # short reviewed translations: a prohibition from «phải bảo đảm», then obligations
 

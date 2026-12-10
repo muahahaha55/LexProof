@@ -40,3 +40,58 @@ class RepairLoopTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OpenRouterTests(unittest.TestCase):
+    """No network: `_post` is replaced. Checks what is sent and how usage is recorded."""
+
+    def setUp(self):
+        LM.USAGE.clear()
+
+    def reply(self, content="{}", cost=0.001):
+        return {"choices": [{"message": {"content": content}}], "provider": "P",
+                "usage": {"prompt_tokens": 10, "completion_tokens": 5, "cost": cost}}
+
+    def test_routes_and_sends_schema_temperature_and_privacy(self):
+        sent = []
+
+        def fake(url, body, key, timeout):
+            sent.append((url, body, key))
+            return self.reply('{"a": 1}')
+        with mock.patch.dict(os.environ, {"OPENROUTER_API_KEY": "k"}), mock.patch.object(LM, "_post", fake):
+            out = LM.generate("openrouter:x/y", "p", think=False, fmt={"type": "object"})
+        self.assertEqual(out, '{"a": 1}')
+        url, body, key = sent[0]
+        self.assertEqual((url, key, body["model"], body["temperature"]), (LM.OPENROUTER, "k", "x/y", 0))
+        self.assertEqual(body["provider"], {"data_collection": "deny", "require_parameters": True})
+        self.assertEqual(body["response_format"]["json_schema"]["strict"], True)
+        self.assertEqual(body["reasoning"], {"enabled": False})
+        self.assertEqual((LM.USAGE[0]["schema"], LM.spent()), ("strict", 0.001))
+
+    def test_strict_refused_falls_back_once(self):
+        import io
+        import urllib.error
+        calls = []
+
+        def fake(url, body, key, timeout):
+            calls.append(body["response_format"]["json_schema"]["strict"])
+            if body["response_format"]["json_schema"]["strict"]:
+                raise urllib.error.HTTPError(url, 400, "bad", {}, io.BytesIO(b"no strict"))
+            return self.reply()
+        with mock.patch.dict(os.environ, {"OPENROUTER_API_KEY": "k"}), mock.patch.object(LM, "_post", fake):
+            LM.generate("openrouter:x/y", "p", fmt={"type": "object"})
+        self.assertEqual(calls, [True, False])
+        self.assertEqual(LM.USAGE[0]["schema"], "loose")
+
+    def test_no_key_refused_and_ollama_untouched(self):
+        with mock.patch.dict(os.environ, {}, clear=True):
+            with self.assertRaises(RuntimeError):
+                LM.generate("openrouter:x/y", "p")
+        with mock.patch.object(LM, "generate_ollama", lambda *a, **k: "local"):
+            self.assertEqual(LM.generate("qwen3.5:9b", "p"), "local")
+
+    def test_rules_v2_differs_only_in_rule_c(self):
+        a, b = LM.STEP3_RULES.splitlines(), LM.STEP3_RULES_V2.splitlines()
+        self.assertIn("{\"param\": \"ten\"}", LM.STEP3_RULES_V2)
+        self.assertEqual([x for x in a if not x.startswith("C.")], [x for x in b if not x.startswith(("C.", "   bao giờ"))])
+

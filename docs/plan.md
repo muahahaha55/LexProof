@@ -95,6 +95,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 
 ## Nhật ký
 
+- 2026-12-10: W2: quy tắc v2 (atom tham số dùng `param`); `localmodel` gọi được OpenRouter (key từ biến môi trường, `data_collection: deny`, ghi chi phí, `--max-usd`); lần 6+ (API) ghi trước trong README. Chờ key.
 - 2026-12-10: B3 xong (post-hoc, không phải tỉ lệ phát hiện): cảnh báo «lần đầu dùng act ở khoản» bắt 14/18 M7a, danh mục bắt 18/18 M7b. Điểm mù còn lại: khoản nêu nhiều hành vi cùng lúc (Điều 5 khoản 3). 18 cạnh kéo theo nháp cho Luật Bảo vệ dữ liệu cá nhân.
 - 2026-12-10: B1 xong: bản dùng thử dòng lệnh `pipeline/ask.py`; khớp bộ chạy ca trên 107 ca; xuất chứng minh kernel. Chưa có giao diện web cho nó.
 - 2026-12-10: B5 xong: cổng duyệt kiểm trên chính `LexProof/Laws/` (không chỉ lúc `promote`), chạy trong CI. G2.1 Planned → Partial.

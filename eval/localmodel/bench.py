@@ -60,14 +60,16 @@ def main(argv=None):
     ap.add_argument("--label", default="", help="appended to the mode, e.g. «v2» for a new schema version")
     ap.add_argument("--repair", type=int, default=0, help="rounds of «here is what check said, fix it» (step 2)")
     ap.add_argument("--fewshot", type=int, default=0, help="reviewed translations of other articles in the prompt (step 3)")
-    ap.add_argument("--rules", action="store_true", help="the «common errors» rules of localmodel.STEP3_RULES (step 3)")
+    ap.add_argument("--rules", nargs="?", const="1", choices=sorted(LM.RULES_BY_VERSION),
+                    help="the «common errors» rules of step 3: 1 (run 5) or 2 (rule C covers parameters)")
+    ap.add_argument("--max-usd", type=float, default=2.0, help="OpenRouter: stop before the next article once this much is spent")
     a = ap.parse_args(argv)
     seg = T.load_segmented(DOC)
     accepted = {n: json.load(open(os.path.join(ROOT, "eval", "translate", f + ".llm.json"), encoding="utf-8"))
                 for n, f in ACCEPTED.items()}
     G, g, rel = T.load_glossary(DOC)
     think = None if a.think is None else a.think == "on"
-    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "") + ("-" + a.label if a.label else "") + ("-repair%d" % a.repair if a.repair else "") + ("-fewshot%d" % a.fewshot if a.fewshot else "") + ("-rules" if a.rules else "")
+    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "") + ("-" + a.label if a.label else "") + ("-repair%d" % a.repair if a.repair else "") + ("-fewshot%d" % a.fewshot if a.fewshot else "") + ("" if not a.rules else "-rules" if a.rules == "1" else "-rules" + a.rules)
     out_dir = os.path.join(HERE, "out", re.sub(r"[^\w.-]", "_", a.model) + tag)
     os.makedirs(out_dir, exist_ok=True)
     res_path = os.path.join(HERE, "results.tsv")
@@ -76,9 +78,13 @@ def main(argv=None):
         if new:
             res.write("date\tmodel\tmode\tarticle\tseconds\tjson_ok\tcheck_findings\tnorms\taccepted_norms\tsame_strict\tsame_relaxed\n")
         for n in [int(x) for x in a.articles.split(",")]:
+            if LM.spent() >= a.max_usd:
+                print("DỪNG: đã tiêu %.3f USD (giới hạn --max-usd %.2f); các điều còn lại chưa chạy" % (LM.spent(), a.max_usd))
+                break
+            calls_before = len(LM.USAGE)
             prompt = T.make_prompt(seg, n, None if a.plain else (g, rel))
             if a.rules:
-                prompt += "\n" + LM.STEP3_RULES
+                prompt += "\n" + LM.RULES_BY_VERSION[a.rules]
             if a.fewshot:
                 block, picks = LM.examples_block(seg, accepted, n, a.fewshot)
                 assert n not in picks
@@ -116,8 +122,14 @@ def main(argv=None):
                 datetime.date.today().isoformat(), a.model, ("plain" if a.plain else "glossary") + tag.replace("-plain", ""), n, secs, row["json_ok"],
                 row["check"], row["norms"], len(ref["norms"]), row["same_s"], row["same_r"]))
             res.flush()
-            print("Điều %d: %.0fs, json %s, check %s, norm %s/%d, giống (chặt/nới) %s/%s" % (
-                n, secs, row["json_ok"], row["check"], row["norms"], len(ref["norms"]), row["same_s"], row["same_r"]))
+            if len(LM.USAGE) > calls_before:
+                with open(os.path.join(out_dir, "usage.tsv"), "a", encoding="utf-8", newline="\n") as f:
+                    for u in LM.USAGE[calls_before:]:
+                        f.write("%d\t%s\t%s\t%s\t%s\t%s\t%s\n" % (n, u["model"], u["provider"], u["schema"], u["prompt_tokens"],
+                                                               u["completion_tokens"], u["cost"]))
+            print("Điều %d: %.0fs, json %s, check %s, norm %s/%d, giống (chặt/nới) %s/%s%s" % (
+                n, secs, row["json_ok"], row["check"], row["norms"], len(ref["norms"]), row["same_s"], row["same_r"],
+                ", đã tiêu %.3f USD" % LM.spent() if LM.USAGE else ""))
 
 
 if __name__ == "__main__":
