@@ -64,7 +64,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 | P1 | Chốt người mới là người gán nhãn hay người duyệt thứ hai | M2 | ⏸ |
 | P2 | Điền phiếu đồng ý, gửi người gán nhãn | M2 | ⏸ |
 | P3 | Gửi tài liệu cho Phong và người gán nhãn | M2 | ⏸ |
-| P4 | Quyết gộp `level2-corpus` vào `main` (pull request) | M1 | ⏸ |
+| P4 | Quyết gộp `level2-corpus` vào `main` (pull request) | M1 | ✅ 2026-12-10: `main` tiến nhanh (fast-forward) tới `ba05cf3` của `level2-corpus`, CI xanh ở commit đó |
 | P5 | Dịch qua API: tiếp tục hoãn hay làm | M4 | ⏸ |
 | P6 | Đồng tác giả | trước khi nộp bài | ⏸ |
 | P7 | Duyệt ADR-0037 (tạm ngừng một phần) | M4 | ✅ 2026-12-08 |
@@ -95,6 +95,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 
 ## Nhật ký
 
+- 2026-12-10: P4: gộp `level2-corpus` vào `main` (fast-forward, 45 commit, không cần commit gộp). Phong làm việc từ `main`.
 - 2026-12-10: W2 lần 5 (ví dụ mẫu + quy tắc): qua `check` 8 → 9/15, norm giống 13 → 24/77, 219 phút; Điều 21 hết giờ; Điều 16 vẫn sai nghĩa. Đo trong mẫu, lạc quan.
 - 2026-12-10: P9 chốt văn bản thứ hai cho Level 1: Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15. Đã tải và tách (B2). Nút «dịch bằng model» trên web dùng lược đồ v3 và 2 vòng sửa. W2 lần 5 (bước 3) đang chạy. Bảng thuật ngữ nháp cho 91/2025/QH15 xong, chờ Phong duyệt.
 - 2026-12-10: W2 lần 4 (lược đồ v3 + vòng sửa theo `check`, tối đa 3 vòng): qua `check` 3 → 8/15, norm giống bản đã duyệt 10 → 13/77, nhưng 196 phút. Vòng sửa ngừng tiến bộ sau 1–2 vòng; lỗi còn lại là atom tự đặt và trích dẫn không nguyên văn. Điều 16 vẫn sai nghĩa.
