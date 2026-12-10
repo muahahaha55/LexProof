@@ -1,0 +1,61 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 20,
+  "norms": [
+    {
+      "id": "20.1",
+      "modality": "prohibition",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "or": [
+          {"sit": "ruou_bia_gia"},
+          {"sit": "ruou_bia_khong_bao_dam_chat_luong"},
+          {"sit": "ruou_bia_khong_bao_dam_an_toan_thuc_pham"},
+          {"sit": "ruou_bia_nhap_lau"},
+          {"sit": "ruou_bia_khong_ro_nguon_goc_xuat_xu"}
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": []
+    },
+    {
+      "id": "20.2",
+      "modality": "obligation",
+      "act": "phoi_hop_tham_gia_voi_co_quan_phong_chong_ruou_bia_gia_nhap_lau",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 20 khoản 2",
+      "quote": "Tổ chức, cá nhân có trách nhiệm phối hợp, tham gia với cơ quan có thẩm quyền trong phòng, chống rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ.",
+      "references": []
+    },
+    {
+      "id": "20.3",
+      "modality": "obligation",
+      "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 20 khoản 3",
+      "quote": "Bộ Công Thương, Bộ Y tế, trong phạm vi nhiệm vụ, quyền hạn của mình, hướng dẫn việc bổ sung chất chỉ thị màu vào các sản phẩm cồn không dùng trong thực phẩm để phân biệt với cồn thực phẩm và phòng ngừa pha chế rượu từ sản phẩm cồn không được phép dùng trong thực phẩm.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 20 khoản 1: Hành vi 'bán' (ban_ruou_bia) bị cấm khi rượu/bia thuộc một trong các loại: giả, không đảm bảo chất lượng, không đảm bảo an toàn thực phẩm, nhập lậu, hoặc không rõ nguồn gốc. Việc 'xử lý theo quy định của pháp luật' được hiểu là hậu quả của việc vi phạm (tịch thu), nên mã hóa dưới dạng lệnh cấm hành vi bán các sản phẩm này.",
+    "Điều 20 khoản 3: Chủ thể cụ thể là Bộ Công Thương và Bộ Y tế. Trong bảng thuật ngữ, act 'to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia' định nghĩa là 'tổ chức thực hiện các biện pháp... trong phạm vi nhiệm vụ, quyền hạn của người đứng đầu', phù hợp với vai trò của Bộ.",
+    "Ngày hiệu lực '2020-01-01' được điền mặc định dựa trên thông tin bên ngoài về Luật 44/2019/QH14 vì văn bản cung cấp không nêu ngày cụ thể."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

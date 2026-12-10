@@ -1,0 +1,44 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 18,
+  "norms": [
+    {
+      "id": "18.1",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "not": {
+          "and": [
+            {"sit": "ruou_bia_khong_bao_dam_tieu_chuan_quy_chuan_ky_thuat"},
+            {"sit": "ruou_bia_khong_bao_dam_chat_luong"},
+            {"sit": "ruou_bia_khong_bao_dam_an_toan_thuc_pham"}
+          ]
+        }
+      },
+      "exceptions": [],
+      "source": "Điều 18",
+      "quote": "Rượu, bia được kinh doanh, lưu hành tại Việt Nam phải bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng sản phẩm, hàng hóa và an toàn thực phẩm theo quy định của pháp luật.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Tiêu đề Điều 18 xác định tính chất bắt buộc đối với rượu bia được kinh doanh, lưu hành (quy tắc 7).",
+    "Điều kiện 'phải bảo đảm' được mã hóa là lệnh cấm (prohibition) đối với việc thiếu các tiêu chuẩn đó (quy tắc E).",
+    "Các khái niệm về tiêu chuẩn, chất lượng và an toàn thực phẩm không có trong bảng thuật ngữ nên được tạo thành các atom tình huống mới.",
+    "Không sử dụng act 'kinh_doanh_ruou_bia' vì điều này áp dụng cho rượu bia đang lưu hành (bao gồm cả bán), và act 'ban_ruou_bia' phù hợp hơn với ngữ cảnh kinh doanh, lưu hành tại Việt Nam.",
+    "Không có ngoại lệ cụ thể nào được nêu trong Điều 18 khoản duy nhất này."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [
+      ],
+      "parameters": []
+    },
+    "glossary_proposals": {
+      "acts": [],
+      "atoms": []
+    }
+  }

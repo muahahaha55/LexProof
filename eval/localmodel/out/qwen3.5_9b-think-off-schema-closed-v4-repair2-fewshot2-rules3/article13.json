@@ -1,0 +1,65 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 13,
+  "norms": [
+    {
+      "id": "13.0",
+      "modality": "obligation",
+      "act": "quang_cao_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 13",
+      "quote": "Tổ chức, cá nhân thực hiện quảng cáo rượu có độ cồn từ 5,5 độ đến dưới 15 độ và bia có độ cồn từ 5,5 độ trở lên phải tuân thủ quy định tại Điều 12 của Luật này và không quảng cáo trong trường hợp sau đây:",
+      "references": [
+        "Điều 12"
+      ]
+    },
+    {
+      "id": "13.1",
+      "modality": "prohibition",
+      "act": "quang_cao_ruou_bia",
+      "condition": "true",
+      "exceptions": [
+        {
+          "sit": "quang_cao_trong_chuong_trinh_hoat_dong_van_hoa_san_khau_dien_anh_the_thao"
+        }
+      ],
+      "source": "Điều 13 khoản 1",
+      "quote": "Trong các chương trình, hoạt động văn hóa, sân khấu, điện ảnh, thể thao;",
+      "references": []
+    },
+    {
+      "id": "13.2",
+      "modality": "prohibition",
+      "act": "quang_cao_ruou_bia",
+      "condition": "true",
+      "exceptions": [
+        {
+          "sit": "la_bien_hieu_cua_co_so_kinh_doanh_ruou_bia"
+        }
+      ],
+      "source": "Điều 13 khoản 2",
+      "quote": "Trên các phương tiện quảng cáo ngoài trời, trừ biển hiệu của cơ sở kinh doanh rượu, bia.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 13 khoản 0 (đoạn dẫn) quy định tổng quát về đối tượng áp dụng (rượu 5,5-15 độ và bia từ 5,5 độ trở lên) và yêu cầu tuân thủ Điều 12. Đây là điều kiện tiên quyết cho các lệnh cấm cụ thể ở khoản 1 và 2.",
+    "Điều 13 khoản 1 quy định cấm quảng cáo trong các chương trình văn hóa, sân khấu, điện ảnh, thể thao.",
+    "Điều 13 khoản 2 quy định cấm quảng cáo trên phương tiện ngoài trời, ngoại trừ biển hiệu của cơ sở kinh doanh rượu, bia.",
+    "Tiêu đề Điều 13 xác định đối tượng là 'rượu có độ cồn từ 5,5 độ đến dưới 15 độ và bia có độ cồn từ 5,5 độ trở lên'. Do bảng thuật ngữ hiện tại không có act cụ thể cho từng loại rượu/bia theo ngưỡng cồn này (chỉ có quang_cao_ruou_bia chung), nên sử dụng act tổng quát 'quang_cao_ruou_bia' và ghi nhận trong assumptions rằng điều này chỉ áp dụng cho các sản phẩm thuộc nhóm độ cồn nêu trong tiêu đề.",
+    "Điều 13 khoản 3 không được cung cấp trong văn bản đầu vào, do đó không mã hóa."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

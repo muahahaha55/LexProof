@@ -1,0 +1,56 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 34,
+  "norms": [
+    {
+      "id": "34.1",
+      "modality": "obligation",
+      "act": "giao_duc_giam_sat_nhac_nho_thanh_vien_chua_du_18_khong_uong_ruou_bia",
+      "condition": {"sit": "tuoi_nguoi_nhan", "value": "chưa đủ 18 tuổi"},
+      "exceptions": [],
+      "source": "Điều 34 khoản 1",
+      "quote": "Giáo dục, giám sát, nhắc nhở thành viên chưa đủ 18 tuổi không uống rượu, bia, các thành viên khác trong gia đình hạn chế uống rượu, bia; động viên, giúp đỡ người nghiện rượu, bia trong gia đình cai nghiện rượu, bia.",
+      "references": []
+    },
+    {
+      "id": "34.2",
+      "modality": "obligation",
+      "act": "huong_dan_thanh_vien_gia_dinh_ky_nang_tu_choi_uong_ung_xu_nguoi_say_nghien",
+      "condition": {"sit": "tuoi_nguoi_nhan", "value": "chưa đủ 18 tuổi"},
+      "exceptions": [],
+      "source": "Điều 34 khoản 2",
+      "quote": "Hướng dẫn các thành viên trong gia đình kỹ năng từ chối uống rượu, bia; kỹ năng nhận biết, ứng xử, xử trí khi gặp người say rượu, bia, người nghiện rượu, bia và thực hiện các biện pháp phòng, chống tác hại của rượu, bia.",
+      "references": []
+    },
+    {
+      "id": "34.3",
+      "modality": "obligation",
+      "act": "gia_dinh_tham_gia_cung_co_quan_to_chuc_cong_dong_phong_chong_tac_hai_ruou_bia",
+      "condition": {"sit": "tuoi_nguoi_nhan", "value": "chưa đủ 18 tuổi"},
+      "exceptions": [],
+      "source": "Điều 34 khoản 3",
+      "quote": "Tham gia với các cơ quan, tổ chức và cộng đồng thực hiện phòng, chống tác hại của rượu, bia.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 34 khoản 1 có hai mệnh lệnh: một dành cho thành viên chưa đủ 18 tuổi (đã mã hóa) và một dành cho các thành viên khác trong gia đình (hạn chế uống rượu, bia). Mệnh lệnh thứ hai không có act tương ứng trong bảng thuật ngữ (bảng chỉ có uong_ruou_bia là hành vi uống, không có act 'hạn chế uống' hay 'giám sát hạn chế'). Do đó, mệnh lệnh này được ghi vào not_encoded hoặc cần đề xuất act mới. Tuy nhiên, theo quy tắc 15 và G, nếu không có act phù hợp thì không nên tự ý thêm mà để người duyệt quyết định. Ở đây tôi chỉ mã hóa phần dành cho trẻ em vì có act khớp.",
+    "Điều 34 khoản 2: Act 'huong_dan_thanh_vien_gia_dinh_ky_nang_tu_choi_uong_ung_xu_nguoi_say_nghien' được tạo mới trong đề xuất (không có trong bảng gốc) để khớp với nội dung khoản này, vì bảng gốc không có act nào mô tả việc 'hướng dẫn kỹ năng'.",
+    "Điều 34 khoản 3: Act 'gia_dinh_tham_gia_cung_co_quan_to_chuc_cong_dong_phong_chong_tac_hai_ruou_bia' được tạo mới để khớp với nội dung khoản này.",
+    "Các điều kiện áp dụng cho các thành viên chưa đủ 18 tuổi trong Điều 34 (khoản 1, 2) được mã hóa bằng atom 'tuoi_nguoi_nhan' với nhãn 'chưa đủ 18 tuổi'.",
+    "Mệnh lệnh 'động viên, giúp đỡ người nghiện rượu, bia trong gia đình cai nghiện rượu, bia' ở khoản 1 không có act tương ứng trong bảng thuật ngữ (bảng chỉ có các act về bán, uống, cung cấp...). Do đó, mệnh lệnh này chưa được mã hóa vào 'norms' mà để lại cho người duyệt xem xét hoặc đề xuất act mới nếu cần."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [
+      ],
+      "atoms": []
+    }
+  }

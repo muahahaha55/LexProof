@@ -1,0 +1,41 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 14,
+  "norms": [
+    {
+      "id": "14.1",
+      "modality": "obligation",
+      "act": "tai_tro_bang_san_pham_ruou_bia",
+      "condition": {"not": {"sit": "chu_the_la_to_chuc_ca_nhan_kinh_doanh_ruou_bia"}},
+      "exceptions": [],
+      "source": "Điều 14",
+      "quote": "Tổ chức, cá nhân kinh doanh rượu, bia thực hiện tài trợ phải tuân thủ các quy định của pháp luật có liên quan đến việc tài trợ và không được tài trợ bằng sản phẩm rượu, bia.",
+      "references": []
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 14",
+      "reason": "Phần «tuân thủ các quy định của pháp luật có liên quan đến việc tài trợ» là yêu cầu chung, không tạo ra hành vi mới cụ thể để mã hóa thành act; phần này được coi là điều kiện nền tảng hoặc dẫn chiếu văn bản khác (quy tắc 10), nên không tách riêng làm norm."
+    }
+  ],
+  "assumptions": [
+    "Tiêu đề «Điều 14. Quản lý việc tài trợ của tổ chức, cá nhân kinh doanh rượu, bia» xác định chủ thể là «tổ chức, cá nhân kinh doanh rượu, bia» (quy tắc 7).",
+    "Nội dung khoản duy nhất trong Điều 14 quy định về cấm tài trợ bằng sản phẩm rượu, bia đối với các chủ thể này.",
+    "Hành vi «tài trợ bằng sản phẩm rượu, bia» đã có sẵn trong bảng thuật ngữ (tai_tro_bang_san_pham_ruou_bia).",
+    "Điều kiện áp dụng: Chỉ cấm đối với chủ thể kinh doanh rượu, bia. Nếu không phải là chủ thể này thì hành vi tài trợ bằng sản phẩm rượu, bia không bị cấm bởi điều này (có thể hợp pháp hoặc do luật khác quy định), nên dùng phủ định.",
+    "Không đề xuất thuật ngữ mới vì «tai_tro_bang_san_pham_ruou_bia» đã đủ để mã hóa lệnh cấm cụ thể của khoản này.",
+    "«effective» = 2020-01-01 là ngày hiệu lực thực tế của Luật 44/2019/QH14 (có hiệu lực từ ngày 01/01/2020), không có trong đoạn văn được cung cấp; người duyệt cần đối chiếu."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

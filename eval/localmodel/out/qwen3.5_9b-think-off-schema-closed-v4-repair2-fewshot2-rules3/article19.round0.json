@@ -1,0 +1,151 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 19,
+  "norms": [
+    {
+      "id": "19.1",
+      "modality": "prohibition",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "or": [
+          {"sit": "dia_diem_co_so_y_te"},
+          {"sit": "dia_diem_co_so_giao_duc"},
+          {"sit": "dia_diem_cham_soc_vui_choi"},
+          {"sit": "dia_diem_cai_nghien_giam_giu"},
+          {"sit": "dia_diem_bao_tro_xa_hoi"},
+          {"sit": "dia_diem_noi_lam_viec_co_quan"}
+        ]
+      },
+      "exceptions": [
+        {"sit": "dia_diem_duoc_phep_kinh_doanh"}
+      ],
+      "source": "Điều 19 khoản 1",
+      "quote": "Cơ sở y tế.",
+      "references": []
+    },
+    {
+      "id": "19.2",
+      "modality": "prohibition",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "or": [
+          {"sit": "dia_diem_co_so_y_te"},
+          {"sit": "dia_diem_co_so_giao_duc"},
+          {"sit": "dia_diem_cham_soc_vui_choi"},
+          {"sit": "dia_diem_cai_nghien_giam_giu"},
+          {"sit": "dia_diem_bao_tro_xa_hoi"},
+          {"sit": "dia_diem_noi_lam_viec_co_quan"}
+        ]
+      },
+      "exceptions": [
+        {"sit": "dia_diem_duoc_phep_kinh_doanh"}
+      ],
+      "source": "Điều 19 khoản 2",
+      "quote": "Cơ sở giáo dục.",
+      "references": []
+    },
+    {
+      "id": "19.3",
+      "modality": "prohibition",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "or": [
+          {"sit": "dia_diem_co_so_y_te"},
+          {"sit": "dia_diem_co_so_giao_duc"},
+          {"sit": "dia_diem_cham_soc_vui_choi"},
+          {"sit": "dia_diem_cai_nghien_giam_giu"},
+          {"sit": "dia_diem_bao_tro_xa_hoi"},
+          {"sit": "dia_diem_noi_lam_viec_co_quan"}
+        ]
+      },
+      "exceptions": [
+        {"sit": "dia_diem_duoc_phep_kinh_doanh"}
+      ],
+      "source": "Điều 19 khoản 3",
+      "quote": "Cơ sở, khu vực chăm sóc, nuôi dưỡng, vui chơi, giải trí dành cho người chưa đủ 18 tuổi.",
+      "references": []
+    },
+    {
+      "id": "19.4",
+      "modality": "prohibition",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "or": [
+          {"sit": "dia_diem_co_so_y_te"},
+          {"sit": "dia_diem_co_so_giao_duc"},
+          {"sit": "dia_diem_cham_soc_vui_choi"},
+          {"sit": "dia_diem_cai_nghien_giam_giu"},
+          {"sit": "dia_diem_bao_tro_xa_hoi"},
+          {"sit": "dia_diem_noi_lam_viec_co_quan"}
+        ]
+      },
+      "exceptions": [
+        {"sit": "dia_diem_duoc_phep_kinh_doanh"}
+      ],
+      "source": "Điều 19 khoản 4",
+      "quote": "Cơ sở cai nghiện, cơ sở giáo dục bắt buộc, trường giáo dưỡng, cơ sở giam giữ phạm nhân và cơ sở giam giữ khác.",
+      "references": []
+    },
+    {
+      "id": "19.5",
+      "modality": "prohibition",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "or": [
+          {"sit": "dia_diem_co_so_y_te"},
+          {"sit": "dia_diem_co_so_giao_duc"},
+          {"sit": "dia_diem_cham_soc_vui_choi"},
+          {"sit": "dia_diem_cai_nghien_giam_giu"},
+          {"sit": "dia_diem_bao_tro_xa_hoi"},
+          {"sit": "dia_diem_noi_lam_viec_co_quan"}
+        ]
+      },
+      "exceptions": [
+        {"sit": "dia_diem_duoc_phep_kinh_doanh"}
+      ],
+      "source": "Điều 19 khoản 5",
+      "quote": "Cơ sở bảo trợ xã hội.",
+      "references": []
+    },
+    {
+      "id": "19.6",
+      "modality": "prohibition",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "or": [
+          {"sit": "dia_diem_co_so_y_te"},
+          {"sit": "dia_diem_co_so_giao_duc"},
+          {"sit": "dia_diem_cham_soc_vui_choi"},
+          {"sit": "dia_diem_cai_nghien_giam_giu"},
+          {"sit": "dia_diem_bao_tro_xa_hoi"},
+          {"sit": "dia_diem_noi_lam_viec_co_quan"}
+        ]
+      },
+      "exceptions": [
+        {"sit": "dia_diem_duoc_phep_kinh_doanh"}
+      ],
+      "source": "Điều 19 khoản 6",
+      "quote": "Nơi làm việc của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, đơn vị sự nghiệp công lập, trừ địa điểm được phép kinh doanh rượu, bia.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Tiêu đề Điều 19 là 'Địa điểm không bán rượu, bia', xác định tính chất cấm (prohibition) cho toàn bộ điều này.",
+    "Mỗi khoản từ 1 đến 6 liệt kê một loại địa điểm cụ thể. Để tránh trùng lặp logic trong JSON, tôi đã mã hóa mỗi khoản thành một norm riêng biệt với cùng điều kiện 'or' của các biến địa điểm tương ứng và ngoại lệ chung.",
+    "Điều kiện cấm áp dụng cho hành vi 'ban_ruou_bia' (bán rượu, bia) vì đây là hành vi chính được đề cập trong tiêu đề và các khoản mục cụ thể. Các hành vi khác như cung cấp, khuyến mại không được mã hóa riêng ở đây trừ khi có quy định rõ ràng trong luật về việc cấm chúng tại các địa điểm này; tuy nhiên, dựa trên nguyên tắc 'không bán' thường hàm ý cấm trao đổi có trả tiền.",
+    "Biến 'dia_diem_noi_lam_viec_co_quan' bao gồm tất cả các loại cơ quan và tổ chức được liệt kê trong khoản 6 theo định nghĩa của bảng thuật ngữ.",
+    "Ngoại lệ 'dia_diem_duoc_phep_kinh_doanh' áp dụng cho tất cả các khoản vì khoản 6 nêu rõ 'trừ địa điểm được phép kinh doanh rượu, bia', và logic này thường xuyên nhất quán trong toàn bộ điều cấm địa điểm."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

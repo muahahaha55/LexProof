@@ -1,0 +1,76 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 16,
+  "norms": [
+    {
+      "id": "16.1",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "and": [
+          {"sit": "ban_theo_hinh_thuc_thuong_mai_dien_tu"},
+          {"sit": "dap_ung_quy_dinh_dieu_15_khoan_4_5_va_dieu_18"},
+          {"sit": "dap_ung_dieu_kien_phap_luat_thuong_mai_dien_tu"}
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 16 khoản 1",
+      "quote": "Đáp ứng quy định tại khoản 4, khoản 5 Điều 15 và Điều 18 của Luật này.",
+      "references": ["Điều 16 khoản 3", "Điều 16 khoản 4"]
+    },
+    {
+      "id": "16.2",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "and": [
+          {"sit": "ban_theo_hinh_thuc_thuong_mai_dien_tu"},
+          {"sit": "thuc_hien_bien_phap_ngan_nguoi_chua_du_18_tiep_can_mua_ruou_bia"}
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 16 khoản 3",
+      "quote": "Thực hiện biện pháp theo quy định của Chính phủ để ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia.",
+      "references": ["Điều 16 khoản 4"]
+    },
+    {
+      "id": "16.3",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "and": [
+          {"sit": "ban_theo_hinh_thuc_thuong_mai_dien_tu"},
+          {"sit": "ap_dung_thanh_toan_khong_dung_tien_mat"}
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 16 khoản 4",
+      "quote": "Áp dụng hình thức thanh toán không dùng tiền mặt.",
+      "references": []
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 16 khoản 2",
+      "reason": "Khoản này yêu cầu đáp ứng điều kiện theo quy định của pháp luật về thương mại điện tử. Vì không có act cụ thể nào trong bảng thuật ngữ cho 'đáp ứng điều kiện pháp luật chung' (chỉ có các act cụ thể như bán, cung cấp...), và đây là một điều kiện bắt buộc đối với hành vi 'ban_ruou_bia', nên khoản này đã được mã hóa vào norm 16.1 và 16.2 dưới dạng tham chiếu đến atom 'dap_ung_dieu_kien_phap_luat_thuong_mai_dien_tu' trong bảng thuật ngữ."
+    }
+  ],
+  "assumptions": [
+    "Điều 16 khoản 1, 3, 4 là các điều kiện bắt buộc (obligation) đối với hành vi 'ban_ruou_bia' theo hình thức thương mại điện tử.",
+    "Khoản 2 của Điều 16 yêu cầu đáp ứng điều kiện pháp luật về thương mại điện tử. Vì không có act riêng cho việc 'đáp ứng điều kiện chung', tôi đã mã hóa yêu cầu này vào các norm liên quan bằng cách sử dụng atom 'dap_ung_dieu_kien_phap_luat_thuong_mai_dien_tu' từ bảng thuật ngữ.",
+    "Điều 16 khoản 4 ('Áp dụng hình thức thanh toán không dùng tiền mặt') là một điều kiện bắt buộc đối với hành vi bán, nên được mã hóa là 'obligation' với act 'ban_ruou_bia'.",
+    "Các khoản của Điều 16 đều là các điều kiện cần để thực hiện hành vi bán rượu bia qua thương mại điện tử, không phải là các lệnh cấm độc lập hay quyền được phép.",
+    "Không có trường hợp ngoại lệ (exceptions) nào được nêu trong các khoản của Điều 16."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

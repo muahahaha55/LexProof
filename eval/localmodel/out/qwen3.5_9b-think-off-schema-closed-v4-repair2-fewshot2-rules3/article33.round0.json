@@ -1,0 +1,84 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 33,
+  "norms": [
+    {
+      "id": "33.1",
+      "modality": "obligation",
+      "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 33 khoản 1",
+      "quote": "Người đứng đầu cơ quan, tổ chức, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức thực hiện các biện pháp phòng, chống tác hại của rượu, bia; tổ chức thực hiện nghiêm quy định không uống rượu, bia trong thời gian làm việc, tại nơi làm việc của cơ quan, tổ chức.",
+      "references": []
+    },
+    {
+      "id": "33.1.b",
+      "modality": "obligation",
+      "act": "to_chuc_thuc_hien_nghiem_quy_dinh_khong_uong_ruou_bia_trong_gio_lam_viec_tai_noi_lam_viec",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 33 khoản 1",
+      "quote": "Người đứng đầu cơ quan, tổ chức, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức thực hiện các biện pháp phòng, chống tác hại của rượu, bia; tổ chức thực hiện nghiêm quy định không uống rượu, bia trong thời gian làm việc, tại nơi làm việc của cơ quan, tổ chức.",
+      "references": []
+    },
+    {
+      "id": "33.2",
+      "modality": "obligation",
+      "act": "tham_gia_hoat_dong_phong_chong_tac_hai_ruou_bia_tai_cong_dong_theo_dieu_24",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 33 khoản 2",
+      "quote": "Người đứng đầu tổ dân phố, khu phố, khối phố, thôn, ấp, bản, làng, buôn, phum, sóc, tổ chức tại cơ sở, cộng đồng tham gia các hoạt động phòng, chống tác hại của rượu, bia quy định tại Điều 24 của Luật này.",
+      "references": []
+    },
+    {
+      "id": "33.3.a",
+      "modality": "obligation",
+      "act": "nhac_nho_yeu_cau_cham_dut_vi_pham_dieu_10_va_19",
+      "condition": {"sit": "co_hanh_vi_vi_pham_dieu_10_hoac_19_tai_dia_diem"},
+      "exceptions": [],
+      "source": "Điều 33 khoản 3 điểm a",
+      "quote": "Nhắc nhở, yêu cầu chấm dứt hành vi vi phạm quy định tại Điều 10 và Điều 19 của Luật này; từ chối cung cấp dịch vụ nếu người vi phạm tiếp tục vi phạm sau khi đã được nhắc nhở, yêu cầu;",
+      "references": []
+    },
+    {
+      "id": "33.3.a.i",
+      "modality": "obligation",
+      "act": "tu_choi_cung_cap_dich_vu_cho_nguoi_tiep_tuc_vi_pham",
+      "condition": {"sit": "nguoi_vi_pham_tiep_tuc_vi_pham_sau_khi_duoc_nhac_nho_yeu_cau"},
+      "exceptions": [],
+      "source": "Điều 33 khoản 3 điểm a",
+      "quote": "Nhắc nhở, yêu cầu chấm dứt hành vi vi phạm quy định tại Điều 10 và Điều 19 của Luật này; từ chối cung cấp dịch vụ nếu người vi phạm tiếp tục vi phạm sau khi đã được nhắc nhở, yêu cầu;",
+      "references": []
+    },
+    {
+      "id": "33.3.b",
+      "modality": "obligation",
+      "act": "to_chuc_huong_dan_kiem_tra_don_doc_khong_uong_khong_ban_ruou_bia_tai_dia_diem",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 33 khoản 3 điểm b",
+      "quote": "Tổ chức thực hiện, hướng dẫn, kiểm tra, đôn đốc mọi người thực hiện đúng quy định về không được uống, không được bán rượu, bia tại địa điểm thuộc quyền quản lý, điều hành.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 33 khoản 1 chứa hai mệnh lệnh: (i) tổ chức thực hiện biện pháp phòng chống; (ii) tổ chức thực hiện nghiêm quy định không uống. Cả hai đều là nghĩa vụ của người đứng đầu, nên được mã hóa thành hai norm riêng biệt với cùng source và quote.",
+    "Điều 33 khoản 2 yêu cầu tham gia hoạt động theo Điều 24, sử dụng act tương ứng trong bảng thuật ngữ.",
+    "Điều 33 khoản 3 điểm a có cấu trúc điều kiện: nếu có hành vi vi phạm thì phải nhắc nhở; nếu tiếp tục vi phạm sau khi nhắc nhở thì phải từ chối dịch vụ. Hai phần này được tách thành hai norm với điều kiện logic khác nhau.",
+    "Điều 33 khoản 3 điểm b là nghĩa vụ chung tại địa điểm quản lý, không có điều kiện tiên quyết cụ thể nào ngoài việc thuộc quyền quản lý (được biểu diễn bằng condition true trong ngữ cảnh áp dụng act)."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

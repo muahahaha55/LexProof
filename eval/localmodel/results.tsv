@@ -74,3 +74,18 @@ date	model	mode	article	seconds	json_ok	check_findings	norms	accepted_norms	same
 2026-12-10	qwen3.5:9b	glossary-think-off-schema-v3-repair2-fewshot2-rules	32	1132	1	1	10	8		
 2026-12-10	qwen3.5:9b	glossary-think-off-schema-v3-repair2-fewshot2-rules	33	232	1	0	6	6	2	2
 2026-12-10	qwen3.5:9b	glossary-think-off-schema-v3-repair2-fewshot2-rules	34	220	1	0	4	3	2	2
+2026-12-11	qwen3.5:9b	glossary-think-off-schema-closed-v4-repair2-fewshot2-rules3	5	601	1	0	17	19	10	10
+2026-12-11	qwen3.5:9b	glossary-think-off-schema-closed-v4-repair2-fewshot2-rules3	10	328	1	0	7	6	5	5
+2026-12-11	qwen3.5:9b	glossary-think-off-schema-closed-v4-repair2-fewshot2-rules3	12	682	1	0	11	9	0	0
+2026-12-11	qwen3.5:9b	glossary-think-off-schema-closed-v4-repair2-fewshot2-rules3	13	407	1	0	3	2	0	0
+2026-12-11	qwen3.5:9b	glossary-think-off-schema-closed-v4-repair2-fewshot2-rules3	14	196	1	0	1	1	0	0
+2026-12-11	qwen3.5:9b	glossary-think-off-schema-closed-v4-repair2-fewshot2-rules3	15	827	1	0	10	8	0	0
+2026-12-11	qwen3.5:9b	glossary-think-off-schema-closed-v4-repair2-fewshot2-rules3	16	268	1	0	3	4	0	0
+2026-12-11	qwen3.5:9b	glossary-think-off-schema-closed-v4-repair2-fewshot2-rules3	17	140	1	0	2	1	0	0
+2026-12-11	qwen3.5:9b	glossary-think-off-schema-closed-v4-repair2-fewshot2-rules3	18	98	1	0	1	1	0	0
+2026-12-11	qwen3.5:9b	glossary-think-off-schema-closed-v4-repair2-fewshot2-rules3	19	375	1	0	6	6	0	0
+2026-12-11	qwen3.5:9b	glossary-think-off-schema-closed-v4-repair2-fewshot2-rules3	20	284	1	0	3	1	1	1
+2026-12-11	qwen3.5:9b	glossary-think-off-schema-closed-v4-repair2-fewshot2-rules3	21	543	1	0	4	2	1	1
+2026-12-11	qwen3.5:9b	glossary-think-off-schema-closed-v4-repair2-fewshot2-rules3	32	659	1	0	9	8	7	7
+2026-12-11	qwen3.5:9b	glossary-think-off-schema-closed-v4-repair2-fewshot2-rules3	33	413	1	0	6	6	2	2
+2026-12-11	qwen3.5:9b	glossary-think-off-schema-closed-v4-repair2-fewshot2-rules3	34	330	1	0	3	3	0	0

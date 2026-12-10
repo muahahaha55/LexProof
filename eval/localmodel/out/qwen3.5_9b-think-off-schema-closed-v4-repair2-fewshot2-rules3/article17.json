@@ -1,0 +1,51 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 17,
+  "norms": [
+    {
+      "id": "17.1",
+      "modality": "obligation",
+      "act": "san_xuat_ruou_thu_cong",
+      "condition": {
+        "and": [
+          {"sit": "chu_the_la_ho_gia_dinh_ca_nhan"},
+          {"not": {"sit": "muc_dich_kinh_doanh"}}
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 17 khoản 1",
+      "quote": "Hộ gia đình, cá nhân sản xuất rượu thủ công không nhằm mục đích kinh doanh phải có bản kê khai gửi Ủy ban nhân dân cấp xã về lượng rượu được sản xuất, phạm vi sử dụng, cam kết bảo đảm an toàn thực phẩm và không bán rượu ra thị trường theo mẫu do Bộ trưởng Bộ Công Thương quy định. Việc kê khai không phải nộp phí, lệ phí.",
+      "references": []
+    },
+    {
+      "id": "17.2",
+      "modality": "obligation",
+      "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 17 khoản 2",
+      "quote": "Ủy ban nhân dân các cấp hướng dẫn việc thực hiện các quy định của pháp luật về an toàn thực phẩm; báo cáo sản lượng và tình hình bảo đảm an toàn thực phẩm đối với sản xuất rượu thủ công không nhằm mục đích kinh doanh trên địa bàn.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 17 khoản 1 quy định nghĩa vụ của chủ thể (hộ gia đình, cá nhân) khi sản xuất rượu thủ công không nhằm mục đích kinh doanh. Hành vi 'sản xuất rượu thủ công' được mã hóa là act 'san_xuat_ruou_thu_cong'.",
+    "Điều kiện áp dụng: chủ thể phải là hộ gia đình hoặc cá nhân (chu_the_la_ho_gia_dinh_ca_nhan) và mục đích không phải kinh doanh (not muc_dich_kinh_doanh).",
+    "Nội dung 'phải có bản kê khai...' được biểu diễn là một nghĩa vụ bắt buộc (obligation) đối với hành vi sản xuất trong điều kiện trên.",
+    "Điều 17 khoản 2 quy định nghĩa vụ của Ủy ban nhân dân các cấp. Act được chọn là 'to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia' vì nội dung bao gồm việc hướng dẫn và báo cáo về an toàn thực phẩm, thuộc phạm vi tổ chức thực hiện biện pháp phòng chống tác hại.",
+    "Không có trường hợp ngoại lệ (exceptions) được nêu trong các khoản này.",
+    "Các tham chiếu đến văn bản khác ('theo mẫu do Bộ trưởng Bộ Công Thương quy định', 'pháp luật về an toàn thực phẩm') không được đưa vào references mà để ngầm hiểu hoặc ghi nhận trong assumptions nếu cần, nhưng ở đây chỉ ghi nguồn chính xác của điều luật."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

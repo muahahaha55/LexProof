@@ -256,3 +256,27 @@ Dự đoán: JSON đọc được 15/15; qua `check` từ 12/15 trở lên (các
 chưa tính, trùng id, khoản vừa có norm vừa để ngoài); norm giống bản đã duyệt 20–35/77, có thể **thấp hơn** lần 5 nếu model
 để ngoài nhiều khoản vì không được đề xuất thuật ngữ; Điều 16 vẫn sai nghĩa (lược đồ không sửa cách đọc); 2,5–3,5 giờ.
 Lược đồ đóng chỉ dùng được khi bảng thuật ngữ đã đủ; với văn bản mới, bảng phải được duyệt trước (như 91/2025/QH15).
+
+**Kết quả lần 7** (2026-12-11, một đợt):
+
+| Chỉ số | Lần 4 | Lần 5 | **Lần 7** (lược đồ v4 đóng) |
+|---|---|---|---|
+| JSON đọc được | 15/15 | 14/15 | **15/15** |
+| Qua `check` | 8/15 | 9/15 | **15/15** (14 điều ngay vòng đầu; Điều 13 sau một vòng) |
+| Norm giống bản đã duyệt | 13/77 | 24/77 | **26/77** (Điều 5: 10/19; 32: 7/8; 10: 5/6; 33: 2/6) |
+| Khoản để ngoài (`not_encoded`) | | | 9 |
+| Thời gian | 196 phút | 219 phút | **103 phút** |
+
+Dự đoán đúng: JSON 15/15, qua `check` ≥ 12/15, norm giống trong 20–35, Điều 16 vẫn sai nghĩa, không để ngoài quá nhiều (9 mục).
+Sai: thời gian (103 phút, nhanh hơn dự đoán 2,5–3,5 giờ: không còn vòng sửa dài, câu trả lời có giới hạn độ dài).
+
+**Qua `check` không có nghĩa là đúng.** Lược đồ đóng xóa hết lỗi hình thức, nên phần còn lại lộ rõ là lỗi **cách đọc**:
+- Tính chất (cấm / bắt buộc / được phép) sai nhiều: Điều 12, 14, 15, 16, 17, 18 phần lớn hay toàn bộ là `obligation`, trong
+  khi bản đã duyệt là `prohibition` (Điều 15: 4 cấm + 4 được phép). Đây là cùng lỗi «phải đáp ứng điều kiện X để làm Y» thành
+  «bắt buộc làm Y» như Điều 16 ở mọi lần; quy tắc E không đủ.
+- Điều 19: 6 norm đúng tính chất và hành vi nhưng mỗi norm lấy điều kiện là «HOẶC» của mọi loại địa điểm, thay vì đúng loại
+  địa điểm của khoản mình: 0/6 giống (lần 5: 5/6).
+
+Kết luận: với lược đồ v4, Qwen3.5-9B trên máy cho bản nháp **đúng hình thức** ở mọi điều, nhanh gấp đôi, nhưng **sai nghĩa** ở
+khoảng một nửa số điều. Chưa đạt ngưỡng cách dịch mặc định (độ giống 26/77 < 40/77). Việc của người duyệt vẫn là đọc nghĩa
+(phiếu có câu đọc lại, B4). Bước tiếp theo hợp lý là đo một model lớn hơn với cùng lược đồ v4 (OpenRouter, đã viết sẵn).
