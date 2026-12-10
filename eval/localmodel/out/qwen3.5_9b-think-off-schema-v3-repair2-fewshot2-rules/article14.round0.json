@@ -1,0 +1,52 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 14,
+  "norms": [
+    {
+      "id": "14.1",
+      "modality": "obligation",
+      "act": "tai_tro_bang_san_pham_ruou_bia",
+      "condition": {"not": {"sit": "tai_tro_bang_san_pham_ruou_bia"}},
+      "exceptions": [],
+      "source": "Điều 14",
+      "quote": "Tổ chức, cá nhân kinh doanh rượu, bia thực hiện tài trợ phải tuân thủ các quy định của pháp luật có liên quan đến việc tài trợ và không được tài trợ bằng sản phẩm rượu, bia.",
+      "references": []
+    },
+    {
+      "id": "14.2",
+      "modality": "obligation",
+      "act": "tai_tro_bang_san_pham_ruou_bia",
+      "condition": {"not": {"sit": "tai_tro_bang_san_pham_ruou_bia"}},
+      "exceptions": [],
+      "source": "Điều 14",
+      "quote": "Tổ chức, cá nhân kinh doanh rượu, bia thực hiện tài trợ phải tuân thủ các quy định của pháp luật có liên quan đến việc tài trợ và không được tài trợ bằng sản phẩm rượu, bia.",
+      "references": []
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 14",
+      "reason": "Đoạn văn bản chỉ nêu một mệnh lệnh duy nhất: 'không được tài trợ bằng sản phẩm rượu, bia'. Mệnh đề đầu tiên ('phải tuân thủ các quy định...') là điều kiện chung áp dụng cho mọi hoạt động tài trợ, không tạo ra một hành vi pháp lý mới cần mã hóa riêng biệt. Do đó, toàn bộ nội dung được mã hóa qua việc cấm hành vi 'tai_tro_bang_san_pham_ruou_bia'."
+    }
+  ],
+  "assumptions": [
+    "Tiêu đề Điều 14 và đoạn văn bản xác định rõ ràng một lệnh cấm đối với việc sử dụng sản phẩm rượu, bia làm vật tài trợ.",
+    "Hành vi 'tai_tro_bang_san_pham_ruou_bia' đã được định nghĩa trong bảng thuật ngữ là hoạt động tài trợ bằng chính sản phẩm rượu, bia (nguồn: Điều 14).",
+    "Điều kiện của mệnh lệnh là phủ định hành vi này (không được làm), do đó sử dụng cấu trúc {'not': {...}}.",
+    "Không có ngoại lệ nào được nêu trong đoạn văn bản này.",
+    "Chữ 'Tổ chức, cá nhân kinh doanh rượu, bia' xác định chủ thể thực hiện hành vi bị cấm, phù hợp với định nghĩa của act 'tai_tro_bang_san_pham_ruou_bia'.",
+    "Không có dẫn chiếu đến các điều khoản khác trong đoạn văn bản này (khác với phần tuân thủ pháp luật chung).",
+    "Ngày hiệu lực được đặt là 2020-01-01 dựa trên thông tin bên ngoài về Luật 44/2019/QH14, không có trong văn bản trích dẫn."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

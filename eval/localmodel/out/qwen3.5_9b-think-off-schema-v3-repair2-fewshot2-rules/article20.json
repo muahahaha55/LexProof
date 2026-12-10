@@ -1,0 +1,119 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 20,
+  "norms": [
+    {
+      "id": "20.1.i",
+      "modality": "prohibition",
+      "act": "ruou_bia_gia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": []
+    },
+    {
+      "id": "20.1.ii",
+      "modality": "prohibition",
+      "act": "ruou_bia_khong_bao_dam_chat_luong",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": []
+    },
+    {
+      "id": "20.1.iii",
+      "modality": "prohibition",
+      "act": "ruou_bia_khong_bao_dam_an_toan_thuc_pham",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": []
+    },
+    {
+      "id": "20.1.iv",
+      "modality": "prohibition",
+      "act": "ruou_bia_nhap_lau",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": []
+    },
+    {
+      "id": "20.1.v",
+      "modality": "prohibition",
+      "act": "ruou_bia_khong_ro_nguon_goc_xuat_xu",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": []
+    },
+    {
+      "id": "20.2",
+      "modality": "obligation",
+      "act": "phoi_hop_tham_gia_voi_co_quan_phong_chong_ruou_bia_gia_nhap_lau",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 20 khoản 2",
+      "quote": "Tổ chức, cá nhân có trách nhiệm phối hợp, tham gia với cơ quan có thẩm quyền trong phòng, chống rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ.",
+      "references": []
+    },
+    {
+      "id": "20.3",
+      "modality": "obligation",
+      "act": "cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 20 khoản 3",
+      "quote": "Bộ Công Thương, Bộ Y tế, trong phạm vi nhiệm vụ, quyền hạn của mình, hướng dẫn việc bổ sung chất chỉ thị màu vào các sản phẩm cồn không dùng trong thực phẩm để phân biệt với cồn thực phẩm và phòng ngừa pha chế rượu từ sản phẩm cồn không được phép dùng trong thực phẩm.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 20 khoản 1 liệt kê 5 loại rượu, bia bị xử lý. Mỗi loại được mã hóa thành một norm riêng với cùng điều kiện 'true' và cùng đoạn trích dẫn nguyên văn.",
+    "Điều 20 khoản 3 đề cập đến việc 'hướng dẫn', đây là nghĩa vụ của Bộ Công Thương và Bộ Y tế, không phải hành vi cấm đối với tổ chức/cá nhân khác. Act được chọn là 'cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan' vì ngữ cảnh là hướng dẫn về hoạt động (bổ sung chất chỉ thị) liên quan đến quản lý kinh doanh rượu, bia.",
+    "Không có các khoản 4 trở lên trong văn bản được cung cấp."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [
+      {
+        "id": "ruou_bia_gia",
+        "gloss": "rượu, bia là hàng giả (nguồn: Điều 5 khoản 12 nhánh (i))",
+        "sources": ["Điều 20 khoản 1"]
+      },
+      {
+        "id": "ruou_bia_khong_bao_dam_chat_luong",
+        "gloss": "rượu, bia không bảo đảm chất lượng (nguồn: Điều 5 khoản 12 nhánh (i))",
+        "sources": ["Điều 20 khoản 1"]
+      },
+      {
+        "id": "ruou_bia_khong_bao_dam_an_toan_thuc_pham",
+        "gloss": "rượu, bia không bảo đảm an toàn thực phẩm (nguồn: Điều 5 khoản 12 nhánh (i))",
+        "sources": ["Điều 20 khoản 1"]
+      },
+      {
+        "id": "ruou_bia_nhap_lau",
+        "gloss": "rượu, bia là hàng nhập lậu (nguồn: Điều 5 khoản 12 nhánh (i))",
+        "sources": ["Điều 20 khoản 1"]
+      },
+      {
+        "id": "ruou_bia_khong_ro_nguon_goc_xuat_xu",
+        "gloss": "rượu, bia không rõ nguồn gốc, xuất xứ (nguồn: Điều 5 khoản 12 nhánh (i))",
+        "sources": ["Điều 20 khoản 1"]
+      }
+    ],
+    "atoms": []
+  }
+}

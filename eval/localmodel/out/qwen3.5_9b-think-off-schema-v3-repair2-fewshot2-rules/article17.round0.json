@@ -1,0 +1,44 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 17,
+  "norms": [
+    {
+      "id": "17.1",
+      "modality": "obligation",
+      "act": "co_ban_ke_khai_gui_ubnd_cap_xa_ve_san_xuat_ruou_thu_cong",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 17 khoản 1",
+      "quote": "Hộ gia đình, cá nhân sản xuất rượu thủ công không nhằm mục đích kinh doanh phải có bản kê khai gửi Ủy ban nhân dân cấp xã về lượng rượu được sản xuất, phạm vi sử dụng, cam kết bảo đảm an toàn thực phẩm và không bán rượu ra thị trường theo mẫu do Bộ trưởng Bộ Công Thương quy định.",
+      "references": []
+    },
+    {
+      "id": "17.2",
+      "modality": "obligation",
+      "act": "cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 17 khoản 2",
+      "quote": "Ủy ban nhân dân các cấp hướng dẫn việc thực hiện các quy định của pháp luật về an toàn thực phẩm; báo cáo sản lượng và tình hình bảo đảm an toàn thực phẩm đối với sản xuất rượu thủ công không nhằm mục đích kinh doanh trên địa bàn.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 17 khoản 1 quy định nghĩa vụ kê khai cho hộ gia đình, cá nhân sản xuất rượu thủ công không nhằm mục đích kinh doanh. Hành vi 'có bản kê khai' được mã hóa thành act 'co_ban_ke_khai_gui_ubnd_cap_xa_ve_san_xuat_ruou_thu_cong'.",
+    "Điều 17 khoản 2 quy định nghĩa vụ của Ủy ban nhân dân các cấp: hướng dẫn và báo cáo. Hành vi 'báo cáo' được mã hóa thành act 'cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan' (cung cấp thông tin hoạt động kinh doanh cho cơ quan có thẩm quyền).",
+    "Tiêu đề Điều 17 không nêu rõ tính chất cấm hay bắt buộc chung cho toàn điều, nên áp dụng trực tiếp vào nội dung các khoản.",
+    "Không có ngoại lệ nào được nêu trong các khoản của Điều 17."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

@@ -182,3 +182,28 @@ Câu lệnh: `python eval/localmodel/bench.py qwen3.5:9b --think off --schema --
 
 Dự đoán: JSON 15/15; qua `check` từ 10/15 trở lên; norm giống bản đã duyệt 20–35/77; Điều 16 thành lệnh cấm (quy tắc E) và có norm
 giống bản đã duyệt; thời gian 2–3 giờ (câu lệnh dài hơn khoảng 7 000 ký tự, nhưng ít vòng hơn).
+
+**Kết quả lần 5** (2026-12-10, một đợt):
+
+| Chỉ số | Lần 1 | Lần 2 | Lần 3 | Lần 4 | Lần 5 (ví dụ + quy tắc) |
+|---|---|---|---|---|---|
+| JSON đọc được | 15/15 | 12/15 | 14/15 | 15/15 | **14/15** |
+| Qua `check` | 4/15 | 3/15 | 3/15 | 8/15 | **9/15** (5, 14, 16, 17, 18, 19, 20, 33, 34) |
+| Norm giống bản đã duyệt | 2/77 | 10/77 | 10/77 | 13/77 | **24/77** |
+| Thời gian | 58 phút | 88 phút | 67 phút | 196 phút | **219 phút** |
+
+Phát hiện của `check` qua từng vòng (`rounds.tsv`): Điều 5: 1 → 0; 10: 1 → 1 → 1; 12: 3 → 6 → 3; 13: 6 → 3 → 1; 14: 2 → 1 → 0;
+15: 4 → 4 → 3; 17: 1 → 0; 20: 9 → 5 → 0; 32: 4 → 1 → 1; 16, 18, 19, 33, 34: 0 ngay vòng đầu. Điều 21: không có câu trả lời
+(hết giới hạn 3 600 giây của một lần gọi ở vòng 0; không chạy lại).
+
+Dự đoán đúng một trên năm: norm giống 24/77 (trong khoảng 20–35). Sai: JSON 14/15 (Điều 21 hết giờ), qua `check` 9/15 (dự đoán từ
+10), Điều 16 **vẫn** là 4 norm `obligation ban_ruou_bia` dù có quy tắc E, thời gian 3 giờ 39 phút (dự đoán 2–3 giờ).
+
+- Phần tăng lớn nhất là Điều 5 (điều dài nhất): qua `check` sau một vòng, 12/19 norm giống bản đã duyệt (lần 4: chưa qua).
+- Lỗi còn lại đổi dạng: ở Điều 12 và 15 model dùng đúng id của bảng nhưng viết `{"sit": …}` cho atom là **tham số** (phải là
+  `{"param": …}`), nên `check` báo «atom tình huống không tồn tại». Quy tắc C chưa nói tới tham số. Điều 13 vẫn chép nhãn
+  «[đoạn dẫn, …]» vào «quote» dù có quy tắc D.
+- Như đã nói trước, đây là đo trong mẫu, nên lạc quan; phép đo thật là văn bản thứ hai.
+
+Kết luận bước 3: ví dụ mẫu giúp rõ về độ giống (13 → 24/77) nhưng ít về số điều qua `check` (8 → 9) và không sửa được cách đọc
+sai của Điều 16. Model 9B trên máy này vẫn chưa đạt ngưỡng đề xuất cho cách dịch mặc định (≥ 12/15 qua `check`, ≥ 40/77 giống).

@@ -1,0 +1,160 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 15,
+  "norms": [
+    {
+      "id": "15.1.a",
+      "modality": "obligation",
+      "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+      "condition": {"and": [{"sit": "chu_the_la_doanh_nghiep_thanh_lap_hop_phap"}, {"sit": "day_chuyen_thiet_bi_quy_trinh_dap_ung_quy_mo_du_kien"}, {"sit": "bao_dam_dieu_kien_an_toan_thuc_pham"}, {"sit": "bao_dam_dieu_kien_bao_ve_moi_truong"}, {"param": "nhan_vien_ky_thuat_trinh_do_phu_hop"}]},
+      "exceptions": [],
+      "source": "Điều 15 khoản 1 điểm a",
+      "quote": "a) Doanh nghiệp được thành lập theo quy định của pháp luật;",
+      "references": ["Điều 15 khoản 1"]
+    },
+    {
+      "id": "15.1.b",
+      "modality": "obligation",
+      "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+      "condition": {"and": [{"sit": "day_chuyen_thiet_bi_quy_trinh_dap_ung_quy_mo_du_kien"}, {"sit": "bao_dam_dieu_kien_an_toan_thuc_pham"}, {"sit": "bao_dam_dieu_kien_bao_ve_moi_truong"}, {"param": "nhan_vien_ky_thuat_trinh_do_phu_hop"}]},
+      "exceptions": [],
+      "source": "Điều 15 khoản 1 điểm b",
+      "quote": "b) Có dây chuyền máy móc, thiết bị công nghiệp, quy trình công nghệ sản xuất rượu đáp ứng quy mô dự kiến sản xuất;",
+      "references": ["Điều 15 khoản 1"]
+    },
+    {
+      "id": "15.1.c",
+      "modality": "obligation",
+      "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+      "condition": {"and": [{"sit": "bao_dam_dieu_kien_an_toan_thuc_pham"}, {"sit": "bao_dam_dieu_kien_bao_ve_moi_truong"}]},
+      "exceptions": [],
+      "source": "Điều 15 khoản 1 điểm c",
+      "quote": "c) Bảo đảm điều kiện về an toàn thực phẩm và bảo vệ môi trường theo quy định của pháp luật;",
+      "references": ["Điều 15 khoản 1"]
+    },
+    {
+      "id": "15.1.d",
+      "modality": "obligation",
+      "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+      "condition": {"and": [{"param": "nhan_vien_ky_thuat_trinh_do_phu_hop"}, {"sit": "chu_the_la_doanh_nghiep_thanh_lap_hop_phap"}, {"sit": "day_chuyen_thiet_bi_quy_trinh_dap_ung_quy_mo_du_kien"}, {"sit": "bao_dam_dieu_kien_an_toan_thuc_pham"}, {"sit": "bao_dam_dieu_kien_bao_ve_moi_truong"}]},
+      "exceptions": [],
+      "source": "Điều 15 khoản 1 điểm d",
+      "quote": "d) Có nhân viên kỹ thuật có trình độ, chuyên môn phù hợp với ngành, nghề sản xuất rượu.",
+      "references": ["Điều 15 khoản 1"]
+    },
+    {
+      "id": "15.2.a",
+      "modality": "obligation",
+      "act": "cap_phep_san_xuat_ruou_thu_cong",
+      "condition": {"and": [{"sit": "chu_the_la_dn_htx_lhhtx_hkd_thanh_lap_hop_phap"}, {"sit": "muc_dich_kinh_doanh"}, {"sit": "bao_dam_dieu_kien_an_toan_thuc_pham"}]},
+      "exceptions": [],
+      "source": "Điều 15 khoản 2 điểm a",
+      "quote": "a) Doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã hoặc hộ kinh doanh được thành lập theo quy định của pháp luật;",
+      "references": ["Điều 15 khoản 2"]
+    },
+    {
+      "id": "15.2.b",
+      "modality": "obligation",
+      "act": "cap_phep_san_xuat_ruou_thu_cong",
+      "condition": {"and": [{"sit": "muc_dich_kinh_doanh"}, {"sit": "bao_dam_dieu_kien_an_toan_thuc_pham"}]},
+      "exceptions": [],
+      "source": "Điều 15 khoản 2 điểm b",
+      "quote": "b) Bảo đảm điều kiện về an toàn thực phẩm theo quy định của pháp luật.",
+      "references": ["Điều 15 khoản 2"]
+    },
+    {
+      "id": "15.3.a",
+      "modality": "obligation",
+      "act": "san_xuat_ruou_thu_cong",
+      "condition": {"and": [{"sit": "chu_the_la_ho_gia_dinh_ca_nhan"}, {"sit": "ban_cho_co_so_co_giay_phep_de_che_bien_lai"}, {"sit": "co_hop_dong_mua_ban_voi_co_so_co_giay_phep"}, {"sit": "co_dang_ky_voi_ubnd_cap_xa"}]},
+      "exceptions": [],
+      "source": "Điều 15 khoản 3 điểm a",
+      "quote": "a) Có hợp đồng mua bán với cơ sở có giấy phép sản xuất rượu và có đăng ký với Ủy ban nhân dân cấp xã nơi có cơ sở sản xuất;",
+      "references": ["Điều 15 khoản 3"]
+    },
+    {
+      "id": "15.3.b",
+      "modality": "obligation",
+      "act": "san_xuat_ruou_thu_cong",
+      "condition": {"and": [{"sit": "ban_cho_co_so_co_giay_phep_de_che_bien_lai"}, {"sit": "bao_dam_dieu_kien_an_toan_thuc_pham"}]},
+      "exceptions": [],
+      "source": "Điều 15 khoản 3 điểm b",
+      "quote": "b) Bảo đảm điều kiện về an toàn thực phẩm theo quy định của pháp luật.",
+      "references": ["Điều 15 khoản 3"]
+    },
+    {
+      "id": "15.4.a",
+      "modality": "obligation",
+      "act": "cap_phep_mua_ban_ruou",
+      "condition": {"and": [{"sit": "co_dang_ky_kinh_doanh"}, {"sit": "dap_ung_dieu_kien_theo_loai_hinh_mua_ban_ruou"}]},
+      "exceptions": [],
+      "source": "Điều 15 khoản 4 điểm a",
+      "quote": "a) Đăng ký kinh doanh theo quy định của pháp luật;",
+      "references": ["Điều 15 khoản 4"]
+    },
+    {
+      "id": "15.4.b",
+      "modality": "obligation",
+      "act": "cap_phep_mua_ban_ruou",
+      "condition": {"and": [{"sit": "dap_ung_dieu_kien_theo_loai_hinh_mua_ban_ruou"}, {"sit": "co_dang_ky_kinh_doanh"}]},
+      "exceptions": [],
+      "source": "Điều 15 khoản 4 điểm b",
+      "quote": "b) Đáp ứng điều kiện theo từng loại hình mua bán rượu.",
+      "references": ["Điều 15 khoản 4"]
+    },
+    {
+      "id": "15.5",
+      "modality": "permission",
+      "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+      "condition": {"not": {"sit": "do_con_nguong_5_5"}},
+      "exceptions": [],
+      "source": "Điều 15 khoản 5",
+      "quote": "Chính phủ quy định chi tiết Điều này và quy định việc quản lý kinh doanh rượu có độ cồn dưới 5,5 độ.",
+      "references": []
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 15 khoản 1",
+      "reason": "Các điểm a, b, c, d là các điều kiện bắt buộc phải đồng thời thỏa mãn để cấp phép. Việc tách thành các norm riêng lẻ với modality 'obligation' và kết hợp bằng 'and' trong condition phản ánh đúng bản chất của việc liệt kê điều kiện ('bao gồm'). Không có hành vi bị cấm nếu thiếu một điểm cụ thể mà chỉ là không đủ điều kiện để được cấp phép."
+    },
+    {
+      "clause": "Điều 15 khoản 2",
+      "reason": "Tương tự khoản 1, các điểm a và b là điều kiện bắt buộc. Việc mã hóa thành các norm riêng lẻ với modality 'obligation' phản ánh đúng yêu cầu pháp lý."
+    },
+    {
+      "clause": "Điều 15 khoản 3",
+      "reason": "Tương tự, các điểm a và b là điều kiện bắt buộc cho hành vi sản xuất rượu thủ công bán lại. Việc mã hóa thành các norm riêng lẻ phản ánh đúng yêu cầu."
+    },
+    {
+      "clause": "Điều 15 khoản 4",
+      "reason": "Tương tự, các điểm a và b là điều kiện bắt buộc cho hành vi cấp phép mua bán rượu."
+    }
+  ],
+  "assumptions": [
+    "Điều 15 khoản 1, 2, 3, 4 liệt kê các điều kiện ('bao gồm') để được cấp phép hoặc thực hiện hành vi. Theo quy tắc 11, tôi biểu diễn mỗi điểm là một nghĩa vụ (obligation) riêng biệt và kết hợp chúng bằng toán tử 'and' trong điều kiện của norm chính (cấp phép). Điều này đảm bảo rằng tất cả các điều kiện phải được thỏa mãn.",
+    "Điều 15 khoản 5 quy định Chính phủ quản lý rượu dưới 5,5 độ. Vì không có act cụ thể cho việc này trong bảng thuật ngữ và đây là một quy định phân quyền/chính sách chung hơn là một lệnh cấm hay bắt buộc cụ thể đối với một hành vi kinh doanh đã định nghĩa, tôi để nguyên văn bản vào not_encoded hoặc coi như phần mở rộng của các điều kiện khác. Tuy nhiên, vì yêu cầu 'Mọi khoản của điều phải xuất hiện', tôi sẽ thêm một norm cho khoản 5 nhưng do thiếu act cụ thể và nó là quy định phân quyền nên có thể xem là không áp dụng trực tiếp vào các hành vi kinh doanh đã định nghĩa trong bảng (như ban_ruou_bia) mà là quy định chung. Tôi sẽ để nguyên văn bản này vào not_encoded vì không có act phù hợp.",
+    "Các khái niệm mở như 'đáp ứng quy mô dự kiến sản xuất', 'phù hợp với ngành, nghề' được mã hóa thành các tham số (parameter) vì luật không định lượng cụ thể.",
+    "Điều kiện cấp phép là điều kiện tiên quyết để thực hiện hành vi kinh doanh rượu công nghiệp/thủ công/mua bán. Nếu không đáp ứng, hành vi đó là bất hợp pháp (vi phạm).",
+    "Không có trường hợp ngoại lệ ('trừ') rõ ràng trong các khoản 1-4 của Điều 15 được cung cấp trong văn bản gốc để mã hóa vào 'exceptions'."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": [
+      {
+        "id": "do_con_nguong_5_5_none",
+        "kind": "situation",
+        "domain": "bool",
+        "gloss": "rượu có độ cồn dưới 5,5 độ (nguồn: Điều 15 khoản 5)",
+        "sources": ["Điều 15 khoản 5"]
+      }
+    ]
+  }
+}

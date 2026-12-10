@@ -1,0 +1,45 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 18,
+  "norms": [
+    {
+      "id": "18.1",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "not": {
+          "and": [
+            {"sit": "ruou_bia_khong_bao_dam_tieu_chuan_quy_chuan_ky_thuat"},
+            {"sit": "ruou_bia_khong_bao_dam_chat_luong"},
+            {"sit": "ruou_bia_khong_bao_dam_an_toan_thuc_pham"}
+          ]
+        }
+      },
+      "exceptions": [],
+      "source": "Điều 18",
+      "quote": "Rượu, bia được kinh doanh, lưu hành tại Việt Nam phải bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng sản phẩm, hàng hóa và an toàn thực phẩm theo quy định của pháp luật.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Tiêu đề Điều 18 «Bảo đảm chất lượng, an toàn thực phẩm đối với rượu, bia» xác định tính chất bắt buộc (obligation) của các khoản dưới nó.",
+    "Khoản duy nhất trong Điều 18 được mã hóa thành một nghĩa vụ: khi bán rượu, bia thì phải bảo đảm các tiêu chuẩn nêu trên.",
+    "Các điều kiện «bảo đảm tiêu chuẩn...», «chất lượng...», «an toàn thực phẩm...» được biểu diễn bằng phủ định của các atom tương ứng trong bảng thuật ngữ (ví dụ: `ruou_bia_khong_bao_dam_tieu_chuan_quy_chuan_ky_thuat`).",
+    "Điều kiện tổng hợp là sự kết hợp AND của ba trạng thái không đạt chuẩn; nếu thiếu bất kỳ điều nào thì hành vi bán bị cấm.",
+    "Không có ngoại lệ cụ thể được nêu trong Điều 18, nên mảng `exceptions` rỗng.",
+    "Chữ «theo quy định của pháp luật» trong câu trích dẫn là phần nguyên văn, không tách ra làm tham chiếu đến văn bản khác vì nội dung cụ thể nằm ở văn bản dưới luật (không có trong phạm vi mã hóa này).",
+    "Không sử dụng các act khác như `cung_cap_ruou_bia` hay `khuyen_mai_ruou_bia` cho điều này vì Điều 18 chỉ áp dụng cho hành vi «được kinh doanh, lưu hành» (tương đương bán) và tập trung vào chất lượng sản phẩm."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

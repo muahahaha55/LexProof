@@ -1,0 +1,91 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 16,
+  "norms": [
+    {
+      "id": "16.1",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "and": [
+          {"sit": "dap_ung_quy_dinh_dieu_15_khoan_4_5_va_dieu_18"},
+          {"sit": "dap_ung_dieu_kien_phap_luat_thuong_mai_dien_tu"},
+          {"sit": "thuc_hien_bien_phap_ngan_nguoi_chua_du_18_tiep_can_mua_ruou_bia"}
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 16 khoản 1",
+      "quote": "Đáp ứng quy định tại khoản 4, khoản 5 Điều 15 và Điều 18 của Luật này.",
+      "references": ["Điều 16 khoản 3"]
+    },
+    {
+      "id": "16.2",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "and": [
+          {"sit": "dap_ung_dieu_kien_phap_luat_thuong_mai_dien_tu"},"true"
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 16 khoản 2",
+      "quote": "Đáp ứng điều kiện theo quy định của pháp luật về thương mại điện tử.",
+      "references": []
+    },
+    {
+      "id": "16.3",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "and": [
+          {"sit": "thuc_hien_bien_phap_ngan_nguoi_chua_du_18_tiep_can_mua_ruou_bia"},"true"
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 16 khoản 3",
+      "quote": "Thực hiện biện pháp theo quy định của Chính phủ để ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia.",
+      "references": []
+    },
+    {
+      "id": "16.4",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "and": [
+          {"sit": "ap_dung_thanh_toan_khong_dung_tien_mat"},"true"
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 16 khoản 4",
+      "quote": "Áp dụng hình thức thanh toán không dùng tiền mặt.",
+      "references": []
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 16 tiêu đề",
+      "reason": "Tiêu đề xác định phạm vi áp dụng cho các khoản dưới, đã được phản ánh qua việc mã hóa hành vi 'ban_ruou_bia' với các điều kiện cụ thể trong từng khoản."
+    }
+  ],
+  "assumptions": [
+    "Điều 16 quy định các điều kiện bắt buộc để thực hiện hành vi 'bán rượu, bia' theo hình thức thương mại điện tử.",
+    "Khoản 1 yêu cầu đáp ứng đồng thời ba điều kiện: (i) Điều 15 khoản 4, 5 và Điều 18; (ii) Điều 16 khoản 2; (iii) Điều 16 khoản 3. Tôi đã mã hóa các điều kiện này thành các atom 'situation' tương ứng trong bảng thuật ngữ.",
+    "Khoản 2 yêu cầu đáp ứng điều kiện pháp luật về thương mại điện tử. Đây là nội dung do văn bản khác quy định, nên tôi sử dụng atom 'dap_ung_dieu_kien_phap_luat_thuong_mai_dien_tu' đã có sẵn trong bảng.",
+    "Khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi. Tôi sử dụng atom 'thuc_hien_bien_phap_ngan_nguoi_chua_du_18_tiep_can_mua_ruou_bia' để biểu diễn điều kiện này.",
+    "Khoản 4 yêu cầu áp dụng thanh toán không dùng tiền mặt. Tôi sử dụng atom 'ap_dung_thanh_toan_khong_dung_tien_mat'.",
+    "Mặc dù Điều 16 khoản 2 và khoản 3 có vẻ là các điều kiện riêng biệt, nhưng trong thực tế, một cơ sở bán rượu bia thương mại điện tử phải đáp ứng tất cả các điều kiện của Điều 16. Tuy nhiên, để tuân thủ yêu cầu 'chỉ dùng chữ dưới đây' và không suy diễn thêm, tôi mã hóa từng khoản như một nghĩa vụ độc lập gắn với hành vi 'ban_ruou_bia'.",
+    "Các tham chiếu đến 'pháp luật về thương mại điện tử' và 'Chính phủ quy định' là văn bản khác nên không đưa vào trường 'references' mà để trong 'assumptions' hoặc bỏ qua theo quy tắc 10.",
+    "Không có hành vi nào bị cấm trực tiếp trong Điều 16, chỉ có các điều kiện bắt buộc để được phép bán rượu bia thương mại điện tử. Do đó, phương thức là 'obligation' (nghĩa vụ phải đáp ứng điều kiện) chứ không phải 'prohibition'."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}
