@@ -138,7 +138,7 @@ bằng chứng hiện có, và **giới hạn** của bằng chứng đó.
 
 | # | Bằng chứng | Trạng thái |
 |---|---|---|
-| G2.1 | Người duyệt phê duyệt là cổng **duy nhất** vào `Laws` ([ADR-0011](decisions/0011-trust-boundary-human-approval.md)) | Planned *(hiện là quy ước, không cưỡng chế)* |
+| G2.1 | Người duyệt phê duyệt là cổng **duy nhất** vào `Laws` ([ADR-0011](decisions/0011-trust-boundary-human-approval.md)) | Partial *(2026-12-10, B5: `pipeline/gate.py`, chạy trong CI qua `pipeline/tests/test_gate.py`: module nào ghi `.reviewed` phải liệt kê phiếu; bản dịch và phiếu phải tồn tại, đúng sha256 ghi trong module, qua `promote.sheet_problems`, cùng người duyệt. Module không ghi `.reviewed` là bản nháp, được liệt kê, không bị chặn. Chưa kiểm: norm trong tệp Lean đúng là norm phiếu chấp nhận; ai đánh dấu. Công cụ Python, ngoài biên tin cậy)* |
 | G2.2 | Dịch ngược tiếng Việt để đối chiếu song song (FR5) | Partial *(2026-12-10: phiếu duyệt có mục «1a. Đọc lại từng norm bằng lời», câu ghép tất định từ norm và giải thích của bảng thuật ngữ, `promote.sentence`, hướng A của [ADR-0019](decisions/0019-back-translation-renderer.md); viết bằng Python, ngoài biên tin cậy; ADR-0019 vẫn Proposed)* |
 | G2.3 | Ca kiểm thử chuyên gia, tỉ lệ đạt trước/sau duyệt (FR12, N4) | Partial *(bộ ca và phiếu mù đã có; chưa có nhãn độc lập)* |
 | G2.4 | `Norm` là **dữ liệu**, in được và so sánh được, nên duyệt được bằng mắt ([ADR-0002](decisions/0002-cond-syntax-tree-option-eval.md)) | Implemented |

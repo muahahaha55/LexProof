@@ -204,6 +204,13 @@ python pipeline/report.py --print-module-sha256   # mã để ghi vào mục 3 c
 python pipeline/report.py --print-sheet-hashes   # cả hai dòng mã (mô-đun và tệp ca thử) cho mục 3
 ```
 
+Cổng duyệt (G2.1): mọi module `LexProof/Laws/` ghi `.reviewed` phải trỏ tới phiếu đầy đủ, khớp sha256. Chạy tay, hoặc để CI chạy
+qua `pipeline/tests/test_gate.py`:
+
+```powershell
+python pipeline/gate.py
+```
+
 Bước dịch dán tay (ADR-0024):
 
 ```powershell

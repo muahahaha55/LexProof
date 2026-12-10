@@ -54,7 +54,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 | B2 | Văn bản thứ hai cho Level 1: một luật có nhiều quyền, nghĩa vụ (quyết định Q5 ngày 27/11, chưa chọn). AI đề xuất 3 ứng viên kèm số norm cho phép/bắt buộc ước tính; bạn chọn (P9) | đã chọn, đã tải bản Công báo, đã tách điều khoản | 🟡 2026-12-10: chọn Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 (39 điều); đã tải bản Công báo (PDF, .doc, khớp chữ), đã tách (`data/segmented/91-2025-QH15.json`, S1–S5 đạt), ghi ở `data/README.md`. Bảng thuật ngữ nháp của AI (`data/glossary/91-2025-QH15.json`: 33 act, 46 atom, đều «proposed»), phiếu `docs/review/duyet-bang-thuat-ngu-91-2025-QH15.md` chờ Phong duyệt. Còn: duyệt bảng, dịch, duyệt norm |
 | B3 | Điểm mù tên hành vi: danh mục hành vi (D49) và đề xuất cạnh kéo theo cho mọi cặp hành vi gần nghĩa; đo lại trên mutant M7a, M7b | số mutant M7 bị bắt trước/sau, có cạnh chờ duyệt | ⬜ |
 | B4 | Dịch ngược tiếng Việt từ norm để người duyệt đối chiếu (FR5, G2.2 đang Open) | phiếu duyệt in câu dịch ngược cạnh chữ luật | ✅ 2026-12-10: mục «1a. Đọc lại từng norm bằng lời» trên phiếu duyệt (`promote.sentence`, tất định, dùng giải thích của bảng thuật ngữ); 2 test |
-| B5 | Cổng duyệt cưỡng chế (G2.1): `promote` từ chối norm không có phiếu đã duyệt khớp sha256 | test chứng tỏ bản chưa duyệt bị từ chối | ⬜ |
+| B5 | Cổng duyệt cưỡng chế (G2.1): `promote` từ chối norm không có phiếu đã duyệt khớp sha256 | test chứng tỏ bản chưa duyệt bị từ chối | ✅ 2026-12-10: `pipeline/gate.py` (chạy trong CI qua test); 16 module ghi «đã duyệt» đều đạt; 3 test (module tự ghi «đã duyệt» không có phiếu, bản dịch đổi, người duyệt khác: đều bị từ chối) |
 | B6 | ADR-0038 (sửa (b), (c)): làm sau B2, khi có xung đột thật để sửa | — | ⏸ P8 |
 
 ## Người phụ trách dự án
@@ -95,6 +95,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 
 ## Nhật ký
 
+- 2026-12-10: B5 xong: cổng duyệt kiểm trên chính `LexProof/Laws/` (không chỉ lúc `promote`), chạy trong CI. G2.1 Planned → Partial.
 - 2026-12-10: B4 xong: phiếu duyệt norm đọc lại mỗi norm thành câu tiếng Việt từ giải thích của bảng thuật ngữ (không LLM). G2.2 Open → Partial.
 - 2026-12-10: P4: gộp `level2-corpus` vào `main` (fast-forward, 45 commit, không cần commit gộp). Phong làm việc từ `main`.
 - 2026-12-10: W2 lần 5 (ví dụ mẫu + quy tắc): qua `check` 8 → 9/15, norm giống 13 → 24/77, 219 phút; Điều 21 hết giờ; Điều 16 vẫn sai nghĩa. Đo trong mẫu, lạc quan.
