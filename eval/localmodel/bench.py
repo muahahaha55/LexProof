@@ -59,11 +59,15 @@ def main(argv=None):
     ap.add_argument("--schema", action="store_true", help="constrained decoding with the JSON Schema of outschema.py")
     ap.add_argument("--label", default="", help="appended to the mode, e.g. «v2» for a new schema version")
     ap.add_argument("--repair", type=int, default=0, help="rounds of «here is what check said, fix it» (step 2)")
+    ap.add_argument("--fewshot", type=int, default=0, help="reviewed translations of other articles in the prompt (step 3)")
+    ap.add_argument("--rules", action="store_true", help="the «common errors» rules of localmodel.STEP3_RULES (step 3)")
     a = ap.parse_args(argv)
     seg = T.load_segmented(DOC)
+    accepted = {n: json.load(open(os.path.join(ROOT, "eval", "translate", f + ".llm.json"), encoding="utf-8"))
+                for n, f in ACCEPTED.items()}
     G, g, rel = T.load_glossary(DOC)
     think = None if a.think is None else a.think == "on"
-    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "") + ("-" + a.label if a.label else "") + ("-repair%d" % a.repair if a.repair else "")
+    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "") + ("-" + a.label if a.label else "") + ("-repair%d" % a.repair if a.repair else "") + ("-fewshot%d" % a.fewshot if a.fewshot else "") + ("-rules" if a.rules else "")
     out_dir = os.path.join(HERE, "out", re.sub(r"[^\w.-]", "_", a.model) + tag)
     os.makedirs(out_dir, exist_ok=True)
     res_path = os.path.join(HERE, "results.tsv")
@@ -73,6 +77,12 @@ def main(argv=None):
             res.write("date\tmodel\tmode\tarticle\tseconds\tjson_ok\tcheck_findings\tnorms\taccepted_norms\tsame_strict\tsame_relaxed\n")
         for n in [int(x) for x in a.articles.split(",")]:
             prompt = T.make_prompt(seg, n, None if a.plain else (g, rel))
+            if a.rules:
+                prompt += "\n" + LM.STEP3_RULES
+            if a.fewshot:
+                block, picks = LM.examples_block(seg, accepted, n, a.fewshot)
+                assert n not in picks
+                prompt += "\n" + block
             t0 = time.time()
             history = []
             try:

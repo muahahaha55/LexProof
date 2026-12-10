@@ -35,6 +35,7 @@ import segment as SEG       # noqa: E402
 import translate as T       # noqa: E402
 import run as RUN           # noqa: E402
 import localmodel as LM     # noqa: E402
+import outschema as OS      # noqa: E402
 import promote as P         # noqa: E402
 
 ROOT = T.ROOT
@@ -247,18 +248,17 @@ def log_event(slug, ev):
         f.write(json.dumps(ev, ensure_ascii=False) + "\n")
 
 
-def save_translation(slug, n, text, origin):
-    """Parse, fix the fields the web form owns, check. Returns (findings, path or None)."""
-    meta = load_meta(slug)
+def answer_findings(meta, n, text):
+    """(data or None, findings) of an answer: the JSON read leniently, the fields the web form owns, then `check`.
+    The same list is shown to the reviewer and fed back to the model in the repair loop."""
     text = text.strip()
     m = re.search(r"\{.*\}", text, re.S)          # tolerate ``` fences or a sentence around the JSON
     try:
         data = json.loads(m.group(0) if m else text)
     except ValueError as e:
-        log_event(slug, {"article": n, "origin": origin, "event": "invalid-json"})
-        return ["không đọc được JSON: %s" % e], None
+        return None, ["không đọc được JSON (có thể bị cắt): %s" % e]
     if not isinstance(data, dict):
-        return ["JSON phải là một đối tượng"], None
+        return None, ["JSON phải là một đối tượng"]
     findings = []
     for k, v in (("doc_id", meta["doc_id"]), ("article", n), ("doc_type", meta["doc_type"]), ("effective", meta["effective"])):
         if data.get(k) != v:
@@ -268,6 +268,15 @@ def save_translation(slug, n, text, origin):
             findings = T.check(data)
         except (AttributeError, KeyError, TypeError) as e:
             findings = ["tệp không đúng lược đồ: %r" % e]
+    return data, findings
+
+
+def save_translation(slug, n, text, origin):
+    """Parse, fix the fields the web form owns, check. Returns (findings, path or None)."""
+    data, findings = answer_findings(load_meta(slug), n, text)
+    if data is None:
+        log_event(slug, {"article": n, "origin": origin, "event": "invalid-json"})
+        return findings, None
     raw = json.dumps(data, ensure_ascii=False, indent=1) + "\n"
     sha = hashlib.sha256(raw.encode("utf-8")).hexdigest()
     p = translation_path(slug, n)
@@ -322,10 +331,20 @@ def run_lean_job(slug):
     return {"report": rel(rep), "headline": head}
 
 
+MODEL_REPAIR_ROUNDS = 2   # run 4 (eval/localmodel/README.md): no answer improved after the 2nd round
+
+
 def model_job(slug, n, model):
-    answer = LM.generate(model, prompt_for(slug, n))
-    findings, _ = save_translation(slug, n, answer, "ollama:" + model)
-    return {"findings": findings}
+    """Local model with the setting of run 4: JSON Schema v3 (constrained decoding), thinking off, and the repair loop
+    that shows the model the findings of `answer_findings`. The answer is still a draft for review (ADR-0039)."""
+    meta = load_meta(slug)
+    fmt = OS.schema(load_seg(slug), n, meta["doc_id"], meta["doc_type"])
+    answer, history = LM.translate_with_repair(model, prompt_for(slug, n), lambda a: answer_findings(meta, n, a)[1],
+                                               rounds=MODEL_REPAIR_ROUNDS, think=False, fmt=fmt)
+    log_event(slug, {"article": n, "event": "model-rounds", "model": model,
+                     "findings_per_round": [len(fs) for _, fs in history]})
+    findings, _ = save_translation(slug, n, answer, "ollama:%s+schema-v3+repair%d" % (model, MODEL_REPAIR_ROUNDS))
+    return {"findings": findings, "rounds": len(history)}
 
 
 def prompt_for(slug, n):
@@ -609,7 +628,9 @@ def article_page(slug, n, msg=""):
         opts = "".join("<option>%s</option>" % E(x) for x in models)
         body += ('<h2>Cách 2: model chạy trên máy (Ollama)</h2><form method=post action="/d/%s/a/%d/model">'
                  '<select name=model>%s</select> <button>Dịch điều này</button></form>'
-                 '<p class=muted>Chạy trên GPU của máy, mất từ vài chục giây tới vài phút.</p>') % (slug, n, opts)
+                 '<p class=muted>Lược đồ JSON v3 và tối đa %d vòng sửa theo phát hiện của bộ kiểm (cách của lần đo 4). '
+                 'Trên máy GPU 6 GB mất từ 2 tới 40 phút mỗi điều. Kết quả chỉ là bản nháp: phải duyệt từng norm.</p>'
+                 ) % (slug, n, opts, MODEL_REPAIR_ROUNDS)
     else:
         body += "<h2>Cách 2: model chạy trên máy</h2><p class=muted>%s</p>" % E(LM.status())
     return page(art["id"], body)

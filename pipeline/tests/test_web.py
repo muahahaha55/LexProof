@@ -91,6 +91,32 @@ class WebTests(unittest.TestCase):
         findings, _ = W.save_translation(slug, 2, "không phải JSON", "test")
         self.assertTrue(findings)
 
+    def test_model_job_schema_and_repair(self):
+        """The model button uses the run-4 setting: a JSON Schema for this article and the repair loop fed with the
+        findings the reviewer would see; the saved answer is the last one, still a draft."""
+        slug = self.upload("luat.txt", LAW.encode("utf-8"))
+        good = {"doc_id": "1/2027/QH99", "doc_type": "law", "effective": "2027-01-01", "article": 3,
+                "atoms": {"situation": [], "parameters": []}, "norms": [],
+                "not_encoded": [{"clause": "Điều 3", "reason": "hiệu lực, không có norm"}], "assumptions": []}
+        bad = dict(good, effective="2020-01-01")
+        calls = []
+
+        def fake(model, prompt, **kw):
+            calls.append((prompt, kw))
+            return json.dumps(bad if len(calls) == 1 else good, ensure_ascii=False)
+        old = W.LM.generate
+        W.LM.generate = fake
+        try:
+            res = W.model_job(slug, 3, "fake")
+        finally:
+            W.LM.generate = old
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(calls[0][1]["fmt"]["properties"]["article"], {"const": 3})
+        self.assertIs(calls[0][1]["think"], False)
+        self.assertIn("effective", calls[1][0])           # the second prompt shows the finding
+        self.assertEqual(res["findings"], [])
+        self.assertEqual(W.article_status(slug, 3)["findings"], [])
+
     def translated(self):
         slug = self.upload("luat.txt", LAW.encode("utf-8"))
         tr = {"doc_id": "1/2027/QH99", "doc_type": "law", "effective": "2027-01-01", "article": 2,

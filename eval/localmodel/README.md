@@ -164,3 +164,21 @@ quá mức trên 3 giờ, vì mỗi vòng sửa của điều dài mất 6–10 
 Kết luận bước 2: vòng sửa có ích nhưng nhỏ (+3 điều) và chậm. Model 9B chạy trên máy này chưa dùng được làm cách dịch mặc định; bản
 dịch của nó chỉ là bản nháp cho người duyệt. Việc tiếp là bước 3 (ví dụ mẫu và quy tắc từ quyết định của người duyệt), và giới hạn 2
 vòng sửa.
+
+### Lần 5 (ghi trước khi chạy, 2026-12-10): bước 3, ví dụ mẫu và quy tắc «lỗi hay gặp»
+
+Đổi so với lần 4: (a) thêm vào cuối câu lệnh khối quy tắc `localmodel.STEP3_RULES` (A–F); (b) thêm 2 bản dịch đã duyệt của **điều
+khác** làm ví dụ (`localmodel.examples_block`, bỏ chính điều đang dịch: thứ tự ưu tiên Điều 18, 34, 14, 20); (c) vòng sửa tối đa 2
+(lần 4: 3). Đổi (c) không làm lệch so sánh: ở lần 4, kết quả sau vòng 2 trùng kết quả cuối ở cả 15 điều (`rounds.tsv`).
+Lược đồ v3, ngữ cảnh 32 768, nhiệt độ 0, không suy nghĩ: giữ nguyên.
+
+Câu lệnh: `python eval/localmodel/bench.py qwen3.5:9b --think off --schema --label v3 --repair 2 --fewshot 2 --rules`
+
+**Giới hạn phải nói trước:** quy tắc A–D, F viết từ phát hiện của `check` ở lần 4 trên chính 15 điều này; quy tắc E viết từ cách
+đọc của các bản dịch đã duyệt của chính 15 điều này (Điều 16, 18); ví dụ là điều khác nhưng cùng luật. Vì vậy kết quả lần 5 là
+**lạc quan** (đo trong mẫu). Phép đo thật của bước 3 là trên văn bản thứ hai (B2), với tỉ lệ norm người duyệt chấp nhận. Phiếu duyệt
+đã có của Luật 44 không có norm nào bị bác kèm lý do, nên «quy tắc từ quyết định của người duyệt» chưa có nguồn; quy tắc E là cách
+đọc người duyệt đã chấp nhận, không phải lý do bác.
+
+Dự đoán: JSON 15/15; qua `check` từ 10/15 trở lên; norm giống bản đã duyệt 20–35/77; Điều 16 thành lệnh cấm (quy tắc E) và có norm
+giống bản đã duyệt; thời gian 2–3 giờ (câu lệnh dài hơn khoảng 7 000 ký tự, nhưng ít vòng hơn).

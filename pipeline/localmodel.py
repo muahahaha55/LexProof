@@ -71,3 +71,39 @@ def translate_with_repair(model, prompt, findings_of, rounds=3, **kw):
         answer = generate(model, prompt + REPAIR.format(answer=shown, findings="\n".join("- " + f for f in fs[:40])), **kw)
     return answer, history
 
+
+
+# ------------------------------------------------------------------ step 3: worked examples and rules (run 5)
+
+# Written from the errors `check` still reported after run 4 (eval/localmodel/README.md) and from the reading conventions of
+# the reviewed Luật 44 translations. Not from the reviewer's rejection reasons: the reviewed sheets have none.
+STEP3_RULES = """### Lỗi hay gặp, phải tránh
+A. Mọi tên trong «sit» và «param» phải là id của bảng thuật ngữ, hoặc id bạn đã khai trong «glossary_proposals».«atoms» của
+   chính câu trả lời này. Không đặt tên mới ngay trong điều kiện.
+B. Norm áp dụng mọi lúc: «condition» là chuỗi "true". Không viết {"sit": "true"}.
+C. Atom «bool»: viết {"sit": "ten"}, không có «value»; phủ định bằng {"not": {...}}. Atom có nhãn: «value» là đúng một nhãn của nó.
+D. «quote»: chép NGUYÊN VĂN một đoạn liền của chính đơn vị đó, như sau [tham chiếu] ở trên: không chép nhãn [..] hay số «1.», «a)»,
+   không chép chữ của các điểm con, không rút gọn bằng «…», không viết lại.
+E. «X phải bảo đảm / phải đáp ứng Y» khi X là một hoạt động: mã hóa là CẤM X khi thiếu Y (như ví dụ Điều 18). Không mã hóa thành
+   nghĩa vụ phải làm X. «obligation» chỉ cho một việc phải làm tự nó (như ví dụ Điều 34).
+F. Mỗi «id» norm chỉ dùng một lần. Điều có đoạn dẫn thì đoạn dẫn phải có norm hoặc mục «not_encoded» tham chiếu tới điều.
+"""
+
+EXAMPLE_ORDER = (18, 34, 14, 20)   # short reviewed translations: a prohibition from «phải bảo đảm», then obligations
+
+
+def examples_block(seg, accepted, article, k=2):
+    """`k` reviewed translations of OTHER articles (leave-one-out), each with its text as the prompt shows it.
+    `accepted`: {article: parsed reviewed translation}."""
+    picks = [n for n in EXAMPLE_ORDER if n != article and n in accepted][:k]
+    out = ["### Ví dụ đã được người duyệt chấp nhận (điều khác, chỉ để xem cách mã hóa)"]
+    for n in picks:
+        art = next(a for a in seg["articles"] if a["number"] == n)
+        text = ["[%s] %s" % (art["id"], art["title"])]
+        if art["lead_in"]:
+            text.append("[đoạn dẫn, tham chiếu «%s»] %s" % (art["id"], " ".join(art["lead_in"]["text"].split())))
+        for c in art["clauses"]:
+            text.append("[%s] %s" % (c["id"], " ".join(c["text"].split())))
+            text += ["  [%s] %s" % (p["id"], " ".join(p["text"].split())) for p in c["points"]]
+        out += ["", "#### Ví dụ: %s" % art["id"]] + text + ["", json.dumps(accepted[n], ensure_ascii=False)]
+    return "\n".join(out) + "\n", picks
