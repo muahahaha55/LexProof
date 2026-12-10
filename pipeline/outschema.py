@@ -31,13 +31,47 @@ def ref_schema(units):
     return {"enum": units + branches}
 
 
-def schema(seg, article, doc_id, doc_type, glossary_rel=None):
+def unit_quote(seg, ref):
+    """The verbatim text a norm sourced at `ref` may quote (v4): the unit's text without its own number «1.» / «a)»; for a
+    whole article, its lead-in (or its first clause); for a heading, the heading."""
+    import re
+    import translate as T   # noqa: E402
+    r = T.parse_ref(ref)
+    art = next(a for a in seg["articles"] if a["number"] == r["article"])
+    if r["clause"] is None:
+        if r["heading"]:
+            return art["title"]
+        body = art["lead_in"]["text"] if art["lead_in"] else (art["clauses"][0]["text"] if art["clauses"] else art["title"])
+        return re.sub(r"^\d+\.\s*", "", T.norm_ws(body))
+    text = T.unit_text(seg, r)
+    return re.sub(r"^(\d+\.|[a-zđ]\))\s*", "", text)
+
+
+def closed_terms(doc_id):
+    """(act ids, bool situation ids, {enum situation id: labels}, parameter ids) of the live glossary entries."""
+    import translate as T   # noqa: E402
+    _, g, _ = T.load_glossary(doc_id)
+    live = [e for e in g["acts"] + g["atoms"] if e.get("status") != "rejected"]
+    acts = sorted(e["id"] for e in live if "kind" not in e)
+    bools = sorted(e["id"] for e in live if e.get("kind") == "situation" and e["domain"] == "bool")
+    enums = {e["id"]: [b["label"] for b in e["domain"]] for e in live if e.get("kind") == "situation" and e["domain"] != "bool"}
+    params = sorted(e["id"] for e in live if e.get("kind") == "parameter")
+    return acts, bools, enums, params
+
+
+def schema(seg, article, doc_id, doc_type, glossary_rel=None, closed=False):
     """Schema for the answer to `translate.make_prompt` (glossary mode when `glossary_rel` is given).
 
     v2 (after run 2): `references` take only legal units (no «nhánh», no «tiêu đề», as `translate.check` wants), and the
     lists have an upper bound, so a model cannot loop on new norms until the context is full (run 2: three answers cut
     off that way). v3 (after run 3): branches only of existing units; the bound is 2 × units + 2 (v2: 3 × units + 3 let
-    Điều 5 reach 45 norms and run out of context)."""
+    Điều 5 reach 45 norms and run out of context).
+
+    v4 (`closed`, glossary mode only, after run 5): the terms are closed to the glossary. An act is one of its acts; a
+    situation atom is one of its ids, a bool one without «value», an enum one with exactly one of its labels; a
+    parameter is one of its parameter ids (so a parameter can no longer be written as «sit»); no new term may be
+    proposed (a clause that needs one goes to `not_encoded`, fail closed). The quote of a norm is the verbatim text of
+    its source unit (one alternative per unit). These were the remaining `check` findings of runs 4 and 5."""
     import translate as T   # noqa: E402 - local import keeps this module importable alone
     own = ref_schema(article_refs(seg, article))
     anyref = {"enum": T.unit_ids(seg)}
@@ -56,12 +90,30 @@ def schema(seg, article, doc_id, doc_type, glossary_rel=None):
     band = {"type": "object", "properties": {"label": TEXT, "source": own, "note": TEXT}, "required": ["label"],
             "additionalProperties": False}
     domain = {"anyOf": [{"const": "bool"}, {"type": "array", "items": band, "minItems": 2}]}
-    norm = {"type": "object", "additionalProperties": False,
-            "required": ["id", "modality", "act", "condition", "exceptions", "source", "quote", "references"],
-            "properties": {"id": TEXT, "modality": {"enum": ["prohibition", "obligation", "permission"]}, "act": SNAKE,
-                           "condition": {"$ref": "#/$defs/cond"},
-                           "exceptions": {"type": "array", "items": {"$ref": "#/$defs/cond"}},
-                           "source": own, "quote": TEXT, "references": {"type": "array", "items": anyref, "maxItems": 8}}}
+    act = SNAKE
+    if closed:
+        if glossary_rel is None:
+            raise ValueError("lược đồ đóng (v4) chỉ dùng với bảng thuật ngữ")
+        acts, bools, enums, params = closed_terms(doc_id)
+        act = {"enum": acts}
+        sits = [{"type": "object", "properties": {"sit": {"enum": bools}}, "required": ["sit"], "additionalProperties": False}]
+        sits += [{"type": "object", "properties": {"sit": {"const": i}, "value": {"enum": labs}}, "required": ["sit", "value"],
+                  "additionalProperties": False} for i, labs in sorted(enums.items())]
+        cond["anyOf"] = [cond["anyOf"][0]] + sits + [
+            {"type": "object", "properties": {"param": {"enum": params}}, "required": ["param"], "additionalProperties": False}
+        ] + cond["anyOf"][3:]
+
+    def norm_for(src, quote):
+        return {"type": "object", "additionalProperties": False,
+                "required": ["id", "modality", "act", "condition", "exceptions", "source", "quote", "references"],
+                "properties": {"id": TEXT, "modality": {"enum": ["prohibition", "obligation", "permission"]},
+                               "act": {"$ref": "#/$defs/act"}, "condition": {"$ref": "#/$defs/cond"},
+                               "exceptions": {"type": "array", "items": {"$ref": "#/$defs/cond"}},
+                               "source": src, "quote": quote, "references": {"$ref": "#/$defs/refs"}}}
+    if closed:
+        norm = {"anyOf": [norm_for({"const": u}, {"const": unit_quote(seg, u)}) for u in own["enum"]]}
+    else:
+        norm = norm_for(own, TEXT)
     props = {"doc_id": {"const": doc_id}, "doc_type": {"const": doc_type},
              "effective": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}, "article": {"const": article},
              "norms": {"type": "array", "items": norm, "maxItems": cap},
@@ -81,7 +133,12 @@ def schema(seg, article, doc_id, doc_type, glossary_rel=None):
         props["atoms"] = {"type": "object", "additionalProperties": False, "required": ["situation", "parameters"],
                           "properties": {"situation": {"type": "array", "maxItems": 0},
                                          "parameters": {"type": "array", "maxItems": 0}}}
-        props["glossary_proposals"] = {"type": "object", "additionalProperties": False, "required": ["acts", "atoms"],
+        if closed:
+            props["glossary_proposals"] = {"type": "object", "additionalProperties": False, "required": ["acts", "atoms"],
+                                           "properties": {"acts": {"type": "array", "maxItems": 0},
+                                                          "atoms": {"type": "array", "maxItems": 0}}}
+        else:
+            props["glossary_proposals"] = {"type": "object", "additionalProperties": False, "required": ["acts", "atoms"],
                                        "properties": {
             "acts": {"type": "array", "items": {"type": "object", "additionalProperties": False,
                                                 "required": ["id", "gloss", "sources"],
@@ -92,4 +149,5 @@ def schema(seg, article, doc_id, doc_type, glossary_rel=None):
                                                                 "domain": domain, "gloss": TEXT,
                                                                 "sources": {"type": "array", "items": own, "minItems": 1}}}}}}
         required = required[:4] + ["glossary"] + required[4:] + ["glossary_proposals"]
-    return {"type": "object", "$defs": {"cond": cond}, "properties": props, "required": required, "additionalProperties": False}
+    defs = {"cond": cond, "act": act, "refs": {"type": "array", "items": anyref, "maxItems": 8}}
+    return {"type": "object", "$defs": defs, "properties": props, "required": required, "additionalProperties": False}

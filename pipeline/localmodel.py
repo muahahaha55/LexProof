@@ -93,12 +93,18 @@ def spent():
     return sum(u["cost"] or 0 for u in USAGE)
 
 
+# Upper bound on the answer length (tokens). The longest reviewed translation (Điều 5) is about 8 000 tokens; without a
+# bound a looping answer ran until the 1-hour timeout and returned nothing (run 5, Điều 21). A cut answer is unreadable
+# JSON, which the repair loop reports like any other finding.
+NUM_PREDICT = 16384
+
+
 def generate_ollama(model, prompt, timeout=3600, think=None, fmt="json", num_ctx=32768):
     """One answer, deterministic settings, JSON mode. Returns the raw text. `think`: True/False to switch the reasoning
     mode of a model that has one (Qwen3.5); None leaves the field out (a model without it rejects the field). `fmt`: "json", or
     a JSON Schema the answer must follow (constrained decoding, `outschema.py`)."""
     req_body = {"model": model, "prompt": prompt, "stream": False, "format": fmt,
-                "options": {"temperature": 0, "num_ctx": num_ctx}}
+                "options": {"temperature": 0, "num_ctx": num_ctx, "num_predict": NUM_PREDICT}}
     if think is not None:
         req_body["think"] = think
     body = json.dumps(req_body).encode("utf-8")
@@ -159,7 +165,12 @@ STEP3_RULES_V2 = STEP3_RULES.replace(
     "C. Atom tình huống: {\"sit\": \"ten\"}; atom THAM SỐ (khái niệm mở, «kind»: «parameter» trong bảng hay đề xuất): {\"param\": \"ten\"}, KHÔNG\n"
     "   bao giờ {\"sit\": …}. Atom «bool»: không có «value»; phủ định bằng {\"not\": {...}}. Atom có nhãn: «value» là đúng một nhãn của nó.")
 assert STEP3_RULES_V2 != STEP3_RULES
-RULES_BY_VERSION = {"1": STEP3_RULES, "2": STEP3_RULES_V2}
+# v3 (with the closed schema v4): no new terms. The schema already forbids proposals; the rule says what to do instead.
+STEP3_RULES_V3 = STEP3_RULES_V2 + """G. KHÔNG đề xuất thuật ngữ mới: «glossary_proposals» phải rỗng. Nếu một khoản cần một hành vi hay khái niệm không có
+   trong bảng thuật ngữ, KHÔNG mã hóa khoản đó: ghi nó vào «not_encoded» với lý do «cần thuật ngữ mới: …» (nói rõ thuật ngữ gì).
+H. «quote» của mỗi norm là nguyên văn toàn bộ chữ của đơn vị ở «source» (lược đồ chỉ cho đúng chữ đó).
+"""
+RULES_BY_VERSION = {"1": STEP3_RULES, "2": STEP3_RULES_V2, "3": STEP3_RULES_V3}
 
 EXAMPLE_ORDER = (18, 34, 14, 20)   # short reviewed translations: a prohibition from «phải bảo đảm», then obligations
 

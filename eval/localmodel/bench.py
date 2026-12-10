@@ -62,14 +62,20 @@ def main(argv=None):
     ap.add_argument("--fewshot", type=int, default=0, help="reviewed translations of other articles in the prompt (step 3)")
     ap.add_argument("--rules", nargs="?", const="1", choices=sorted(LM.RULES_BY_VERSION),
                     help="the «common errors» rules of step 3: 1 (run 5) or 2 (rule C covers parameters)")
+    ap.add_argument("--closed", action="store_true", help="schema v4: terms closed to the glossary, quote = unit text")
     ap.add_argument("--max-usd", type=float, default=2.0, help="OpenRouter: stop before the next article once this much is spent")
     a = ap.parse_args(argv)
     seg = T.load_segmented(DOC)
     accepted = {n: json.load(open(os.path.join(ROOT, "eval", "translate", f + ".llm.json"), encoding="utf-8"))
                 for n, f in ACCEPTED.items()}
     G, g, rel = T.load_glossary(DOC)
+    if a.closed:   # the examples must look like what the closed schema allows: unit quotes, no proposals
+        for d in accepted.values():
+            for x in d["norms"]:
+                x["quote"] = OS.unit_quote(seg, x["source"])
+            d["glossary_proposals"] = {"acts": [], "atoms": []}
     think = None if a.think is None else a.think == "on"
-    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "") + ("-" + a.label if a.label else "") + ("-repair%d" % a.repair if a.repair else "") + ("-fewshot%d" % a.fewshot if a.fewshot else "") + ("" if not a.rules else "-rules" if a.rules == "1" else "-rules" + a.rules)
+    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "") + ("-closed" if a.closed else "") + ("-" + a.label if a.label else "") + ("-repair%d" % a.repair if a.repair else "") + ("-fewshot%d" % a.fewshot if a.fewshot else "") + ("" if not a.rules else "-rules" if a.rules == "1" else "-rules" + a.rules)
     out_dir = os.path.join(HERE, "out", re.sub(r"[^\w.-]", "_", a.model) + tag)
     os.makedirs(out_dir, exist_ok=True)
     res_path = os.path.join(HERE, "results.tsv")
@@ -92,7 +98,7 @@ def main(argv=None):
             t0 = time.time()
             history = []
             try:
-                fmt = OS.schema(seg, n, DOC, "law", None if a.plain else rel) if a.schema else "json"
+                fmt = OS.schema(seg, n, DOC, "law", None if a.plain else rel, closed=a.closed) if a.schema else "json"
                 answer, history = LM.translate_with_repair(a.model, prompt, findings, rounds=a.repair, think=think, fmt=fmt)
             except Exception as e:   # noqa: BLE001 - recorded, the run goes on
                 answer = "LỖI: %r" % e

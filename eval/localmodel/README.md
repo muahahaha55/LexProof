@@ -236,3 +236,23 @@ phép đo quyết định là tỉ lệ norm người duyệt chấp nhận trê
 
 Ước tính chi phí (giá OpenRouter ngày 2026-12-10, khoảng 0,8 triệu token vào, 0,2 triệu ra mỗi lần): bước 1 dưới 0,1 USD;
 bước 2 khoảng 0,05–0,4 USD mỗi model; bước 3 khoảng 2–4 USD.
+
+### Lần 7 (ghi trước khi chạy, 2026-12-10): lược đồ v4 «đóng» trên máy
+
+Đổi so với lần 5 (cùng model Qwen3.5-9B trên máy, không suy nghĩ, 2 vòng sửa, 2 ví dụ):
+
+- **Lược đồ v4** (`outschema.schema(..., closed=True)`): act chỉ là act của bảng thuật ngữ; atom tình huống chỉ là id của
+  bảng, bool thì không có «value», enum thì «value» là đúng một nhãn của nó; tham số chỉ là id tham số của bảng (không viết
+  được tham số bằng `sit`); không được đề xuất thuật ngữ mới (khoản cần thuật ngữ mới phải vào `not_encoded`); «quote» là
+  nguyên văn chữ của đơn vị nguồn (một lựa chọn cho mỗi đơn vị). Đây đúng là các loại phát hiện `check` còn lại ở lần 4, 5.
+  Test: mọi bản dịch đã duyệt, khi thay «quote» bằng chữ đơn vị và bỏ đề xuất (nay đã nằm trong bảng), vẫn hợp lược đồ và
+  vẫn qua `check`. Ví dụ mẫu trong câu lệnh cũng được đổi như vậy.
+- **Quy tắc v3** = v2 cộng G (không đề xuất thuật ngữ mới; cần thì để ngoài, nói rõ thuật ngữ gì) và H (quote là chữ đơn vị).
+- **Giới hạn độ dài câu trả lời** 16 384 token (`NUM_PREDICT`): lần 5, Điều 21 chạy hết 1 giờ mà không trả lời.
+
+Câu lệnh: `python eval/localmodel/bench.py qwen3.5:9b --think off --schema --closed --label v4 --repair 2 --fewshot 2 --rules 3`
+
+Dự đoán: JSON đọc được 15/15; qua `check` từ 12/15 trở lên (các loại lỗi còn lại không viết được nữa; còn có thể sai: đoạn dẫn
+chưa tính, trùng id, khoản vừa có norm vừa để ngoài); norm giống bản đã duyệt 20–35/77, có thể **thấp hơn** lần 5 nếu model
+để ngoài nhiều khoản vì không được đề xuất thuật ngữ; Điều 16 vẫn sai nghĩa (lược đồ không sửa cách đọc); 2,5–3,5 giờ.
+Lược đồ đóng chỉ dùng được khi bảng thuật ngữ đã đủ; với văn bản mới, bảng phải được duyệt trước (như 91/2025/QH15).

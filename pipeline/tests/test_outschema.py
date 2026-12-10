@@ -86,5 +86,49 @@ class OutSchemaTests(unittest.TestCase):
         self.assertEqual(errors(ok, s["properties"]["norms"]["items"], s), [])
 
 
+
+class ClosedV4(unittest.TestCase):
+    """v4: terms closed to the glossary, quote = text of the source unit."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.seg = T.load_segmented("44/2019/QH14")
+        cls.G, cls.g, cls.rel = T.load_glossary("44/2019/QH14")
+
+    def v4(self, n):
+        return OS.schema(self.seg, n, "44/2019/QH14", "law", self.rel, closed=True)
+
+    def accepted_v4(self, n):
+        d = json.load(open(os.path.join(ROOT, "eval", "translate", ACCEPTED[n] + ".llm.json"), encoding="utf-8"))
+        for x in d["norms"]:
+            x["quote"] = OS.unit_quote(self.seg, x["source"])
+        d["glossary_proposals"] = {"acts": [], "atoms": []}    # their proposals are now glossary entries
+        return d
+
+    def test_accepted_translations_fit_with_unit_quotes_and_still_pass_check(self):
+        for n in ACCEPTED:
+            d = self.accepted_v4(n)
+            self.assertEqual(errors(d, self.v4(n), self.v4(n)), [], n)
+            self.assertEqual(T.check(d), [], n)
+
+    def bad(self, n, mutate):
+        d = self.accepted_v4(n)
+        mutate(d)
+        return errors(d, self.v4(n), self.v4(n))
+
+    def test_rejects_what_runs_4_and_5_got_wrong(self):
+        par = next(e["id"] for e in self.g["atoms"] if e["kind"] == "parameter" and e["status"] != "rejected")
+        self.assertTrue(self.bad(18, lambda d: d["norms"][0].update(condition={"sit": par})))             # parameter as sit
+        self.assertTrue(self.bad(18, lambda d: d["norms"][0].update(condition={"sit": "atom_tu_dat"})))     # invented atom
+        self.assertTrue(self.bad(18, lambda d: d["norms"][0].update(condition={"sit": "true"})))           # «true» as atom
+        self.assertTrue(self.bad(18, lambda d: d["norms"][0].update(act="hanh_vi_tu_dat")))                # invented act
+        self.assertTrue(self.bad(18, lambda d: d["norms"][0].update(quote="Rượu, bia … phải bảo đảm")))     # not verbatim
+        self.assertTrue(self.bad(18, lambda d: d["glossary_proposals"]["atoms"].append(
+            {"id": "moi", "kind": "situation", "domain": "bool", "gloss": "x", "sources": ["Điều 18"]})))    # new term
+        enum_id, labs = next((e["id"], e["domain"]) for e in self.g["atoms"] if e["kind"] == "situation" and e["domain"] != "bool")
+        self.assertTrue(self.bad(18, lambda d: d["norms"][0].update(condition={"sit": enum_id, "value": "nhãn bịa"})))
+        self.assertFalse(self.bad(18, lambda d: d["norms"][0].update(condition={"sit": enum_id, "value": labs[0]["label"]})))
+
+
 if __name__ == "__main__":
     unittest.main()
