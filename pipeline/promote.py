@@ -67,6 +67,59 @@ def words(c):
     return "(" + (" VÀ " if k == "and" else " HOẶC ").join(words(x) for x in c[k]) + ")"
 
 
+SAY_MOD = {"prohibition": "CẤM", "obligation": "BẮT BUỘC", "permission": "ĐƯỢC PHÉP"}
+
+
+def short(gloss):
+    """The head of a gloss: before its first parenthesised remark or second sentence (those are notes for the
+    reviewer of the glossary, not part of the meaning)."""
+    g = re.split(r"\s\(|\.\s", gloss.strip(), maxsplit=1)[0].strip()
+    return g or gloss.strip()
+
+
+def glosses(data):
+    """{id: gloss} for the acts and atoms a translation can use: the glossary (and the translation's own proposals) in
+    glossary mode; none otherwise (the sentence then shows the id)."""
+    out = {}
+    if "glossary" not in data:
+        return out
+    _, g, _ = T.load_glossary(data["doc_id"])
+    props = data.get("glossary_proposals") or {}
+    for e in g["acts"] + g["atoms"] + list(props.get("acts", [])) + list(props.get("atoms", [])):
+        if isinstance(e, dict) and e.get("id") and e.get("gloss") and e["id"] not in out:
+            out[e["id"]] = short(e["gloss"])
+    return out
+
+
+def say(c, gl, nested=False):
+    """A condition as a Vietnamese phrase built only from its tree and the glosses (FR5, deterministic: ADR-0019
+    option A). It says what the norm says, not what the law says."""
+    if c == "true":
+        return "mọi trường hợp"
+    if c == "false":
+        return "không trường hợp nào"
+    if "sit" in c:
+        g = gl.get(c["sit"], c["sit"])
+        return "«%s» là «%s»" % (g, c["value"]) if "value" in c else "«%s»" % g
+    if "param" in c:
+        return "«%s» [khái niệm mở: người dùng tự quyết]" % gl.get(c["param"], c["param"])
+    if "not" in c:
+        return "KHÔNG phải %s" % say(c["not"], gl, True)
+    k = "and" if "and" in c else "or"
+    text = (" VÀ " if k == "and" else " HOẶC ").join(say(x, gl, True) for x in c[k])
+    return "(%s)" % text if nested else text
+
+
+def sentence(n, gl):
+    """One norm in words: modality, act, condition, exceptions."""
+    s = "%s %s" % (SAY_MOD[n["modality"]], gl.get(n["act"], n["act"]))
+    if n["condition"] != "true":
+        s += ", khi %s" % say(n["condition"], gl)
+    if n.get("exceptions"):
+        s += "; TRỪ KHI %s" % " HOẶC ".join(say(e, gl, True) for e in n["exceptions"])
+    return s + "."
+
+
 def make_sheet(path, data):
     rel = RUN.rel(path)
     L = ["# Phiếu duyệt bản dịch: Điều %d (%s)" % (data["article"], data["doc_id"]), "",
@@ -81,8 +134,13 @@ def make_sheet(path, data):
         L += [("  - " + t.strip()) if t.startswith("  ") else ("- " + t) for t in m["glossary_terms"]]
         L += ["", "Một id dùng ở nhiều điều là **một** khái niệm. Nếu norm dưới đây dùng id theo nghĩa khác giải thích ở trên, "
               "hãy bác norm đó và ghi lý do.", ""]
+    gl = glosses(data)
     L += ["Người duyệt: ", "", "Ngày duyệt (YYYY-MM-DD): ", "",
-          "## 1. Norm", "",
+          "## 1a. Đọc lại từng norm bằng lời", "",
+          "Mỗi câu do máy ghép từ chính norm và giải thích của bảng thuật ngữ (không dùng LLM). Câu đúng với **norm**, không "
+          "chứng minh norm đúng **luật**: đặt câu cạnh chữ luật (cột «Trích dẫn» ở bảng dưới); nếu khác nghĩa thì bác norm đó.", ""]
+    L += ["- **%s** (%s): %s" % (n["id"], n["source"], sentence(n, gl)) for n in data["norms"]]
+    L += ["", "## 1. Norm", "",
          "| Mã | Nguồn | Trích dẫn | Tính chất | Hành vi | Áp dụng khi | Ngoại lệ | Quyết định | Lý do (bắt buộc nếu bác) |",
          "|---|---|---|---|---|---|---|---|---|"]
     for n in data["norms"]:

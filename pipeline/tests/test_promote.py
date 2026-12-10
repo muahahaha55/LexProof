@@ -311,3 +311,24 @@ class Covers(Base):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BackTranslation(unittest.TestCase):
+    """FR5: the sheet reads each norm back in words, from the norm and the glossary only."""
+
+    def test_sentence_from_tree(self):
+        gl = {"ban": "bán hàng", "tuoi": "tuổi người mua", "phep": "có giấy phép", "mo": "nơi «dành cho» trẻ em"}
+        n = {"id": "1", "modality": "prohibition", "act": "ban",
+             "condition": {"and": [{"sit": "tuoi", "value": "dưới 18"}, {"not": {"sit": "phep"}}]},
+             "exceptions": [{"param": "mo"}]}
+        self.assertEqual(P.sentence(n, gl), "CẤM bán hàng, khi «tuổi người mua» là «dưới 18» VÀ KHÔNG phải «có giấy phép»; "
+                                            "TRỪ KHI «nơi «dành cho» trẻ em» [khái niệm mở: người dùng tự quyết].")
+        self.assertEqual(P.sentence(dict(n, modality="obligation", act="x", condition="true", exceptions=[]), gl), "BẮT BUỘC x.")
+
+    def test_sheet_has_sentence_with_glossary_gloss_and_still_parses(self):
+        tr = os.path.join(P.ROOT, "eval", "translate", "article18.glossary.llm.json")
+        data = json.load(open(tr, encoding="utf-8"))
+        text = P.make_sheet(tr, data)
+        self.assertIn("- **18.1** (Điều 18): CẤM kinh doanh rượu, bia, khi", text)
+        self.assertEqual([k for k in P.parse_sheet(text)["rows"] if k[0] == "N"], [("N", "18.1")])
+

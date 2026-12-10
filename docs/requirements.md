@@ -71,7 +71,7 @@ Chi tiết thiết kế: [design-core.md](design-core.md). Ma trận truy vết:
 - **Ưu tiên**: Must
 - **AC**: Norm chưa được duyệt không bao giờ vào tập đã phê duyệt (`Laws`).
 - **Kiểm chứng**: Review
-- **Trạng thái**: **Implemented ở mức tối thiểu** (2026-11-25, [ADR-0031](decisions/0031-scope-down-for-thesis.md)). Bộ in tất định `promote.words` diễn đạt mỗi norm thành lời trên phiếu duyệt, cạnh câu trích của luật (hướng «tất định» của [ADR-0019](decisions/0019-back-translation-renderer.md)). Dịch vòng bằng LLM: chưa làm, để cho nghiên cứu sau.
+- **Trạng thái**: **Implemented ở mức tối thiểu** (2026-11-25, [ADR-0031](decisions/0031-scope-down-for-thesis.md)). Bộ in tất định `promote.words` diễn đạt mỗi norm thành lời trên phiếu duyệt, cạnh câu trích của luật (hướng «tất định» của [ADR-0019](decisions/0019-back-translation-renderer.md)). Dịch vòng bằng LLM: chưa làm, để cho nghiên cứu sau. 2026-12-10 (B4): phiếu có thêm mục «1a» đọc lại mỗi norm thành một câu (tính chất, hành vi, điều kiện, ngoại lệ) dùng **giải thích** của bảng thuật ngữ thay cho id (`promote.sentence`, `promote.say`); vẫn tất định, không dùng LLM.
 
 ### FR6 — Mô hình chuẩn tắc
 - **Phát biểu**: Hệ thống phải biểu diễn obligation/permission/prohibition,
