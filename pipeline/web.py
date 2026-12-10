@@ -38,6 +38,8 @@ import localmodel as LM     # noqa: E402
 import outschema as OS      # noqa: E402
 import promote as P         # noqa: E402
 import ask as ASK           # noqa: E402
+import readout as RO        # noqa: E402
+import askwords as AW       # noqa: E402
 
 ROOT = T.ROOT
 WORK = os.path.join(ROOT, "eval", "web")
@@ -522,7 +524,8 @@ def home_page(msg=""):
                    for m in all_docs())
     lm = LM.status()
     body = "<h1>LexProof: kiểm tra nhất quán trong một văn bản luật</h1>%s" % msg
-    body += '<p><a href="/ask"><b>Hỏi một tình huống</b></a> trên văn bản đã duyệt (Luật 44): cấm, bắt buộc hay được phép?</p>'
+    body += ('<p><a href="/read"><b>Đọc kết quả</b></a> của các văn bản đã duyệt (kernel đã kiểm gì, từng điều nói gì) · '
+             '<a href="/ask"><b>Hỏi một tình huống</b></a>: cấm, bắt buộc hay được phép?</p>')
     body += ("<h2>Văn bản đã tải</h2><table><tr><th>Số hiệu</th><th>Tên</th><th>Loại</th><th>Tải lúc</th></tr>%s</table>"
              % (rows or '<tr><td colspan=4 class=muted>chưa có</td></tr>'))
     body += """<h2>Tải văn bản mới</h2>
@@ -742,21 +745,31 @@ def ask_glosses(mod):
 
 
 def ask_home():
-    rows = "".join('<li><a href="/ask/%s">%s</a></li>' % (k, E(v["title"])) for k, v in sorted(ASK.MODULES.items()))
+    rows = "".join('<li><a href="/ask/%s">%s</a></li>' % (k, E(v["title"])) for k, v in sorted(ASK.all_modules().items()))
     return page("Hỏi một tình huống", "<h1>Hỏi một tình huống</h1><p>Chọn hành vi và các sự kiện; công cụ trả lời bản mã hóa "
                 "nói gì (cấm, bắt buộc, được phép, xung đột, không norm nào áp dụng, không biết, ngoài phạm vi), kèm norm và "
                 "nguồn. Không dùng LLM. Kết quả là của <b>bản mã hóa</b>, không phải kết luận về luật.</p><ul>%s</ul>" % rows)
 
 
-def ask_page(mod, act=None, q=None, result=None, proof=None):
+def ask_page(mod, act=None, q=None, result=None, proof=None, note="", question=""):
     mn = ask_menu(mod)
     gl = ask_glosses(mod)
     body = '<p><a href="/ask">← các văn bản</a></p><h1>%s</h1><p class=muted>Trạng thái duyệt: %s</p>' % (
-        E(ASK.MODULES[mod]["title"]), E(mn["status"]))
+        E(ASK.all_modules()[mod]["title"]), E(mn["status"]))
     opts = "".join('<option value="%s"%s>%s</option>' % (E(e["act"]), " selected" if e["act"] == act else "",
                                                           E(e["act"] + (" — " + gl[e["act"]] if e["act"] in gl else "")))
                    for e in mn["acts"])
-    body += '<form method=get action="/ask/%s"><p>Hành vi: <select name=act>%s</select> <button>Chọn</button></p></form>' % (mod, opts)
+    models = [m for m in LM.models() if not m.startswith("openrouter:")]
+    if models:
+        body += ('<h2>Hỏi bằng lời</h2><form method=post action="/ask/%s/words"><textarea name=question rows=3 '
+                 'placeholder="Ví dụ: Em tôi 16 tuổi uống bia ở nhà vào tối thứ Bảy thì có vi phạm không?">%s</textarea>'
+                 '<p>Model: <select name=model>%s</select> <button>Đọc câu hỏi</button> <span class=muted>Model chỉ đọc câu hỏi '
+                 'thành hành vi và sự kiện để bạn kiểm; nó không trả lời. Mất khoảng 1–2 phút.</span></p></form>') % (
+            mod, E(question), "".join("<option>%s</option>" % E(m) for m in models))
+    else:
+        body += "<p class=muted>Hỏi bằng lời cần model chạy trên máy: %s</p>" % E(LM.status())
+    body += '<h2>Hoặc chọn trực tiếp</h2><form method=get action="/ask/%s"><p>Hành vi: <select name=act>%s</select> <button>Chọn</button></p></form>' % (mod, opts)
+    body += note
     entry = next((e for e in mn["acts"] if e["act"] == act), None)
     if entry is None:
         return page("Hỏi", body)
@@ -784,6 +797,36 @@ def ask_page(mod, act=None, q=None, result=None, proof=None):
     body += ("<p class=muted>Sự kiện để trống mà norm của hành vi cần đọc thì kết quả là «không biết»: hệ thống không tự "
              "đoán. «Không norm nào áp dụng» không có nghĩa là hợp pháp.</p>")
     return page("Hỏi: " + act, body)
+
+
+def ask_words(mod, form):
+    """ADR-0040: the model reads the question into an act and facts; the form is filled for the user to check."""
+    question = (form.get("question") or "").strip()
+    if not question:
+        return ask_page(mod)
+    mn = ask_menu(mod)
+    gl = ask_glosses(mod)
+    ex = AW.extract(mn, question, gl, model=form.get("model") or "qwen3.5:9b")
+    if ex["act"] is None:
+        note = ("<div class=box><p>Model không tìm được hành vi nào trong văn bản này khớp với câu hỏi. Hãy chọn trực tiếp "
+                "ở trên, hoặc hỏi lại rõ hơn.</p></div>")
+        return ask_page(mod, None, None, note=note, question=question)
+    items = "".join("<li><code>%s</code> = <b>%s</b> <span class=muted>(căn cứ: «%s»)</span></li>" % (
+        E(k), E(v["value"]), E(v["evidence"])) for k, v in ex["facts"].items())
+    dropped = ("<p class=warn>Model đưa giá trị cho %s nhưng căn cứ không có trong câu hỏi, nên đã bỏ (để trống).</p>"
+               % E(", ".join(ex["dropped"]))) if ex["dropped"] else ""
+    note = ("<div class=box><p><b>Model đọc câu hỏi như sau. Hãy kiểm rồi bấm «Hỏi» ở cuối trang.</b></p>"
+            "<p>Hành vi: <code>%s</code> <span class=muted>(căn cứ: «%s»%s)</span></p><ul>%s</ul>%s"
+            "<p class=muted>Sự kiện câu hỏi không nói thì để trống: kết quả sẽ là «không biết», trừ khi bạn tự chọn hoặc đánh "
+            "dấu «giá trị bình thường». Câu trả lời do bộ chạy ca của Lean tính, không phải do model.</p></div>") % (
+        E(ex["act"]), E(ex["act_evidence"]), "" if ex.get("act_grounded") else "; KHÔNG có trong câu hỏi",
+        items or "<li class=muted>(không có sự kiện nào câu hỏi nói rõ)</li>", dropped)
+    q = {"situation": {}, "params": {}, "clause": ""}
+    entry = next(e for e in mn["acts"] if e["act"] == ex["act"])
+    kinds = {a["name"]: a["kind"] for a in entry["atoms"]}
+    for k, v in ex["facts"].items():
+        (q["situation"] if kinds.get(k) == "situation" else q["params"])[k] = v["value"]
+    return ask_page(mod, ex["act"], q, note=note, question=question)
 
 
 def ask_post(mod, form):
@@ -814,6 +857,66 @@ def ask_post(mod, form):
             q["situation"].pop(k, None)
             q["params"].pop(k, None)
     return ask_page(mod, act, q, text, proof)
+
+
+# ------------------------------------------------------------------ read what the kernel checked (readout.py)
+
+MOD_WORDS = {"prohibition": "CẤM", "obligation": "BẮT BUỘC", "permission": "ĐƯỢC PHÉP"}
+
+
+def readable_modules():
+    """{module name: ask key} for the modules that have a reading page."""
+    return {v["module"]: k for k, v in ASK.all_modules().items() if v.get("module")}
+
+
+def read_home():
+    rows = "".join('<li><a href="/read/%s">%s</a></li>' % (E(m), E(ASK.all_modules()[k]["title"])) for m, k in sorted(readable_modules().items()))
+    return page("Đọc kết quả", "<h1>Đọc kết quả đã kiểm bằng Lean</h1><p>Các văn bản đã dịch, đã duyệt và đã đưa vào thư viện. "
+                "Mỗi trang cho biết bản mã hóa nói gì, kernel đã kiểm được điều gì, và phần nào chưa mã hóa.</p><ul>%s</ul>" % rows)
+
+
+def read_page(name, article=None):
+    d = RO.readout(name)
+    key = readable_modules()[name]
+    body = '<p><a href="/read">← các văn bản</a> · <a href="/ask/%s">Hỏi một tình huống trên văn bản này</a></p>' % E(key)
+    body += "<h1>%s</h1>" % E(ASK.all_modules()[key]["title"])
+    body += '<div class=banner><b>%s</b><br>Mọi điều dưới đây là về <b>bản mã hóa</b> của văn bản: kernel kiểm đúng các norm này, ' \
+            'còn việc norm có đúng nghĩa luật hay không chỉ dựa vào người duyệt.</div>' % E(d["status"])
+    if d["gate"]:
+        body += "<p class=bad>Cổng duyệt có phát hiện: %s</p>" % E("; ".join(d["gate"]))
+    acts = [l for l in d["report"] if l.startswith("  · ")]
+    clash = [l for l in acts if l.endswith("có cặp khắc nhau: có")]
+    body += "<h2>Kết luận</h2><p>%s</p>" % "<br>".join(E(l) for l in d["headline"])
+    body += ("<p class=warn>Độ rỗng: trong %d hành vi, chỉ %d hành vi có cả norm cấm lẫn norm được phép hoặc bắt buộc, tức là chỉ "
+             "ở đó hai norm <i>có thể</i> khắc nhau. Với %d hành vi còn lại, «nhất quán» đúng mà không phụ thuộc điều kiện nào.</p>"
+             % (len(acts), len(clash), len(acts) - len(clash)))
+    rows = []
+    for t in d["theorems"]:
+        ax = "chưa đọc được" if t["axioms"] is None else (", ".join(t["axioms"]) or "không dùng tiên đề nào")
+        rows.append("<tr><td><code>%s</code></td><td>%s<details><summary>phát biểu</summary><pre>%s</pre></details></td><td class=%s>%s</td></tr>"
+                    % (E(t["name"]), E(t["meaning"]) or '<span class=muted>(xem phát biểu)</span>', E(t["statement"]),
+                       "ok" if t["allowed"] else "bad", E(ax)))
+    body += ("<h2>Kernel đã kiểm</h2><p>Mỗi định lý dưới đây được Lean kernel kiểm khi build. Cột cuối là các tiên đề nó dùng "
+             "(chỉ được phép: propext, Classical.choice, Quot.sound; không sorry, không native_decide).</p>"
+             "<table><tr><th>Định lý</th><th>Nghĩa</th><th>Tiên đề</th></tr>%s</table>") % "".join(rows)
+    arts = sorted({n["article"] for n in d["norms"]} | {RO.article_of(x["clause"]) for x in d["not_encoded"]})
+    links = " · ".join('<a href="/read/%s?article=%d">Điều %d</a>' % (E(name), a, a) for a in arts)
+    body += "<h2>Từng điều</h2><p>%s · <a href=\"/read/%s\">tất cả</a></p>" % (links, E(name))
+    show = [a for a in arts if article in (None, str(a))]
+    for a in show:
+        ns = [n for n in d["norms"] if n["article"] == a]
+        ne = [x for x in d["not_encoded"] if RO.article_of(x["clause"]) == a]
+        body += "<h3>Điều %d</h3>" % a
+        if ns:
+            body += "<table><tr><th>Khoản</th><th>Bản mã hóa nói</th><th>Chữ luật</th></tr>%s</table>" % "".join(
+                "<tr><td>%s</td><td>%s%s</td><td class=muted>«%s»</td></tr>" % (
+                    E(n["source"]), E(n["sentence"]),
+                    "" if n["accepted"] else " <span class=bad>[người duyệt BÁC: %s]</span>" % E(n["reason"]), E(n["quote"]))
+                for n in ns)
+        for x in ne:
+            body += "<p class=muted>Không mã hóa <b>%s</b>: %s</p>" % (E(x["clause"]), E(x["reason"]))
+    body += "<details><summary>Báo cáo đầy đủ của Lean (analyzeReport)</summary><pre>%s</pre></details>" % E("\n".join(d["report"]))
+    return page("Đọc: " + name, body)
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -860,8 +963,13 @@ class Handler(BaseHTTPRequestHandler):
         if p == "/ask":
             return self.send_html(ask_home())
         m = re.match(r"^/ask/([\w-]+)$", p)
-        if m and m.group(1) in ASK.MODULES:
+        if m and m.group(1) in ASK.all_modules():
             return self.send_html(ask_page(m.group(1), q.get("act", [None])[0]))
+        if p == "/read":
+            return self.send_html(read_home())
+        m = re.match(r"^/read/(\w+)$", p)
+        if m and m.group(1) in readable_modules():
+            return self.send_html(read_page(m.group(1), q.get("article", [None])[0]))
         m = re.match(r"^/d/([\w-]+)$", p)
         if m and os.path.isdir(doc_dir(m.group(1))):
             return self.send_html(doc_page(m.group(1)))
@@ -904,8 +1012,11 @@ class Handler(BaseHTTPRequestHandler):
         self.send_html(page("Không có", "<p>Không có trang này. <a href='/'>Trang chủ</a></p>"), 404)
 
     def route_post(self, p):
+        m = re.match(r"^/ask/([\w-]+)/words$", p)
+        if m and m.group(1) in ASK.all_modules():
+            return self.send_html(ask_words(m.group(1), self.form()))
         m = re.match(r"^/ask/([\w-]+)$", p)
-        if m and m.group(1) in ASK.MODULES:
+        if m and m.group(1) in ASK.all_modules():
             return self.send_html(ask_post(m.group(1), self.form()))
         if p == "/upload":
             try:

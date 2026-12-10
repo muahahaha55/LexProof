@@ -35,8 +35,11 @@ chosen later. See `docs/publication-q1.md`.
   (c) amendment proposals for the legal text, each with a kernel proof that
   the conflict is gone and the exact list of situations whose outcome
   changes. The tool never picks an amendment; proposals never enter `Laws`.
-  A chatbot is only an interface for lawyers, not a contribution: do not
-  design or build it before Level 2 is done.
+  A chatbot is only an interface for lawyers, not a contribution. Since
+  ADR-0040 (2026-12-10) the local web system may take a question in words:
+  the model (Qwen3.5-9B) only maps it to facts from the reviewed atom table,
+  the user confirms them, and the answer is always the deterministic one the
+  case runner computes. No free-form model answer.
 - Domain: legal texts in general (Vietnamese). Not university training regulations.
 
 ## Top priority: correctness

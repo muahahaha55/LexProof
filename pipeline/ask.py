@@ -18,8 +18,10 @@ pháp». A clause given with `--clause` that the module lists as not encoded, or
 module, makes the answer «ngoài phạm vi» (outOfScope), as `runCaseScoped` does.
 """
 import argparse
+import glob
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -31,11 +33,30 @@ WORK = os.path.join(ROOT, "eval", "ask")
 # A module that can be asked: its Lean module, namespace, review status and not-encoded clauses (as Lean terms).
 MODULES = {
     "law44": {"import": "LexProof.Laws.Law44", "ns": "LexProof.Laws.Law44", "title": "Luật 44/2019/QH14 (module Law44)",
+              "module": "Law44",
               "status": "status", "ne": "notEncoded.map (·.1)", "reasons": "notEncoded"},
     "alcohol-sale": {"import": "LexProof.Laws.AlcoholSale", "ns": "LexProof.Laws.AlcoholSale",
                      "title": "Luật 44/2019/QH14, nhóm «bán» (module AlcoholSale, mã hóa tay)", "status": "ReviewStatus.draft",
                      "ne": "notEncoded.map (·.clause)", "reasons": "notEncoded.map fun e => (e.clause, e.reason)"},
 }
+
+
+def all_modules():
+    """MODULES plus every module the web system promoted (`LexProof/Laws/Web*.lean`, written by promote.py: same names
+    `tS tP rS rP norms notEncoded status` as Law44) that says it was reviewed."""
+    import gate as GT   # noqa: E402
+    out = dict(MODULES)
+    for path in sorted(glob.glob(os.path.join(GT.LAWS, "Web*.lean"))):
+        name = os.path.basename(path)[:-5]
+        text = open(path, encoding="utf-8").read()
+        if GT.REVIEWED.search(text) and "def notEncoded : List (String × String)" in text:
+            title = re.search(r"^# %s — (.*?) \(" % re.escape(name), text, re.M)
+            out[name.lower()] = {"import": "LexProof.Laws." + name, "ns": "LexProof.Laws." + name, "module": name,
+                                 "title": (title.group(1) if title else name) + " (module %s)" % name,
+                                 "status": "status", "ne": "notEncoded.map (·.1)", "reasons": "notEncoded"}
+    return out
+
+
 STATUSES = ["forbidden", "required", "explicitlyPermitted", "clash", "noNormApplies"]
 
 HEADER = r'''import @IMPORT@
@@ -123,7 +144,7 @@ def lean_pairs(d):
 
 
 def program(mod, body):
-    m = MODULES[mod]
+    m = all_modules()[mod]
     head = HEADER
     for k, v in (("@IMPORT@", m["import"]), ("@NS@", m["ns"]), ("@NE@", m["ne"]), ("@REASONS@", m["reasons"]),
                  ("@STATUS@", m["status"])):
@@ -165,7 +186,7 @@ def ask_many(mod, queries):
 def proof(mod, q, status, path):
     """Writes a Lean file proving, in the kernel, that the case runner gives `status` for this question, and checks it.
     Returns the axioms Lean prints."""
-    m = MODULES[mod]
+    m = all_modules()[mod]
     cl = q.get("clause") or ""
     text = """import %s
 import LexProof.Verify.Cases
@@ -211,7 +232,7 @@ MOD = {"prohibition": "cấm", "obligation": "bắt buộc", "permission": "đư
 
 def render(mod, mn, q, res):
     entry = next(e for e in mn["acts"] if e["act"] == q["act"])
-    L = ["Văn bản: %s" % MODULES[mod]["title"], "Trạng thái duyệt của module: %s" % mn["status"], "Hành vi: %s" % q["act"]]
+    L = ["Văn bản: %s" % all_modules()[mod]["title"], "Trạng thái duyệt của module: %s" % mn["status"], "Hành vi: %s" % q["act"]]
     facts = ["%s = %s" % kv for kv in list(q.get("situation", {}).items()) + list(q.get("params", {}).items())]
     L.append("Tình huống: " + ("; ".join(facts) if facts else "(chưa nêu gì)"))
     a, sc = res["answer"], res["scope"]
@@ -289,7 +310,7 @@ def interactive(entry, q):
 def main(argv=None):
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("module", choices=sorted(MODULES))
+    ap.add_argument("module", choices=sorted(all_modules()))
     ap.add_argument("--acts", action="store_true")
     ap.add_argument("--act")
     ap.add_argument("--set", action="append", help="atom tình huống: TÊN=giá trị")
