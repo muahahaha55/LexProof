@@ -361,5 +361,32 @@ siêu dữ liệu của trang.
 **Đã kiểm:** 7 điều. Đối chiếu PDF với `.doc` từ Điều 1 tới chữ ký: trùng khít, trừ một ký tự `U+FFFD` mà `antiword` sinh ở chỗ
 xuống dòng trước chữ ký (không phải chữ của văn bản).
 
+## Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15
+
+Ngày tải: **2026-12-10**. Văn bản thứ hai của Level 1 (B2, người phụ trách dự án chọn ngày 2026-12-10).
+
+**Tình trạng:** trang Công báo `https://congbao.chinhphu.vn/van-ban/luat-so-91-2025-qh15-45578/57730.htm` (Công báo Số 971 + 972
+ngày 24-7-2025). Quốc hội thông qua 26/6/2025; Điều 38 khoản 1 ghi hiệu lực **01/01/2026** (trang cơ sở dữ liệu của Bộ Công an ghi
+31/12/2025: không dùng, xem lưu ý cuối tệp). **Chưa rà** văn bản sửa đổi và văn bản quy định chi tiết.
+
+| Tệp `data/raw/` | Nguồn | SHA-256 | Kích thước | Ghi chú |
+|---|---|---|---|---|
+| `congbao-971-972-91-2025-QH15.pdf` — **bản dùng chính** | trang trên (liên kết tải PDF) | `226dd6da66a6eea348e04db0f8c496d884021b730298991c6f6683720a0dfa2e` | 357 221 byte | PDF 25 trang, có lớp văn bản |
+| `congbao-971-972-91-2025-QH15.doc` | cùng trang (liên kết tải `.doc`) | `0228aef1d7bb8d5ccbd8aff34a80afc988fc3b5f2ee82cbd334b28d3be6413ba` | 578 048 byte | Word 97–2003; đối chiếu chữ |
+
+**Bản trích xuất** `data/extracted/91-2025-QH15.txt`: lệnh
+`pdftotext -enc UTF-8 -layout data/raw/congbao-971-972-91-2025-QH15.pdf data/extracted/91-2025-QH15.txt` (pdftotext 4.00),
+SHA-256 `f31657b43f7d1087af41c87f7fe0dbf1afbc854bcfe2ff07d5662fd7bfc8d9d3`, 56 172 ký tự, NFC, không có `U+FFFD`.
+
+**Đã kiểm:** 5 chương, **39 điều** đánh số 1–39 liên tục; 25 dòng chạy trang `CÔNG BÁO/Số 971 + 972/Ngày 24-7-2025`. Đối chiếu PDF
+với `.doc` (đọc bằng `antiword -m UTF-8.txt`, chuẩn hóa NFC, bỏ dòng chạy trang và số trang, bỏ khoảng trắng) từ Điều 1 tới câu
+«Luật này được Quốc hội…»: 40 176 ký tự mỗi bên, **trùng khít** trừ 13 chỗ `U+FFFD` của `antiword`, cả 13 đều ứng với «à» trong PDF.
+
+**Bản tách** `data/segmented/91-2025-QH15.json`: bộ tách chung của hệ thống web (`segment.segment` với mẫu chạy trang, mẫu kết
+thúc chung, không bắt buộc chương, có mục), như `pipeline/web.py`. S1, S2, S3, S5 đạt; 39 điều, 170 khoản, 119 điểm; 1 đoạn không
+đánh số nằm trong khoản (Điều 4 khoản 5: «Chính phủ quy định chi tiết khoản này.»); Điều 35 không chia khoản.
+
+---
+
 **Lưu ý chung về siêu dữ liệu trang:** đã gặp ba trang Công báo có ngày hiệu lực sai so với chữ văn bản (98/2020, 64/2025, 206/2025).
 Ngày hiệu lực vào kho **chỉ** lấy từ điều hiệu lực của chính văn bản, ghi số điều.

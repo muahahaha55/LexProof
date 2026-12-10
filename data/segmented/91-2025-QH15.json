@@ -1,0 +1,7692 @@
+{
+ "tool": "segment.py 1.0",
+ "input": {
+  "path": "data/extracted/91-2025-QH15.txt",
+  "sha256": "f31657b43f7d1087af41c87f7fe0dbf1afbc854bcfe2ff07d5662fd7bfc8d9d3",
+  "lines": 1199
+ },
+ "line_class_runs": [
+  [
+   "preamble",
+   1,
+   4
+  ],
+  [
+   "blank",
+   5,
+   5
+  ],
+  [
+   "running_page",
+   6,
+   6
+  ],
+  [
+   "blank",
+   7,
+   7
+  ],
+  [
+   "preamble",
+   8,
+   9
+  ],
+  [
+   "blank",
+   10,
+   10
+  ],
+  [
+   "preamble",
+   11,
+   12
+  ],
+  [
+   "blank",
+   13,
+   13
+  ],
+  [
+   "preamble",
+   14,
+   15
+  ],
+  [
+   "blank",
+   16,
+   16
+  ],
+  [
+   "preamble",
+   17,
+   17
+  ],
+  [
+   "blank",
+   18,
+   18
+  ],
+  [
+   "chapter_heading",
+   19,
+   20
+  ],
+  [
+   "blank",
+   21,
+   21
+  ],
+  [
+   "article_heading",
+   22,
+   22
+  ],
+  [
+   "body",
+   23,
+   31
+  ],
+  [
+   "article_heading",
+   32,
+   32
+  ],
+  [
+   "body",
+   33,
+   43
+  ],
+  [
+   "running_page",
+   44,
+   44
+  ],
+  [
+   "blank",
+   45,
+   45
+  ],
+  [
+   "body",
+   46,
+   47
+  ],
+  [
+   "blank",
+   48,
+   48
+  ],
+  [
+   "body",
+   49,
+   49
+  ],
+  [
+   "blank",
+   50,
+   50
+  ],
+  [
+   "body",
+   51,
+   54
+  ],
+  [
+   "blank",
+   55,
+   55
+  ],
+  [
+   "body",
+   56,
+   57
+  ],
+  [
+   "blank",
+   58,
+   58
+  ],
+  [
+   "body",
+   59,
+   61
+  ],
+  [
+   "blank",
+   62,
+   62
+  ],
+  [
+   "body",
+   63,
+   64
+  ],
+  [
+   "blank",
+   65,
+   65
+  ],
+  [
+   "body",
+   66,
+   68
+  ],
+  [
+   "blank",
+   69,
+   69
+  ],
+  [
+   "body",
+   70,
+   72
+  ],
+  [
+   "blank",
+   73,
+   73
+  ],
+  [
+   "body",
+   74,
+   76
+  ],
+  [
+   "blank",
+   77,
+   77
+  ],
+  [
+   "article_heading",
+   78,
+   78
+  ],
+  [
+   "blank",
+   79,
+   79
+  ],
+  [
+   "body",
+   80,
+   81
+  ],
+  [
+   "blank",
+   82,
+   82
+  ],
+  [
+   "body",
+   83,
+   84
+  ],
+  [
+   "blank",
+   85,
+   85
+  ],
+  [
+   "body",
+   86,
+   88
+  ],
+  [
+   "blank",
+   89,
+   89
+  ],
+  [
+   "body",
+   90,
+   91
+  ],
+  [
+   "running_page",
+   92,
+   92
+  ],
+  [
+   "blank",
+   93,
+   93
+  ],
+  [
+   "body",
+   94,
+   95
+  ],
+  [
+   "blank",
+   96,
+   96
+  ],
+  [
+   "body",
+   97,
+   100
+  ],
+  [
+   "blank",
+   101,
+   101
+  ],
+  [
+   "article_heading",
+   102,
+   102
+  ],
+  [
+   "blank",
+   103,
+   103
+  ],
+  [
+   "body",
+   104,
+   104
+  ],
+  [
+   "blank",
+   105,
+   105
+  ],
+  [
+   "body",
+   106,
+   106
+  ],
+  [
+   "blank",
+   107,
+   107
+  ],
+  [
+   "body",
+   108,
+   109
+  ],
+  [
+   "blank",
+   110,
+   110
+  ],
+  [
+   "body",
+   111,
+   111
+  ],
+  [
+   "blank",
+   112,
+   112
+  ],
+  [
+   "body",
+   113,
+   114
+  ],
+  [
+   "blank",
+   115,
+   115
+  ],
+  [
+   "body",
+   116,
+   117
+  ],
+  [
+   "blank",
+   118,
+   118
+  ],
+  [
+   "body",
+   119,
+   121
+  ],
+  [
+   "blank",
+   122,
+   122
+  ],
+  [
+   "body",
+   123,
+   123
+  ],
+  [
+   "blank",
+   124,
+   124
+  ],
+  [
+   "body",
+   125,
+   125
+  ],
+  [
+   "blank",
+   126,
+   126
+  ],
+  [
+   "body",
+   127,
+   127
+  ],
+  [
+   "blank",
+   128,
+   128
+  ],
+  [
+   "body",
+   129,
+   130
+  ],
+  [
+   "blank",
+   131,
+   131
+  ],
+  [
+   "body",
+   132,
+   133
+  ],
+  [
+   "blank",
+   134,
+   134
+  ],
+  [
+   "body",
+   135,
+   136
+  ],
+  [
+   "blank",
+   137,
+   137
+  ],
+  [
+   "body",
+   138,
+   141
+  ],
+  [
+   "running_page",
+   142,
+   142
+  ],
+  [
+   "blank",
+   143,
+   143
+  ],
+  [
+   "body",
+   144,
+   146
+  ],
+  [
+   "blank",
+   147,
+   147
+  ],
+  [
+   "body",
+   148,
+   149
+  ],
+  [
+   "blank",
+   150,
+   150
+  ],
+  [
+   "body",
+   151,
+   153
+  ],
+  [
+   "blank",
+   154,
+   154
+  ],
+  [
+   "body",
+   155,
+   158
+  ],
+  [
+   "blank",
+   159,
+   159
+  ],
+  [
+   "body",
+   160,
+   160
+  ],
+  [
+   "blank",
+   161,
+   161
+  ],
+  [
+   "article_heading",
+   162,
+   162
+  ],
+  [
+   "blank",
+   163,
+   163
+  ],
+  [
+   "body",
+   164,
+   166
+  ],
+  [
+   "blank",
+   167,
+   167
+  ],
+  [
+   "body",
+   168,
+   171
+  ],
+  [
+   "blank",
+   172,
+   172
+  ],
+  [
+   "body",
+   173,
+   176
+  ],
+  [
+   "blank",
+   177,
+   177
+  ],
+  [
+   "body",
+   178,
+   182
+  ],
+  [
+   "blank",
+   183,
+   183
+  ],
+  [
+   "article_heading",
+   184,
+   184
+  ],
+  [
+   "blank",
+   185,
+   185
+  ],
+  [
+   "body",
+   186,
+   189
+  ],
+  [
+   "running_page",
+   190,
+   190
+  ],
+  [
+   "blank",
+   191,
+   191
+  ],
+  [
+   "body",
+   192,
+   192
+  ],
+  [
+   "blank",
+   193,
+   193
+  ],
+  [
+   "body",
+   194,
+   195
+  ],
+  [
+   "blank",
+   196,
+   196
+  ],
+  [
+   "body",
+   197,
+   197
+  ],
+  [
+   "blank",
+   198,
+   198
+  ],
+  [
+   "body",
+   199,
+   199
+  ],
+  [
+   "blank",
+   200,
+   200
+  ],
+  [
+   "body",
+   201,
+   202
+  ],
+  [
+   "blank",
+   203,
+   203
+  ],
+  [
+   "body",
+   204,
+   205
+  ],
+  [
+   "blank",
+   206,
+   206
+  ],
+  [
+   "body",
+   207,
+   207
+  ],
+  [
+   "blank",
+   208,
+   208
+  ],
+  [
+   "body",
+   209,
+   210
+  ],
+  [
+   "blank",
+   211,
+   211
+  ],
+  [
+   "article_heading",
+   212,
+   212
+  ],
+  [
+   "blank",
+   213,
+   213
+  ],
+  [
+   "body",
+   214,
+   216
+  ],
+  [
+   "blank",
+   217,
+   217
+  ],
+  [
+   "body",
+   218,
+   218
+  ],
+  [
+   "blank",
+   219,
+   219
+  ],
+  [
+   "body",
+   220,
+   221
+  ],
+  [
+   "blank",
+   222,
+   222
+  ],
+  [
+   "body",
+   223,
+   223
+  ],
+  [
+   "blank",
+   224,
+   224
+  ],
+  [
+   "body",
+   225,
+   226
+  ],
+  [
+   "blank",
+   227,
+   227
+  ],
+  [
+   "body",
+   228,
+   228
+  ],
+  [
+   "blank",
+   229,
+   229
+  ],
+  [
+   "body",
+   230,
+   230
+  ],
+  [
+   "blank",
+   231,
+   231
+  ],
+  [
+   "article_heading",
+   232,
+   232
+  ],
+  [
+   "blank",
+   233,
+   233
+  ],
+  [
+   "body",
+   234,
+   238
+  ],
+  [
+   "blank",
+   239,
+   239
+  ],
+  [
+   "body",
+   240,
+   242
+  ],
+  [
+   "running_page",
+   243,
+   243
+  ],
+  [
+   "blank",
+   244,
+   244
+  ],
+  [
+   "body",
+   245,
+   249
+  ],
+  [
+   "blank",
+   250,
+   250
+  ],
+  [
+   "body",
+   251,
+   256
+  ],
+  [
+   "blank",
+   257,
+   257
+  ],
+  [
+   "body",
+   258,
+   259
+  ],
+  [
+   "blank",
+   260,
+   260
+  ],
+  [
+   "body",
+   261,
+   263
+  ],
+  [
+   "blank",
+   264,
+   264
+  ],
+  [
+   "body",
+   265,
+   266
+  ],
+  [
+   "blank",
+   267,
+   267
+  ],
+  [
+   "chapter_heading",
+   268,
+   269
+  ],
+  [
+   "blank",
+   270,
+   270
+  ],
+  [
+   "section_heading",
+   271,
+   273
+  ],
+  [
+   "blank",
+   274,
+   274
+  ],
+  [
+   "article_heading",
+   275,
+   275
+  ],
+  [
+   "body",
+   276,
+   282
+  ],
+  [
+   "running_page",
+   283,
+   283
+  ],
+  [
+   "blank",
+   284,
+   284
+  ],
+  [
+   "body",
+   285,
+   287
+  ],
+  [
+   "blank",
+   288,
+   288
+  ],
+  [
+   "body",
+   289,
+   289
+  ],
+  [
+   "blank",
+   290,
+   290
+  ],
+  [
+   "body",
+   291,
+   291
+  ],
+  [
+   "blank",
+   292,
+   292
+  ],
+  [
+   "body",
+   293,
+   294
+  ],
+  [
+   "blank",
+   295,
+   295
+  ],
+  [
+   "body",
+   296,
+   297
+  ],
+  [
+   "blank",
+   298,
+   298
+  ],
+  [
+   "body",
+   299,
+   299
+  ],
+  [
+   "blank",
+   300,
+   300
+  ],
+  [
+   "body",
+   301,
+   301
+  ],
+  [
+   "blank",
+   302,
+   302
+  ],
+  [
+   "article_heading",
+   303,
+   303
+  ],
+  [
+   "blank",
+   304,
+   304
+  ],
+  [
+   "body",
+   305,
+   309
+  ],
+  [
+   "blank",
+   310,
+   310
+  ],
+  [
+   "body",
+   311,
+   316
+  ],
+  [
+   "blank",
+   317,
+   317
+  ],
+  [
+   "body",
+   318,
+   321
+  ],
+  [
+   "blank",
+   322,
+   322
+  ],
+  [
+   "body",
+   323,
+   326
+  ],
+  [
+   "blank",
+   327,
+   327
+  ],
+  [
+   "article_heading",
+   328,
+   328
+  ],
+  [
+   "blank",
+   329,
+   329
+  ],
+  [
+   "body",
+   330,
+   331
+  ],
+  [
+   "running_page",
+   332,
+   332
+  ],
+  [
+   "blank",
+   333,
+   333
+  ],
+  [
+   "body",
+   334,
+   337
+  ],
+  [
+   "blank",
+   338,
+   338
+  ],
+  [
+   "body",
+   339,
+   341
+  ],
+  [
+   "blank",
+   342,
+   342
+  ],
+  [
+   "article_heading",
+   343,
+   343
+  ],
+  [
+   "blank",
+   344,
+   344
+  ],
+  [
+   "body",
+   345,
+   347
+  ],
+  [
+   "blank",
+   348,
+   348
+  ],
+  [
+   "body",
+   349,
+   350
+  ],
+  [
+   "blank",
+   351,
+   351
+  ],
+  [
+   "body",
+   352,
+   353
+  ],
+  [
+   "blank",
+   354,
+   354
+  ],
+  [
+   "article_heading",
+   355,
+   355
+  ],
+  [
+   "blank",
+   356,
+   356
+  ],
+  [
+   "body",
+   357,
+   360
+  ],
+  [
+   "blank",
+   361,
+   361
+  ],
+  [
+   "body",
+   362,
+   365
+  ],
+  [
+   "blank",
+   366,
+   366
+  ],
+  [
+   "body",
+   367,
+   370
+  ],
+  [
+   "blank",
+   371,
+   371
+  ],
+  [
+   "article_heading",
+   372,
+   372
+  ],
+  [
+   "blank",
+   373,
+   373
+  ],
+  [
+   "body",
+   374,
+   374
+  ],
+  [
+   "blank",
+   375,
+   375
+  ],
+  [
+   "body",
+   376,
+   378
+  ],
+  [
+   "blank",
+   379,
+   379
+  ],
+  [
+   "body",
+   380,
+   380
+  ],
+  [
+   "running_page",
+   381,
+   381
+  ],
+  [
+   "blank",
+   382,
+   382
+  ],
+  [
+   "body",
+   383,
+   383
+  ],
+  [
+   "blank",
+   384,
+   384
+  ],
+  [
+   "body",
+   385,
+   385
+  ],
+  [
+   "blank",
+   386,
+   386
+  ],
+  [
+   "body",
+   387,
+   387
+  ],
+  [
+   "blank",
+   388,
+   388
+  ],
+  [
+   "body",
+   389,
+   389
+  ],
+  [
+   "blank",
+   390,
+   390
+  ],
+  [
+   "body",
+   391,
+   393
+  ],
+  [
+   "blank",
+   394,
+   394
+  ],
+  [
+   "body",
+   395,
+   400
+  ],
+  [
+   "blank",
+   401,
+   401
+  ],
+  [
+   "body",
+   402,
+   403
+  ],
+  [
+   "blank",
+   404,
+   404
+  ],
+  [
+   "body",
+   405,
+   409
+  ],
+  [
+   "blank",
+   410,
+   410
+  ],
+  [
+   "body",
+   411,
+   411
+  ],
+  [
+   "blank",
+   412,
+   412
+  ],
+  [
+   "body",
+   413,
+   416
+  ],
+  [
+   "blank",
+   417,
+   417
+  ],
+  [
+   "body",
+   418,
+   419
+  ],
+  [
+   "blank",
+   420,
+   420
+  ],
+  [
+   "body",
+   421,
+   422
+  ],
+  [
+   "blank",
+   423,
+   423
+  ],
+  [
+   "article_heading",
+   424,
+   424
+  ],
+  [
+   "blank",
+   425,
+   425
+  ],
+  [
+   "body",
+   426,
+   428
+  ],
+  [
+   "running_page",
+   429,
+   429
+  ],
+  [
+   "blank",
+   430,
+   430
+  ],
+  [
+   "body",
+   431,
+   432
+  ],
+  [
+   "blank",
+   433,
+   433
+  ],
+  [
+   "body",
+   434,
+   437
+  ],
+  [
+   "blank",
+   438,
+   438
+  ],
+  [
+   "body",
+   439,
+   440
+  ],
+  [
+   "blank",
+   441,
+   441
+  ],
+  [
+   "article_heading",
+   442,
+   442
+  ],
+  [
+   "blank",
+   443,
+   443
+  ],
+  [
+   "body",
+   444,
+   447
+  ],
+  [
+   "blank",
+   448,
+   448
+  ],
+  [
+   "body",
+   449,
+   449
+  ],
+  [
+   "blank",
+   450,
+   450
+  ],
+  [
+   "body",
+   451,
+   451
+  ],
+  [
+   "blank",
+   452,
+   452
+  ],
+  [
+   "body",
+   453,
+   453
+  ],
+  [
+   "blank",
+   454,
+   454
+  ],
+  [
+   "body",
+   455,
+   455
+  ],
+  [
+   "blank",
+   456,
+   456
+  ],
+  [
+   "body",
+   457,
+   457
+  ],
+  [
+   "blank",
+   458,
+   458
+  ],
+  [
+   "body",
+   459,
+   461
+  ],
+  [
+   "blank",
+   462,
+   462
+  ],
+  [
+   "body",
+   463,
+   465
+  ],
+  [
+   "blank",
+   466,
+   466
+  ],
+  [
+   "body",
+   467,
+   471
+  ],
+  [
+   "blank",
+   472,
+   472
+  ],
+  [
+   "article_heading",
+   473,
+   473
+  ],
+  [
+   "blank",
+   474,
+   474
+  ],
+  [
+   "body",
+   475,
+   475
+  ],
+  [
+   "blank",
+   476,
+   476
+  ],
+  [
+   "body",
+   477,
+   477
+  ],
+  [
+   "blank",
+   478,
+   478
+  ],
+  [
+   "body",
+   479,
+   480
+  ],
+  [
+   "running_page",
+   481,
+   481
+  ],
+  [
+   "blank",
+   482,
+   482
+  ],
+  [
+   "body",
+   483,
+   487
+  ],
+  [
+   "blank",
+   488,
+   488
+  ],
+  [
+   "body",
+   489,
+   491
+  ],
+  [
+   "blank",
+   492,
+   492
+  ],
+  [
+   "body",
+   493,
+   494
+  ],
+  [
+   "blank",
+   495,
+   495
+  ],
+  [
+   "body",
+   496,
+   497
+  ],
+  [
+   "blank",
+   498,
+   498
+  ],
+  [
+   "body",
+   499,
+   501
+  ],
+  [
+   "blank",
+   502,
+   502
+  ],
+  [
+   "body",
+   503,
+   503
+  ],
+  [
+   "blank",
+   504,
+   504
+  ],
+  [
+   "article_heading",
+   505,
+   505
+  ],
+  [
+   "blank",
+   506,
+   506
+  ],
+  [
+   "body",
+   507,
+   510
+  ],
+  [
+   "blank",
+   511,
+   511
+  ],
+  [
+   "body",
+   512,
+   515
+  ],
+  [
+   "blank",
+   516,
+   516
+  ],
+  [
+   "body",
+   517,
+   520
+  ],
+  [
+   "blank",
+   521,
+   521
+  ],
+  [
+   "article_heading",
+   522,
+   523
+  ],
+  [
+   "blank",
+   524,
+   524
+  ],
+  [
+   "body",
+   525,
+   526
+  ],
+  [
+   "blank",
+   527,
+   527
+  ],
+  [
+   "body",
+   528,
+   529
+  ],
+  [
+   "running_page",
+   530,
+   530
+  ],
+  [
+   "blank",
+   531,
+   531
+  ],
+  [
+   "body",
+   532,
+   535
+  ],
+  [
+   "blank",
+   536,
+   536
+  ],
+  [
+   "body",
+   537,
+   539
+  ],
+  [
+   "blank",
+   540,
+   540
+  ],
+  [
+   "body",
+   541,
+   542
+  ],
+  [
+   "blank",
+   543,
+   543
+  ],
+  [
+   "body",
+   544,
+   545
+  ],
+  [
+   "blank",
+   546,
+   546
+  ],
+  [
+   "body",
+   547,
+   547
+  ],
+  [
+   "blank",
+   548,
+   548
+  ],
+  [
+   "body",
+   549,
+   551
+  ],
+  [
+   "blank",
+   552,
+   552
+  ],
+  [
+   "body",
+   553,
+   554
+  ],
+  [
+   "blank",
+   555,
+   555
+  ],
+  [
+   "body",
+   556,
+   557
+  ],
+  [
+   "blank",
+   558,
+   558
+  ],
+  [
+   "body",
+   559,
+   560
+  ],
+  [
+   "blank",
+   561,
+   561
+  ],
+  [
+   "body",
+   562,
+   563
+  ],
+  [
+   "blank",
+   564,
+   564
+  ],
+  [
+   "article_heading",
+   565,
+   565
+  ],
+  [
+   "blank",
+   566,
+   566
+  ],
+  [
+   "body",
+   567,
+   567
+  ],
+  [
+   "blank",
+   568,
+   568
+  ],
+  [
+   "body",
+   569,
+   570
+  ],
+  [
+   "blank",
+   571,
+   571
+  ],
+  [
+   "body",
+   572,
+   573
+  ],
+  [
+   "blank",
+   574,
+   574
+  ],
+  [
+   "body",
+   575,
+   577
+  ],
+  [
+   "blank",
+   578,
+   578
+  ],
+  [
+   "body",
+   579,
+   580
+  ],
+  [
+   "running_page",
+   581,
+   581
+  ],
+  [
+   "blank",
+   582,
+   582
+  ],
+  [
+   "body",
+   583,
+   585
+  ],
+  [
+   "blank",
+   586,
+   586
+  ],
+  [
+   "body",
+   587,
+   589
+  ],
+  [
+   "blank",
+   590,
+   590
+  ],
+  [
+   "body",
+   591,
+   594
+  ],
+  [
+   "blank",
+   595,
+   595
+  ],
+  [
+   "body",
+   596,
+   599
+  ],
+  [
+   "blank",
+   600,
+   600
+  ],
+  [
+   "body",
+   601,
+   602
+  ],
+  [
+   "blank",
+   603,
+   603
+  ],
+  [
+   "body",
+   604,
+   605
+  ],
+  [
+   "blank",
+   606,
+   606
+  ],
+  [
+   "body",
+   607,
+   608
+  ],
+  [
+   "blank",
+   609,
+   609
+  ],
+  [
+   "body",
+   610,
+   610
+  ],
+  [
+   "blank",
+   611,
+   611
+  ],
+  [
+   "body",
+   612,
+   612
+  ],
+  [
+   "blank",
+   613,
+   613
+  ],
+  [
+   "body",
+   614,
+   616
+  ],
+  [
+   "blank",
+   617,
+   617
+  ],
+  [
+   "article_heading",
+   618,
+   618
+  ],
+  [
+   "blank",
+   619,
+   619
+  ],
+  [
+   "body",
+   620,
+   623
+  ],
+  [
+   "blank",
+   624,
+   624
+  ],
+  [
+   "body",
+   625,
+   627
+  ],
+  [
+   "running_page",
+   628,
+   628
+  ],
+  [
+   "blank",
+   629,
+   629
+  ],
+  [
+   "body",
+   630,
+   632
+  ],
+  [
+   "blank",
+   633,
+   633
+  ],
+  [
+   "body",
+   634,
+   637
+  ],
+  [
+   "blank",
+   638,
+   638
+  ],
+  [
+   "body",
+   639,
+   642
+  ],
+  [
+   "blank",
+   643,
+   643
+  ],
+  [
+   "body",
+   644,
+   645
+  ],
+  [
+   "blank",
+   646,
+   646
+  ],
+  [
+   "body",
+   647,
+   648
+  ],
+  [
+   "blank",
+   649,
+   649
+  ],
+  [
+   "article_heading",
+   650,
+   651
+  ],
+  [
+   "blank",
+   652,
+   652
+  ],
+  [
+   "body",
+   653,
+   655
+  ],
+  [
+   "blank",
+   656,
+   656
+  ],
+  [
+   "body",
+   657,
+   657
+  ],
+  [
+   "blank",
+   658,
+   658
+  ],
+  [
+   "body",
+   659,
+   660
+  ],
+  [
+   "blank",
+   661,
+   661
+  ],
+  [
+   "body",
+   662,
+   663
+  ],
+  [
+   "blank",
+   664,
+   664
+  ],
+  [
+   "body",
+   665,
+   667
+  ],
+  [
+   "blank",
+   668,
+   668
+  ],
+  [
+   "body",
+   669,
+   672
+  ],
+  [
+   "blank",
+   673,
+   673
+  ],
+  [
+   "body",
+   674,
+   674
+  ],
+  [
+   "running_page",
+   675,
+   675
+  ],
+  [
+   "blank",
+   676,
+   676
+  ],
+  [
+   "article_heading",
+   677,
+   677
+  ],
+  [
+   "blank",
+   678,
+   678
+  ],
+  [
+   "body",
+   679,
+   686
+  ],
+  [
+   "blank",
+   687,
+   687
+  ],
+  [
+   "body",
+   688,
+   691
+  ],
+  [
+   "blank",
+   692,
+   692
+  ],
+  [
+   "body",
+   693,
+   694
+  ],
+  [
+   "blank",
+   695,
+   695
+  ],
+  [
+   "body",
+   696,
+   696
+  ],
+  [
+   "blank",
+   697,
+   697
+  ],
+  [
+   "body",
+   698,
+   700
+  ],
+  [
+   "blank",
+   701,
+   701
+  ],
+  [
+   "body",
+   702,
+   703
+  ],
+  [
+   "blank",
+   704,
+   704
+  ],
+  [
+   "body",
+   705,
+   705
+  ],
+  [
+   "blank",
+   706,
+   706
+  ],
+  [
+   "body",
+   707,
+   712
+  ],
+  [
+   "blank",
+   713,
+   713
+  ],
+  [
+   "body",
+   714,
+   715
+  ],
+  [
+   "blank",
+   716,
+   716
+  ],
+  [
+   "section_heading",
+   717,
+   718
+  ],
+  [
+   "blank",
+   719,
+   719
+  ],
+  [
+   "article_heading",
+   720,
+   721
+  ],
+  [
+   "running_page",
+   722,
+   722
+  ],
+  [
+   "blank",
+   723,
+   723
+  ],
+  [
+   "body",
+   724,
+   726
+  ],
+  [
+   "blank",
+   727,
+   727
+  ],
+  [
+   "body",
+   728,
+   734
+  ],
+  [
+   "blank",
+   735,
+   735
+  ],
+  [
+   "body",
+   736,
+   738
+  ],
+  [
+   "blank",
+   739,
+   739
+  ],
+  [
+   "body",
+   740,
+   743
+  ],
+  [
+   "blank",
+   744,
+   744
+  ],
+  [
+   "body",
+   745,
+   748
+  ],
+  [
+   "blank",
+   749,
+   749
+  ],
+  [
+   "article_heading",
+   750,
+   751
+  ],
+  [
+   "blank",
+   752,
+   752
+  ],
+  [
+   "body",
+   753,
+   754
+  ],
+  [
+   "blank",
+   755,
+   755
+  ],
+  [
+   "body",
+   756,
+   759
+  ],
+  [
+   "blank",
+   760,
+   760
+  ],
+  [
+   "body",
+   761,
+   762
+  ],
+  [
+   "blank",
+   763,
+   763
+  ],
+  [
+   "body",
+   764,
+   765
+  ],
+  [
+   "blank",
+   766,
+   766
+  ],
+  [
+   "body",
+   767,
+   768
+  ],
+  [
+   "running_page",
+   769,
+   769
+  ],
+  [
+   "blank",
+   770,
+   770
+  ],
+  [
+   "body",
+   771,
+   772
+  ],
+  [
+   "blank",
+   773,
+   773
+  ],
+  [
+   "body",
+   774,
+   775
+  ],
+  [
+   "blank",
+   776,
+   776
+  ],
+  [
+   "body",
+   777,
+   778
+  ],
+  [
+   "blank",
+   779,
+   779
+  ],
+  [
+   "body",
+   780,
+   781
+  ],
+  [
+   "blank",
+   782,
+   782
+  ],
+  [
+   "body",
+   783,
+   785
+  ],
+  [
+   "blank",
+   786,
+   786
+  ],
+  [
+   "body",
+   787,
+   788
+  ],
+  [
+   "blank",
+   789,
+   789
+  ],
+  [
+   "article_heading",
+   790,
+   791
+  ],
+  [
+   "blank",
+   792,
+   792
+  ],
+  [
+   "body",
+   793,
+   794
+  ],
+  [
+   "blank",
+   795,
+   795
+  ],
+  [
+   "body",
+   796,
+   797
+  ],
+  [
+   "blank",
+   798,
+   798
+  ],
+  [
+   "body",
+   799,
+   800
+  ],
+  [
+   "blank",
+   801,
+   801
+  ],
+  [
+   "body",
+   802,
+   806
+  ],
+  [
+   "blank",
+   807,
+   807
+  ],
+  [
+   "body",
+   808,
+   809
+  ],
+  [
+   "blank",
+   810,
+   810
+  ],
+  [
+   "body",
+   811,
+   812
+  ],
+  [
+   "blank",
+   813,
+   813
+  ],
+  [
+   "article_heading",
+   814,
+   815
+  ],
+  [
+   "blank",
+   816,
+   816
+  ],
+  [
+   "body",
+   817,
+   818
+  ],
+  [
+   "running_page",
+   819,
+   819
+  ],
+  [
+   "blank",
+   820,
+   820
+  ],
+  [
+   "body",
+   821,
+   823
+  ],
+  [
+   "blank",
+   824,
+   824
+  ],
+  [
+   "body",
+   825,
+   828
+  ],
+  [
+   "blank",
+   829,
+   829
+  ],
+  [
+   "body",
+   830,
+   832
+  ],
+  [
+   "blank",
+   833,
+   833
+  ],
+  [
+   "body",
+   834,
+   835
+  ],
+  [
+   "blank",
+   836,
+   836
+  ],
+  [
+   "body",
+   837,
+   842
+  ],
+  [
+   "blank",
+   843,
+   843
+  ],
+  [
+   "body",
+   844,
+   844
+  ],
+  [
+   "blank",
+   845,
+   845
+  ],
+  [
+   "article_heading",
+   846,
+   846
+  ],
+  [
+   "blank",
+   847,
+   847
+  ],
+  [
+   "body",
+   848,
+   853
+  ],
+  [
+   "blank",
+   854,
+   854
+  ],
+  [
+   "body",
+   855,
+   857
+  ],
+  [
+   "blank",
+   858,
+   858
+  ],
+  [
+   "body",
+   859,
+   862
+  ],
+  [
+   "blank",
+   863,
+   863
+  ],
+  [
+   "body",
+   864,
+   866
+  ],
+  [
+   "running_page",
+   867,
+   867
+  ],
+  [
+   "blank",
+   868,
+   868
+  ],
+  [
+   "body",
+   869,
+   871
+  ],
+  [
+   "blank",
+   872,
+   872
+  ],
+  [
+   "body",
+   873,
+   875
+  ],
+  [
+   "blank",
+   876,
+   876
+  ],
+  [
+   "body",
+   877,
+   879
+  ],
+  [
+   "blank",
+   880,
+   880
+  ],
+  [
+   "body",
+   881,
+   883
+  ],
+  [
+   "blank",
+   884,
+   884
+  ],
+  [
+   "body",
+   885,
+   886
+  ],
+  [
+   "blank",
+   887,
+   887
+  ],
+  [
+   "body",
+   888,
+   889
+  ],
+  [
+   "blank",
+   890,
+   890
+  ],
+  [
+   "article_heading",
+   891,
+   892
+  ],
+  [
+   "blank",
+   893,
+   893
+  ],
+  [
+   "body",
+   894,
+   895
+  ],
+  [
+   "blank",
+   896,
+   896
+  ],
+  [
+   "body",
+   897,
+   899
+  ],
+  [
+   "blank",
+   900,
+   900
+  ],
+  [
+   "body",
+   901,
+   902
+  ],
+  [
+   "blank",
+   903,
+   903
+  ],
+  [
+   "body",
+   904,
+   905
+  ],
+  [
+   "blank",
+   906,
+   906
+  ],
+  [
+   "body",
+   907,
+   908
+  ],
+  [
+   "blank",
+   909,
+   909
+  ],
+  [
+   "body",
+   910,
+   912
+  ],
+  [
+   "blank",
+   913,
+   913
+  ],
+  [
+   "body",
+   914,
+   915
+  ],
+  [
+   "running_page",
+   916,
+   916
+  ],
+  [
+   "blank",
+   917,
+   917
+  ],
+  [
+   "body",
+   918,
+   921
+  ],
+  [
+   "blank",
+   922,
+   922
+  ],
+  [
+   "article_heading",
+   923,
+   924
+  ],
+  [
+   "blank",
+   925,
+   925
+  ],
+  [
+   "body",
+   926,
+   928
+  ],
+  [
+   "blank",
+   929,
+   929
+  ],
+  [
+   "body",
+   930,
+   933
+  ],
+  [
+   "blank",
+   934,
+   934
+  ],
+  [
+   "body",
+   935,
+   938
+  ],
+  [
+   "blank",
+   939,
+   939
+  ],
+  [
+   "body",
+   940,
+   941
+  ],
+  [
+   "blank",
+   942,
+   942
+  ],
+  [
+   "body",
+   943,
+   946
+  ],
+  [
+   "blank",
+   947,
+   947
+  ],
+  [
+   "body",
+   948,
+   948
+  ],
+  [
+   "blank",
+   949,
+   949
+  ],
+  [
+   "article_heading",
+   950,
+   951
+  ],
+  [
+   "blank",
+   952,
+   952
+  ],
+  [
+   "body",
+   953,
+   954
+  ],
+  [
+   "blank",
+   955,
+   955
+  ],
+  [
+   "body",
+   956,
+   957
+  ],
+  [
+   "blank",
+   958,
+   958
+  ],
+  [
+   "body",
+   959,
+   960
+  ],
+  [
+   "blank",
+   961,
+   961
+  ],
+  [
+   "body",
+   962,
+   965
+  ],
+  [
+   "running_page",
+   966,
+   966
+  ],
+  [
+   "blank",
+   967,
+   967
+  ],
+  [
+   "body",
+   968,
+   971
+  ],
+  [
+   "blank",
+   972,
+   972
+  ],
+  [
+   "body",
+   973,
+   973
+  ],
+  [
+   "blank",
+   974,
+   974
+  ],
+  [
+   "body",
+   975,
+   979
+  ],
+  [
+   "blank",
+   980,
+   980
+  ],
+  [
+   "body",
+   981,
+   983
+  ],
+  [
+   "blank",
+   984,
+   984
+  ],
+  [
+   "article_heading",
+   985,
+   986
+  ],
+  [
+   "blank",
+   987,
+   987
+  ],
+  [
+   "body",
+   988,
+   990
+  ],
+  [
+   "blank",
+   991,
+   991
+  ],
+  [
+   "body",
+   992,
+   993
+  ],
+  [
+   "blank",
+   994,
+   994
+  ],
+  [
+   "body",
+   995,
+   998
+  ],
+  [
+   "blank",
+   999,
+   999
+  ],
+  [
+   "body",
+   1000,
+   1000
+  ],
+  [
+   "blank",
+   1001,
+   1001
+  ],
+  [
+   "body",
+   1002,
+   1005
+  ],
+  [
+   "blank",
+   1006,
+   1006
+  ],
+  [
+   "body",
+   1007,
+   1009
+  ],
+  [
+   "blank",
+   1010,
+   1010
+  ],
+  [
+   "body",
+   1011,
+   1012
+  ],
+  [
+   "running_page",
+   1013,
+   1013
+  ],
+  [
+   "blank",
+   1014,
+   1014
+  ],
+  [
+   "body",
+   1015,
+   1016
+  ],
+  [
+   "blank",
+   1017,
+   1017
+  ],
+  [
+   "body",
+   1018,
+   1021
+  ],
+  [
+   "blank",
+   1022,
+   1022
+  ],
+  [
+   "chapter_heading",
+   1023,
+   1024
+  ],
+  [
+   "blank",
+   1025,
+   1025
+  ],
+  [
+   "article_heading",
+   1026,
+   1026
+  ],
+  [
+   "blank",
+   1027,
+   1027
+  ],
+  [
+   "body",
+   1028,
+   1028
+  ],
+  [
+   "blank",
+   1029,
+   1029
+  ],
+  [
+   "body",
+   1030,
+   1030
+  ],
+  [
+   "blank",
+   1031,
+   1031
+  ],
+  [
+   "body",
+   1032,
+   1032
+  ],
+  [
+   "blank",
+   1033,
+   1033
+  ],
+  [
+   "body",
+   1034,
+   1034
+  ],
+  [
+   "blank",
+   1035,
+   1035
+  ],
+  [
+   "body",
+   1036,
+   1036
+  ],
+  [
+   "blank",
+   1037,
+   1037
+  ],
+  [
+   "body",
+   1038,
+   1040
+  ],
+  [
+   "blank",
+   1041,
+   1041
+  ],
+  [
+   "body",
+   1042,
+   1044
+  ],
+  [
+   "blank",
+   1045,
+   1045
+  ],
+  [
+   "article_heading",
+   1046,
+   1046
+  ],
+  [
+   "blank",
+   1047,
+   1047
+  ],
+  [
+   "body",
+   1048,
+   1050
+  ],
+  [
+   "blank",
+   1051,
+   1051
+  ],
+  [
+   "body",
+   1052,
+   1054
+  ],
+  [
+   "blank",
+   1055,
+   1055
+  ],
+  [
+   "body",
+   1056,
+   1057
+  ],
+  [
+   "blank",
+   1058,
+   1058
+  ],
+  [
+   "article_heading",
+   1059,
+   1059
+  ],
+  [
+   "blank",
+   1060,
+   1060
+  ],
+  [
+   "body",
+   1061,
+   1062
+  ],
+  [
+   "running_page",
+   1063,
+   1063
+  ],
+  [
+   "blank",
+   1064,
+   1064
+  ],
+  [
+   "chapter_heading",
+   1065,
+   1066
+  ],
+  [
+   "blank",
+   1067,
+   1067
+  ],
+  [
+   "chapter_heading",
+   1068,
+   1068
+  ],
+  [
+   "blank",
+   1069,
+   1069
+  ],
+  [
+   "article_heading",
+   1070,
+   1070
+  ],
+  [
+   "blank",
+   1071,
+   1071
+  ],
+  [
+   "body",
+   1072,
+   1072
+  ],
+  [
+   "blank",
+   1073,
+   1073
+  ],
+  [
+   "body",
+   1074,
+   1076
+  ],
+  [
+   "blank",
+   1077,
+   1077
+  ],
+  [
+   "body",
+   1078,
+   1079
+  ],
+  [
+   "blank",
+   1080,
+   1080
+  ],
+  [
+   "body",
+   1081,
+   1083
+  ],
+  [
+   "blank",
+   1084,
+   1084
+  ],
+  [
+   "body",
+   1085,
+   1086
+  ],
+  [
+   "blank",
+   1087,
+   1087
+  ],
+  [
+   "article_heading",
+   1088,
+   1089
+  ],
+  [
+   "blank",
+   1090,
+   1090
+  ],
+  [
+   "body",
+   1091,
+   1091
+  ],
+  [
+   "blank",
+   1092,
+   1092
+  ],
+  [
+   "body",
+   1093,
+   1095
+  ],
+  [
+   "blank",
+   1096,
+   1096
+  ],
+  [
+   "body",
+   1097,
+   1099
+  ],
+  [
+   "blank",
+   1100,
+   1100
+  ],
+  [
+   "body",
+   1101,
+   1102
+  ],
+  [
+   "blank",
+   1103,
+   1103
+  ],
+  [
+   "body",
+   1104,
+   1105
+  ],
+  [
+   "blank",
+   1106,
+   1106
+  ],
+  [
+   "body",
+   1107,
+   1107
+  ],
+  [
+   "blank",
+   1108,
+   1108
+  ],
+  [
+   "body",
+   1109,
+   1110
+  ],
+  [
+   "blank",
+   1111,
+   1111
+  ],
+  [
+   "body",
+   1112,
+   1113
+  ],
+  [
+   "running_page",
+   1114,
+   1114
+  ],
+  [
+   "blank",
+   1115,
+   1115
+  ],
+  [
+   "body",
+   1116,
+   1117
+  ],
+  [
+   "blank",
+   1118,
+   1118
+  ],
+  [
+   "body",
+   1119,
+   1121
+  ],
+  [
+   "blank",
+   1122,
+   1122
+  ],
+  [
+   "body",
+   1123,
+   1124
+  ],
+  [
+   "blank",
+   1125,
+   1125
+  ],
+  [
+   "body",
+   1126,
+   1126
+  ],
+  [
+   "blank",
+   1127,
+   1127
+  ],
+  [
+   "body",
+   1128,
+   1130
+  ],
+  [
+   "blank",
+   1131,
+   1131
+  ],
+  [
+   "body",
+   1132,
+   1133
+  ],
+  [
+   "blank",
+   1134,
+   1134
+  ],
+  [
+   "body",
+   1135,
+   1136
+  ],
+  [
+   "blank",
+   1137,
+   1137
+  ],
+  [
+   "body",
+   1138,
+   1139
+  ],
+  [
+   "blank",
+   1140,
+   1140
+  ],
+  [
+   "body",
+   1141,
+   1142
+  ],
+  [
+   "blank",
+   1143,
+   1143
+  ],
+  [
+   "body",
+   1144,
+   1146
+  ],
+  [
+   "blank",
+   1147,
+   1147
+  ],
+  [
+   "body",
+   1148,
+   1149
+  ],
+  [
+   "blank",
+   1150,
+   1150
+  ],
+  [
+   "body",
+   1151,
+   1152
+  ],
+  [
+   "blank",
+   1153,
+   1153
+  ],
+  [
+   "chapter_heading",
+   1154,
+   1155
+  ],
+  [
+   "blank",
+   1156,
+   1156
+  ],
+  [
+   "article_heading",
+   1157,
+   1157
+  ],
+  [
+   "blank",
+   1158,
+   1158
+  ],
+  [
+   "body",
+   1159,
+   1159
+  ],
+  [
+   "blank",
+   1160,
+   1160
+  ],
+  [
+   "body",
+   1161,
+   1163
+  ],
+  [
+   "running_page",
+   1164,
+   1164
+  ],
+  [
+   "blank",
+   1165,
+   1165
+  ],
+  [
+   "body",
+   1166,
+   1168
+  ],
+  [
+   "blank",
+   1169,
+   1169
+  ],
+  [
+   "body",
+   1170,
+   1173
+  ],
+  [
+   "blank",
+   1174,
+   1174
+  ],
+  [
+   "body",
+   1175,
+   1175
+  ],
+  [
+   "blank",
+   1176,
+   1176
+  ],
+  [
+   "article_heading",
+   1177,
+   1177
+  ],
+  [
+   "blank",
+   1178,
+   1178
+  ],
+  [
+   "body",
+   1179,
+   1182
+  ],
+  [
+   "blank",
+   1183,
+   1183
+  ],
+  [
+   "body",
+   1184,
+   1191
+  ],
+  [
+   "blank",
+   1192,
+   1192
+  ],
+  [
+   "signature",
+   1193,
+   1194
+  ],
+  [
+   "blank",
+   1195,
+   1195
+  ],
+  [
+   "signature",
+   1196,
+   1196
+  ],
+  [
+   "blank",
+   1197,
+   1197
+  ],
+  [
+   "signature",
+   1198,
+   1198
+  ],
+  [
+   "blank",
+   1199,
+   1199
+  ]
+ ],
+ "stray_paragraphs": 1,
+ "chapters": [
+  {
+   "id": "I",
+   "number": 1,
+   "heading_lines": [
+    19,
+    20
+   ],
+   "title": "NHỮNG QUY ĐỊNH CHUNG",
+   "articles": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "II",
+   "number": 2,
+   "heading_lines": [
+    268,
+    269
+   ],
+   "title": "BẢO VỆ DỮ LIỆU CÁ NHÂN",
+   "articles": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+   ]
+  },
+  {
+   "id": "III",
+   "number": 3,
+   "heading_lines": [
+    1023,
+    1024
+   ],
+   "title": "LỰC LƯỢNG, ĐIỀU KIỆN BẢO ĐẢM BẢO VỆ DỮ LIỆU CÁ NHÂN",
+   "articles": [
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "id": "IV",
+   "number": 4,
+   "heading_lines": [
+    1065,
+    1066,
+    1068
+   ],
+   "title": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN VỀ BẢO VỆ DỮ LIỆU CÁ NHÂN",
+   "articles": [
+    36,
+    37
+   ]
+  },
+  {
+   "id": "V",
+   "number": 5,
+   "heading_lines": [
+    1154,
+    1155
+   ],
+   "title": "ĐIỀU KHOẢN THI HÀNH",
+   "articles": [
+    38,
+    39
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "number": 1,
+   "id": "Điều 1",
+   "chapter": "I",
+   "title": "Phạm vi điều chỉnh và đối tượng áp dụng",
+   "heading_lines": [
+    22
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 1 khoản 1",
+     "body_lines": [
+      23,
+      24
+     ],
+     "points": [],
+     "start": 23,
+     "end": 24,
+     "text": "    1. Luật này quy định về dữ liệu cá nhân, bảo vệ dữ liệu cá nhân và quyền,\nnghĩa vụ, trách nhiệm của cơ quan, tổ chức, cá nhân có liên quan."
+    },
+    {
+     "number": 2,
+     "id": "Điều 1 khoản 2",
+     "body_lines": [
+      25
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        26
+       ],
+       "id": "Điều 1 khoản 2 điểm a",
+       "start": 26,
+       "end": 26,
+       "text": "    a) Cơ quan, tổ chức, cá nhân Việt Nam;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        27
+       ],
+       "id": "Điều 1 khoản 2 điểm b",
+       "start": 27,
+       "end": 27,
+       "text": "    b) Cơ quan, tổ chức, cá nhân nước ngoài tại Việt Nam;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        28,
+        29,
+        30,
+        31
+       ],
+       "id": "Điều 1 khoản 2 điểm c",
+       "start": 28,
+       "end": 31,
+       "text": "    c) Cơ quan, tổ chức, cá nhân nước ngoài trực tiếp tham gia hoặc có liên quan\nđến hoạt động xử lý dữ liệu cá nhân của công dân Việt Nam và người gốc Việt\nNam chưa xác định được quốc tịch đang sinh sống tại Việt Nam đã được cấp giấy\nchứng nhận căn cước."
+      }
+     ],
+     "start": 25,
+     "end": 25,
+     "text": "    2. Luật này áp dụng đối với:"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "id": "Điều 2",
+   "chapter": "I",
+   "title": "Giải thích từ ngữ",
+   "heading_lines": [
+    32
+   ],
+   "lead_in": {
+    "body_lines": [
+     33
+    ],
+    "start": 33,
+    "end": 33,
+    "text": "    Trong Luật này, các từ ngữ dưới đây được hiểu như sau:"
+   },
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 2 khoản 1",
+     "body_lines": [
+      34,
+      35,
+      36,
+      37
+     ],
+     "points": [],
+     "start": 34,
+     "end": 37,
+     "text": "    1. Dữ liệu cá nhân là dữ liệu số hoặc thông tin dưới dạng khác xác định hoặc\ngiúp xác định một con người cụ thể, bao gồm: dữ liệu cá nhân cơ bản và dữ liệu\ncá nhân nhạy cảm. Dữ liệu cá nhân sau khi khử nhận dạng không còn là dữ liệu\ncá nhân."
+    },
+    {
+     "number": 2,
+     "id": "Điều 2 khoản 2",
+     "body_lines": [
+      38,
+      39,
+      40
+     ],
+     "points": [],
+     "start": 38,
+     "end": 40,
+     "text": "    2. Dữ liệu cá nhân cơ bản là dữ liệu cá nhân phản ánh các yếu tố nhân thân, lai\nlịch phổ biến, thường xuyên sử dụng trong các giao dịch, quan hệ xã hội, thuộc\ndanh mục do Chính phủ ban hành."
+    },
+    {
+     "number": 3,
+     "id": "Điều 2 khoản 3",
+     "body_lines": [
+      41,
+      42,
+      43
+     ],
+     "points": [],
+     "start": 41,
+     "end": 43,
+     "text": "    3. Dữ liệu cá nhân nhạy cảm là dữ liệu cá nhân gắn liền với quyền riêng tư của\ncá nhân, khi bị xâm phạm sẽ gây ảnh hưởng trực tiếp đến quyền, lợi ích hợp pháp\ncủa cơ quan, tổ chức, cá nhân, thuộc danh mục do Chính phủ ban hành."
+    },
+    {
+     "number": 4,
+     "id": "Điều 2 khoản 4",
+     "body_lines": [
+      46,
+      47
+     ],
+     "points": [],
+     "start": 46,
+     "end": 47,
+     "text": "    4. Bảo vệ dữ liệu cá nhân là việc cơ quan, tổ chức, cá nhân sử dụng lực lượng,\nphương tiện, biện pháp để phòng, chống hoạt động xâm phạm dữ liệu cá nhân."
+    },
+    {
+     "number": 5,
+     "id": "Điều 2 khoản 5",
+     "body_lines": [
+      49
+     ],
+     "points": [],
+     "start": 49,
+     "end": 49,
+     "text": "    5. Chủ thể dữ liệu cá nhân là người được dữ liệu cá nhân phản ánh."
+    },
+    {
+     "number": 6,
+     "id": "Điều 2 khoản 6",
+     "body_lines": [
+      51,
+      52,
+      53,
+      54
+     ],
+     "points": [],
+     "start": 51,
+     "end": 54,
+     "text": "    6. Xử lý dữ liệu cá nhân là hoạt động tác động đến dữ liệu cá nhân, bao gồm\nmột hoặc nhiều hoạt động như sau: thu thập, phân tích, tổng hợp, mã hóa, giải mã,\nchỉnh sửa, xóa, hủy, khử nhận dạng, cung cấp, công khai, chuyển giao dữ liệu cá\nnhân và hoạt động khác tác động đến dữ liệu cá nhân."
+    },
+    {
+     "number": 7,
+     "id": "Điều 2 khoản 7",
+     "body_lines": [
+      56,
+      57
+     ],
+     "points": [],
+     "start": 56,
+     "end": 57,
+     "text": "    7. Bên kiểm soát dữ liệu cá nhân là cơ quan, tổ chức, cá nhân quyết định mục\nđích và phương tiện xử lý dữ liệu cá nhân."
+    },
+    {
+     "number": 8,
+     "id": "Điều 2 khoản 8",
+     "body_lines": [
+      59,
+      60,
+      61
+     ],
+     "points": [],
+     "start": 59,
+     "end": 61,
+     "text": "    8. Bên xử lý dữ liệu cá nhân là cơ quan, tổ chức, cá nhân thực hiện việc xử lý\ndữ liệu cá nhân theo yêu cầu của bên kiểm soát dữ liệu cá nhân hoặc bên kiểm soát\nvà xử lý dữ liệu cá nhân thông qua hợp đồng."
+    },
+    {
+     "number": 9,
+     "id": "Điều 2 khoản 9",
+     "body_lines": [
+      63,
+      64
+     ],
+     "points": [],
+     "start": 63,
+     "end": 64,
+     "text": "    9. Bên kiểm soát và xử lý dữ liệu cá nhân là cơ quan, tổ chức, cá nhân quyết\nđịnh mục đích, phương tiện và trực tiếp xử lý dữ liệu cá nhân."
+    },
+    {
+     "number": 10,
+     "id": "Điều 2 khoản 10",
+     "body_lines": [
+      66,
+      67,
+      68
+     ],
+     "points": [],
+     "start": 66,
+     "end": 68,
+     "text": "    10. Bên thứ ba là tổ chức, cá nhân ngoài chủ thể dữ liệu cá nhân, bên kiểm soát\ndữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân, bên xử lý dữ liệu cá nhân\ntham gia vào việc xử lý dữ liệu cá nhân theo quy định của pháp luật."
+    },
+    {
+     "number": 11,
+     "id": "Điều 2 khoản 11",
+     "body_lines": [
+      70,
+      71,
+      72
+     ],
+     "points": [],
+     "start": 70,
+     "end": 72,
+     "text": "    11. Khử nhận dạng dữ liệu cá nhân là quá trình thay đổi hoặc xóa thông tin để\ntạo ra dữ liệu mới không thể xác định hoặc không thể giúp xác định được một con\nngười cụ thể."
+    },
+    {
+     "number": 12,
+     "id": "Điều 2 khoản 12",
+     "body_lines": [
+      74,
+      75,
+      76
+     ],
+     "points": [],
+     "start": 74,
+     "end": 76,
+     "text": "    12. Đánh giá tác động xử lý dữ liệu cá nhân là việc phân tích, đánh giá rủi ro\ncó thể xảy ra trong quá trình xử lý dữ liệu cá nhân để áp dụng các biện pháp giảm\nthiểu rủi ro, bảo vệ dữ liệu cá nhân."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "Điều 3",
+   "chapter": "I",
+   "title": "Nguyên tắc bảo vệ dữ liệu cá nhân",
+   "heading_lines": [
+    78
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 3 khoản 1",
+     "body_lines": [
+      80,
+      81
+     ],
+     "points": [],
+     "start": 80,
+     "end": 81,
+     "text": "    1. Tuân thủ quy định của Hiến pháp, quy định của Luật này và quy định khác\ncủa pháp luật có liên quan."
+    },
+    {
+     "number": 2,
+     "id": "Điều 3 khoản 2",
+     "body_lines": [
+      83,
+      84
+     ],
+     "points": [],
+     "start": 83,
+     "end": 84,
+     "text": "    2. Chỉ được thu thập, xử lý dữ liệu cá nhân đúng phạm vi, mục đích cụ thể, rõ\nràng, bảo đảm tuân thủ quy định của pháp luật."
+    },
+    {
+     "number": 3,
+     "id": "Điều 3 khoản 3",
+     "body_lines": [
+      86,
+      87,
+      88
+     ],
+     "points": [],
+     "start": 86,
+     "end": 88,
+     "text": "    3. Bảo đảm tính chính xác của dữ liệu cá nhân và được chỉnh sửa, cập nhật, bổ\nsung khi cần thiết; được lưu trữ trong khoảng thời gian phù hợp với mục đích xử lý\ndữ liệu cá nhân, trừ trường hợp pháp luật có quy định khác."
+    },
+    {
+     "number": 4,
+     "id": "Điều 3 khoản 4",
+     "body_lines": [
+      90,
+      91
+     ],
+     "points": [],
+     "start": 90,
+     "end": 91,
+     "text": "    4. Thực hiện đồng bộ có hiệu quả các biện pháp, giải pháp về thể chế, kỹ thuật,\ncon người phù hợp để bảo vệ dữ liệu cá nhân."
+    },
+    {
+     "number": 5,
+     "id": "Điều 3 khoản 5",
+     "body_lines": [
+      94,
+      95
+     ],
+     "points": [],
+     "start": 94,
+     "end": 95,
+     "text": "    5. Chủ động phòng ngừa, phát hiện, ngăn chặn, đấu tranh, xử lý kịp thời, nghiêm\nminh mọi hành vi vi phạm pháp luật về bảo vệ dữ liệu cá nhân."
+    },
+    {
+     "number": 6,
+     "id": "Điều 3 khoản 6",
+     "body_lines": [
+      97,
+      98,
+      99,
+      100
+     ],
+     "points": [],
+     "start": 97,
+     "end": 100,
+     "text": "    6. Bảo vệ dữ liệu cá nhân gắn với bảo vệ lợi ích quốc gia, dân tộc, phục vụ\nphát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh và đối ngoại; bảo đảm hài\nhòa giữa bảo vệ dữ liệu cá nhân với bảo vệ quyền, lợi ích hợp pháp của cơ quan, tổ\nchức, cá nhân."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "Điều 4",
+   "chapter": "I",
+   "title": "Quyền và nghĩa vụ của chủ thể dữ liệu cá nhân",
+   "heading_lines": [
+    102
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 4 khoản 1",
+     "body_lines": [
+      104
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        106
+       ],
+       "id": "Điều 4 khoản 1 điểm a",
+       "start": 106,
+       "end": 106,
+       "text": "    a) Được biết về hoạt động xử lý dữ liệu cá nhân;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        108,
+        109
+       ],
+       "id": "Điều 4 khoản 1 điểm b",
+       "start": 108,
+       "end": 109,
+       "text": "    b) Đồng ý hoặc không đồng ý, yêu cầu rút lại sự đồng ý cho phép xử lý dữ liệu\ncá nhân;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        111
+       ],
+       "id": "Điều 4 khoản 1 điểm c",
+       "start": 111,
+       "end": 111,
+       "text": "    c) Xem, chỉnh sửa hoặc yêu cầu chỉnh sửa dữ liệu cá nhân;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        113,
+        114
+       ],
+       "id": "Điều 4 khoản 1 điểm d",
+       "start": 113,
+       "end": 114,
+       "text": "    d) Yêu cầu cung cấp, xóa, hạn chế xử lý dữ liệu cá nhân; gửi yêu cầu phản đối\nxử lý dữ liệu cá nhân;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        116,
+        117
+       ],
+       "id": "Điều 4 khoản 1 điểm đ",
+       "start": 116,
+       "end": 117,
+       "text": "    đ) Khiếu nại, tố cáo, khởi kiện, yêu cầu bồi thường thiệt hại theo quy định của\npháp luật;"
+      },
+      {
+       "letter": "e",
+       "body_lines": [
+        119,
+        120,
+        121
+       ],
+       "id": "Điều 4 khoản 1 điểm e",
+       "start": 119,
+       "end": 121,
+       "text": "    e) Yêu cầu cơ quan có thẩm quyền hoặc cơ quan, tổ chức, cá nhân liên quan\nđến xử lý dữ liệu cá nhân thực hiện các biện pháp, giải pháp bảo vệ dữ liệu cá nhân\ncủa mình theo quy định của pháp luật."
+      }
+     ],
+     "start": 104,
+     "end": 104,
+     "text": "    1. Quyền của chủ thể dữ liệu cá nhân bao gồm:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 4 khoản 2",
+     "body_lines": [
+      123
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        125
+       ],
+       "id": "Điều 4 khoản 2 điểm a",
+       "start": 125,
+       "end": 125,
+       "text": "    a) Tự bảo vệ dữ liệu cá nhân của mình;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        127
+       ],
+       "id": "Điều 4 khoản 2 điểm b",
+       "start": 127,
+       "end": 127,
+       "text": "    b) Tôn trọng, bảo vệ dữ liệu cá nhân của người khác;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        129,
+        130
+       ],
+       "id": "Điều 4 khoản 2 điểm c",
+       "start": 129,
+       "end": 130,
+       "text": "    c) Cung cấp đầy đủ, chính xác dữ liệu cá nhân của mình theo quy định của pháp\nluật, theo hợp đồng hoặc khi đồng ý cho phép xử lý dữ liệu cá nhân của mình;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        132,
+        133
+       ],
+       "id": "Điều 4 khoản 2 điểm d",
+       "start": 132,
+       "end": 133,
+       "text": "    d) Chấp hành pháp luật về bảo vệ dữ liệu cá nhân và tham gia phòng, chống\nhoạt động xâm phạm dữ liệu cá nhân."
+      }
+     ],
+     "start": 123,
+     "end": 123,
+     "text": "    2. Nghĩa vụ của chủ thể dữ liệu cá nhân bao gồm:"
+    },
+    {
+     "number": 3,
+     "id": "Điều 4 khoản 3",
+     "body_lines": [
+      135,
+      136
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        138,
+        139,
+        140,
+        141
+       ],
+       "id": "Điều 4 khoản 3 điểm a",
+       "start": 138,
+       "end": 141,
+       "text": "    a) Thực hiện theo quy định của pháp luật; tuân thủ nghĩa vụ của chủ thể dữ\nliệu cá nhân theo hợp đồng. Việc thực hiện quyền và nghĩa vụ của chủ thể dữ liệu\ncá nhân phải nhằm mục đích bảo vệ quyền, lợi ích hợp pháp của chính chủ thể dữ\nliệu cá nhân đó;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        144,
+        145,
+        146
+       ],
+       "id": "Điều 4 khoản 3 điểm b",
+       "start": 144,
+       "end": 146,
+       "text": "    b) Không được gây khó khăn, cản trở việc thực hiện quyền, nghĩa vụ pháp lý\ncủa bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân, bên xử\nlý dữ liệu cá nhân;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        148,
+        149
+       ],
+       "id": "Điều 4 khoản 3 điểm c",
+       "start": 148,
+       "end": 149,
+       "text": "    c) Không được xâm phạm đến quyền, lợi ích hợp pháp của Nhà nước, cơ quan,\ntổ chức, cá nhân khác."
+      }
+     ],
+     "start": 135,
+     "end": 136,
+     "text": "    3. Chủ thể dữ liệu cá nhân khi thực hiện quyền và nghĩa vụ của mình phải tuân\nthủ đầy đủ các nguyên tắc sau đây:"
+    },
+    {
+     "number": 4,
+     "id": "Điều 4 khoản 4",
+     "body_lines": [
+      151,
+      152,
+      153
+     ],
+     "points": [],
+     "start": 151,
+     "end": 153,
+     "text": "    4. Cơ quan, tổ chức, cá nhân có trách nhiệm tạo điều kiện thuận lợi, không\nđược gây khó khăn, cản trở việc thực hiện quyền và nghĩa vụ của chủ thể dữ liệu\ncá nhân theo quy định của pháp luật."
+    },
+    {
+     "number": 5,
+     "id": "Điều 4 khoản 5",
+     "body_lines": [
+      155,
+      156,
+      157,
+      158,
+      160
+     ],
+     "points": [],
+     "start": 155,
+     "end": 160,
+     "text": "    5. Khi nhận được yêu cầu của chủ thể dữ liệu cá nhân để thực hiện quyền của\nchủ thể dữ liệu cá nhân quy định tại khoản 1 Điều này, bên kiểm soát dữ liệu cá\nnhân, bên kiểm soát và xử lý dữ liệu cá nhân phải kịp thời thực hiện trong thời hạn\ntheo quy định của pháp luật.\n    Chính phủ quy định chi tiết khoản này."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "Điều 5",
+   "chapter": "I",
+   "title": "Áp dụng pháp luật về bảo vệ dữ liệu cá nhân",
+   "heading_lines": [
+    162
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 5 khoản 1",
+     "body_lines": [
+      164,
+      165,
+      166
+     ],
+     "points": [],
+     "start": 164,
+     "end": 166,
+     "text": "    1. Hoạt động bảo vệ dữ liệu cá nhân trên lãnh thổ nước Cộng hòa xã hội chủ\nnghĩa Việt Nam thực hiện theo quy định của Luật này và quy định khác của pháp\nluật có liên quan."
+    },
+    {
+     "number": 2,
+     "id": "Điều 5 khoản 2",
+     "body_lines": [
+      168,
+      169,
+      170,
+      171
+     ],
+     "points": [],
+     "start": 168,
+     "end": 171,
+     "text": "    2. Trường hợp luật, nghị quyết của Quốc hội ban hành trước ngày Luật này có\nhiệu lực thi hành có quy định cụ thể về bảo vệ dữ liệu cá nhân mà không trái với\nnguyên tắc bảo vệ dữ liệu cá nhân theo quy định của Luật này thì áp dụng quy định\ncủa luật, nghị quyết đó."
+    },
+    {
+     "number": 3,
+     "id": "Điều 5 khoản 3",
+     "body_lines": [
+      173,
+      174,
+      175,
+      176
+     ],
+     "points": [],
+     "start": 173,
+     "end": 176,
+     "text": "    3. Trường hợp luật, nghị quyết của Quốc hội ban hành sau ngày Luật này có\nhiệu lực thi hành có quy định về bảo vệ dữ liệu cá nhân khác với quy định của Luật\nnày thì phải quy định cụ thể nội dung thực hiện hoặc không thực hiện theo quy\nđịnh của Luật này, nội dung thực hiện theo quy định của luật, nghị quyết đó."
+    },
+    {
+     "number": 4,
+     "id": "Điều 5 khoản 4",
+     "body_lines": [
+      178,
+      179,
+      180,
+      181,
+      182
+     ],
+     "points": [],
+     "start": 178,
+     "end": 182,
+     "text": "    4. Trường hợp cơ quan, tổ chức, cá nhân thực hiện việc đánh giá tác động xử\nlý dữ liệu cá nhân, đánh giá tác động chuyển dữ liệu cá nhân xuyên biên giới theo\nquy định của Luật này thì không phải thực hiện đánh giá rủi ro xử lý dữ liệu cá\nnhân, đánh giá tác động chuyển dữ liệu cá nhân xuyên biên giới theo quy định của\npháp luật về dữ liệu."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "id": "Điều 6",
+   "chapter": "I",
+   "title": "Hợp tác quốc tế về bảo vệ dữ liệu cá nhân",
+   "heading_lines": [
+    184
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 6 khoản 1",
+     "body_lines": [
+      186,
+      187,
+      188,
+      189
+     ],
+     "points": [],
+     "start": 186,
+     "end": 189,
+     "text": "    1. Tuân thủ pháp luật Việt Nam, điều ước quốc tế mà nước Cộng hòa xã hội\nchủ nghĩa Việt Nam là thành viên và thỏa thuận quốc tế về bảo vệ dữ liệu cá\nnhân trên cơ sở bình đẳng, cùng có lợi, tôn trọng độc lập, chủ quyền và toàn vẹn\nlãnh thổ."
+    },
+    {
+     "number": 2,
+     "id": "Điều 6 khoản 2",
+     "body_lines": [
+      192
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        194,
+        195
+       ],
+       "id": "Điều 6 khoản 2 điểm a",
+       "start": 194,
+       "end": 195,
+       "text": "    a) Xây dựng cơ chế hợp tác quốc tế để tạo điều kiện cho việc thực thi có hiệu\nquả pháp luật về bảo vệ dữ liệu cá nhân;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        197
+       ],
+       "id": "Điều 6 khoản 2 điểm b",
+       "start": 197,
+       "end": 197,
+       "text": "    b) Tham gia tương trợ tư pháp về bảo vệ dữ liệu cá nhân của quốc gia khác;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        199
+       ],
+       "id": "Điều 6 khoản 2 điểm c",
+       "start": 199,
+       "end": 199,
+       "text": "    c) Phòng ngừa, đấu tranh với các hành vi xâm phạm dữ liệu cá nhân;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        201,
+        202
+       ],
+       "id": "Điều 6 khoản 2 điểm d",
+       "start": 201,
+       "end": 202,
+       "text": "    d) Đào tạo nguồn nhân lực, nghiên cứu khoa học, ứng dụng khoa học và công\nnghệ trong bảo vệ dữ liệu cá nhân;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        204,
+        205
+       ],
+       "id": "Điều 6 khoản 2 điểm đ",
+       "start": 204,
+       "end": 205,
+       "text": "    đ) Trao đổi kinh nghiệm xây dựng và thực hiện pháp luật về bảo vệ dữ liệu\ncá nhân;"
+      },
+      {
+       "letter": "e",
+       "body_lines": [
+        207
+       ],
+       "id": "Điều 6 khoản 2 điểm e",
+       "start": 207,
+       "end": 207,
+       "text": "    e) Chuyển giao công nghệ phục vụ bảo vệ dữ liệu cá nhân."
+      }
+     ],
+     "start": 192,
+     "end": 192,
+     "text": "    2. Nội dung hợp tác quốc tế về bảo vệ dữ liệu cá nhân bao gồm:"
+    },
+    {
+     "number": 3,
+     "id": "Điều 6 khoản 3",
+     "body_lines": [
+      209,
+      210
+     ],
+     "points": [],
+     "start": 209,
+     "end": 210,
+     "text": "    3. Chính phủ quy định trách nhiệm thực hiện hợp tác quốc tế về bảo vệ dữ liệu\ncá nhân."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "id": "Điều 7",
+   "chapter": "I",
+   "title": "Hành vi bị nghiêm cấm",
+   "heading_lines": [
+    212
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 7 khoản 1",
+     "body_lines": [
+      214,
+      215,
+      216
+     ],
+     "points": [],
+     "start": 214,
+     "end": 216,
+     "text": "    1. Xử lý dữ liệu cá nhân nhằm chống lại Nhà nước Cộng hòa xã hội chủ nghĩa\nViệt Nam, gây ảnh hưởng đến quốc phòng, an ninh quốc gia, trật tự, an toàn xã\nhội, quyền, lợi ích hợp pháp của cơ quan, tổ chức, cá nhân."
+    },
+    {
+     "number": 2,
+     "id": "Điều 7 khoản 2",
+     "body_lines": [
+      218
+     ],
+     "points": [],
+     "start": 218,
+     "end": 218,
+     "text": "    2. Cản trở hoạt động bảo vệ dữ liệu cá nhân."
+    },
+    {
+     "number": 3,
+     "id": "Điều 7 khoản 3",
+     "body_lines": [
+      220,
+      221
+     ],
+     "points": [],
+     "start": 220,
+     "end": 221,
+     "text": "    3. Lợi dụng hoạt động bảo vệ dữ liệu cá nhân để thực hiện hành vi vi phạm\npháp luật."
+    },
+    {
+     "number": 4,
+     "id": "Điều 7 khoản 4",
+     "body_lines": [
+      223
+     ],
+     "points": [],
+     "start": 223,
+     "end": 223,
+     "text": "    4. Xử lý dữ liệu cá nhân trái quy định của pháp luật."
+    },
+    {
+     "number": 5,
+     "id": "Điều 7 khoản 5",
+     "body_lines": [
+      225,
+      226
+     ],
+     "points": [],
+     "start": 225,
+     "end": 226,
+     "text": "    5. Sử dụng dữ liệu cá nhân của người khác, cho người khác sử dụng dữ liệu cá\nnhân của mình để thực hiện hành vi trái quy định của pháp luật."
+    },
+    {
+     "number": 6,
+     "id": "Điều 7 khoản 6",
+     "body_lines": [
+      228
+     ],
+     "points": [],
+     "start": 228,
+     "end": 228,
+     "text": "    6. Mua, bán dữ liệu cá nhân, trừ trường hợp luật có quy định khác."
+    },
+    {
+     "number": 7,
+     "id": "Điều 7 khoản 7",
+     "body_lines": [
+      230
+     ],
+     "points": [],
+     "start": 230,
+     "end": 230,
+     "text": "    7. Chiếm đoạt, cố ý làm lộ, làm mất dữ liệu cá nhân."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "id": "Điều 8",
+   "chapter": "I",
+   "title": "Xử lý vi phạm pháp luật về bảo vệ dữ liệu cá nhân",
+   "heading_lines": [
+    232
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 8 khoản 1",
+     "body_lines": [
+      234,
+      235,
+      236,
+      237,
+      238
+     ],
+     "points": [],
+     "start": 234,
+     "end": 238,
+     "text": "    1. Tổ chức, cá nhân có hành vi vi phạm quy định của Luật này và quy định\nkhác của pháp luật có liên quan đến bảo vệ dữ liệu cá nhân thì tùy theo tính chất,\nmức độ, hậu quả của hành vi vi phạm có thể bị xử phạt hành chính hoặc bị truy\ncứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của\npháp luật."
+    },
+    {
+     "number": 2,
+     "id": "Điều 8 khoản 2",
+     "body_lines": [
+      240,
+      241,
+      242
+     ],
+     "points": [],
+     "start": 240,
+     "end": 242,
+     "text": "    2. Việc xử phạt vi phạm hành chính trong lĩnh vực bảo vệ dữ liệu cá nhân thực\nhiện theo quy định tại các khoản 3, 4, 5, 6 và 7 Điều này và pháp luật về xử lý vi\nphạm hành chính."
+    },
+    {
+     "number": 3,
+     "id": "Điều 8 khoản 3",
+     "body_lines": [
+      245,
+      246,
+      247,
+      248,
+      249
+     ],
+     "points": [],
+     "start": 245,
+     "end": 249,
+     "text": "    3. Mức phạt tiền tối đa trong xử phạt vi phạm hành chính đối với hành vi mua,\nbán dữ liệu cá nhân là 10 lần khoản thu có được từ hành vi vi phạm; trường hợp\nkhông có khoản thu từ hành vi vi phạm hoặc mức phạt tính theo khoản thu có được\ntừ hành vi vi phạm thấp hơn mức phạt tiền tối đa quy định tại khoản 5 Điều này thì\náp dụng mức phạt tiền theo quy định tại khoản 5 Điều này."
+    },
+    {
+     "number": 4,
+     "id": "Điều 8 khoản 4",
+     "body_lines": [
+      251,
+      252,
+      253,
+      254,
+      255,
+      256
+     ],
+     "points": [],
+     "start": 251,
+     "end": 256,
+     "text": "    4. Mức phạt tiền tối đa trong xử phạt vi phạm hành chính đối với tổ chức có\nhành vi vi phạm quy định chuyển dữ liệu cá nhân xuyên biên giới là 5% doanh thu\ncủa năm trước liền kề của tổ chức đó; trường hợp không có doanh thu của năm\ntrước liền kề hoặc mức phạt tính theo doanh thu thấp hơn mức phạt tiền tối đa theo\nquy định tại khoản 5 Điều này thì áp dụng mức phạt tiền theo quy định tại khoản 5\nĐiều này."
+    },
+    {
+     "number": 5,
+     "id": "Điều 8 khoản 5",
+     "body_lines": [
+      258,
+      259
+     ],
+     "points": [],
+     "start": 258,
+     "end": 259,
+     "text": "    5. Mức phạt tiền tối đa trong xử phạt vi phạm hành chính đối với các hành vi\nvi phạm khác trong lĩnh vực bảo vệ dữ liệu cá nhân là 03 tỷ đồng."
+    },
+    {
+     "number": 6,
+     "id": "Điều 8 khoản 6",
+     "body_lines": [
+      261,
+      262,
+      263
+     ],
+     "points": [],
+     "start": 261,
+     "end": 263,
+     "text": "    6. Mức phạt tiền tối đa quy định tại các khoản 3, 4 và 5 Điều này được áp dụng\nđối với tổ chức; cá nhân thực hiện cùng hành vi vi phạm thì mức phạt tiền tối đa\nbằng một phần hai mức phạt tiền đối với tổ chức."
+    },
+    {
+     "number": 7,
+     "id": "Điều 8 khoản 7",
+     "body_lines": [
+      265,
+      266
+     ],
+     "points": [],
+     "start": 265,
+     "end": 266,
+     "text": "    7. Chính phủ quy định phương pháp tính khoản thu có được từ việc thực hiện\nhành vi vi phạm pháp luật về bảo vệ dữ liệu cá nhân."
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "id": "Điều 9",
+   "chapter": "II",
+   "title": "Sự đồng ý của chủ thể dữ liệu cá nhân",
+   "heading_lines": [
+    275
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 9 khoản 1",
+     "body_lines": [
+      276,
+      277
+     ],
+     "points": [],
+     "start": 276,
+     "end": 277,
+     "text": "    1. Sự đồng ý của chủ thể dữ liệu cá nhân là việc chủ thể dữ liệu cá nhân cho\nphép xử lý dữ liệu cá nhân của mình, trừ trường hợp pháp luật có quy định khác."
+    },
+    {
+     "number": 2,
+     "id": "Điều 9 khoản 2",
+     "body_lines": [
+      278,
+      279
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        280
+       ],
+       "id": "Điều 9 khoản 2 điểm a",
+       "start": 280,
+       "end": 280,
+       "text": "    a) Loại dữ liệu cá nhân được xử lý, mục đích xử lý dữ liệu cá nhân;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        281
+       ],
+       "id": "Điều 9 khoản 2 điểm b",
+       "start": 281,
+       "end": 281,
+       "text": "    b) Bên kiểm soát dữ liệu cá nhân hoặc bên kiểm soát và xử lý dữ liệu cá nhân;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        282
+       ],
+       "id": "Điều 9 khoản 2 điểm c",
+       "start": 282,
+       "end": 282,
+       "text": "    c) Các quyền, nghĩa vụ của chủ thể dữ liệu cá nhân."
+      }
+     ],
+     "start": 278,
+     "end": 279,
+     "text": "    2. Sự đồng ý của chủ thể dữ liệu cá nhân chỉ có hiệu lực khi dựa trên sự tự\nnguyện và biết rõ các thông tin sau đây:"
+    },
+    {
+     "number": 3,
+     "id": "Điều 9 khoản 3",
+     "body_lines": [
+      285,
+      286,
+      287
+     ],
+     "points": [],
+     "start": 285,
+     "end": 287,
+     "text": "    3. Sự đồng ý của chủ thể dữ liệu cá nhân được thể hiện bằng phương thức rõ\nràng, cụ thể, có thể in, sao chép bằng văn bản, bao gồm cả dưới dạng điện tử hoặc\nđịnh dạng kiểm chứng được."
+    },
+    {
+     "number": 4,
+     "id": "Điều 9 khoản 4",
+     "body_lines": [
+      289
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        291
+       ],
+       "id": "Điều 9 khoản 4 điểm a",
+       "start": 291,
+       "end": 291,
+       "text": "    a) Thể hiện sự đồng ý đối với từng mục đích;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        293,
+        294
+       ],
+       "id": "Điều 9 khoản 4 điểm b",
+       "start": 293,
+       "end": 294,
+       "text": "    b) Không được kèm theo điều kiện bắt buộc phải đồng ý với các mục đích\nkhác với nội dung thỏa thuận;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        296,
+        297
+       ],
+       "id": "Điều 9 khoản 4 điểm c",
+       "start": 296,
+       "end": 297,
+       "text": "    c) Sự đồng ý có hiệu lực cho đến khi chủ thể dữ liệu cá nhân thay đổi sự đồng\ný đó hoặc theo quy định của pháp luật;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        299
+       ],
+       "id": "Điều 9 khoản 4 điểm d",
+       "start": 299,
+       "end": 299,
+       "text": "    d) Sự im lặng hoặc không phản hồi không được coi là sự đồng ý."
+      }
+     ],
+     "start": 289,
+     "end": 289,
+     "text": "    4. Sự đồng ý của chủ thể dữ liệu cá nhân phải bảo đảm các nguyên tắc sau đây:"
+    },
+    {
+     "number": 5,
+     "id": "Điều 9 khoản 5",
+     "body_lines": [
+      301
+     ],
+     "points": [],
+     "start": 301,
+     "end": 301,
+     "text": "    5. Chính phủ quy định chi tiết khoản 3 Điều này."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "id": "Điều 10",
+   "chapter": "II",
+   "title": "Yêu cầu rút lại sự đồng ý, yêu cầu hạn chế xử lý dữ liệu cá nhân",
+   "heading_lines": [
+    303
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 10 khoản 1",
+     "body_lines": [
+      305,
+      306,
+      307,
+      308,
+      309
+     ],
+     "points": [],
+     "start": 305,
+     "end": 309,
+     "text": "    1. Chủ thể dữ liệu cá nhân có quyền yêu cầu rút lại sự đồng ý cho phép xử lý\ndữ liệu cá nhân, yêu cầu hạn chế xử lý dữ liệu cá nhân của mình khi có nghi ngờ\nphạm vi, mục đích xử lý dữ liệu cá nhân hoặc tính chính xác của dữ liệu cá nhân,\ntrừ trường hợp quy định tại Điều 19 của Luật này hoặc trường hợp pháp luật có\nquy định khác."
+    },
+    {
+     "number": 2,
+     "id": "Điều 10 khoản 2",
+     "body_lines": [
+      311,
+      312,
+      313,
+      314,
+      315,
+      316
+     ],
+     "points": [],
+     "start": 311,
+     "end": 316,
+     "text": "    2. Yêu cầu rút lại sự đồng ý, yêu cầu hạn chế xử lý dữ liệu cá nhân của chủ thể\ndữ liệu cá nhân phải được thể hiện bằng văn bản, bao gồm cả dạng điện tử hoặc\nđịnh dạng kiểm chứng được và được gửi cho bên kiểm soát dữ liệu cá nhân, bên\nkiểm soát và xử lý dữ liệu cá nhân. Yêu cầu rút lại sự đồng ý, yêu cầu hạn chế xử\nlý dữ liệu cá nhân của chủ thể dữ liệu cá nhân được thực hiện theo quy định của\npháp luật và theo thỏa thuận giữa các bên."
+    },
+    {
+     "number": 3,
+     "id": "Điều 10 khoản 3",
+     "body_lines": [
+      318,
+      319,
+      320,
+      321
+     ],
+     "points": [],
+     "start": 318,
+     "end": 321,
+     "text": "    3. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân tiếp\nnhận, thực hiện và yêu cầu bên xử lý dữ liệu cá nhân thực hiện yêu cầu rút lại sự\nđồng ý, hạn chế xử lý dữ liệu cá nhân của chủ thể dữ liệu cá nhân trong thời gian\ntheo quy định của pháp luật."
+    },
+    {
+     "number": 4,
+     "id": "Điều 10 khoản 4",
+     "body_lines": [
+      323,
+      324,
+      325,
+      326
+     ],
+     "points": [],
+     "start": 323,
+     "end": 326,
+     "text": "    4. Việc thực hiện yêu cầu rút lại sự đồng ý, yêu cầu hạn chế xử lý dữ liệu cá\nnhân không áp dụng đối với hoạt động xử lý dữ liệu cá nhân trước thời điểm chủ\nthể dữ liệu cá nhân yêu cầu rút lại sự đồng ý hoặc yêu cầu hạn chế xử lý dữ liệu\ncá nhân."
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "id": "Điều 11",
+   "chapter": "II",
+   "title": "Thu thập, phân tích, tổng hợp dữ liệu cá nhân",
+   "heading_lines": [
+    328
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 11 khoản 1",
+     "body_lines": [
+      330,
+      331
+     ],
+     "points": [],
+     "start": 330,
+     "end": 331,
+     "text": "    1. Dữ liệu cá nhân được thu thập phải được sự đồng ý của chủ thể dữ liệu cá\nnhân trước khi thu thập, trừ trường hợp pháp luật có quy định khác."
+    },
+    {
+     "number": 2,
+     "id": "Điều 11 khoản 2",
+     "body_lines": [
+      334,
+      335,
+      336,
+      337
+     ],
+     "points": [],
+     "start": 334,
+     "end": 337,
+     "text": "    2. Cơ quan Đảng, Nhà nước có thẩm quyền được phân tích, tổng hợp dữ liệu\ncá nhân từ nguồn dữ liệu tự thu thập hoặc được chia sẻ, cung cấp, chuyển giao,\nkhai thác, sử dụng để phục vụ công tác lãnh đạo, chỉ đạo, quản lý nhà nước, phát\ntriển kinh tế - xã hội theo quy định của pháp luật."
+    },
+    {
+     "number": 3,
+     "id": "Điều 11 khoản 3",
+     "body_lines": [
+      339,
+      340,
+      341
+     ],
+     "points": [],
+     "start": 339,
+     "end": 341,
+     "text": "    3. Cơ quan, tổ chức, cá nhân không thuộc quy định tại khoản 2 Điều này được\nphân tích, tổng hợp dữ liệu cá nhân từ nguồn dữ liệu cá nhân được phép xử lý theo\nquy định của pháp luật."
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "id": "Điều 12",
+   "chapter": "II",
+   "title": "Mã hóa, giải mã dữ liệu cá nhân",
+   "heading_lines": [
+    343
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 12 khoản 1",
+     "body_lines": [
+      345,
+      346,
+      347
+     ],
+     "points": [],
+     "start": 345,
+     "end": 347,
+     "text": "    1. Mã hóa dữ liệu cá nhân là việc chuyển đổi dữ liệu cá nhân sang dạng không\nnhận biết được dữ liệu cá nhân nếu không được giải mã; dữ liệu cá nhân sau khi\nđược mã hóa vẫn là dữ liệu cá nhân."
+    },
+    {
+     "number": 2,
+     "id": "Điều 12 khoản 2",
+     "body_lines": [
+      349,
+      350
+     ],
+     "points": [],
+     "start": 349,
+     "end": 350,
+     "text": "    2. Dữ liệu cá nhân là bí mật nhà nước phải được mã hóa, giải mã theo quy định\ncủa pháp luật về bảo vệ bí mật nhà nước và pháp luật về cơ yếu."
+    },
+    {
+     "number": 3,
+     "id": "Điều 12 khoản 3",
+     "body_lines": [
+      352,
+      353
+     ],
+     "points": [],
+     "start": 352,
+     "end": 353,
+     "text": "    3. Cơ quan, tổ chức, cá nhân quyết định việc mã hóa, giải mã dữ liệu cá nhân\nphù hợp với hoạt động xử lý dữ liệu cá nhân."
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "id": "Điều 13",
+   "chapter": "II",
+   "title": "Chỉnh sửa dữ liệu cá nhân",
+   "heading_lines": [
+    355
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 13 khoản 1",
+     "body_lines": [
+      357,
+      358,
+      359,
+      360
+     ],
+     "points": [],
+     "start": 357,
+     "end": 360,
+     "text": "    1. Chủ thể dữ liệu cá nhân được tự mình chỉnh sửa dữ liệu cá nhân của mình\nđối với một số loại dữ liệu cá nhân theo thỏa thuận với bên kiểm soát dữ liệu cá\nnhân, bên kiểm soát và xử lý dữ liệu cá nhân; đề nghị bên kiểm soát dữ liệu cá\nnhân, bên kiểm soát và xử lý dữ liệu cá nhân chỉnh sửa dữ liệu cá nhân của mình."
+    },
+    {
+     "number": 2,
+     "id": "Điều 13 khoản 2",
+     "body_lines": [
+      362,
+      363,
+      364,
+      365
+     ],
+     "points": [],
+     "start": 362,
+     "end": 365,
+     "text": "    2. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân chỉnh\nsửa dữ liệu cá nhân sau khi chủ thể dữ liệu cá nhân yêu cầu hoặc chỉnh sửa dữ liệu\ncá nhân theo quy định của pháp luật; yêu cầu bên xử lý dữ liệu cá nhân, bên thứ ba\nchỉnh sửa dữ liệu cá nhân của chủ thể dữ liệu cá nhân."
+    },
+    {
+     "number": 3,
+     "id": "Điều 13 khoản 3",
+     "body_lines": [
+      367,
+      368,
+      369,
+      370
+     ],
+     "points": [],
+     "start": 367,
+     "end": 370,
+     "text": "    3. Việc chỉnh sửa dữ liệu cá nhân phải bảo đảm tính chính xác. Trường hợp\nkhông thể chỉnh sửa dữ liệu cá nhân vì lý do chính đáng, bên kiểm soát dữ liệu cá\nnhân, bên kiểm soát và xử lý dữ liệu cá nhân phải thông báo để cơ quan, tổ chức,\ncá nhân yêu cầu biết."
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "id": "Điều 14",
+   "chapter": "II",
+   "title": "Xóa, hủy, khử nhận dạng dữ liệu cá nhân",
+   "heading_lines": [
+    372
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 14 khoản 1",
+     "body_lines": [
+      374
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        376,
+        377,
+        378
+       ],
+       "id": "Điều 14 khoản 1 điểm a",
+       "start": 376,
+       "end": 378,
+       "text": "    a) Chủ thể dữ liệu cá nhân có yêu cầu và chấp nhận các rủi ro, thiệt hại có thể\nxảy ra đối với mình. Yêu cầu của chủ thể dữ liệu cá nhân trong trường hợp này\nphải tuân thủ đầy đủ các nguyên tắc quy định tại khoản 3 Điều 4 của Luật này;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        380
+       ],
+       "id": "Điều 14 khoản 1 điểm b",
+       "start": 380,
+       "end": 380,
+       "text": "    b) Đã hoàn thành mục đích xử lý dữ liệu cá nhân;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        383
+       ],
+       "id": "Điều 14 khoản 1 điểm c",
+       "start": 383,
+       "end": 383,
+       "text": "    c) Hết thời hạn lưu trữ theo quy định của pháp luật;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        385
+       ],
+       "id": "Điều 14 khoản 1 điểm d",
+       "start": 385,
+       "end": 385,
+       "text": "    d) Thực hiện theo quyết định của cơ quan nhà nước có thẩm quyền;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        387
+       ],
+       "id": "Điều 14 khoản 1 điểm đ",
+       "start": 387,
+       "end": 387,
+       "text": "    đ) Thực hiện theo thỏa thuận;"
+      },
+      {
+       "letter": "e",
+       "body_lines": [
+        389
+       ],
+       "id": "Điều 14 khoản 1 điểm e",
+       "start": 389,
+       "end": 389,
+       "text": "    e) Trường hợp khác theo quy định của pháp luật."
+      }
+     ],
+     "start": 374,
+     "end": 374,
+     "text": "    1. Việc xóa, hủy dữ liệu cá nhân được thực hiện trong các trường hợp sau đây:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 14 khoản 2",
+     "body_lines": [
+      391,
+      392,
+      393
+     ],
+     "points": [],
+     "start": 391,
+     "end": 393,
+     "text": "    2. Không thực hiện yêu cầu của chủ thể dữ liệu cá nhân về việc xóa, hủy dữ\nliệu cá nhân trong các trường hợp quy định tại Điều 19 của Luật này hoặc việc xóa,\nhủy dữ liệu cá nhân vi phạm quy định tại khoản 3 Điều 4 của Luật này."
+    },
+    {
+     "number": 3,
+     "id": "Điều 14 khoản 3",
+     "body_lines": [
+      395,
+      396,
+      397,
+      398,
+      399,
+      400
+     ],
+     "points": [],
+     "start": 395,
+     "end": 400,
+     "text": "    3. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân xóa,\nhủy dữ liệu cá nhân trong các trường hợp quy định tại khoản 1 Điều này hoặc yêu\ncầu bên xử lý dữ liệu cá nhân, bên thứ ba xóa, hủy dữ liệu cá nhân của chủ thể dữ\nliệu cá nhân. Việc xóa, hủy dữ liệu cá nhân phải được thực hiện bằng các biện\npháp an toàn; ngăn chặn hoạt động xâm nhập và khôi phục trái phép dữ liệu cá\nnhân đã bị xóa, hủy."
+    },
+    {
+     "number": 4,
+     "id": "Điều 14 khoản 4",
+     "body_lines": [
+      402,
+      403
+     ],
+     "points": [],
+     "start": 402,
+     "end": 403,
+     "text": "    4. Cơ quan, tổ chức, cá nhân không được cố ý khôi phục trái phép dữ liệu cá\nnhân đã bị xóa, hủy."
+    },
+    {
+     "number": 5,
+     "id": "Điều 14 khoản 5",
+     "body_lines": [
+      405,
+      406,
+      407,
+      408,
+      409
+     ],
+     "points": [],
+     "start": 405,
+     "end": 409,
+     "text": "    5. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân, bên\nxử lý dữ liệu cá nhân có trách nhiệm tuân thủ quy định của Luật này. Trường hợp\nkhông thể xóa, hủy dữ liệu cá nhân vì lý do chính đáng sau khi nhận được yêu cầu\ncủa chủ thể dữ liệu cá nhân, bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý\ndữ liệu cá nhân phải thông báo để chủ thể dữ liệu cá nhân biết."
+    },
+    {
+     "number": 6,
+     "id": "Điều 14 khoản 6",
+     "body_lines": [
+      411
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        413,
+        414,
+        415,
+        416
+       ],
+       "id": "Điều 14 khoản 6 điểm a",
+       "start": 413,
+       "end": 416,
+       "text": "    a) Cơ quan, tổ chức, cá nhân khử nhận dạng dữ liệu cá nhân có trách nhiệm\nkiểm soát và giám sát chặt chẽ quá trình khử nhận dạng dữ liệu cá nhân; ngăn chặn\nviệc truy cập trái phép, sao chép, chiếm đoạt, làm lộ, làm mất dữ liệu cá nhân trong\nquá trình khử nhận dạng;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        418,
+        419
+       ],
+       "id": "Điều 14 khoản 6 điểm b",
+       "start": 418,
+       "end": 419,
+       "text": "    b) Không được tái nhận dạng dữ liệu cá nhân sau khi đã được khử nhận dạng,\ntrừ trường hợp pháp luật có quy định khác;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        421,
+        422
+       ],
+       "id": "Điều 14 khoản 6 điểm c",
+       "start": 421,
+       "end": 422,
+       "text": "    c) Việc khử nhận dạng dữ liệu cá nhân tuân thủ quy định của Luật này và quy\nđịnh khác của pháp luật có liên quan."
+      }
+     ],
+     "start": 411,
+     "end": 411,
+     "text": "    6. Việc khử nhận dạng dữ liệu cá nhân được quy định như sau:"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "id": "Điều 15",
+   "chapter": "II",
+   "title": "Cung cấp dữ liệu cá nhân",
+   "heading_lines": [
+    424
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 15 khoản 1",
+     "body_lines": [
+      426,
+      427,
+      428
+     ],
+     "points": [],
+     "start": 426,
+     "end": 428,
+     "text": "    1. Chủ thể dữ liệu cá nhân cung cấp dữ liệu cá nhân cho cơ quan, tổ chức, cá\nnhân theo quy định của pháp luật hoặc theo thỏa thuận với cơ quan, tổ chức, cá\nnhân đó."
+    },
+    {
+     "number": 2,
+     "id": "Điều 15 khoản 2",
+     "body_lines": [
+      431,
+      432
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        434,
+        435,
+        436,
+        437
+       ],
+       "id": "Điều 15 khoản 2 điểm a",
+       "start": 434,
+       "end": 437,
+       "text": "    a) Cung cấp cho chủ thể dữ liệu cá nhân theo yêu cầu của chủ thể dữ liệu cá\nnhân phù hợp quy định của pháp luật, thỏa thuận với chủ thể dữ liệu, trừ trường\nhợp việc cung cấp đó có thể gây tổn hại đến quốc phòng, an ninh quốc gia, trật tự,\nan toàn xã hội hoặc xâm phạm đến tính mạng, sức khỏe, tài sản của người khác;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        439,
+        440
+       ],
+       "id": "Điều 15 khoản 2 điểm b",
+       "start": 439,
+       "end": 440,
+       "text": "    b) Cung cấp cho cơ quan, tổ chức, cá nhân khác khi được chủ thể dữ liệu cá\nnhân đồng ý, trừ trường hợp pháp luật có quy định khác."
+      }
+     ],
+     "start": 431,
+     "end": 432,
+     "text": "    2. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân cung\ncấp dữ liệu cá nhân trong các trường hợp sau đây:"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "id": "Điều 16",
+   "chapter": "II",
+   "title": "Công khai dữ liệu cá nhân",
+   "heading_lines": [
+    442
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 16 khoản 1",
+     "body_lines": [
+      444,
+      445,
+      446,
+      447
+     ],
+     "points": [],
+     "start": 444,
+     "end": 447,
+     "text": "    1. Dữ liệu cá nhân chỉ được công khai với mục đích cụ thể. Phạm vi công khai,\nloại dữ liệu cá nhân được công khai phải phù hợp với mục đích công khai. Việc\ncông khai dữ liệu cá nhân không được xâm phạm đến quyền, lợi ích hợp pháp của\nchủ thể dữ liệu cá nhân."
+    },
+    {
+     "number": 2,
+     "id": "Điều 16 khoản 2",
+     "body_lines": [
+      449
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        451
+       ],
+       "id": "Điều 16 khoản 2 điểm a",
+       "start": 451,
+       "end": 451,
+       "text": "    a) Khi có sự đồng ý của chủ thể dữ liệu cá nhân;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        453
+       ],
+       "id": "Điều 16 khoản 2 điểm b",
+       "start": 453,
+       "end": 453,
+       "text": "    b) Thực hiện theo quy định của pháp luật;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        455
+       ],
+       "id": "Điều 16 khoản 2 điểm c",
+       "start": 455,
+       "end": 455,
+       "text": "    c) Trường hợp quy định tại điểm b khoản 1 Điều 19 của Luật này;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        457
+       ],
+       "id": "Điều 16 khoản 2 điểm d",
+       "start": 457,
+       "end": 457,
+       "text": "    d) Thực hiện nghĩa vụ theo hợp đồng."
+      }
+     ],
+     "start": 449,
+     "end": 449,
+     "text": "    2. Dữ liệu cá nhân chỉ được công khai trong các trường hợp sau đây:"
+    },
+    {
+     "number": 3,
+     "id": "Điều 16 khoản 3",
+     "body_lines": [
+      459,
+      460,
+      461
+     ],
+     "points": [],
+     "start": 459,
+     "end": 461,
+     "text": "    3. Dữ liệu cá nhân công khai phải bảo đảm phản ánh đúng dữ liệu cá nhân từ\nnguồn dữ liệu gốc và tạo thuận lợi cho cơ quan, tổ chức, cá nhân trong việc tiếp\ncận, khai thác, sử dụng."
+    },
+    {
+     "number": 4,
+     "id": "Điều 16 khoản 4",
+     "body_lines": [
+      463,
+      464,
+      465
+     ],
+     "points": [],
+     "start": 463,
+     "end": 465,
+     "text": "    4. Hình thức công khai dữ liệu cá nhân, bao gồm: đăng tải dữ liệu trên trang\nthông tin điện tử, cổng thông tin điện tử, phương tiện thông tin đại chúng và các\nhình thức khác theo quy định của pháp luật."
+    },
+    {
+     "number": 5,
+     "id": "Điều 16 khoản 5",
+     "body_lines": [
+      467,
+      468,
+      469,
+      470,
+      471
+     ],
+     "points": [],
+     "start": 467,
+     "end": 471,
+     "text": "    5. Cơ quan, tổ chức, cá nhân công khai dữ liệu cá nhân phải kiểm soát và giám\nsát chặt chẽ việc công khai dữ liệu cá nhân để bảo đảm tuân thủ đúng mục đích,\nphạm vi và quy định của pháp luật; ngăn chặn việc truy cập, sử dụng, tiết lộ, sao\nchép, sửa đổi, xóa, hủy hoặc các hành vi xử lý trái phép khác đối với dữ liệu cá\nnhân đã công khai trong khả năng, điều kiện của mình."
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "id": "Điều 17",
+   "chapter": "II",
+   "title": "Chuyển giao dữ liệu cá nhân",
+   "heading_lines": [
+    473
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 17 khoản 1",
+     "body_lines": [
+      475
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        477
+       ],
+       "id": "Điều 17 khoản 1 điểm a",
+       "start": 477,
+       "end": 477,
+       "text": "    a) Chuyển giao dữ liệu cá nhân khi có sự đồng ý của chủ thể dữ liệu cá nhân;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        479,
+        480
+       ],
+       "id": "Điều 17 khoản 1 điểm b",
+       "start": 479,
+       "end": 480,
+       "text": "    b) Chia sẻ dữ liệu cá nhân giữa các bộ phận trong cùng một cơ quan, tổ chức\nđể xử lý dữ liệu cá nhân phù hợp với mục đích xử lý đã xác lập;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        483,
+        484,
+        485,
+        486,
+        487
+       ],
+       "id": "Điều 17 khoản 1 điểm c",
+       "start": 483,
+       "end": 487,
+       "text": "    c) Chuyển giao dữ liệu cá nhân để tiếp tục xử lý dữ liệu cá nhân trong trường\nhợp chia, tách, sáp nhập cơ quan, tổ chức, đơn vị hành chính và tổ chức lại, chuyển\nđổi hình thức sở hữu doanh nghiệp nhà nước; chia, tách, sáp nhập, hợp nhất, kết\nthúc hoạt động đơn vị, tổ chức; đơn vị, tổ chức được thành lập trên cơ sở kết thúc\nhoạt động của đơn vị, tổ chức khác;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        489,
+        490,
+        491
+       ],
+       "id": "Điều 17 khoản 1 điểm d",
+       "start": 489,
+       "end": 491,
+       "text": "    d) Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân\nchuyển giao dữ liệu cá nhân cho bên xử lý dữ liệu cá nhân, bên thứ ba để xử lý dữ\nliệu cá nhân theo quy định;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        493,
+        494
+       ],
+       "id": "Điều 17 khoản 1 điểm đ",
+       "start": 493,
+       "end": 494,
+       "text": "    đ) Chuyển giao dữ liệu cá nhân theo yêu cầu của cơ quan nhà nước có\nthẩm quyền;"
+      },
+      {
+       "letter": "e",
+       "body_lines": [
+        496,
+        497
+       ],
+       "id": "Điều 17 khoản 1 điểm e",
+       "start": 496,
+       "end": 497,
+       "text": "    e) Chuyển giao dữ liệu cá nhân trong các trường hợp quy định tại khoản 1\nĐiều 19 của Luật này."
+      }
+     ],
+     "start": 475,
+     "end": 475,
+     "text": "    1. Việc chuyển giao dữ liệu cá nhân được thực hiện trong các trường hợp sau đây:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 17 khoản 2",
+     "body_lines": [
+      499,
+      500,
+      501
+     ],
+     "points": [],
+     "start": 499,
+     "end": 501,
+     "text": "    2. Việc chuyển giao dữ liệu cá nhân trong các trường hợp quy định tại khoản 1\nĐiều này có thu phí hoặc không thu phí thì không được xác định là mua, bán dữ\nliệu cá nhân."
+    },
+    {
+     "number": 3,
+     "id": "Điều 17 khoản 3",
+     "body_lines": [
+      503
+     ],
+     "points": [],
+     "start": 503,
+     "end": 503,
+     "text": "    3. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "id": "Điều 18",
+   "chapter": "II",
+   "title": "Các hoạt động khác trong xử lý dữ liệu cá nhân",
+   "heading_lines": [
+    505
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 18 khoản 1",
+     "body_lines": [
+      507,
+      508,
+      509,
+      510
+     ],
+     "points": [],
+     "start": 507,
+     "end": 510,
+     "text": "    1. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân, bên\nxử lý dữ liệu cá nhân, bên thứ ba lưu trữ dữ liệu cá nhân theo hình thức phù hợp\nvới hoạt động của mình và có biện pháp bảo vệ dữ liệu cá nhân trong quá trình lưu\ntrữ theo quy định của pháp luật."
+    },
+    {
+     "number": 2,
+     "id": "Điều 18 khoản 2",
+     "body_lines": [
+      512,
+      513,
+      514,
+      515
+     ],
+     "points": [],
+     "start": 512,
+     "end": 515,
+     "text": "    2. Việc lưu trữ, truy cập, truy xuất, kết nối, điều phối, xác nhận, xác thực dữ\nliệu cá nhân, hoạt động khác tác động đến dữ liệu cá nhân thực hiện theo quy định\ncủa Luật này, pháp luật về dữ liệu, các quy định khác của pháp luật có liên quan và\ntheo thỏa thuận giữa các bên."
+    },
+    {
+     "number": 3,
+     "id": "Điều 18 khoản 3",
+     "body_lines": [
+      517,
+      518,
+      519,
+      520
+     ],
+     "points": [],
+     "start": 517,
+     "end": 520,
+     "text": "    3. Ưu tiên khai thác, sử dụng dữ liệu cá nhân vào hoạt động phục vụ quản lý\nnhà nước, hoạt động của các đơn vị sự nghiệp công lập để phục vụ thí điểm một số\ncơ chế, chính sách đặc biệt tạo đột phá phát triển khoa học, công nghệ, đổi mới\nsáng tạo và chuyển đổi số quốc gia."
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "id": "Điều 19",
+   "chapter": "II",
+   "title": "Xử lý dữ liệu cá nhân trong trường hợp không cần sự đồng ý của chủ thể dữ liệu cá nhân",
+   "heading_lines": [
+    522,
+    523
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 19 khoản 1",
+     "body_lines": [
+      525,
+      526
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        528,
+        529,
+        532,
+        533,
+        534,
+        535
+       ],
+       "id": "Điều 19 khoản 1 điểm a",
+       "start": 528,
+       "end": 535,
+       "text": "    a) Để bảo vệ tính mạng, sức khỏe, danh dự, nhân phẩm, quyền, lợi ích hợp\npháp của chủ thể dữ liệu cá nhân hoặc người khác trong trường hợp cấp bách; bảo\nvệ quyền hoặc lợi ích chính đáng của mình, của người khác hoặc lợi ích của Nhà\nnước, của cơ quan tổ chức một cách cần thiết trước hành vi xâm phạm lợi ích nói\ntrên. Bên kiểm soát dữ liệu cá nhân, bên xử lý dữ liệu cá nhân, bên kiểm soát và xử\nlý dữ liệu cá nhân, bên thứ ba có trách nhiệm chứng minh trường hợp này;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        537,
+        538,
+        539
+       ],
+       "id": "Điều 19 khoản 1 điểm b",
+       "start": 537,
+       "end": 539,
+       "text": "    b) Để giải quyết tình trạng khẩn cấp; nguy cơ đe dọa an ninh quốc gia nhưng\nchưa đến mức ban bố tình trạng khẩn cấp; phòng, chống bạo loạn, khủng bố,\nphòng, chống tội phạm và vi phạm pháp luật;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        541,
+        542
+       ],
+       "id": "Điều 19 khoản 1 điểm c",
+       "start": 541,
+       "end": 542,
+       "text": "    c) Phục vụ hoạt động của cơ quan nhà nước, hoạt động quản lý nhà nước theo\nquy định của pháp luật;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        544,
+        545
+       ],
+       "id": "Điều 19 khoản 1 điểm d",
+       "start": 544,
+       "end": 545,
+       "text": "    d) Thực hiện thỏa thuận của chủ thể dữ liệu cá nhân với cơ quan, tổ chức, cá\nnhân có liên quan theo quy định của pháp luật;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        547
+       ],
+       "id": "Điều 19 khoản 1 điểm đ",
+       "start": 547,
+       "end": 547,
+       "text": "    đ) Trường hợp khác theo quy định của pháp luật."
+      }
+     ],
+     "start": 525,
+     "end": 526,
+     "text": "    1. Các trường hợp xử lý dữ liệu cá nhân không cần sự đồng ý của chủ thể dữ\nliệu cá nhân bao gồm:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 19 khoản 2",
+     "body_lines": [
+      549,
+      550,
+      551
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        553,
+        554
+       ],
+       "id": "Điều 19 khoản 2 điểm a",
+       "start": 553,
+       "end": 554,
+       "text": "    a) Thiết lập quy trình, quy định xử lý dữ liệu cá nhân và xác định trách nhiệm\ncủa cơ quan, tổ chức, cá nhân trong quá trình xử lý dữ liệu cá nhân;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        556,
+        557
+       ],
+       "id": "Điều 19 khoản 2 điểm b",
+       "start": 556,
+       "end": 557,
+       "text": "    b) Triển khai các biện pháp bảo vệ dữ liệu cá nhân phù hợp; thường xuyên\nđánh giá rủi ro có thể xảy ra trong quá trình xử lý dữ liệu cá nhân;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        559,
+        560
+       ],
+       "id": "Điều 19 khoản 2 điểm c",
+       "start": 559,
+       "end": 560,
+       "text": "    c) Thực hiện kiểm tra, đánh giá định kỳ việc tuân thủ quy định của pháp luật,\nquy trình, quy định xử lý dữ liệu cá nhân;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        562,
+        563
+       ],
+       "id": "Điều 19 khoản 2 điểm d",
+       "start": 562,
+       "end": 563,
+       "text": "    d) Có cơ chế tiếp nhận và xử lý phản ánh, kiến nghị từ cơ quan, tổ chức, cá\nnhân có liên quan."
+      }
+     ],
+     "start": 549,
+     "end": 551,
+     "text": "    2. Cơ quan, tổ chức, cá nhân có liên quan phải thiết lập cơ chế giám sát khi xử\nlý dữ liệu cá nhân trong trường hợp không cần sự đồng ý của chủ thể dữ liệu cá\nnhân bao gồm:"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "id": "Điều 20",
+   "chapter": "II",
+   "title": "Chuyển dữ liệu cá nhân xuyên biên giới",
+   "heading_lines": [
+    565
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 20 khoản 1",
+     "body_lines": [
+      567
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        569,
+        570
+       ],
+       "id": "Điều 20 khoản 1 điểm a",
+       "start": 569,
+       "end": 570,
+       "text": "    a) Chuyển dữ liệu cá nhân đang lưu trữ tại Việt Nam đến hệ thống lưu trữ dữ\nliệu đặt ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        572,
+        573
+       ],
+       "id": "Điều 20 khoản 1 điểm b",
+       "start": 572,
+       "end": 573,
+       "text": "    b) Cơ quan, tổ chức, cá nhân tại Việt Nam chuyển dữ liệu cá nhân cho tổ chức,\ncá nhân ở nước ngoài;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        575,
+        576,
+        577
+       ],
+       "id": "Điều 20 khoản 1 điểm c",
+       "start": 575,
+       "end": 577,
+       "text": "    c) Cơ quan, tổ chức, cá nhân tại Việt Nam hoặc ở nước ngoài sử dụng nền tảng\nở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam để xử lý dữ liệu cá\nnhân được thu thập tại Việt Nam."
+      }
+     ],
+     "start": 567,
+     "end": 567,
+     "text": "    1. Các trường hợp chuyển dữ liệu cá nhân xuyên biên giới bao gồm:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 20 khoản 2",
+     "body_lines": [
+      579,
+      580,
+      583,
+      584,
+      585
+     ],
+     "points": [],
+     "start": 579,
+     "end": 585,
+     "text": "    2. Cơ quan, tổ chức, cá nhân chuyển dữ liệu cá nhân xuyên biên giới thực hiện\ncác hoạt động quy định tại khoản 1 Điều này phải lập hồ sơ đánh giá tác động\nchuyển dữ liệu cá nhân xuyên biên giới và gửi 01 bản chính cho cơ quan chuyên\ntrách bảo vệ dữ liệu cá nhân trong thời gian 60 ngày kể từ ngày đầu tiên chuyển dữ\nliệu cá nhân xuyên biên giới, trừ trường hợp quy định tại khoản 6 Điều này."
+    },
+    {
+     "number": 3,
+     "id": "Điều 20 khoản 3",
+     "body_lines": [
+      587,
+      588,
+      589
+     ],
+     "points": [],
+     "start": 587,
+     "end": 589,
+     "text": "    3. Đánh giá tác động chuyển dữ liệu cá nhân xuyên biên giới được thực hiện\n01 lần cho suốt thời gian hoạt động của cơ quan, tổ chức, cá nhân đó và được cập\nnhật theo quy định tại Điều 22 của Luật này."
+    },
+    {
+     "number": 4,
+     "id": "Điều 20 khoản 4",
+     "body_lines": [
+      591,
+      592,
+      593,
+      594
+     ],
+     "points": [],
+     "start": 591,
+     "end": 594,
+     "text": "    4. Cơ quan chuyên trách bảo vệ dữ liệu cá nhân quyết định việc kiểm tra\nchuyển dữ liệu cá nhân xuyên biên giới định kỳ không quá 01 lần trong năm hoặc\nkiểm tra đột xuất khi phát hiện hành vi vi phạm quy định của pháp luật về bảo vệ\ndữ liệu cá nhân hoặc khi xảy ra sự cố lộ, mất dữ liệu cá nhân."
+    },
+    {
+     "number": 5,
+     "id": "Điều 20 khoản 5",
+     "body_lines": [
+      596,
+      597,
+      598,
+      599
+     ],
+     "points": [],
+     "start": 596,
+     "end": 599,
+     "text": "    5. Cơ quan chuyên trách bảo vệ dữ liệu cá nhân quyết định yêu cầu ngừng\nchuyển dữ liệu cá nhân xuyên biên giới của cơ quan, tổ chức, cá nhân khi phát hiện\ndữ liệu cá nhân được chuyển để sử dụng vào hoạt động có thể gây tổn hại đến quốc\nphòng, an ninh quốc gia."
+    },
+    {
+     "number": 6,
+     "id": "Điều 20 khoản 6",
+     "body_lines": [
+      601,
+      602
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        604,
+        605
+       ],
+       "id": "Điều 20 khoản 6 điểm a",
+       "start": 604,
+       "end": 605,
+       "text": "    a) Việc chuyển dữ liệu cá nhân xuyên biên giới của cơ quan nhà nước có\nthẩm quyền;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        607,
+        608
+       ],
+       "id": "Điều 20 khoản 6 điểm b",
+       "start": 607,
+       "end": 608,
+       "text": "    b) Cơ quan, tổ chức lưu trữ dữ liệu cá nhân của người lao động thuộc cơ quan,\ntổ chức đó trên dịch vụ điện toán đám mây;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        610
+       ],
+       "id": "Điều 20 khoản 6 điểm c",
+       "start": 610,
+       "end": 610,
+       "text": "    c) Chủ thể dữ liệu cá nhân tự chuyển dữ liệu cá nhân của mình xuyên biên giới;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        612
+       ],
+       "id": "Điều 20 khoản 6 điểm d",
+       "start": 612,
+       "end": 612,
+       "text": "    d) Các trường hợp khác theo quy định của Chính phủ."
+      }
+     ],
+     "start": 601,
+     "end": 602,
+     "text": "    6. Các trường hợp không phải thực hiện quy định về đánh giá tác động chuyển\ndữ liệu cá nhân xuyên biên giới bao gồm:"
+    },
+    {
+     "number": 7,
+     "id": "Điều 20 khoản 7",
+     "body_lines": [
+      614,
+      615,
+      616
+     ],
+     "points": [],
+     "start": 614,
+     "end": 616,
+     "text": "    7. Chính phủ quy định chi tiết các khoản 1, 5 và 6 Điều này; quy định thành\nphần hồ sơ, điều kiện, trình tự, thủ tục đánh giá tác động chuyển dữ liệu cá nhân\nxuyên biên giới."
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "id": "Điều 21",
+   "chapter": "II",
+   "title": "Đánh giá tác động xử lý dữ liệu cá nhân",
+   "heading_lines": [
+    618
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 21 khoản 1",
+     "body_lines": [
+      620,
+      621,
+      622,
+      623
+     ],
+     "points": [],
+     "start": 620,
+     "end": 623,
+     "text": "    1. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân lập,\nlưu trữ hồ sơ đánh giá tác động xử lý dữ liệu cá nhân và gửi 01 bản chính cho cơ\nquan chuyên trách bảo vệ dữ liệu cá nhân trong thời gian 60 ngày kể từ ngày đầu\ntiên xử lý dữ liệu cá nhân, trừ trường hợp quy định tại khoản 6 Điều này."
+    },
+    {
+     "number": 2,
+     "id": "Điều 21 khoản 2",
+     "body_lines": [
+      625,
+      626,
+      627
+     ],
+     "points": [],
+     "start": 625,
+     "end": 627,
+     "text": "    2. Đánh giá tác động xử lý dữ liệu cá nhân được thực hiện 01 lần cho suốt thời\ngian hoạt động của bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu\ncá nhân và được cập nhật theo quy định tại Điều 22 của Luật này."
+    },
+    {
+     "number": 3,
+     "id": "Điều 21 khoản 3",
+     "body_lines": [
+      630,
+      631,
+      632
+     ],
+     "points": [],
+     "start": 630,
+     "end": 632,
+     "text": "    3. Bên xử lý dữ liệu cá nhân lập và lưu trữ hồ sơ đánh giá tác động xử lý dữ\nliệu cá nhân theo thỏa thuận với bên kiểm soát dữ liệu cá nhân, bên kiểm soát và\nxử lý dữ liệu cá nhân, trừ trường hợp quy định tại khoản 6 Điều này."
+    },
+    {
+     "number": 4,
+     "id": "Điều 21 khoản 4",
+     "body_lines": [
+      634,
+      635,
+      636,
+      637
+     ],
+     "points": [],
+     "start": 634,
+     "end": 637,
+     "text": "    4. Cơ quan chuyên trách bảo vệ dữ liệu cá nhân đánh giá, yêu cầu bên kiểm\nsoát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân, bên xử lý dữ liệu cá\nnhân hoàn thiện hồ sơ đánh giá tác động xử lý dữ liệu cá nhân trong trường hợp hồ\nsơ chưa đầy đủ và đúng quy định."
+    },
+    {
+     "number": 5,
+     "id": "Điều 21 khoản 5",
+     "body_lines": [
+      639,
+      640,
+      641,
+      642
+     ],
+     "points": [],
+     "start": 639,
+     "end": 642,
+     "text": "    5. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân, bên\nxử lý dữ liệu cá nhân cập nhật, bổ sung hồ sơ đánh giá tác động xử lý dữ liệu cá\nnhân khi có sự thay đổi về nội dung hồ sơ đã gửi cho cơ quan chuyên trách bảo vệ\ndữ liệu cá nhân."
+    },
+    {
+     "number": 6,
+     "id": "Điều 21 khoản 6",
+     "body_lines": [
+      644,
+      645
+     ],
+     "points": [],
+     "start": 644,
+     "end": 645,
+     "text": "    6. Cơ quan nhà nước có thẩm quyền không phải thực hiện quy định về đánh\ngiá tác động xử lý dữ liệu cá nhân quy định tại Điều này."
+    },
+    {
+     "number": 7,
+     "id": "Điều 21 khoản 7",
+     "body_lines": [
+      647,
+      648
+     ],
+     "points": [],
+     "start": 647,
+     "end": 648,
+     "text": "    7. Chính phủ quy định thành phần hồ sơ, điều kiện, trình tự, thủ tục đánh giá\ntác động xử lý dữ liệu cá nhân."
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "id": "Điều 22",
+   "chapter": "II",
+   "title": "Cập nhật hồ sơ đánh giá tác động xử lý dữ liệu cá nhân và hồ sơ đánh giá tác động chuyển dữ liệu cá nhân xuyên biên giới",
+   "heading_lines": [
+    650,
+    651
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 22 khoản 1",
+     "body_lines": [
+      653,
+      654,
+      655
+     ],
+     "points": [],
+     "start": 653,
+     "end": 655,
+     "text": "    1. Hồ sơ đánh giá tác động xử lý dữ liệu cá nhân và hồ sơ đánh giá tác động\nchuyển dữ liệu cá nhân xuyên biên giới được cập nhật định kỳ 06 tháng khi có sự\nthay đổi hoặc cập nhật ngay trong các trường hợp quy định tại khoản 2 Điều này."
+    },
+    {
+     "number": 2,
+     "id": "Điều 22 khoản 2",
+     "body_lines": [
+      657
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        659,
+        660
+       ],
+       "id": "Điều 22 khoản 2 điểm a",
+       "start": 659,
+       "end": 660,
+       "text": "    a) Khi cơ quan, tổ chức, đơn vị được tổ chức lại, chấm dứt hoạt động, giải thể,\nphá sản theo quy định của pháp luật;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        662,
+        663
+       ],
+       "id": "Điều 22 khoản 2 điểm b",
+       "start": 662,
+       "end": 663,
+       "text": "    b) Khi có sự thay đổi thông tin về tổ chức, cá nhân cung cấp dịch vụ bảo vệ dữ\nliệu cá nhân;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        665,
+        666,
+        667
+       ],
+       "id": "Điều 22 khoản 2 điểm c",
+       "start": 665,
+       "end": 667,
+       "text": "    c) Khi phát sinh hoặc thay đổi ngành, nghề, dịch vụ kinh doanh liên quan đến\nxử lý dữ liệu cá nhân đã đăng ký trong hồ sơ đánh giá tác động xử lý dữ liệu cá\nnhân, hồ sơ đánh giá tác động chuyển dữ liệu cá nhân xuyên biên giới."
+      }
+     ],
+     "start": 657,
+     "end": 657,
+     "text": "    2. Các trường hợp thay đổi cần cập nhật ngay bao gồm:"
+    },
+    {
+     "number": 3,
+     "id": "Điều 22 khoản 3",
+     "body_lines": [
+      669,
+      670,
+      671,
+      672
+     ],
+     "points": [],
+     "start": 669,
+     "end": 672,
+     "text": "    3. Việc cập nhật hồ sơ đánh giá tác động xử lý dữ liệu cá nhân và hồ sơ đánh\ngiá tác động chuyển dữ liệu cá nhân xuyên biên giới được thực hiện trên Cổng\nthông tin quốc gia về bảo vệ dữ liệu cá nhân hoặc tại cơ quan chuyên trách bảo vệ\ndữ liệu cá nhân."
+    },
+    {
+     "number": 4,
+     "id": "Điều 22 khoản 4",
+     "body_lines": [
+      674
+     ],
+     "points": [],
+     "start": 674,
+     "end": 674,
+     "text": "    4. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "id": "Điều 23",
+   "chapter": "II",
+   "title": "Thông báo vi phạm quy định về bảo vệ dữ liệu cá nhân",
+   "heading_lines": [
+    677
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 23 khoản 1",
+     "body_lines": [
+      679,
+      680,
+      681,
+      682,
+      683,
+      684,
+      685,
+      686
+     ],
+     "points": [],
+     "start": 679,
+     "end": 686,
+     "text": "    1. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân, bên\nthứ ba phát hiện vi phạm quy định về bảo vệ dữ liệu cá nhân có thể gây tổn hại đến\nquốc phòng, an ninh quốc gia, trật tự, an toàn xã hội hoặc xâm phạm đến tính\nmạng, sức khỏe, danh dự, nhân phẩm, tài sản của chủ thể dữ liệu cá nhân thì phải\nthông báo cho cơ quan chuyên trách bảo vệ dữ liệu cá nhân chậm nhất là 72 giờ kể\ntừ khi phát hiện hành vi vi phạm. Trường hợp bên xử lý dữ liệu cá nhân phát hiện\nhành vi vi phạm phải thông báo kịp thời cho bên kiểm soát dữ liệu cá nhân hoặc\nbên kiểm soát và xử lý dữ liệu cá nhân."
+    },
+    {
+     "number": 2,
+     "id": "Điều 23 khoản 2",
+     "body_lines": [
+      688,
+      689,
+      690,
+      691
+     ],
+     "points": [],
+     "start": 688,
+     "end": 691,
+     "text": "    2. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân phải\nlập biên bản xác nhận về việc xảy ra hành vi vi phạm quy định về bảo vệ dữ liệu\ncá nhân, phối hợp với cơ quan chuyên trách bảo vệ dữ liệu cá nhân xử lý hành vi\nvi phạm."
+    },
+    {
+     "number": 3,
+     "id": "Điều 23 khoản 3",
+     "body_lines": [
+      693,
+      694
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        696
+       ],
+       "id": "Điều 23 khoản 3 điểm a",
+       "start": 696,
+       "end": 696,
+       "text": "    a) Phát hiện hành vi vi phạm quy định về bảo vệ dữ liệu cá nhân;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        698,
+        699,
+        700
+       ],
+       "id": "Điều 23 khoản 3 điểm b",
+       "start": 698,
+       "end": 700,
+       "text": "    b) Dữ liệu cá nhân bị xử lý sai mục đích, không đúng thỏa thuận giữa chủ thể\ndữ liệu cá nhân với bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu\ncá nhân;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        702,
+        703
+       ],
+       "id": "Điều 23 khoản 3 điểm c",
+       "start": 702,
+       "end": 703,
+       "text": "    c) Không bảo đảm quyền hoặc thực hiện không đúng quyền của chủ thể dữ\nliệu cá nhân;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        705
+       ],
+       "id": "Điều 23 khoản 3 điểm d",
+       "start": 705,
+       "end": 705,
+       "text": "    d) Trường hợp khác theo quy định của pháp luật."
+      }
+     ],
+     "start": 693,
+     "end": 694,
+     "text": "    3. Cơ quan, tổ chức, cá nhân thông báo cho cơ quan chuyên trách bảo vệ dữ\nliệu cá nhân trong các trường hợp sau đây:"
+    },
+    {
+     "number": 4,
+     "id": "Điều 23 khoản 4",
+     "body_lines": [
+      707,
+      708,
+      709,
+      710,
+      711,
+      712
+     ],
+     "points": [],
+     "start": 707,
+     "end": 712,
+     "text": "    4. Cơ quan chuyên trách bảo vệ dữ liệu cá nhân có trách nhiệm tiếp nhận thông\nbáo, xử lý hành vi vi phạm quy định về bảo vệ dữ liệu cá nhân. Bên kiểm soát dữ\nliệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân, bên thứ ba và cơ quan, tổ\nchức, cá nhân có liên quan có trách nhiệm ngăn chặn hành vi vi phạm, khắc phục\nhậu quả xảy ra và phối hợp cơ quan chuyên trách bảo vệ dữ liệu cá nhân trong xử\nlý hành vi vi phạm quy định về bảo vệ dữ liệu cá nhân."
+    },
+    {
+     "number": 5,
+     "id": "Điều 23 khoản 5",
+     "body_lines": [
+      714,
+      715
+     ],
+     "points": [],
+     "start": 714,
+     "end": 715,
+     "text": "    5. Chính phủ quy định nội dung thông báo vi phạm quy định về bảo vệ dữ liệu\ncá nhân."
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "id": "Điều 24",
+   "chapter": "II",
+   "title": "Bảo vệ dữ liệu cá nhân của trẻ em, người bị mất hoặc hạn chế năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi",
+   "heading_lines": [
+    720,
+    721
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 24 khoản 1",
+     "body_lines": [
+      724,
+      725,
+      726
+     ],
+     "points": [],
+     "start": 724,
+     "end": 726,
+     "text": "    1. Bảo vệ dữ liệu cá nhân của trẻ em, người bị mất hoặc hạn chế năng lực hành\nvi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi thực hiện theo quy\nđịnh của Luật này."
+    },
+    {
+     "number": 2,
+     "id": "Điều 24 khoản 2",
+     "body_lines": [
+      728,
+      729,
+      730,
+      731,
+      732,
+      733,
+      734
+     ],
+     "points": [],
+     "start": 728,
+     "end": 734,
+     "text": "    2. Đối với trẻ em, người bị mất hoặc hạn chế năng lực hành vi dân sự hoặc\nngười có khó khăn trong nhận thức, làm chủ hành vi thì người đại diện theo\npháp luật thay mặt thực hiện các quyền của chủ thể dữ liệu cá nhân, trừ các\ntrường hợp quy định tại khoản 1 Điều 19 của Luật này. Việc xử lý dữ liệu cá\nnhân của trẻ em nhằm công bố, tiết lộ thông tin về đời sống riêng tư, bí mật cá\nnhân của trẻ em từ đủ 07 tuổi trở lên thì phải có sự đồng ý của trẻ em và người\nđại diện theo pháp luật."
+    },
+    {
+     "number": 3,
+     "id": "Điều 24 khoản 3",
+     "body_lines": [
+      736,
+      737,
+      738
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        740,
+        741,
+        742,
+        743
+       ],
+       "id": "Điều 24 khoản 3 điểm a",
+       "start": 740,
+       "end": 743,
+       "text": "    a) Người đã đồng ý quy định tại khoản 2 Điều này rút lại sự đồng ý cho phép\nxử lý dữ liệu cá nhân của trẻ em, người bị mất hoặc hạn chế năng lực hành vi dân\nsự, người có khó khăn trong nhận thức, làm chủ hành vi, trừ trường hợp pháp luật\ncó quy định khác;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        745,
+        746,
+        747,
+        748
+       ],
+       "id": "Điều 24 khoản 3 điểm b",
+       "start": 745,
+       "end": 748,
+       "text": "    b) Theo yêu cầu của cơ quan có thẩm quyền khi có đủ căn cứ chứng minh việc\nxử lý dữ liệu cá nhân có thể xâm phạm đến quyền, lợi ích hợp pháp của trẻ em,\nngười bị mất hoặc hạn chế năng lực hành vi dân sự, người có khó khăn trong nhận\nthức, làm chủ hành vi, trừ trường hợp pháp luật có quy định khác."
+      }
+     ],
+     "start": 736,
+     "end": 738,
+     "text": "    3. Ngừng xử lý dữ liệu cá nhân của trẻ em, người bị mất hoặc hạn chế năng lực\nhành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi trong trường\nhợp sau đây:"
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "id": "Điều 25",
+   "chapter": "II",
+   "title": "Bảo vệ dữ liệu cá nhân trong tuyển dụng, quản lý, sử dụng người lao động",
+   "heading_lines": [
+    750,
+    751
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 25 khoản 1",
+     "body_lines": [
+      753,
+      754
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        756,
+        757,
+        758,
+        759
+       ],
+       "id": "Điều 25 khoản 1 điểm a",
+       "start": 756,
+       "end": 759,
+       "text": "    a) Chỉ được yêu cầu cung cấp các thông tin phục vụ cho mục đích tuyển dụng\ncủa cơ quan, tổ chức, cá nhân tuyển dụng phù hợp với quy định của pháp luật;\nthông tin được cung cấp chỉ được sử dụng vào mục đích tuyển dụng và mục đích\nkhác theo thỏa thuận phù hợp với quy định của pháp luật;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        761,
+        762
+       ],
+       "id": "Điều 25 khoản 1 điểm b",
+       "start": 761,
+       "end": 762,
+       "text": "    b) Thông tin cung cấp phải được xử lý theo quy định của pháp luật và phải\nđược sự đồng ý của người dự tuyển;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        764,
+        765
+       ],
+       "id": "Điều 25 khoản 1 điểm c",
+       "start": 764,
+       "end": 765,
+       "text": "    c) Phải xóa, hủy thông tin đã cung cấp của người dự tuyển trong trường hợp\nkhông tuyển dụng, trừ trường hợp có thỏa thuận khác với người đã dự tuyển;"
+      }
+     ],
+     "start": 753,
+     "end": 754,
+     "text": "    1. Trách nhiệm bảo vệ dữ liệu cá nhân của cơ quan, tổ chức, cá nhân trong\ntuyển dụng lao động được quy định như sau:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 25 khoản 2",
+     "body_lines": [
+      767,
+      768
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        771,
+        772
+       ],
+       "id": "Điều 25 khoản 2 điểm a",
+       "start": 771,
+       "end": 772,
+       "text": "    a) Tuân thủ quy định của Luật này, pháp luật về lao động, việc làm, pháp luật\nvề dữ liệu và quy định khác của pháp luật có liên quan;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        774,
+        775
+       ],
+       "id": "Điều 25 khoản 2 điểm b",
+       "start": 774,
+       "end": 775,
+       "text": "    b) Dữ liệu cá nhân của người lao động phải lưu trữ trong thời hạn theo quy\nđịnh của pháp luật hoặc theo thỏa thuận;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        777,
+        778
+       ],
+       "id": "Điều 25 khoản 2 điểm c",
+       "start": 777,
+       "end": 778,
+       "text": "    c) Phải xóa, hủy dữ liệu cá nhân của người lao động khi chấm dứt hợp đồng,\ntrừ trường hợp theo thỏa thuận hoặc pháp luật có quy định khác."
+      }
+     ],
+     "start": 767,
+     "end": 768,
+     "text": "    2. Trách nhiệm bảo vệ dữ liệu cá nhân của cơ quan, tổ chức, cá nhân trong\nquản lý, sử dụng người lao động được quy định như sau:"
+    },
+    {
+     "number": 3,
+     "id": "Điều 25 khoản 3",
+     "body_lines": [
+      780,
+      781
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        783,
+        784,
+        785
+       ],
+       "id": "Điều 25 khoản 3 điểm a",
+       "start": 783,
+       "end": 785,
+       "text": "    a) Chỉ được áp dụng các biện pháp công nghệ, kỹ thuật phù hợp với quy định\ncủa pháp luật và bảo đảm quyền, lợi ích của chủ thể dữ liệu cá nhân, trên cơ sở\nngười lao động biết rõ biện pháp đó;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        787,
+        788
+       ],
+       "id": "Điều 25 khoản 3 điểm b",
+       "start": 787,
+       "end": 788,
+       "text": "    b) Không được xử lý, sử dụng dữ liệu cá nhân thu thập từ các biện pháp công\nnghệ, kỹ thuật trái quy định của pháp luật."
+      }
+     ],
+     "start": 780,
+     "end": 781,
+     "text": "    3. Việc xử lý dữ liệu cá nhân của người lao động được thu thập bằng biện pháp\ncông nghệ, kỹ thuật trong quản lý người lao động được quy định như sau:"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "id": "Điều 26",
+   "chapter": "II",
+   "title": "Bảo vệ dữ liệu cá nhân đối với thông tin sức khỏe và trong hoạt động kinh doanh bảo hiểm",
+   "heading_lines": [
+    790,
+    791
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 26 khoản 1",
+     "body_lines": [
+      793,
+      794
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        796,
+        797
+       ],
+       "id": "Điều 26 khoản 1 điểm a",
+       "start": 796,
+       "end": 797,
+       "text": "    a) Phải có sự đồng ý của chủ thể dữ liệu cá nhân trong quá trình thu thập, xử lý\ndữ liệu cá nhân, trừ trường hợp quy định tại khoản 1 Điều 19 của Luật này;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        799,
+        800
+       ],
+       "id": "Điều 26 khoản 1 điểm b",
+       "start": 799,
+       "end": 800,
+       "text": "    b) Áp dụng đầy đủ quy định về bảo vệ dữ liệu cá nhân, quy định khác của pháp\nluật có liên quan."
+      }
+     ],
+     "start": 793,
+     "end": 794,
+     "text": "    1. Việc bảo vệ dữ liệu cá nhân đối với các thông tin sức khỏe và trong hoạt\nđộng kinh doanh bảo hiểm được quy định như sau:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 26 khoản 2",
+     "body_lines": [
+      802,
+      803,
+      804,
+      805,
+      806
+     ],
+     "points": [],
+     "start": 802,
+     "end": 806,
+     "text": "    2. Cơ quan, tổ chức, cá nhân hoạt động trong lĩnh vực sức khỏe không cung\ncấp dữ liệu cá nhân cho bên thứ ba là tổ chức cung cấp dịch vụ chăm sóc sức khỏe\nhoặc dịch vụ bảo hiểm sức khỏe, bảo hiểm nhân thọ, trừ trường hợp có yêu cầu\nbằng văn bản của chủ thể dữ liệu cá nhân hoặc trường hợp quy định tại khoản 1\nĐiều 19 của Luật này."
+    },
+    {
+     "number": 3,
+     "id": "Điều 26 khoản 3",
+     "body_lines": [
+      808,
+      809
+     ],
+     "points": [],
+     "start": 808,
+     "end": 809,
+     "text": "    3. Tổ chức, cá nhân phát triển ứng dụng về y tế, ứng dụng về kinh doanh bảo\nhiểm phải tuân thủ đầy đủ quy định về bảo vệ dữ liệu cá nhân."
+    },
+    {
+     "number": 4,
+     "id": "Điều 26 khoản 4",
+     "body_lines": [
+      811,
+      812
+     ],
+     "points": [],
+     "start": 811,
+     "end": 812,
+     "text": "    4. Trường hợp doanh nghiệp kinh doanh tái bảo hiểm, nhượng tái bảo hiểm và có\nchuyển dữ liệu cá nhân cho đối tác cần được nêu rõ trong hợp đồng với khách hàng."
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "id": "Điều 27",
+   "chapter": "II",
+   "title": "Bảo vệ dữ liệu cá nhân trong hoạt động tài chính, ngân hàng, hoạt động thông tin tín dụng",
+   "heading_lines": [
+    814,
+    815
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 27 khoản 1",
+     "body_lines": [
+      817,
+      818
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        821,
+        822,
+        823
+       ],
+       "id": "Điều 27 khoản 1 điểm a",
+       "start": 821,
+       "end": 823,
+       "text": "    a) Thực hiện đầy đủ quy định về bảo vệ dữ liệu cá nhân nhạy cảm, các tiêu\nchuẩn an toàn, bảo mật trong hoạt động tài chính, ngân hàng theo quy định của\npháp luật;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        825,
+        826,
+        827,
+        828
+       ],
+       "id": "Điều 27 khoản 1 điểm b",
+       "start": 825,
+       "end": 828,
+       "text": "    b) Không sử dụng thông tin tín dụng của chủ thể dữ liệu cá nhân để chấm\nđiểm, xếp hạng tín dụng, đánh giá thông tin tín dụng, đánh giá mức độ tín nhiệm\nvề tín dụng của chủ thể dữ liệu cá nhân khi chưa có sự đồng ý của chủ thể dữ liệu\ncá nhân;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        830,
+        831,
+        832
+       ],
+       "id": "Điều 27 khoản 1 điểm c",
+       "start": 830,
+       "end": 832,
+       "text": "    c) Chỉ thu thập những dữ liệu cá nhân cần thiết phục vụ cho hoạt động thông\ntin tín dụng từ các nguồn phù hợp với quy định của Luật này và các quy định khác\ncủa pháp luật có liên quan;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        834,
+        835
+       ],
+       "id": "Điều 27 khoản 1 điểm d",
+       "start": 834,
+       "end": 835,
+       "text": "    d) Thông báo cho chủ thể dữ liệu cá nhân trong trường hợp lộ, mất thông tin về\ntài khoản ngân hàng, tài chính, tín dụng, thông tin tín dụng."
+      }
+     ],
+     "start": 817,
+     "end": 818,
+     "text": "    1. Tổ chức, cá nhân hoạt động trong lĩnh vực tài chính, ngân hàng, hoạt động\nthông tin tín dụng có trách nhiệm sau đây:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 27 khoản 2",
+     "body_lines": [
+      837,
+      838,
+      839,
+      840,
+      841,
+      842
+     ],
+     "points": [],
+     "start": 837,
+     "end": 842,
+     "text": "    2. Tổ chức, cá nhân thực hiện hoạt động thông tin tín dụng có trách nhiệm tuân\nthủ quy định của Luật này; áp dụng các biện pháp phòng, chống truy cập, sử dụng,\ntiết lộ, chỉnh sửa trái phép dữ liệu cá nhân của khách hàng; có giải pháp khôi phục\ndữ liệu cá nhân của khách hàng trong trường hợp bị mất; bảo mật trong quá trình\nthu thập, cung cấp, xử lý dữ liệu cá nhân của khách hàng phục vụ đánh giá thông\ntin tín dụng."
+    },
+    {
+     "number": 3,
+     "id": "Điều 27 khoản 3",
+     "body_lines": [
+      844
+     ],
+     "points": [],
+     "start": 844,
+     "end": 844,
+     "text": "    3. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "id": "Điều 28",
+   "chapter": "II",
+   "title": "Bảo vệ dữ liệu cá nhân trong kinh doanh dịch vụ quảng cáo",
+   "heading_lines": [
+    846
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 28 khoản 1",
+     "body_lines": [
+      848,
+      849,
+      850,
+      851,
+      852,
+      853
+     ],
+     "points": [],
+     "start": 848,
+     "end": 853,
+     "text": "    1. Tổ chức, cá nhân kinh doanh dịch vụ quảng cáo chỉ được sử dụng dữ liệu cá\nnhân của khách hàng được bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý\ndữ liệu cá nhân chuyển giao theo thỏa thuận hoặc thu thập qua hoạt động kinh\ndoanh của mình để kinh doanh dịch vụ quảng cáo. Việc thu thập, sử dụng, chuyển\ngiao dữ liệu cá nhân phải bảo đảm quyền của chủ thể dữ liệu cá nhân quy định tại\nĐiều 4 của Luật này."
+    },
+    {
+     "number": 2,
+     "id": "Điều 28 khoản 2",
+     "body_lines": [
+      855,
+      856,
+      857
+     ],
+     "points": [],
+     "start": 855,
+     "end": 857,
+     "text": "    2. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân chỉ\nđược chuyển dữ liệu cá nhân cho tổ chức, cá nhân kinh doanh dịch vụ quảng cáo\ntheo quy định của pháp luật."
+    },
+    {
+     "number": 3,
+     "id": "Điều 28 khoản 3",
+     "body_lines": [
+      859,
+      860,
+      861,
+      862
+     ],
+     "points": [],
+     "start": 859,
+     "end": 862,
+     "text": "    3. Việc xử lý dữ liệu cá nhân của khách hàng để kinh doanh dịch vụ quảng cáo\nphải được sự đồng ý của khách hàng, trên cơ sở khách hàng biết rõ nội dung,\nphương thức, hình thức, tần suất giới thiệu sản phẩm; cung cấp phương thức cho\nkhách hàng để có thể từ chối nhận các thông tin quảng cáo."
+    },
+    {
+     "number": 4,
+     "id": "Điều 28 khoản 4",
+     "body_lines": [
+      864,
+      865,
+      866
+     ],
+     "points": [],
+     "start": 864,
+     "end": 866,
+     "text": "    4. Việc sử dụng dữ liệu cá nhân để quảng cáo phải phù hợp với quy định của\npháp luật về phòng, chống tin nhắn rác, thư điện tử rác, cuộc gọi rác và quy định\ncủa pháp luật về quảng cáo."
+    },
+    {
+     "number": 5,
+     "id": "Điều 28 khoản 5",
+     "body_lines": [
+      869,
+      870,
+      871
+     ],
+     "points": [],
+     "start": 869,
+     "end": 871,
+     "text": "    5. Chủ thể dữ liệu cá nhân có quyền yêu cầu ngừng nhận thông tin từ dịch vụ\nquảng cáo. Tổ chức, cá nhân kinh doanh dịch vụ quảng cáo phải cung cấp cơ chế\nvà ngừng quảng cáo theo yêu cầu của chủ thể dữ liệu cá nhân."
+    },
+    {
+     "number": 6,
+     "id": "Điều 28 khoản 6",
+     "body_lines": [
+      873,
+      874,
+      875
+     ],
+     "points": [],
+     "start": 873,
+     "end": 875,
+     "text": "    6. Tổ chức, cá nhân kinh doanh dịch vụ quảng cáo không được thuê lại hoặc\nthỏa thuận để tổ chức, cá nhân khác thay mặt mình thực hiện toàn bộ dịch vụ\nquảng cáo có sử dụng dữ liệu cá nhân."
+    },
+    {
+     "number": 7,
+     "id": "Điều 28 khoản 7",
+     "body_lines": [
+      877,
+      878,
+      879
+     ],
+     "points": [],
+     "start": 877,
+     "end": 879,
+     "text": "    7. Tổ chức, cá nhân kinh doanh dịch vụ quảng cáo có trách nhiệm chứng minh\nviệc sử dụng dữ liệu cá nhân của khách hàng để quảng cáo; tuân thủ quy định tại\ncác khoản 1, 2, 3, 4 Điều này và quy định của pháp luật về quảng cáo."
+    },
+    {
+     "number": 8,
+     "id": "Điều 28 khoản 8",
+     "body_lines": [
+      881,
+      882,
+      883
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        885,
+        886
+       ],
+       "id": "Điều 28 khoản 8 điểm a",
+       "start": 885,
+       "end": 886,
+       "text": "    a) Chỉ được thu thập dữ liệu cá nhân thông qua việc theo dõi trang thông tin điện\ntử, cổng thông tin điện tử, ứng dụng khi có sự đồng ý của chủ thể dữ liệu cá nhân;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        888,
+        889
+       ],
+       "id": "Điều 28 khoản 8 điểm b",
+       "start": 888,
+       "end": 889,
+       "text": "    b) Phải thiết lập phương thức cho phép chủ thể dữ liệu cá nhân từ chối chia sẻ\ndữ liệu; xác định thời gian lưu trữ; xóa, hủy dữ liệu khi không còn cần thiết."
+      }
+     ],
+     "start": 881,
+     "end": 883,
+     "text": "    8. Tổ chức, cá nhân khi sử dụng dữ liệu cá nhân để quảng cáo theo hành vi\nhoặc có mục tiêu cụ thể hoặc cá nhân hóa quảng cáo phải tuân thủ quy định tại\nĐiều này và các quy định sau đây:"
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "id": "Điều 29",
+   "chapter": "II",
+   "title": "Bảo vệ dữ liệu cá nhân đối với các nền tảng mạng xã hội, dịch vụ truyền thông trực tuyến",
+   "heading_lines": [
+    891,
+    892
+   ],
+   "lead_in": {
+    "body_lines": [
+     894,
+     895
+    ],
+    "start": 894,
+    "end": 895,
+    "text": "    Tổ chức, cá nhân cung cấp dịch vụ mạng xã hội, dịch vụ truyền thông trực\ntuyến có trách nhiệm sau đây:"
+   },
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 29 khoản 1",
+     "body_lines": [
+      897,
+      898,
+      899
+     ],
+     "points": [],
+     "start": 897,
+     "end": 899,
+     "text": "    1. Thông báo rõ ràng nội dung dữ liệu cá nhân thu thập khi chủ thể dữ liệu cá\nnhân cài đặt và sử dụng mạng xã hội, dịch vụ truyền thông trực tuyến; không thu\nthập trái phép dữ liệu cá nhân và ngoài phạm vi theo thỏa thuận với khách hàng;"
+    },
+    {
+     "number": 2,
+     "id": "Điều 29 khoản 2",
+     "body_lines": [
+      901,
+      902
+     ],
+     "points": [],
+     "start": 901,
+     "end": 902,
+     "text": "    2. Không được yêu cầu cung cấp hình ảnh, video chứa nội dung đầy đủ hoặc\nmột phần giấy tờ tùy thân làm yếu tố xác thực tài khoản;"
+    },
+    {
+     "number": 3,
+     "id": "Điều 29 khoản 3",
+     "body_lines": [
+      904,
+      905
+     ],
+     "points": [],
+     "start": 904,
+     "end": 905,
+     "text": "    3. Cung cấp lựa chọn cho phép người dùng từ chối thu thập và chia sẻ tệp dữ\nliệu (gọi là cookies);"
+    },
+    {
+     "number": 4,
+     "id": "Điều 29 khoản 4",
+     "body_lines": [
+      907,
+      908
+     ],
+     "points": [],
+     "start": 907,
+     "end": 908,
+     "text": "    4. Cung cấp lựa chọn “không theo dõi” hoặc chỉ được theo dõi hoạt động sử dụng\nmạng xã hội, dịch vụ truyền thông trực tuyến khi có sự đồng ý của người sử dụng;"
+    },
+    {
+     "number": 5,
+     "id": "Điều 29 khoản 5",
+     "body_lines": [
+      910,
+      911,
+      912
+     ],
+     "points": [],
+     "start": 910,
+     "end": 912,
+     "text": "    5. Không nghe lén, nghe trộm hoặc ghi âm cuộc gọi và đọc tin nhắn văn bản\nkhi không có sự đồng ý của chủ thể dữ liệu cá nhân, trừ trường hợp pháp luật có\nquy định khác;"
+    },
+    {
+     "number": 6,
+     "id": "Điều 29 khoản 6",
+     "body_lines": [
+      914,
+      915,
+      918,
+      919,
+      920,
+      921
+     ],
+     "points": [],
+     "start": 914,
+     "end": 921,
+     "text": "    6. Công khai chính sách bảo mật, giải thích rõ cách thức thu thập, sử dụng và\nchia sẻ dữ liệu cá nhân; cung cấp cho người dùng cơ chế truy cập, chỉnh sửa, xóa\ndữ liệu và thiết lập quyền riêng tư cho dữ liệu cá nhân, báo cáo các vi phạm về bảo\nmật và quyền riêng tư; bảo vệ dữ liệu cá nhân của công dân Việt Nam khi chuyển\ndữ liệu xuyên biên giới; xây dựng quy trình xử lý vi phạm về bảo vệ dữ liệu cá\nnhân nhanh chóng và hiệu quả."
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "id": "Điều 30",
+   "chapter": "II",
+   "title": "Bảo vệ dữ liệu cá nhân trong xử lý dữ liệu lớn, trí tuệ nhân tạo, chuỗi khối, vũ trụ ảo, điện toán đám mây",
+   "heading_lines": [
+    923,
+    924
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 30 khoản 1",
+     "body_lines": [
+      926,
+      927,
+      928
+     ],
+     "points": [],
+     "start": 926,
+     "end": 928,
+     "text": "    1. Dữ liệu cá nhân trong môi trường dữ liệu lớn, trí tuệ nhân tạo, chuỗi khối,\nvũ trụ ảo và điện toán đám mây phải được xử lý đúng mục đích và giới hạn trong\nphạm vi cần thiết, bảo đảm quyền, lợi ích hợp pháp của chủ thể dữ liệu cá nhân."
+    },
+    {
+     "number": 2,
+     "id": "Điều 30 khoản 2",
+     "body_lines": [
+      930,
+      931,
+      932,
+      933
+     ],
+     "points": [],
+     "start": 930,
+     "end": 933,
+     "text": "    2. Việc xử lý dữ liệu cá nhân trong môi trường dữ liệu lớn, trí tuệ nhân tạo,\nchuỗi khối, vũ trụ ảo và điện toán đám mây phải tuân thủ quy định của Luật này và\nquy định khác của pháp luật có liên quan; phù hợp với chuẩn mực đạo đức, thuần\nphong mỹ tục của Việt Nam."
+    },
+    {
+     "number": 3,
+     "id": "Điều 30 khoản 3",
+     "body_lines": [
+      935,
+      936,
+      937,
+      938
+     ],
+     "points": [],
+     "start": 935,
+     "end": 938,
+     "text": "    3. Hệ thống và dịch vụ sử dụng dữ liệu lớn, trí tuệ nhân tạo, chuỗi khối, vũ trụ\nảo và điện toán đám mây phải được tích hợp các biện pháp bảo mật dữ liệu cá nhân\nphù hợp; phải sử dụng phương thức xác thực, định danh phù hợp và phân quyền\ntruy cập để xử lý dữ liệu cá nhân."
+    },
+    {
+     "number": 4,
+     "id": "Điều 30 khoản 4",
+     "body_lines": [
+      940,
+      941
+     ],
+     "points": [],
+     "start": 940,
+     "end": 941,
+     "text": "    4. Việc xử lý dữ liệu cá nhân bằng trí tuệ nhân tạo phải thực hiện phân loại\ntheo mức độ rủi ro để có biện pháp bảo vệ dữ liệu cá nhân phù hợp."
+    },
+    {
+     "number": 5,
+     "id": "Điều 30 khoản 5",
+     "body_lines": [
+      943,
+      944,
+      945,
+      946
+     ],
+     "points": [],
+     "start": 943,
+     "end": 946,
+     "text": "    5. Không sử dụng, phát triển hệ thống xử lý dữ liệu lớn, trí tuệ nhân tạo, chuỗi\nkhối, vũ trụ ảo, điện toán đám mây có sử dụng dữ liệu cá nhân để gây tổn hại đến\nquốc phòng, an ninh quốc gia, trật tự, an toàn xã hội hoặc xâm phạm đến tính\nmạng, sức khỏe, danh dự, nhân phẩm, tài sản của người khác."
+    },
+    {
+     "number": 6,
+     "id": "Điều 30 khoản 6",
+     "body_lines": [
+      948
+     ],
+     "points": [],
+     "start": 948,
+     "end": 948,
+     "text": "    6. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 31,
+   "id": "Điều 31",
+   "chapter": "II",
+   "title": "Bảo vệ dữ liệu cá nhân đối với dữ liệu vị trí cá nhân, dữ liệu sinh trắc học",
+   "heading_lines": [
+    950,
+    951
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 31 khoản 1",
+     "body_lines": [
+      953,
+      954
+     ],
+     "points": [],
+     "start": 953,
+     "end": 954,
+     "text": "    1. Dữ liệu vị trí cá nhân là dữ liệu được xác định thông qua công nghệ định vị\nđể biết vị trí và giúp xác định con người cụ thể."
+    },
+    {
+     "number": 2,
+     "id": "Điều 31 khoản 2",
+     "body_lines": [
+      956,
+      957
+     ],
+     "points": [],
+     "start": 956,
+     "end": 957,
+     "text": "    2. Dữ liệu sinh trắc học là dữ liệu về thuộc tính vật lý, đặc điểm sinh học cá\nbiệt và ổn định của một người để xác định người đó."
+    },
+    {
+     "number": 3,
+     "id": "Điều 31 khoản 3",
+     "body_lines": [
+      959,
+      960
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        962,
+        963,
+        964,
+        965
+       ],
+       "id": "Điều 31 khoản 3 điểm a",
+       "start": 962,
+       "end": 965,
+       "text": "    a) Không áp dụng việc theo dõi định vị qua thẻ nhận dạng tần số vô tuyến và\ncác công nghệ khác, trừ trường hợp có sự đồng ý của chủ thể dữ liệu cá nhân hoặc\ntrường hợp có yêu cầu của cơ quan có thẩm quyền theo quy định của pháp luật\nhoặc trường hợp pháp luật có quy định khác;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        968,
+        969,
+        970,
+        971
+       ],
+       "id": "Điều 31 khoản 3 điểm b",
+       "start": 968,
+       "end": 971,
+       "text": "    b) Tổ chức, cá nhân cung cấp nền tảng ứng dụng di động phải thông báo cho\nngười sử dụng về việc sử dụng dữ liệu vị trí cá nhân; có biện pháp ngăn chặn việc\nthu thập dữ liệu vị trí cá nhân của tổ chức, cá nhân không liên quan; cung cấp cho\nngười sử dụng các tùy chọn theo dõi vị trí cá nhân."
+      }
+     ],
+     "start": 959,
+     "end": 960,
+     "text": "    3. Việc bảo vệ dữ liệu cá nhân đối với dữ liệu vị trí cá nhân được quy định\nnhư sau:"
+    },
+    {
+     "number": 4,
+     "id": "Điều 31 khoản 4",
+     "body_lines": [
+      973
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        975,
+        976,
+        977,
+        978,
+        979
+       ],
+       "id": "Điều 31 khoản 4 điểm a",
+       "start": 975,
+       "end": 979,
+       "text": "    a) Cơ quan, tổ chức, cá nhân thu thập và xử lý dữ liệu sinh trắc học phải có\nbiện pháp bảo mật vật lý đối với thiết bị lưu trữ và truyền tải dữ liệu sinh trắc học\ncủa mình; hạn chế quyền truy cập vào dữ liệu sinh trắc học; có hệ thống theo dõi\nđể phòng ngừa, phát hiện hành vi xâm phạm dữ liệu sinh trắc học; tuân thủ quy\nđịnh của pháp luật và tiêu chuẩn quốc tế có liên quan;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        981,
+        982,
+        983
+       ],
+       "id": "Điều 31 khoản 4 điểm b",
+       "start": 981,
+       "end": 983,
+       "text": "    b) Trường hợp xử lý dữ liệu sinh trắc học gây thiệt hại cho chủ thể dữ liệu cá\nnhân thì tổ chức, cá nhân thu thập và xử lý dữ liệu sinh trắc học phải thông báo cho\nchủ thể dữ liệu cá nhân đó theo quy định của Chính phủ."
+      }
+     ],
+     "start": 973,
+     "end": 973,
+     "text": "    4. Việc bảo vệ dữ liệu sinh trắc học quy định như sau:"
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "id": "Điều 32",
+   "chapter": "II",
+   "title": "Bảo vệ dữ liệu cá nhân thu được từ hoạt động ghi âm, ghi hình tại nơi công cộng, hoạt động công cộng",
+   "heading_lines": [
+    985,
+    986
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 32 khoản 1",
+     "body_lines": [
+      988,
+      989,
+      990
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        992,
+        993
+       ],
+       "id": "Điều 32 khoản 1 điểm a",
+       "start": 992,
+       "end": 993,
+       "text": "    a) Để thực hiện nhiệm vụ quốc phòng, bảo vệ an ninh quốc gia, bảo đảm trật\ntự, an toàn xã hội, bảo vệ quyền, lợi ích hợp pháp của cơ quan, tổ chức, cá nhân;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        995,
+        996,
+        997,
+        998
+       ],
+       "id": "Điều 32 khoản 1 điểm b",
+       "start": 995,
+       "end": 998,
+       "text": "    b) Âm thanh, hình ảnh, các thông tin nhận dạng khác thu được từ các hoạt\nđộng công cộng bao gồm hội nghị, hội thảo, hoạt động thi đấu thể thao, biểu diễn\nnghệ thuật và hoạt động công cộng khác mà không làm tổn hại đến danh dự, nhân\nphẩm, uy tín của chủ thể dữ liệu cá nhân;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        1000
+       ],
+       "id": "Điều 32 khoản 1 điểm c",
+       "start": 1000,
+       "end": 1000,
+       "text": "    c) Trường hợp khác theo quy định của pháp luật."
+      }
+     ],
+     "start": 988,
+     "end": 990,
+     "text": "    1. Cơ quan, tổ chức, cá nhân được ghi âm, ghi hình và xử lý dữ liệu cá nhân\nthu được từ hoạt động ghi âm, ghi hình tại nơi công cộng, hoạt động công cộng mà\nkhông cần có sự đồng ý của chủ thể dữ liệu cá nhân trong các trường hợp sau đây:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 32 khoản 2",
+     "body_lines": [
+      1002,
+      1003,
+      1004,
+      1005
+     ],
+     "points": [],
+     "start": 1002,
+     "end": 1005,
+     "text": "    2. Trường hợp ghi âm, ghi hình theo quy định tại khoản 1 Điều này, cơ quan,\ntổ chức, cá nhân có trách nhiệm thông báo hoặc bằng hình thức thông tin khác để\nchủ thể dữ liệu cá nhân biết được mình đang bị ghi âm, ghi hình, trừ trường hợp\npháp luật có quy định khác."
+    },
+    {
+     "number": 3,
+     "id": "Điều 32 khoản 3",
+     "body_lines": [
+      1007,
+      1008,
+      1009
+     ],
+     "points": [],
+     "start": 1007,
+     "end": 1009,
+     "text": "    3. Dữ liệu cá nhân thu được chỉ được xử lý, sử dụng phù hợp với mục đích xử\nlý, không được sử dụng vào các mục đích trái pháp luật hoặc xâm phạm đến\nquyền, lợi ích hợp pháp của chủ thể dữ liệu cá nhân."
+    },
+    {
+     "number": 4,
+     "id": "Điều 32 khoản 4",
+     "body_lines": [
+      1011,
+      1012,
+      1015,
+      1016
+     ],
+     "points": [],
+     "start": 1011,
+     "end": 1016,
+     "text": "    4. Dữ liệu cá nhân thu được từ hoạt động ghi âm, ghi hình tại nơi công cộng,\nhoạt động công cộng chỉ được lưu trữ trong khoảng thời gian cần thiết để phục vụ\nmục đích thu thập, trừ trường hợp pháp luật có quy định khác. Khi hết thời hạn lưu\ntrữ, dữ liệu cá nhân phải được xóa, hủy theo quy định của Luật này."
+    },
+    {
+     "number": 5,
+     "id": "Điều 32 khoản 5",
+     "body_lines": [
+      1018,
+      1019,
+      1020,
+      1021
+     ],
+     "points": [],
+     "start": 1018,
+     "end": 1021,
+     "text": "    5. Cơ quan, tổ chức, cá nhân thực hiện ghi âm, ghi hình, xử lý dữ liệu cá nhân\nthu được từ ghi âm, ghi hình trong các trường hợp quy định tại khoản 1 Điều này\ncó trách nhiệm bảo vệ dữ liệu cá nhân theo quy định của Luật này và quy định\nkhác của pháp luật có liên quan."
+    }
+   ]
+  },
+  {
+   "number": 33,
+   "id": "Điều 33",
+   "chapter": "III",
+   "title": "Lực lượng bảo vệ dữ liệu cá nhân",
+   "heading_lines": [
+    1026
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 33 khoản 1",
+     "body_lines": [
+      1028
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        1030
+       ],
+       "id": "Điều 33 khoản 1 điểm a",
+       "start": 1030,
+       "end": 1030,
+       "text": "    a) Cơ quan chuyên trách bảo vệ dữ liệu cá nhân thuộc Bộ Công an;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        1032
+       ],
+       "id": "Điều 33 khoản 1 điểm b",
+       "start": 1032,
+       "end": 1032,
+       "text": "    b) Bộ phận, nhân sự bảo vệ dữ liệu cá nhân trong cơ quan, tổ chức;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        1034
+       ],
+       "id": "Điều 33 khoản 1 điểm c",
+       "start": 1034,
+       "end": 1034,
+       "text": "    c) Tổ chức, cá nhân cung cấp dịch vụ bảo vệ dữ liệu cá nhân;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        1036
+       ],
+       "id": "Điều 33 khoản 1 điểm d",
+       "start": 1036,
+       "end": 1036,
+       "text": "    d) Tổ chức, cá nhân được huy động tham gia bảo vệ dữ liệu cá nhân."
+      }
+     ],
+     "start": 1028,
+     "end": 1028,
+     "text": "    1. Lực lượng bảo vệ dữ liệu cá nhân bao gồm:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 33 khoản 2",
+     "body_lines": [
+      1038,
+      1039,
+      1040
+     ],
+     "points": [],
+     "start": 1038,
+     "end": 1040,
+     "text": "    2. Cơ quan, tổ chức có trách nhiệm chỉ định bộ phận, nhân sự đủ điều kiện\nnăng lực bảo vệ dữ liệu cá nhân hoặc thuê tổ chức, cá nhân cung cấp dịch vụ bảo\nvệ dữ liệu cá nhân."
+    },
+    {
+     "number": 3,
+     "id": "Điều 33 khoản 3",
+     "body_lines": [
+      1042,
+      1043,
+      1044
+     ],
+     "points": [],
+     "start": 1042,
+     "end": 1044,
+     "text": "    3. Chính phủ quy định về điều kiện, nhiệm vụ của bộ phận, nhân sự bảo vệ dữ\nliệu cá nhân trong cơ quan, tổ chức; tổ chức, cá nhân cung cấp dịch vụ bảo vệ dữ\nliệu cá nhân; dịch vụ xử lý dữ liệu cá nhân."
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "id": "Điều 34",
+   "chapter": "III",
+   "title": "Tiêu chuẩn, quy chuẩn kỹ thuật về bảo vệ dữ liệu cá nhân",
+   "heading_lines": [
+    1046
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 34 khoản 1",
+     "body_lines": [
+      1048,
+      1049,
+      1050
+     ],
+     "points": [],
+     "start": 1048,
+     "end": 1050,
+     "text": "    1. Tiêu chuẩn về bảo vệ dữ liệu cá nhân gồm tiêu chuẩn đối với hệ thống thông\ntin, phần cứng, phần mềm, quản lý, vận hành, xử lý, bảo vệ dữ liệu cá nhân được\ncông bố, thừa nhận áp dụng tại Việt Nam."
+    },
+    {
+     "number": 2,
+     "id": "Điều 34 khoản 2",
+     "body_lines": [
+      1052,
+      1053,
+      1054
+     ],
+     "points": [],
+     "start": 1052,
+     "end": 1054,
+     "text": "    2. Quy chuẩn kỹ thuật về bảo vệ dữ liệu cá nhân gồm quy chuẩn kỹ thuật đối\nvới hệ thống thông tin, phần cứng, phần mềm, quản lý, vận hành, xử lý, bảo vệ dữ\nliệu cá nhân được xây dựng, ban hành và áp dụng tại Việt Nam."
+    },
+    {
+     "number": 3,
+     "id": "Điều 34 khoản 3",
+     "body_lines": [
+      1056,
+      1057
+     ],
+     "points": [],
+     "start": 1056,
+     "end": 1057,
+     "text": "    3. Việc ban hành tiêu chuẩn, quy chuẩn kỹ thuật về bảo vệ dữ liệu cá nhân\nthực hiện theo quy định của pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật."
+    }
+   ]
+  },
+  {
+   "number": 35,
+   "id": "Điều 35",
+   "chapter": "III",
+   "title": "Kiểm tra hoạt động bảo vệ dữ liệu cá nhân",
+   "heading_lines": [
+    1059
+   ],
+   "lead_in": {
+    "body_lines": [
+     1061,
+     1062
+    ],
+    "start": 1061,
+    "end": 1062,
+    "text": "    Việc kiểm tra hoạt động bảo vệ dữ liệu cá nhân được thực hiện theo quy định\ncủa Luật này và theo quy định của Chính phủ."
+   },
+   "clauses": []
+  },
+  {
+   "number": 36,
+   "id": "Điều 36",
+   "chapter": "IV",
+   "title": "Trách nhiệm quản lý nhà nước về bảo vệ dữ liệu cá nhân",
+   "heading_lines": [
+    1070
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 36 khoản 1",
+     "body_lines": [
+      1072
+     ],
+     "points": [],
+     "start": 1072,
+     "end": 1072,
+     "text": "    1. Chính phủ thống nhất thực hiện quản lý nhà nước về bảo vệ dữ liệu cá nhân."
+    },
+    {
+     "number": 2,
+     "id": "Điều 36 khoản 2",
+     "body_lines": [
+      1074,
+      1075,
+      1076
+     ],
+     "points": [],
+     "start": 1074,
+     "end": 1076,
+     "text": "    2. Bộ Công an là cơ quan đầu mối chịu trách nhiệm trước Chính phủ thực hiện\nquản lý nhà nước về bảo vệ dữ liệu cá nhân, trừ nội dung thuộc phạm vi quản lý\ncủa Bộ Quốc phòng."
+    },
+    {
+     "number": 3,
+     "id": "Điều 36 khoản 3",
+     "body_lines": [
+      1078,
+      1079
+     ],
+     "points": [],
+     "start": 1078,
+     "end": 1079,
+     "text": "    3. Bộ Quốc phòng chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà\nnước về bảo vệ dữ liệu cá nhân thuộc phạm vi quản lý."
+    },
+    {
+     "number": 4,
+     "id": "Điều 36 khoản 4",
+     "body_lines": [
+      1081,
+      1082,
+      1083
+     ],
+     "points": [],
+     "start": 1081,
+     "end": 1083,
+     "text": "    4. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ thực hiện quản lý nhà nước\nvề bảo vệ dữ liệu cá nhân đối với các ngành, lĩnh vực thuộc phạm vi quản lý theo\nquy định của pháp luật và chức năng, nhiệm vụ được giao."
+    },
+    {
+     "number": 5,
+     "id": "Điều 36 khoản 5",
+     "body_lines": [
+      1085,
+      1086
+     ],
+     "points": [],
+     "start": 1085,
+     "end": 1086,
+     "text": "    5. Ủy ban nhân dân cấp tỉnh thực hiện quản lý nhà nước về bảo vệ dữ liệu cá\nnhân theo quy định của pháp luật và chức năng, nhiệm vụ được giao."
+    }
+   ]
+  },
+  {
+   "number": 37,
+   "id": "Điều 37",
+   "chapter": "IV",
+   "title": "Trách nhiệm của bên kiểm soát dữ liệu cá nhân, bên xử lý dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân",
+   "heading_lines": [
+    1088,
+    1089
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 37 khoản 1",
+     "body_lines": [
+      1091
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        1093,
+        1094,
+        1095
+       ],
+       "id": "Điều 37 khoản 1 điểm a",
+       "start": 1093,
+       "end": 1095,
+       "text": "    a) Nêu rõ trách nhiệm, quyền và nghĩa vụ phải tuân thủ của các bên trong thỏa\nthuận, hợp đồng có liên quan đến xử lý dữ liệu cá nhân theo quy định của Luật này\nvà quy định khác của pháp luật có liên quan;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        1097,
+        1098,
+        1099
+       ],
+       "id": "Điều 37 khoản 1 điểm b",
+       "start": 1097,
+       "end": 1099,
+       "text": "    b) Quyết định mục đích và phương tiện xử lý dữ liệu cá nhân tại các văn bản,\nthỏa thuận với chủ thể dữ liệu cá nhân, bảo đảm đúng nguyên tắc và nội dung theo\nquy định của Luật này;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        1101,
+        1102
+       ],
+       "id": "Điều 37 khoản 1 điểm c",
+       "start": 1101,
+       "end": 1102,
+       "text": "    c) Thực hiện biện pháp quản lý, kỹ thuật phù hợp để bảo vệ dữ liệu cá nhân\ntheo quy định của pháp luật, rà soát và cập nhật các biện pháp này khi cần thiết;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        1104,
+        1105
+       ],
+       "id": "Điều 37 khoản 1 điểm d",
+       "start": 1104,
+       "end": 1105,
+       "text": "    d) Thông báo hành vi vi phạm quy định về bảo vệ dữ liệu cá nhân theo quy\nđịnh tại Điều 23 của Luật này;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        1107
+       ],
+       "id": "Điều 37 khoản 1 điểm đ",
+       "start": 1107,
+       "end": 1107,
+       "text": "    đ) Lựa chọn bên xử lý dữ liệu cá nhân phù hợp để xử lý dữ liệu cá nhân;"
+      },
+      {
+       "letter": "e",
+       "body_lines": [
+        1109,
+        1110
+       ],
+       "id": "Điều 37 khoản 1 điểm e",
+       "start": 1109,
+       "end": 1110,
+       "text": "    e) Bảo đảm các quyền của chủ thể dữ liệu cá nhân theo quy định tại Điều 4 của\nLuật này;"
+      },
+      {
+       "letter": "g",
+       "body_lines": [
+        1112,
+        1113
+       ],
+       "id": "Điều 37 khoản 1 điểm g",
+       "start": 1112,
+       "end": 1113,
+       "text": "    g) Chịu trách nhiệm trước chủ thể dữ liệu cá nhân về các thiệt hại do quá trình\nxử lý dữ liệu cá nhân gây ra;"
+      },
+      {
+       "letter": "h",
+       "body_lines": [
+        1116,
+        1117
+       ],
+       "id": "Điều 37 khoản 1 điểm h",
+       "start": 1116,
+       "end": 1117,
+       "text": "    h) Ngăn chặn hoạt động thu thập dữ liệu cá nhân trái phép từ hệ thống, trang\nthiết bị, dịch vụ của mình;"
+      },
+      {
+       "letter": "i",
+       "body_lines": [
+        1119,
+        1120,
+        1121
+       ],
+       "id": "Điều 37 khoản 1 điểm i",
+       "start": 1119,
+       "end": 1121,
+       "text": "    i) Phối hợp với Bộ Công an, cơ quan nhà nước có thẩm quyền trong bảo vệ dữ\nliệu cá nhân, cung cấp thông tin phục vụ điều tra, xử lý hành vi vi phạm pháp luật\nvề bảo vệ dữ liệu cá nhân;"
+      },
+      {
+       "letter": "k",
+       "body_lines": [
+        1123,
+        1124
+       ],
+       "id": "Điều 37 khoản 1 điểm k",
+       "start": 1123,
+       "end": 1124,
+       "text": "    k) Thực hiện các trách nhiệm khác theo quy định của Luật này và quy định\nkhác của pháp luật có liên quan."
+      }
+     ],
+     "start": 1091,
+     "end": 1091,
+     "text": "    1. Trách nhiệm của bên kiểm soát dữ liệu cá nhân như sau:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 37 khoản 2",
+     "body_lines": [
+      1126
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        1128,
+        1129,
+        1130
+       ],
+       "id": "Điều 37 khoản 2 điểm a",
+       "start": 1128,
+       "end": 1130,
+       "text": "    a) Chỉ được tiếp nhận dữ liệu cá nhân sau khi có thỏa thuận, hợp đồng về xử lý\ndữ liệu cá nhân với bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu\ncá nhân;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        1132,
+        1133
+       ],
+       "id": "Điều 37 khoản 2 điểm b",
+       "start": 1132,
+       "end": 1133,
+       "text": "    b) Xử lý dữ liệu cá nhân theo đúng thỏa thuận, hợp đồng ký kết với bên kiểm\nsoát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        1135,
+        1136
+       ],
+       "id": "Điều 37 khoản 2 điểm c",
+       "start": 1135,
+       "end": 1136,
+       "text": "    c) Thực hiện đầy đủ các biện pháp bảo vệ dữ liệu cá nhân theo quy định của\nLuật này và các quy định khác của pháp luật có liên quan;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        1138,
+        1139
+       ],
+       "id": "Điều 37 khoản 2 điểm d",
+       "start": 1138,
+       "end": 1139,
+       "text": "    d) Chịu trách nhiệm trước bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử\nlý dữ liệu cá nhân về thiệt hại do quá trình xử lý dữ liệu cá nhân gây ra;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        1141,
+        1142
+       ],
+       "id": "Điều 37 khoản 2 điểm đ",
+       "start": 1141,
+       "end": 1142,
+       "text": "    đ) Ngăn chặn hoạt động thu thập dữ liệu cá nhân trái phép từ hệ thống, trang\nthiết bị, dịch vụ của mình;"
+      },
+      {
+       "letter": "e",
+       "body_lines": [
+        1144,
+        1145,
+        1146
+       ],
+       "id": "Điều 37 khoản 2 điểm e",
+       "start": 1144,
+       "end": 1146,
+       "text": "    e) Phối hợp với Bộ Công an, cơ quan nhà nước có thẩm quyền trong bảo vệ dữ\nliệu cá nhân, cung cấp thông tin phục vụ điều tra, xử lý hành vi vi phạm pháp luật\nvề bảo vệ dữ liệu cá nhân;"
+      },
+      {
+       "letter": "g",
+       "body_lines": [
+        1148,
+        1149
+       ],
+       "id": "Điều 37 khoản 2 điểm g",
+       "start": 1148,
+       "end": 1149,
+       "text": "    g) Thực hiện các trách nhiệm khác theo quy định của Luật này và quy định\nkhác của pháp luật có liên quan."
+      }
+     ],
+     "start": 1126,
+     "end": 1126,
+     "text": "    2. Trách nhiệm của bên xử lý dữ liệu cá nhân như sau:"
+    },
+    {
+     "number": 3,
+     "id": "Điều 37 khoản 3",
+     "body_lines": [
+      1151,
+      1152
+     ],
+     "points": [],
+     "start": 1151,
+     "end": 1152,
+     "text": "    3. Bên kiểm soát và xử lý dữ liệu cá nhân có trách nhiệm thực hiện đầy đủ các\nquy định tại khoản 1 và khoản 2 Điều này."
+    }
+   ]
+  },
+  {
+   "number": 38,
+   "id": "Điều 38",
+   "chapter": "V",
+   "title": "Hiệu lực thi hành",
+   "heading_lines": [
+    1157
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 38 khoản 1",
+     "body_lines": [
+      1159
+     ],
+     "points": [],
+     "start": 1159,
+     "end": 1159,
+     "text": "    1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026."
+    },
+    {
+     "number": 2,
+     "id": "Điều 38 khoản 2",
+     "body_lines": [
+      1161,
+      1162,
+      1163,
+      1166,
+      1167,
+      1168
+     ],
+     "points": [],
+     "start": 1161,
+     "end": 1168,
+     "text": "    2. Doanh nghiệp nhỏ, doanh nghiệp khởi nghiệp được quyền lựa chọn thực\nhiện hoặc không thực hiện quy định tại Điều 21, Điều 22 và khoản 2 Điều 33 của\nLuật này trong thời gian 05 năm kể từ ngày Luật này có hiệu lực thi hành, trừ\ndoanh nghiệp nhỏ, doanh nghiệp khởi nghiệp kinh doanh dịch vụ xử lý dữ liệu cá\nnhân, trực tiếp xử lý dữ liệu cá nhân nhạy cảm hoặc xử lý dữ liệu cá nhân của số\nlượng lớn chủ thể dữ liệu cá nhân."
+    },
+    {
+     "number": 3,
+     "id": "Điều 38 khoản 3",
+     "body_lines": [
+      1170,
+      1171,
+      1172,
+      1173
+     ],
+     "points": [],
+     "start": 1170,
+     "end": 1173,
+     "text": "    3. Hộ kinh doanh, doanh nghiệp siêu nhỏ không phải thực hiện quy định tại\nĐiều 21, Điều 22 và khoản 2 Điều 33 của Luật này, trừ hộ kinh doanh, doanh nghiệp\nsiêu nhỏ kinh doanh dịch vụ xử lý dữ liệu cá nhân, trực tiếp xử lý dữ liệu cá nhân\nnhạy cảm hoặc xử lý dữ liệu cá nhân của số lượng lớn chủ thể dữ liệu cá nhân."
+    },
+    {
+     "number": 4,
+     "id": "Điều 38 khoản 4",
+     "body_lines": [
+      1175
+     ],
+     "points": [],
+     "start": 1175,
+     "end": 1175,
+     "text": "    4. Chính phủ quy định chi tiết khoản 2 và khoản 3 Điều này."
+    }
+   ]
+  },
+  {
+   "number": 39,
+   "id": "Điều 39",
+   "chapter": "V",
+   "title": "Quy định chuyển tiếp",
+   "heading_lines": [
+    1177
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 39 khoản 1",
+     "body_lines": [
+      1179,
+      1180,
+      1181,
+      1182
+     ],
+     "points": [],
+     "start": 1179,
+     "end": 1182,
+     "text": "    1. Hoạt động xử lý dữ liệu cá nhân đang thực hiện mà đã được chủ thể dữ liệu\ncá nhân đồng ý hoặc theo thỏa thuận theo quy định của Nghị định số 13/2023/NĐ-CP\nngày 17 tháng 4 năm 2023 của Chính phủ trước ngày Luật này có hiệu lực thi hành\nthì tiếp tục thực hiện, không phải xin đồng ý lại hoặc thỏa thuận lại."
+    },
+    {
+     "number": 2,
+     "id": "Điều 39 khoản 2",
+     "body_lines": [
+      1184,
+      1185,
+      1186,
+      1187,
+      1188,
+      1189,
+      1190,
+      1191
+     ],
+     "points": [],
+     "start": 1184,
+     "end": 1191,
+     "text": "    2. Hồ sơ đánh giá tác động xử lý dữ liệu cá nhân, hồ sơ đánh giá tác động\nchuyển dữ liệu cá nhân ra nước ngoài theo quy định của Nghị định số 13/2023/\nNĐ-CP ngày 17 tháng 4 năm 2023 của Chính phủ đã được cơ quan chuyên trách\nbảo vệ dữ liệu cá nhân tiếp nhận trước ngày Luật này có hiệu lực thi hành thì tiếp\ntục được sử dụng và không phải lập hồ sơ đánh giá tác động xử lý dữ liệu cá nhân,\nhồ sơ đánh giá tác động chuyển dữ liệu cá nhân xuyên biên giới theo quy định của\nLuật này; việc cập nhật các hồ sơ đã lập nêu trên sau ngày Luật này có hiệu lực thi\nhành thì thực hiện theo quy định của Luật này./."
+    }
+   ]
+  }
+ ]
+}
