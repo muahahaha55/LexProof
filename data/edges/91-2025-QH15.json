@@ -1,0 +1,187 @@
+{
+ "doc_id": "91/2025/QH15",
+ "glossary": "data/glossary/91-2025-QH15.json",
+ "note": "Cạnh kéo theo (ADR-0029): «làm src thì nhất thiết làm dst». Do AI đề xuất ngày 2026-12-10 (B3), CHƯA DUYỆT, và dựa trên bảng thuật ngữ cũng chưa duyệt. E1–E7 có chữ luật làm nguồn (Điều 2 khoản 6 kể các hoạt động xử lý); các cạnh khác là cách đọc. Kết quả có dùng cạnh chỉ nói về cách đọc, không nói về luật.",
+ "edges": [
+  {
+   "id": "E1",
+   "src": "thu_thap_du_lieu_ca_nhan",
+   "dst": "xu_ly_du_lieu_ca_nhan",
+   "source": "Điều 2 khoản 6",
+   "reading": "Điều 2 khoản 6 kể «thu thập» là một hoạt động xử lý dữ liệu cá nhân.",
+   "ai_confidence": "cao",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E2",
+   "src": "phan_tich_tong_hop_du_lieu_ca_nhan",
+   "dst": "xu_ly_du_lieu_ca_nhan",
+   "source": "Điều 2 khoản 6",
+   "reading": "Điều 2 khoản 6 kể «phân tích, tổng hợp» là hoạt động xử lý dữ liệu cá nhân.",
+   "ai_confidence": "cao",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E3",
+   "src": "chinh_sua_du_lieu_ca_nhan",
+   "dst": "xu_ly_du_lieu_ca_nhan",
+   "source": "Điều 2 khoản 6",
+   "reading": "Điều 2 khoản 6 kể «chỉnh sửa» là hoạt động xử lý dữ liệu cá nhân.",
+   "ai_confidence": "cao",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E4",
+   "src": "xoa_huy_du_lieu_ca_nhan",
+   "dst": "xu_ly_du_lieu_ca_nhan",
+   "source": "Điều 2 khoản 6",
+   "reading": "Điều 2 khoản 6 kể «xóa, hủy» là hoạt động xử lý dữ liệu cá nhân.",
+   "ai_confidence": "cao",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E5",
+   "src": "cung_cap_du_lieu_ca_nhan",
+   "dst": "xu_ly_du_lieu_ca_nhan",
+   "source": "Điều 2 khoản 6",
+   "reading": "Điều 2 khoản 6 kể «cung cấp» là hoạt động xử lý dữ liệu cá nhân.",
+   "ai_confidence": "cao",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E6",
+   "src": "cong_khai_du_lieu_ca_nhan",
+   "dst": "xu_ly_du_lieu_ca_nhan",
+   "source": "Điều 2 khoản 6",
+   "reading": "Điều 2 khoản 6 kể «công khai» là hoạt động xử lý dữ liệu cá nhân.",
+   "ai_confidence": "cao",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E7",
+   "src": "chuyen_giao_du_lieu_ca_nhan",
+   "dst": "xu_ly_du_lieu_ca_nhan",
+   "source": "Điều 2 khoản 6",
+   "reading": "Điều 2 khoản 6 kể «chuyển giao» là hoạt động xử lý dữ liệu cá nhân.",
+   "ai_confidence": "cao",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E8",
+   "src": "xu_ly_du_lieu_de_kinh_doanh_dich_vu_quang_cao",
+   "dst": "xu_ly_du_lieu_ca_nhan",
+   "source": "Điều 28 khoản 3",
+   "reading": "Điều 28 khoản 3 gọi chính việc này là «xử lý dữ liệu cá nhân của khách hàng để kinh doanh dịch vụ quảng cáo».",
+   "ai_confidence": "cao",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E9",
+   "src": "chuyen_du_lieu_ca_nhan_xuyen_bien_gioi",
+   "dst": "xu_ly_du_lieu_ca_nhan",
+   "source": "Điều 20 khoản 1",
+   "reading": "Chuyển dữ liệu ra hệ thống hay người ở nước ngoài là «hoạt động khác tác động đến dữ liệu cá nhân» (Điều 2 khoản 6); điểm c của Điều 20 khoản 1 nói thẳng là «để xử lý». KÉM CHẮC với điểm a, b: luật không gọi chúng là xử lý.",
+   "ai_confidence": "trung bình",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E10",
+   "src": "tai_nhan_dang_du_lieu_ca_nhan",
+   "dst": "xu_ly_du_lieu_ca_nhan",
+   "source": "Điều 14 khoản 6 điểm b",
+   "reading": "Tái nhận dạng là tác động lên dữ liệu đã khử nhận dạng để nó lại xác định được người: một «hoạt động khác tác động đến dữ liệu cá nhân» (Điều 2 khoản 6).",
+   "ai_confidence": "trung bình",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E11",
+   "src": "khoi_phuc_du_lieu_da_xoa_huy",
+   "dst": "xu_ly_du_lieu_ca_nhan",
+   "source": "Điều 14 khoản 4",
+   "reading": "Khôi phục dữ liệu đã xóa, hủy là «hoạt động khác tác động đến dữ liệu cá nhân» (Điều 2 khoản 6).",
+   "ai_confidence": "trung bình",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E12",
+   "src": "cham_diem_xep_hang_tin_dung",
+   "dst": "xu_ly_du_lieu_ca_nhan",
+   "source": "Điều 27 khoản 1 điểm b",
+   "reading": "Dùng thông tin tín dụng của chủ thể để chấm điểm, xếp hạng là phân tích, tổng hợp dữ liệu cá nhân, tức là xử lý.",
+   "ai_confidence": "trung bình",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E13",
+   "src": "theo_doi_dinh_vi",
+   "dst": "thu_thap_du_lieu_ca_nhan",
+   "source": "Điều 31 khoản 3 điểm a",
+   "reading": "Theo dõi định vị là thu được dữ liệu vị trí cá nhân (Điều 31 khoản 1 định nghĩa), tức là thu thập.",
+   "ai_confidence": "trung bình",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E14",
+   "src": "theo_doi_hoat_dong_nguoi_dung",
+   "dst": "thu_thap_du_lieu_ca_nhan",
+   "source": "Điều 29 khoản 4",
+   "reading": "Điều 28 khoản 8 điểm a nói «thu thập dữ liệu cá nhân thông qua việc theo dõi»: theo dõi hoạt động người dùng là một cách thu thập.",
+   "ai_confidence": "trung bình",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E15",
+   "src": "nghe_len_ghi_am_doc_tin_nhan",
+   "dst": "thu_thap_du_lieu_ca_nhan",
+   "source": "Điều 29 khoản 5",
+   "reading": "Nghe lén, ghi âm cuộc gọi, đọc tin nhắn là lấy được nội dung gắn với một người: một cách thu thập. KÉM CHẮC: nội dung cuộc gọi có phải luôn là dữ liệu cá nhân không thì luật không nói.",
+   "ai_confidence": "thấp",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E16",
+   "src": "ghi_am_ghi_hinh_noi_cong_cong",
+   "dst": "thu_thap_du_lieu_ca_nhan",
+   "source": "Điều 32 khoản 1",
+   "reading": "Điều 32 khoản 1 nói «xử lý dữ liệu cá nhân thu được từ hoạt động ghi âm, ghi hình»: ghi âm, ghi hình là thu thập.",
+   "ai_confidence": "trung bình",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E17",
+   "src": "tiep_nhan_du_lieu_ca_nhan",
+   "dst": "thu_thap_du_lieu_ca_nhan",
+   "source": "Điều 37 khoản 2 điểm a",
+   "reading": "Bên xử lý tiếp nhận dữ liệu từ bên kiểm soát là có được dữ liệu, gần với thu thập. KÉM CHẮC: luật dùng hai chữ khác nhau («tiếp nhận», «thu thập») có thể có chủ ý.",
+   "ai_confidence": "thấp",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  },
+  {
+   "id": "E18",
+   "src": "mua_ban_du_lieu_ca_nhan",
+   "dst": "chuyen_giao_du_lieu_ca_nhan",
+   "source": "Điều 17 khoản 2",
+   "reading": "Bán dữ liệu là chuyển dữ liệu cho người khác. KÉM CHẮC: Điều 17 khoản 2 tách hai khái niệm (chuyển giao trong các trường hợp khoản 1 «không được xác định là mua, bán»), có thể luật coi «chuyển giao» là một chế định riêng chứ không phải mọi việc đưa dữ liệu đi. Đây là câu hỏi (a) đã gửi người duyệt ở phiếu bảng thuật ngữ.",
+   "ai_confidence": "thấp",
+   "proposed_by": "Claude (AI), 2026-12-10",
+   "status": "proposed"
+  }
+ ]
+}

@@ -139,7 +139,16 @@ def make_sheet(path, data):
           "## 1a. Đọc lại từng norm bằng lời", "",
           "Mỗi câu do máy ghép từ chính norm và giải thích của bảng thuật ngữ (không dùng LLM). Câu đúng với **norm**, không "
           "chứng minh norm đúng **luật**: đặt câu cạnh chữ luật (cột «Trích dẫn» ở bảng dưới); nếu khác nghĩa thì bác norm đó.", ""]
-    L += ["- **%s** (%s): %s" % (n["id"], n["source"], sentence(n, gl)) for n in data["norms"]]
+    first = {}
+    if "glossary" in data:
+        import acts as AC   # noqa: E402 - B3: an act used in a clause no reviewer has seen it used in
+        first = {nid: where for nid, _, _, where in AC.first_uses(data)}
+    for n in data["norms"]:
+        line = "- **%s** (%s): %s" % (n["id"], n["source"], sentence(n, gl))
+        if n["id"] in first:
+            line += (" ⚠ **Lần đầu** hành vi `%s` được dùng ở khoản này (đã duyệt cho: %s): kiểm kỹ đây đúng là hành vi "
+                     "khoản này nói tới." % (n["act"], "; ".join(first[n["id"]]) or "chưa khoản nào"))
+        L.append(line)
     L += ["", "## 1. Norm", "",
          "| Mã | Nguồn | Trích dẫn | Tính chất | Hành vi | Áp dụng khi | Ngoại lệ | Quyết định | Lý do (bắt buộc nếu bác) |",
          "|---|---|---|---|---|---|---|---|---|"]
