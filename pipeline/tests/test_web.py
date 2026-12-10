@@ -117,6 +117,18 @@ class WebTests(unittest.TestCase):
         self.assertEqual(res["findings"], [])
         self.assertEqual(W.article_status(slug, 3)["findings"], [])
 
+    def test_ask_pages(self):
+        """B1 on the web: the form lists the act's atoms, a post gives the case runner's answer and the assumptions."""
+        self.assertIn("/ask/law44", W.ask_home())
+        html_ = W.ask_page("law44", "uong_ruou_bia")
+        self.assertIn('name="s:tuoi_nguoi_uong"', html_)
+        out = W.ask_post("law44", {"act": "uong_ruou_bia", "s:tuoi_nguoi_uong": "chưa đủ 18 tuổi", "assume_normal": "1",
+                                   "clause": "Điều 5 khoản 2"})
+        self.assertIn("KẾT QUẢ: BỊ CẤM", out)
+        self.assertIn("GIẢ ĐỊNH ĐÃ DÙNG", out)
+        out = W.ask_post("law44", {"act": "uong_ruou_bia", "s:tuoi_nguoi_uong": "chưa đủ 18 tuổi"})
+        self.assertIn("KẾT QUẢ: KHÔNG BIẾT", out)
+
     def translated(self):
         slug = self.upload("luat.txt", LAW.encode("utf-8"))
         tr = {"doc_id": "1/2027/QH99", "doc_type": "law", "effective": "2027-01-01", "article": 2,

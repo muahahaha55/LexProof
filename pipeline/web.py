@@ -37,6 +37,7 @@ import run as RUN           # noqa: E402
 import localmodel as LM     # noqa: E402
 import outschema as OS      # noqa: E402
 import promote as P         # noqa: E402
+import ask as ASK           # noqa: E402
 
 ROOT = T.ROOT
 WORK = os.path.join(ROOT, "eval", "web")
@@ -457,7 +458,8 @@ th{background:#f3f3f3}.ok{color:#137333}.bad{color:#b3261e}.warn{color:#a05a00}.
 .banner{background:#fff4e5;border:1px solid #f0c36d;padding:8px 12px;margin:12px 0}
 pre,textarea{font-family:Consolas,monospace;font-size:13px}pre{background:#f7f7f7;padding:8px;overflow:auto;white-space:pre-wrap}
 textarea{width:100%;box-sizing:border-box}form.inline{display:inline}button{padding:4px 12px}
-.law{background:#fafafa;border-left:3px solid #999;padding:6px 12px;white-space:pre-wrap}"""
+.law{background:#fafafa;border-left:3px solid #999;padding:6px 12px;white-space:pre-wrap}
+.box{background:#f4f8ff;border:1px solid #a8c7fa;padding:4px 14px}"""
 
 E = html.escape
 
@@ -520,6 +522,7 @@ def home_page(msg=""):
                    for m in all_docs())
     lm = LM.status()
     body = "<h1>LexProof: kiểm tra nhất quán trong một văn bản luật</h1>%s" % msg
+    body += '<p><a href="/ask"><b>Hỏi một tình huống</b></a> trên văn bản đã duyệt (Luật 44): cấm, bắt buộc hay được phép?</p>'
     body += ("<h2>Văn bản đã tải</h2><table><tr><th>Số hiệu</th><th>Tên</th><th>Loại</th><th>Tải lúc</th></tr>%s</table>"
              % (rows or '<tr><td colspan=4 class=muted>chưa có</td></tr>'))
     body += """<h2>Tải văn bản mới</h2>
@@ -717,6 +720,102 @@ def parse_multipart(ctype, body):
     return form
 
 
+# ------------------------------------------------------------------ ask one situation (B1 on the web)
+
+ASK_MENUS = {}
+ASK_GLOSS = {"law44": "data/glossary/44-2019-QH14.json"}
+
+
+def ask_menu(mod):
+    if mod not in ASK_MENUS:
+        ASK_MENUS[mod] = ASK.menu(mod)
+    return ASK_MENUS[mod]
+
+
+def ask_glosses(mod):
+    rel_ = ASK_GLOSS.get(mod)
+    if not rel_:
+        return {}
+    with open(os.path.join(ROOT, *rel_.split("/")), encoding="utf-8") as f:
+        g = json.load(f)
+    return {e["id"]: e["gloss"] for e in g["acts"] + g["atoms"]}
+
+
+def ask_home():
+    rows = "".join('<li><a href="/ask/%s">%s</a></li>' % (k, E(v["title"])) for k, v in sorted(ASK.MODULES.items()))
+    return page("Hỏi một tình huống", "<h1>Hỏi một tình huống</h1><p>Chọn hành vi và các sự kiện; công cụ trả lời bản mã hóa "
+                "nói gì (cấm, bắt buộc, được phép, xung đột, không norm nào áp dụng, không biết, ngoài phạm vi), kèm norm và "
+                "nguồn. Không dùng LLM. Kết quả là của <b>bản mã hóa</b>, không phải kết luận về luật.</p><ul>%s</ul>" % rows)
+
+
+def ask_page(mod, act=None, q=None, result=None, proof=None):
+    mn = ask_menu(mod)
+    gl = ask_glosses(mod)
+    body = '<p><a href="/ask">← các văn bản</a></p><h1>%s</h1><p class=muted>Trạng thái duyệt: %s</p>' % (
+        E(ASK.MODULES[mod]["title"]), E(mn["status"]))
+    opts = "".join('<option value="%s"%s>%s</option>' % (E(e["act"]), " selected" if e["act"] == act else "",
+                                                          E(e["act"] + (" — " + gl[e["act"]] if e["act"] in gl else "")))
+                   for e in mn["acts"])
+    body += '<form method=get action="/ask/%s"><p>Hành vi: <select name=act>%s</select> <button>Chọn</button></p></form>' % (mod, opts)
+    entry = next((e for e in mn["acts"] if e["act"] == act), None)
+    if entry is None:
+        return page("Hỏi", body)
+    q = q or {"situation": {}, "params": {}, "clause": ""}
+    if result:
+        body += "<h2>Kết quả</h2><div class=box>%s</div>" % "".join("<p>%s</p>" % E(x) for x in result.split("\n"))
+    if proof:
+        body += "<p class=ok>%s</p>" % E(proof)
+    body += ("<h2>Tình huống</h2><p>Norm của hành vi này: %s</p>" %
+             E("; ".join("%s (%s, %s)" % (n["id"], ASK.MOD[n["modality"]], n["source"]) for n in entry["norms"])))
+    rows = []
+    for a in entry["atoms"]:
+        bucket = q["situation"] if a["kind"] == "situation" else q["params"]
+        sel = "".join('<option%s>%s</option>' % (" selected" if bucket.get(a["name"]) == lab else "", E(lab)) for lab in a["labels"])
+        rows.append('<tr><td><code>%s</code>%s</td><td>%s</td><td><select name="%s:%s"><option value="">(chưa chọn)</option>%s</select></td><td>%s</td></tr>'
+                    % (E(a["name"]), " <b>[khái niệm mở: bạn quyết]</b>" if a["kind"] == "parameter" else "",
+                       E(gl.get(a["name"], "")), "s" if a["kind"] == "situation" else "p", E(a["name"]), sel, E(a["source"])))
+    normal = ('<p><label><input type=checkbox name=assume_normal value=1> Sự kiện chưa chọn lấy giá trị «bình thường» của bộ ca '
+              '(mọi giả định dùng sẽ được in ra)</label></p>') if mod == "law44" else ""
+    body += ('<form method=post action="/ask/%s"><input type=hidden name=act value="%s"><table><tr><th>Sự kiện</th><th>Nghĩa</th>'
+             '<th>Giá trị</th><th>Nguồn</th></tr>%s</table>%s<p>Khoản đang hỏi (để kiểm phạm vi, có thể bỏ trống): '
+             '<input name=clause value="%s" placeholder="ví dụ Điều 5 khoản 2"></p>'
+             '<p><label><input type=checkbox name=proof value=1> Xuất chứng minh và cho Lean kernel kiểm</label></p>'
+             '<p><button>Hỏi</button></p></form>') % (mod, E(act), "".join(rows), normal, E(q.get("clause") or ""))
+    body += ("<p class=muted>Sự kiện để trống mà norm của hành vi cần đọc thì kết quả là «không biết»: hệ thống không tự "
+             "đoán. «Không norm nào áp dụng» không có nghĩa là hợp pháp.</p>")
+    return page("Hỏi: " + act, body)
+
+
+def ask_post(mod, form):
+    act = form.get("act", "")
+    mn = ask_menu(mod)
+    entry = next((e for e in mn["acts"] if e["act"] == act), None)
+    if entry is None:
+        raise ValueError("không có hành vi «%s»" % act)
+    q = {"id": "Q", "act": act, "clause": (form.get("clause") or "").strip() or None,
+         "situation": {k[2:]: v for k, v in form.items() if k.startswith("s:") and v},
+         "params": {k[2:]: v for k, v in form.items() if k.startswith("p:") and v}}
+    assumed = ASK.assume_normal(mod, entry, q) if form.get("assume_normal") and mod == "law44" else []
+    res = ASK.ask_many(mod, [q])[0]
+    text = ASK.render(mod, mn, q, res)
+    if assumed:
+        text += "\nGIẢ ĐỊNH ĐÃ DÙNG (không phải sự kiện bạn chọn): " + "; ".join(assumed)
+    proof = None
+    if form.get("proof"):
+        if res["answer"]["kind"] != "status" or res["scope"]["kind"] == "outOfScope":
+            proof = "Không xuất chứng minh: chỉ làm được khi có kết quả trong phạm vi (không phải «không biết» hay «ngoài phạm vi»)."
+        else:
+            path = os.path.join(ASK.WORK, "proof-%s.lean" % datetime.datetime.now().strftime("%Y%m%d-%H%M%S"))
+            ax = ASK.proof(mod, q, res["answer"]["status"], path)
+            proof = "Lean kernel đã kiểm tệp %s. %s" % (rel(path), ax)
+    if assumed:   # the form shows what the user chose, not the filled defaults
+        for kv in assumed:
+            k = kv.split(" = ", 1)[0]
+            q["situation"].pop(k, None)
+            q["params"].pop(k, None)
+    return ask_page(mod, act, q, text, proof)
+
+
 class Handler(BaseHTTPRequestHandler):
     def send_html(self, text, code=200):
         b = text.encode("utf-8")
@@ -758,6 +857,11 @@ class Handler(BaseHTTPRequestHandler):
         p, q = u.path, urllib.parse.parse_qs(u.query)
         if p == "/":
             return self.send_html(home_page())
+        if p == "/ask":
+            return self.send_html(ask_home())
+        m = re.match(r"^/ask/([\w-]+)$", p)
+        if m and m.group(1) in ASK.MODULES:
+            return self.send_html(ask_page(m.group(1), q.get("act", [None])[0]))
         m = re.match(r"^/d/([\w-]+)$", p)
         if m and os.path.isdir(doc_dir(m.group(1))):
             return self.send_html(doc_page(m.group(1)))
@@ -800,6 +904,9 @@ class Handler(BaseHTTPRequestHandler):
         self.send_html(page("Không có", "<p>Không có trang này. <a href='/'>Trang chủ</a></p>"), 404)
 
     def route_post(self, p):
+        m = re.match(r"^/ask/([\w-]+)$", p)
+        if m and m.group(1) in ASK.MODULES:
+            return self.send_html(ask_post(m.group(1), self.form()))
         if p == "/upload":
             try:
                 slug = create_doc(self.form())
