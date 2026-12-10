@@ -18,3 +18,6 @@ __pycache__/
 
 # work files of the local web system (pipeline/web.py)
 /eval/web/
+
+# scratch Lean files and proofs of pipeline/ask.py
+/eval/ask/

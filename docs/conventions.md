@@ -204,6 +204,14 @@ python pipeline/report.py --print-module-sha256   # mã để ghi vào mục 3 c
 python pipeline/report.py --print-sheet-hashes   # cả hai dòng mã (mô-đun và tệp ca thử) cho mục 3
 ```
 
+Hỏi một tình huống (B1, bản dùng thử, không LLM). Kết quả là của bản mã hóa, không phải của luật:
+
+```powershell
+python pipeline/ask.py law44 --acts
+python pipeline/ask.py law44 --act uong_ruou_bia                                  # hỏi lần lượt từng sự kiện
+python pipeline/ask.py law44 --act uong_ruou_bia --set tuoi_nguoi_uong="chưa đủ 18 tuổi" --assume-normal --clause "Điều 5 khoản 2" --proof eval/ask/proof.lean
+```
+
 Cổng duyệt (G2.1): mọi module `LexProof/Laws/` ghi `.reviewed` phải trỏ tới phiếu đầy đủ, khớp sha256. Chạy tay, hoặc để CI chạy
 qua `pipeline/tests/test_gate.py`:
 
