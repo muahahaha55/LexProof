@@ -1,0 +1,973 @@
+{
+ "doc_id": "91/2025/QH15",
+ "note": "Bảng hạt giống do AI (Claude) soạn ngày 2026-12-10 từ chữ luật, CHƯA DUYỆT. Mọi mục đang «proposed»: người duyệt phải chấp nhận hoặc bác từng mục. Chỉ gồm các khoản nhiều khả năng mang norm (Điều 4, 7, 9–32, 37, 38); các điều định nghĩa, tổ chức, quản lý nhà nước (1–3, 5, 6, 8, 33–36, 39) dự kiến để ngoài. Thời hạn (60 ngày, 72 giờ, 06 tháng) chưa mã hóa.",
+ "acts": [
+  {
+   "id": "xu_ly_du_lieu_ca_nhan",
+   "gloss": "xử lý dữ liệu cá nhân nói chung (Điều 2 khoản 6: thu thập, phân tích, tổng hợp, mã hóa, giải mã, chỉnh sửa, xóa, hủy, khử nhận dạng, cung cấp, công khai, chuyển giao và hoạt động khác). Dùng khi khoản nói «xử lý» chung; khi khoản nêu đúng một hoạt động thì dùng act riêng của hoạt động đó",
+   "sources": [
+    "Điều 2 khoản 6",
+    "Điều 7 khoản 4",
+    "Điều 19 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thu_thap_du_lieu_ca_nhan",
+   "gloss": "thu thập dữ liệu cá nhân",
+   "sources": [
+    "Điều 11 khoản 1",
+    "Điều 29 khoản 1",
+    "Điều 28 khoản 8 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "phan_tich_tong_hop_du_lieu_ca_nhan",
+   "gloss": "phân tích, tổng hợp dữ liệu cá nhân",
+   "sources": [
+    "Điều 11 khoản 2",
+    "Điều 11 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chinh_sua_du_lieu_ca_nhan",
+   "gloss": "chỉnh sửa dữ liệu cá nhân",
+   "sources": [
+    "Điều 13 khoản 1",
+    "Điều 13 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "xoa_huy_du_lieu_ca_nhan",
+   "gloss": "xóa, hủy dữ liệu cá nhân",
+   "sources": [
+    "Điều 14 khoản 1",
+    "Điều 25 khoản 1 điểm c",
+    "Điều 25 khoản 2 điểm c",
+    "Điều 32 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thuc_hien_yeu_cau_cua_chu_the",
+   "gloss": "bên kiểm soát (hoặc bên kiểm soát và xử lý) thực hiện một yêu cầu của chủ thể dữ liệu nhằm thực hiện quyền của chủ thể; loại yêu cầu là atom loai_yeu_cau_cua_chu_the",
+   "sources": [
+    "Điều 4 khoản 5",
+    "Điều 14 khoản 2",
+    "Điều 10 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "khoi_phuc_du_lieu_da_xoa_huy",
+   "gloss": "khôi phục dữ liệu cá nhân đã bị xóa, hủy",
+   "sources": [
+    "Điều 14 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tai_nhan_dang_du_lieu_ca_nhan",
+   "gloss": "tái nhận dạng dữ liệu cá nhân sau khi đã được khử nhận dạng",
+   "sources": [
+    "Điều 14 khoản 6 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cung_cap_du_lieu_ca_nhan",
+   "gloss": "cung cấp dữ liệu cá nhân (cho chủ thể hoặc cho cơ quan, tổ chức, cá nhân khác; người nhận là atom nguoi_nhan_du_lieu)",
+   "sources": [
+    "Điều 15 khoản 2",
+    "Điều 26 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cong_khai_du_lieu_ca_nhan",
+   "gloss": "công khai dữ liệu cá nhân",
+   "sources": [
+    "Điều 16 khoản 1",
+    "Điều 16 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chuyen_giao_du_lieu_ca_nhan",
+   "gloss": "chuyển giao dữ liệu cá nhân (có thu phí hay không). Điều 17 khoản 2: chuyển giao trong các trường hợp của khoản 1 «không được xác định là mua, bán dữ liệu cá nhân»; quan hệ giữa act này và mua_ban_du_lieu_ca_nhan cần người duyệt quyết (cạnh kéo theo hay không)",
+   "sources": [
+    "Điều 17 khoản 1",
+    "Điều 17 khoản 2",
+    "Điều 28 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "mua_ban_du_lieu_ca_nhan",
+   "gloss": "mua, bán dữ liệu cá nhân",
+   "sources": [
+    "Điều 7 khoản 6",
+    "Điều 17 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chuyen_du_lieu_ca_nhan_xuyen_bien_gioi",
+   "gloss": "chuyển dữ liệu cá nhân xuyên biên giới (một trong ba hoạt động của Điều 20 khoản 1)",
+   "sources": [
+    "Điều 20 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lap_gui_ho_so_danh_gia_tac_dong_chuyen_xuyen_bien_gioi",
+   "gloss": "lập hồ sơ đánh giá tác động chuyển dữ liệu cá nhân xuyên biên giới và gửi 01 bản chính cho cơ quan chuyên trách trong 60 ngày (thời hạn chưa mã hóa)",
+   "sources": [
+    "Điều 20 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lap_gui_ho_so_danh_gia_tac_dong_xu_ly",
+   "gloss": "lập, lưu trữ hồ sơ đánh giá tác động xử lý dữ liệu cá nhân và gửi 01 bản chính cho cơ quan chuyên trách trong 60 ngày (thời hạn chưa mã hóa)",
+   "sources": [
+    "Điều 21 khoản 1",
+    "Điều 38 khoản 2",
+    "Điều 38 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cap_nhat_ho_so_danh_gia_tac_dong",
+   "gloss": "cập nhật hồ sơ đánh giá tác động xử lý dữ liệu cá nhân, hồ sơ đánh giá tác động chuyển dữ liệu cá nhân xuyên biên giới",
+   "sources": [
+    "Điều 22 khoản 1",
+    "Điều 22 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chi_dinh_bo_phan_nhan_su_bao_ve_du_lieu",
+   "gloss": "chỉ định bộ phận, nhân sự bảo vệ dữ liệu cá nhân hoặc thuê tổ chức, cá nhân cung cấp dịch vụ bảo vệ dữ liệu cá nhân",
+   "sources": [
+    "Điều 33 khoản 2",
+    "Điều 38 khoản 2",
+    "Điều 38 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thong_bao_vi_pham_cho_co_quan_chuyen_trach",
+   "gloss": "thông báo vi phạm quy định về bảo vệ dữ liệu cá nhân cho cơ quan chuyên trách (Điều 23 khoản 1: chậm nhất 72 giờ; thời hạn chưa mã hóa)",
+   "sources": [
+    "Điều 23 khoản 1",
+    "Điều 23 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thong_bao_cho_chu_the",
+   "gloss": "thông báo cho chủ thể dữ liệu cá nhân (nội dung thông báo là atom của từng khoản)",
+   "sources": [
+    "Điều 13 khoản 3",
+    "Điều 14 khoản 5",
+    "Điều 27 khoản 1 điểm d",
+    "Điều 31 khoản 4 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cham_diem_xep_hang_tin_dung",
+   "gloss": "dùng thông tin tín dụng của chủ thể để chấm điểm, xếp hạng, đánh giá thông tin tín dụng, mức độ tín nhiệm về tín dụng",
+   "sources": [
+    "Điều 27 khoản 1 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "xu_ly_du_lieu_de_kinh_doanh_dich_vu_quang_cao",
+   "gloss": "xử lý, sử dụng dữ liệu cá nhân của khách hàng để kinh doanh dịch vụ quảng cáo",
+   "sources": [
+    "Điều 28 khoản 1",
+    "Điều 28 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thue_lai_toan_bo_dich_vu_quang_cao",
+   "gloss": "thuê lại hoặc thỏa thuận để người khác thay mặt mình thực hiện toàn bộ dịch vụ quảng cáo có sử dụng dữ liệu cá nhân",
+   "sources": [
+    "Điều 28 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ngung_quang_cao_theo_yeu_cau",
+   "gloss": "ngừng quảng cáo theo yêu cầu của chủ thể dữ liệu",
+   "sources": [
+    "Điều 28 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "yeu_cau_anh_giay_to_tuy_than_de_xac_thuc",
+   "gloss": "yêu cầu cung cấp hình ảnh, video chứa toàn bộ hoặc một phần giấy tờ tùy thân làm yếu tố xác thực tài khoản",
+   "sources": [
+    "Điều 29 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "theo_doi_hoat_dong_nguoi_dung",
+   "gloss": "theo dõi hoạt động sử dụng mạng xã hội, dịch vụ truyền thông trực tuyến của người dùng",
+   "sources": [
+    "Điều 29 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nghe_len_ghi_am_doc_tin_nhan",
+   "gloss": "nghe lén, nghe trộm, ghi âm cuộc gọi hoặc đọc tin nhắn văn bản",
+   "sources": [
+    "Điều 29 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "theo_doi_dinh_vi",
+   "gloss": "theo dõi định vị qua thẻ nhận dạng tần số vô tuyến và các công nghệ khác",
+   "sources": [
+    "Điều 31 khoản 3 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ghi_am_ghi_hinh_noi_cong_cong",
+   "gloss": "ghi âm, ghi hình và xử lý dữ liệu cá nhân thu được từ ghi âm, ghi hình tại nơi công cộng, hoạt động công cộng",
+   "sources": [
+    "Điều 32 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thong_bao_dang_ghi_am_ghi_hinh",
+   "gloss": "thông báo (hoặc hình thức thông tin khác) để chủ thể biết mình đang bị ghi âm, ghi hình",
+   "sources": [
+    "Điều 32 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tiep_nhan_du_lieu_ca_nhan",
+   "gloss": "bên xử lý tiếp nhận dữ liệu cá nhân từ bên kiểm soát (hoặc bên kiểm soát và xử lý)",
+   "sources": [
+    "Điều 37 khoản 2 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chiem_doat_du_lieu_ca_nhan",
+   "gloss": "chiếm đoạt dữ liệu cá nhân",
+   "sources": [
+    "Điều 7 khoản 7"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lam_lo_du_lieu_ca_nhan",
+   "gloss": "làm lộ dữ liệu cá nhân (chữ «cố ý» là atom co_y)",
+   "sources": [
+    "Điều 7 khoản 7"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lam_mat_du_lieu_ca_nhan",
+   "gloss": "làm mất dữ liệu cá nhân (chữ «cố ý» là atom co_y)",
+   "sources": [
+    "Điều 7 khoản 7"
+   ],
+   "status": "proposed"
+  }
+ ],
+ "atoms": [
+  {
+   "id": "co_su_dong_y_cua_chu_the",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có sự đồng ý hợp lệ của chủ thể dữ liệu cá nhân cho việc xử lý đang xét (Điều 9: tự nguyện, biết rõ, từng mục đích; im lặng không phải đồng ý). Với trẻ em từ đủ 7 tuổi xem atom co_dong_y_tre_em_va_nguoi_dai_dien",
+   "sources": [
+    "Điều 9 khoản 1",
+    "Điều 11 khoản 1",
+    "Điều 15 khoản 2 điểm b",
+    "Điều 16 khoản 2 điểm a",
+    "Điều 17 khoản 1 điểm a",
+    "Điều 26 khoản 1 điểm a",
+    "Điều 27 khoản 1 điểm b",
+    "Điều 28 khoản 3",
+    "Điều 29 khoản 4",
+    "Điều 29 khoản 5",
+    "Điều 31 khoản 3 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "truong_hop_khong_can_dong_y",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "điểm a: bảo vệ tính mạng, sức khỏe, danh dự, quyền, lợi ích trong trường hợp cấp bách; phòng vệ trước hành vi xâm phạm",
+     "source": "Điều 19 khoản 1 điểm a"
+    },
+    {
+     "label": "điểm b: tình trạng khẩn cấp; nguy cơ đe dọa an ninh quốc gia; phòng, chống bạo loạn, khủng bố, tội phạm, vi phạm pháp luật",
+     "source": "Điều 19 khoản 1 điểm b"
+    },
+    {
+     "label": "điểm c: phục vụ hoạt động của cơ quan nhà nước, quản lý nhà nước theo quy định của pháp luật",
+     "source": "Điều 19 khoản 1 điểm c"
+    },
+    {
+     "label": "điểm d: thực hiện thỏa thuận của chủ thể với cơ quan, tổ chức, cá nhân có liên quan",
+     "source": "Điều 19 khoản 1 điểm d"
+    },
+    {
+     "label": "điểm đ: trường hợp khác theo quy định của pháp luật",
+     "source": "Điều 19 khoản 1 điểm đ"
+    },
+    {
+     "label": "không thuộc khoản 1 Điều 19",
+     "note": "phần bù của năm điểm a–đ; luật không nêu thành chữ"
+    }
+   ],
+   "gloss": "việc xử lý thuộc điểm nào của Điều 19 khoản 1 (trường hợp không cần sự đồng ý). Nhiều khoản dẫn chiếu «khoản 1 Điều 19» chung, Điều 16 khoản 2 điểm c chỉ dẫn điểm b",
+   "sources": [
+    "Điều 19 khoản 1",
+    "Điều 10 khoản 1",
+    "Điều 14 khoản 2",
+    "Điều 16 khoản 2 điểm c",
+    "Điều 17 khoản 1 điểm e",
+    "Điều 24 khoản 2",
+    "Điều 26 khoản 1 điểm a",
+    "Điều 26 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "phap_luat_co_quy_dinh_khac",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "văn bản pháp luật khác có quy định khác cho trường hợp đang xét (cụm «trừ trường hợp pháp luật có quy định khác»; nội dung do văn bản khác quy định, luật này không cho biết)",
+   "sources": [
+    "Điều 11 khoản 1",
+    "Điều 14 khoản 6 điểm b",
+    "Điều 15 khoản 2 điểm b",
+    "Điều 29 khoản 5",
+    "Điều 31 khoản 3 điểm a",
+    "Điều 32 khoản 2",
+    "Điều 32 khoản 4",
+    "Điều 25 khoản 2 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "luat_co_quy_dinh_khac_ve_mua_ban",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "một luật có quy định khác về mua, bán dữ liệu cá nhân (Điều 7 khoản 6 nói «luật», hẹp hơn «pháp luật»; nội dung do văn bản khác quy định)",
+   "sources": [
+    "Điều 7 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_thoa_thuan_voi_chu_the",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có thỏa thuận (hoặc hợp đồng) giữa chủ thể dữ liệu với bên đang xử lý cho việc đang xét",
+   "sources": [
+    "Điều 14 khoản 1 điểm đ",
+    "Điều 15 khoản 1",
+    "Điều 16 khoản 2 điểm d",
+    "Điều 25 khoản 1 điểm c",
+    "Điều 25 khoản 2 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "theo_quy_dinh_cua_phap_luat",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "việc đang xét được thực hiện theo một quy định của pháp luật cho phép hoặc buộc làm (nội dung do văn bản khác quy định)",
+   "sources": [
+    "Điều 16 khoản 2 điểm b",
+    "Điều 14 khoản 1 điểm e",
+    "Điều 15 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "vai_tro_ben_xu_ly",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "bên kiểm soát dữ liệu cá nhân",
+     "source": "Điều 2 khoản 7"
+    },
+    {
+     "label": "bên xử lý dữ liệu cá nhân",
+     "source": "Điều 2 khoản 8"
+    },
+    {
+     "label": "bên kiểm soát và xử lý dữ liệu cá nhân",
+     "source": "Điều 2 khoản 9"
+    },
+    {
+     "label": "bên thứ ba",
+     "source": "Điều 2 khoản 10"
+    },
+    {
+     "label": "chủ thể dữ liệu cá nhân",
+     "source": "Điều 2 khoản 5"
+    },
+    {
+     "label": "người khác",
+     "note": "phần bù: người không giữ vai trò nào ở trên đối với dữ liệu đang xét; luật không nêu thành chữ"
+    }
+   ],
+   "gloss": "vai trò của người thực hiện hành vi đối với dữ liệu đang xét",
+   "sources": [
+    "Điều 2 khoản 7",
+    "Điều 2 khoản 8",
+    "Điều 2 khoản 9",
+    "Điều 2 khoản 10"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "la_co_quan_nha_nuoc_co_tham_quyen",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người thực hiện là cơ quan nhà nước có thẩm quyền",
+   "sources": [
+    "Điều 20 khoản 6 điểm a",
+    "Điều 21 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "du_lieu_nhay_cam",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "dữ liệu đang xét là dữ liệu cá nhân nhạy cảm (thuộc danh mục do Chính phủ ban hành)",
+   "sources": [
+    "Điều 2 khoản 3",
+    "Điều 27 khoản 1 điểm a",
+    "Điều 38 khoản 2",
+    "Điều 38 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "du_lieu_la_bi_mat_nha_nuoc",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "dữ liệu cá nhân đang xét là bí mật nhà nước",
+   "sources": [
+    "Điều 12 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nhom_chu_the",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "trẻ em dưới 07 tuổi",
+     "note": "phần bù của «từ đủ 07 tuổi trở lên» (Điều 24 khoản 2) trong nhóm trẻ em"
+    },
+    {
+     "label": "trẻ em từ đủ 07 tuổi trở lên",
+     "source": "Điều 24 khoản 2"
+    },
+    {
+     "label": "người bị mất hoặc hạn chế năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi",
+     "source": "Điều 24 khoản 1"
+    },
+    {
+     "label": "người khác",
+     "note": "phần bù; luật không nêu thành chữ"
+    }
+   ],
+   "gloss": "chủ thể dữ liệu thuộc nhóm nào (Điều 24). Ngưỡng tuổi của «trẻ em» do Luật Trẻ em quy định, không có trong luật này",
+   "sources": [
+    "Điều 24 khoản 1",
+    "Điều 24 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nham_cong_bo_doi_tu_rieng_tu_tre_em",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "việc xử lý nhằm công bố, tiết lộ thông tin về đời sống riêng tư, bí mật cá nhân của trẻ em",
+   "sources": [
+    "Điều 24 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_dong_y_tre_em_va_nguoi_dai_dien",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có sự đồng ý của cả trẻ em và người đại diện theo pháp luật",
+   "sources": [
+    "Điều 24 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nguoi_da_dong_y_rut_lai",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người đã đồng ý (trẻ em, người đại diện) đã rút lại sự đồng ý",
+   "sources": [
+    "Điều 24 khoản 3 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_quan_tham_quyen_yeu_cau_ngung",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "cơ quan có thẩm quyền yêu cầu ngừng xử lý khi có đủ căn cứ chứng minh việc xử lý có thể xâm phạm quyền, lợi ích của người được bảo vệ",
+   "sources": [
+    "Điều 24 khoản 3 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "loai_yeu_cau_cua_chu_the",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "xem, chỉnh sửa",
+     "source": "Điều 4 khoản 1 điểm c"
+    },
+    {
+     "label": "cung cấp",
+     "source": "Điều 4 khoản 1 điểm d"
+    },
+    {
+     "label": "xóa, hủy",
+     "source": "Điều 4 khoản 1 điểm d"
+    },
+    {
+     "label": "hạn chế xử lý",
+     "source": "Điều 4 khoản 1 điểm d"
+    },
+    {
+     "label": "rút lại sự đồng ý",
+     "source": "Điều 4 khoản 1 điểm b"
+    },
+    {
+     "label": "phản đối xử lý",
+     "source": "Điều 4 khoản 1 điểm d"
+    },
+    {
+     "label": "yêu cầu khác",
+     "note": "phần bù: yêu cầu không thuộc các loại trên (ví dụ Điều 4 khoản 1 điểm e)"
+    }
+   ],
+   "gloss": "loại yêu cầu chủ thể dữ liệu gửi",
+   "sources": [
+    "Điều 4 khoản 1",
+    "Điều 4 khoản 5",
+    "Điều 14 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chu_the_chap_nhan_rui_ro",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "chủ thể dữ liệu yêu cầu xóa, hủy và chấp nhận các rủi ro, thiệt hại có thể xảy ra với mình",
+   "sources": [
+    "Điều 14 khoản 1 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "vi_pham_khoan_3_dieu_4",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "yêu cầu (hoặc việc xóa, hủy) vi phạm các nguyên tắc ở khoản 3 Điều 4",
+   "sources": [
+    "Điều 14 khoản 2",
+    "Điều 14 khoản 1 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "da_hoan_thanh_muc_dich_xu_ly",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "đã hoàn thành mục đích xử lý dữ liệu cá nhân",
+   "sources": [
+    "Điều 14 khoản 1 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "het_thoi_han_luu_tru",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "đã hết thời hạn lưu trữ (theo pháp luật, hoặc khoảng thời gian cần thiết với dữ liệu ghi âm, ghi hình nơi công cộng)",
+   "sources": [
+    "Điều 14 khoản 1 điểm c",
+    "Điều 32 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_quyet_dinh_co_quan_nha_nuoc",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có quyết định của cơ quan nhà nước có thẩm quyền",
+   "sources": [
+    "Điều 14 khoản 1 điểm d"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_y",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "hành vi được thực hiện cố ý",
+   "sources": [
+    "Điều 7 khoản 7",
+    "Điều 14 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "trai_phep",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "hành vi được thực hiện trái phép (không có căn cứ pháp luật)",
+   "sources": [
+    "Điều 14 khoản 4",
+    "Điều 29 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nguoi_nhan_du_lieu",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "chính chủ thể dữ liệu",
+     "source": "Điều 15 khoản 2 điểm a"
+    },
+    {
+     "label": "tổ chức cung cấp dịch vụ chăm sóc sức khỏe, bảo hiểm sức khỏe, bảo hiểm nhân thọ (bên thứ ba)",
+     "source": "Điều 26 khoản 2"
+    },
+    {
+     "label": "cơ quan, tổ chức, cá nhân khác",
+     "source": "Điều 15 khoản 2 điểm b"
+    }
+   ],
+   "gloss": "người nhận dữ liệu được cung cấp",
+   "sources": [
+    "Điều 15 khoản 2",
+    "Điều 26 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chu_the_yeu_cau",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "chủ thể dữ liệu có yêu cầu (cung cấp, chỉnh sửa, xóa…) đối với việc đang xét",
+   "sources": [
+    "Điều 15 khoản 2 điểm a",
+    "Điều 13 khoản 2",
+    "Điều 14 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chu_the_yeu_cau_bang_van_ban",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "chủ thể dữ liệu có yêu cầu bằng văn bản",
+   "sources": [
+    "Điều 26 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "hoat_dong_linh_vuc_suc_khoe",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người thực hiện hoạt động trong lĩnh vực sức khỏe",
+   "sources": [
+    "Điều 26 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "hoat_dong_tai_chinh_ngan_hang_tin_dung",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người thực hiện hoạt động trong lĩnh vực tài chính, ngân hàng, hoạt động thông tin tín dụng",
+   "sources": [
+    "Điều 27 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "kinh_doanh_dich_vu_quang_cao",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người thực hiện là tổ chức, cá nhân kinh doanh dịch vụ quảng cáo",
+   "sources": [
+    "Điều 28 khoản 1",
+    "Điều 28 khoản 2",
+    "Điều 28 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cung_cap_mang_xa_hoi_truyen_thong_truc_tuyen",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người thực hiện cung cấp dịch vụ mạng xã hội, dịch vụ truyền thông trực tuyến",
+   "sources": [
+    "Điều 29"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "muc_dich_ghi_am_ghi_hinh",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "điểm a: nhiệm vụ quốc phòng, an ninh, trật tự, bảo vệ quyền, lợi ích hợp pháp",
+     "source": "Điều 32 khoản 1 điểm a"
+    },
+    {
+     "label": "điểm b: thu từ hoạt động công cộng (hội nghị, thi đấu, biểu diễn…)",
+     "source": "Điều 32 khoản 1 điểm b"
+    },
+    {
+     "label": "điểm c: trường hợp khác theo quy định của pháp luật",
+     "source": "Điều 32 khoản 1 điểm c"
+    },
+    {
+     "label": "không thuộc khoản 1 Điều 32",
+     "note": "phần bù; luật không nêu thành chữ"
+    }
+   ],
+   "gloss": "trường hợp ghi âm, ghi hình nơi công cộng thuộc điểm nào của Điều 32 khoản 1",
+   "sources": [
+    "Điều 32 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_hop_dong_xu_ly_voi_ben_kiem_soat",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "đã có thỏa thuận, hợp đồng xử lý dữ liệu cá nhân giữa bên xử lý và bên kiểm soát (hoặc bên kiểm soát và xử lý)",
+   "sources": [
+    "Điều 37 khoản 2 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "khong_tuyen_dung",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "cơ quan, tổ chức, cá nhân không tuyển dụng người dự tuyển",
+   "sources": [
+    "Điều 25 khoản 1 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cham_dut_hop_dong_lao_dong",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "hợp đồng lao động đã chấm dứt",
+   "sources": [
+    "Điều 25 khoản 2 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lo_mat_thong_tin_tai_khoan_tai_chinh",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "lộ, mất thông tin về tài khoản ngân hàng, tài chính, tín dụng, thông tin tín dụng",
+   "sources": [
+    "Điều 27 khoản 1 điểm d"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "xu_ly_sinh_trac_gay_thiet_hai",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "việc xử lý dữ liệu sinh trắc học gây thiệt hại cho chủ thể",
+   "sources": [
+    "Điều 31 khoản 4 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "loai_chuyen_xuyen_bien_gioi",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "lưu trữ dữ liệu của người lao động của mình trên dịch vụ điện toán đám mây",
+     "source": "Điều 20 khoản 6 điểm b"
+    },
+    {
+     "label": "chủ thể tự chuyển dữ liệu của mình",
+     "source": "Điều 20 khoản 6 điểm c"
+    },
+    {
+     "label": "trường hợp khác do Chính phủ quy định",
+     "source": "Điều 20 khoản 6 điểm d"
+    },
+    {
+     "label": "không thuộc các trường hợp miễn trên",
+     "note": "phần bù; trường hợp cơ quan nhà nước (điểm a) là atom la_co_quan_nha_nuoc_co_tham_quyen"
+    }
+   ],
+   "gloss": "việc chuyển xuyên biên giới thuộc trường hợp miễn đánh giá tác động nào của Điều 20 khoản 6",
+   "sources": [
+    "Điều 20 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "loai_doanh_nghiep",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "hộ kinh doanh, doanh nghiệp siêu nhỏ",
+     "source": "Điều 38 khoản 3"
+    },
+    {
+     "label": "doanh nghiệp nhỏ, doanh nghiệp khởi nghiệp",
+     "source": "Điều 38 khoản 2"
+    },
+    {
+     "label": "khác",
+     "note": "phần bù: không thuộc hai nhóm trên; luật không nêu thành chữ"
+    }
+   ],
+   "gloss": "quy mô của người thực hiện theo Điều 38",
+   "sources": [
+    "Điều 38 khoản 2",
+    "Điều 38 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "kinh_doanh_dich_vu_xu_ly_du_lieu",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người thực hiện kinh doanh dịch vụ xử lý dữ liệu cá nhân",
+   "sources": [
+    "Điều 38 khoản 2",
+    "Điều 38 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "xu_ly_so_luong_lon_chu_the",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người thực hiện xử lý dữ liệu cá nhân của số lượng lớn chủ thể (ngưỡng do văn bản khác quy định)",
+   "sources": [
+    "Điều 38 khoản 2",
+    "Điều 38 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "trong_05_nam_tu_ngay_hieu_luc",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "thời điểm đang xét nằm trong 05 năm kể từ 01/01/2026",
+   "sources": [
+    "Điều 38 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ly_do_chinh_dang",
+   "kind": "parameter",
+   "domain": "bool",
+   "gloss": "có «lý do chính đáng» để không thể chỉnh sửa, xóa, hủy (khái niệm mở, luật không định nghĩa)",
+   "sources": [
+    "Điều 13 khoản 3",
+    "Điều 14 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_the_gay_ton_hai_an_ninh_hoac_nguoi_khac",
+   "kind": "parameter",
+   "domain": "bool",
+   "gloss": "việc đang xét «có thể gây tổn hại» đến quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội hoặc xâm phạm tính mạng, sức khỏe, tài sản… của người khác (khái niệm mở)",
+   "sources": [
+    "Điều 15 khoản 2 điểm a",
+    "Điều 23 khoản 1",
+    "Điều 30 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "trong_pham_vi_can_thiet",
+   "kind": "parameter",
+   "domain": "bool",
+   "gloss": "việc thu thập, lưu trữ, xử lý nằm trong phạm vi, thời gian «cần thiết» cho mục đích (khái niệm mở)",
+   "sources": [
+    "Điều 27 khoản 1 điểm c",
+    "Điều 30 khoản 1",
+    "Điều 32 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "trai_quy_dinh_phap_luat",
+   "kind": "parameter",
+   "domain": "bool",
+   "gloss": "việc xử lý «trái quy định của pháp luật» (Điều 7 khoản 4 cấm chung; phụ thuộc toàn bộ pháp luật khác nên là tham số, hệ thống không tự quyết)",
+   "sources": [
+    "Điều 7 khoản 4",
+    "Điều 25 khoản 3 điểm b",
+    "Điều 32 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "khong_ton_hai_danh_du_nhan_pham",
+   "kind": "parameter",
+   "domain": "bool",
+   "gloss": "dữ liệu thu từ hoạt động công cộng «không làm tổn hại» danh dự, nhân phẩm, uy tín của chủ thể (khái niệm mở)",
+   "sources": [
+    "Điều 32 khoản 1 điểm b"
+   ],
+   "status": "proposed"
+  }
+ ]
+}
