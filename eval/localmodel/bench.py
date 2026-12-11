@@ -37,10 +37,15 @@ def parse(text):
     return json.loads(m.group(0) if m else text)
 
 
+def parse_compiled(text):
+    """The answer as `translate.check` sees it: v5 «requirement» items compiled into norms (no-op for older schemas)."""
+    return OS.compile_requirements(parse(text))
+
+
 def findings(answer):
     """What the repair loop shows the model: the findings of `translate.check`, or why the JSON could not be read."""
     try:
-        d = parse(answer)
+        d = parse_compiled(answer)
     except ValueError as e:
         return ["JSON không đọc được hoặc bị cắt (%s): viết gọn hơn, không lặp norm" % e]
     try:
@@ -63,6 +68,8 @@ def main(argv=None):
     ap.add_argument("--rules", nargs="?", const="1", choices=sorted(LM.RULES_BY_VERSION),
                     help="the «common errors» rules of step 3: 1 (run 5) or 2 (rule C covers parameters)")
     ap.add_argument("--closed", action="store_true", help="schema v4: terms closed to the glossary, quote = unit text")
+    ap.add_argument("--requirement", action="store_true",
+                    help="schema v5 (needs --closed): «X requires Y» items, compiled by outschema.compile_requirements")
     ap.add_argument("--max-usd", type=float, default=2.0, help="OpenRouter: stop before the next article once this much is spent")
     a = ap.parse_args(argv)
     seg = T.load_segmented(DOC)
@@ -74,8 +81,10 @@ def main(argv=None):
             for x in d["norms"]:
                 x["quote"] = OS.unit_quote(seg, x["source"])
             d["glossary_proposals"] = {"acts": [], "atoms": []}
+    if a.requirement:   # the worked example of rule E (v4) shows the v5 form of Điều 18
+        accepted[18] = dict(accepted[18], norms=[dict(x, quote=OS.unit_quote(seg, x["source"])) for x in LM.V5_EXAMPLE_18])
     think = None if a.think is None else a.think == "on"
-    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "") + ("-closed" if a.closed else "") + ("-" + a.label if a.label else "") + ("-repair%d" % a.repair if a.repair else "") + ("-fewshot%d" % a.fewshot if a.fewshot else "") + ("" if not a.rules else "-rules" if a.rules == "1" else "-rules" + a.rules)
+    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "") + ("-closed" if a.closed else "") + ("-req" if a.requirement else "") + ("-" + a.label if a.label else "") + ("-repair%d" % a.repair if a.repair else "") + ("-fewshot%d" % a.fewshot if a.fewshot else "") + ("" if not a.rules else "-rules" if a.rules == "1" else "-rules" + a.rules)
     out_dir = os.path.join(HERE, "out", re.sub(r"[^\w.-]", "_", a.model) + tag)
     os.makedirs(out_dir, exist_ok=True)
     res_path = os.path.join(HERE, "results.tsv")
@@ -98,7 +107,8 @@ def main(argv=None):
             t0 = time.time()
             history = []
             try:
-                fmt = OS.schema(seg, n, DOC, "law", None if a.plain else rel, closed=a.closed) if a.schema else "json"
+                fmt = OS.schema(seg, n, DOC, "law", None if a.plain else rel, closed=a.closed,
+                                requirement=a.requirement) if a.schema else "json"
                 answer, history = LM.translate_with_repair(a.model, prompt, findings, rounds=a.repair, think=think, fmt=fmt)
             except Exception as e:   # noqa: BLE001 - recorded, the run goes on
                 answer = "LỖI: %r" % e
@@ -113,8 +123,10 @@ def main(argv=None):
             row = {"json_ok": 0, "check": "", "norms": "", "same_s": "", "same_r": ""}
             ref = json.load(open(os.path.join(ROOT, "eval", "translate", ACCEPTED[n] + ".llm.json"), encoding="utf-8"))
             try:
-                d = parse(answer)
+                d = parse_compiled(answer)
                 row["json_ok"] = 1
+                with open(os.path.join(out_dir, "article%d.compiled.json" % n), "w", encoding="utf-8", newline="\n") as f:
+                    json.dump(d, f, ensure_ascii=False, indent=1)
                 fs = T.check(d)
                 row["check"] = len(fs)
                 row["norms"] = len(d.get("norms", []))

@@ -36,6 +36,8 @@ def errors(v, s, root, path="$"):
             return out + ["%s: not a string" % path]
         if "pattern" in s and not re.search(s["pattern"], v):
             out.append("%s: %r !~ %s" % (path, v, s["pattern"]))
+    if t == "boolean" and not isinstance(v, bool):
+        return out + ["%s: not a boolean" % path]
     if t == "array":
         if not isinstance(v, list):
             return out + ["%s: not an array" % path]
@@ -128,6 +130,68 @@ class ClosedV4(unittest.TestCase):
         enum_id, labs = next((e["id"], e["domain"]) for e in self.g["atoms"] if e["kind"] == "situation" and e["domain"] != "bool")
         self.assertTrue(self.bad(18, lambda d: d["norms"][0].update(condition={"sit": enum_id, "value": "nhãn bịa"})))
         self.assertFalse(self.bad(18, lambda d: d["norms"][0].update(condition={"sit": enum_id, "value": labs[0]["label"]})))
+
+
+class RequirementV5(unittest.TestCase):
+    """v5: «X requires Y» items, compiled to the project convention (prohibition when not Y, permission when Y)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.seg = T.load_segmented("44/2019/QH14")
+        cls.G, cls.g, cls.rel = T.load_glossary("44/2019/QH14")
+
+    def v5(self, n):
+        return OS.schema(self.seg, n, "44/2019/QH14", "law", self.rel, closed=True, requirement=True)
+
+    def reviewed(self, n):
+        return json.load(open(os.path.join(ROOT, "eval", "translate", ACCEPTED[n] + ".llm.json"), encoding="utf-8"))
+
+    def req(self, rid, act, context, requirement, also, source, exceptions=()):
+        return {"id": rid, "modality": "requirement", "act": act, "context": context, "requirement": requirement,
+                "also_permits": also, "exceptions": list(exceptions), "source": source,
+                "quote": OS.unit_quote(self.seg, source), "references": []}
+
+    def strip(self, norms):
+        return [{k: v for k, v in x.items() if k not in ("quote", "references")} for x in norms]
+
+    def test_v4_answers_still_fit_v5(self):
+        for n in ACCEPTED:
+            d = ClosedV4.accepted_v4(self, n)
+            self.assertEqual(errors(d, self.v5(n), self.v5(n)), [], n)
+
+    def test_worked_example_18_compiles_to_the_reviewed_norm(self):
+        import localmodel as LM
+        d = {"norms": [dict(x, quote=OS.unit_quote(self.seg, x["source"])) for x in LM.V5_EXAMPLE_18]}
+        self.assertEqual(self.strip(OS.compile_requirements(d)["norms"]), self.strip(self.reviewed(18)["norms"]))
+        full = ClosedV4.accepted_v4(self, 18)
+        full["norms"] = d["norms"]
+        self.assertEqual(errors(full, self.v5(18), self.v5(18)), [])
+
+    def test_reviewed_16_and_15_are_requirements(self):
+        r16 = self.reviewed(16)["norms"][0]
+        got = OS.compile_requirements({"norms": [self.req("16.1", "ban_ruou_bia", {"sit": "ban_theo_hinh_thuc_thuong_mai_dien_tu"},
+                                                          {"sit": "dap_ung_quy_dinh_dieu_15_khoan_4_5_va_dieu_18"}, False,
+                                                          "Điều 16 khoản 1")]})["norms"]
+        self.assertEqual(self.strip(got), self.strip([r16]))
+        r15 = self.reviewed(15)["norms"][:2]           # 15.1 and 15.1.p
+        ctx = r15[0]["condition"]["and"][0]
+        need = r15[0]["condition"]["and"][1]["not"]
+        got = OS.compile_requirements({"norms": [self.req("15.1", r15[0]["act"], ctx, need, True, "Điều 15 khoản 1")]})["norms"]
+        self.assertEqual(self.strip(got), self.strip(r15))
+
+    def test_plain_norms_untouched_and_malformed_refused(self):
+        d = ClosedV4.accepted_v4(self, 34)
+        self.assertEqual(OS.compile_requirements(d), d)
+        with self.assertRaises(ValueError):
+            OS.compile_requirements({"norms": [{"id": "x", "modality": "requirement", "act": "a"}]})
+        with self.assertRaises(ValueError):
+            OS.schema(self.seg, 18, "44/2019/QH14", "law", self.rel, closed=False, requirement=True)
+
+    def test_exceptions_go_to_the_prohibition_only(self):
+        e = {"sit": "chu_the_la_ho_gia_dinh_ca_nhan"}
+        got = OS.compile_requirements({"norms": [self.req("x", "a", "true", {"sit": "b"}, True, "Điều 15 khoản 2", [e])]})["norms"]
+        self.assertEqual([(x["modality"], x["condition"], x["exceptions"]) for x in got],
+                         [("prohibition", {"not": {"sit": "b"}}, [e]), ("permission", {"sit": "b"}, [])])
 
 
 if __name__ == "__main__":

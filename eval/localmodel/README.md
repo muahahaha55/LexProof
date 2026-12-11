@@ -280,3 +280,39 @@ Sai: thời gian (103 phút, nhanh hơn dự đoán 2,5–3,5 giờ: không còn
 Kết luận: với lược đồ v4, Qwen3.5-9B trên máy cho bản nháp **đúng hình thức** ở mọi điều, nhanh gấp đôi, nhưng **sai nghĩa** ở
 khoảng một nửa số điều. Chưa đạt ngưỡng cách dịch mặc định (độ giống 26/77 < 40/77). Việc của người duyệt vẫn là đọc nghĩa
 (phiếu có câu đọc lại, B4). Bước tiếp theo hợp lý là đo một model lớn hơn với cùng lược đồ v4 (OpenRouter, đã viết sẵn).
+
+### Lần 8 (ghi trước khi chạy, 2026-12-11): mục «requirement» (lược đồ v5) và quy tắc v4
+
+Vấn đề (lần 7, đo lại bằng `modality.py`): tính chất của model khớp bản đã duyệt ở **48/69** đơn vị, nhưng chỉ **5/20** ở sáu
+điều 12, 14–18. Lỗi không nằm ở chữ: luật viết «X phải đáp ứng / phải bảo đảm / phải có Y» hay «điều kiện cấp phép X gồm Y»,
+quy ước của bản đã duyệt đổi câu đó thành CẤM X khi thiếu Y (Điều 15 thêm CHO PHÉP X khi đủ Y), còn model đọc theo mặt chữ
+thành `obligation`. Quy tắc E (lần 5, 7) nói đúng quy ước này bằng lời nhưng không có tác dụng. Một phép kiểm bằng từ khóa
+(«cấm», «phải» trong chữ đơn vị) trên bản lần 7 đánh dấu 10/86 norm, phần lớn là báo nhầm: tính chất ở đây đến từ cách đọc
+cả điều, không từ một từ. Hướng giải theo `docs/related-work.md` mục K (arXiv:2506.11068, 2601.09446): đừng bắt model tự làm
+phép đổi logic; cho model viết đúng điều luật nói, rồi một bước cố định làm phép đổi.
+
+Đổi so với lần 7 (cùng model, không suy nghĩ, 2 vòng sửa, 2 ví dụ, lược đồ đóng):
+
+- **Lược đồ v5** (`outschema.schema(..., closed=True, requirement=True)`): ngoài norm thường, mỗi đơn vị còn cho một mục
+  `{"modality": "requirement", "act": X, "context": C, "requirement": Y, "also_permits": bool, ...}`.
+- **`outschema.compile_requirements`** (Python, cố định, không tin): mục đó thành `prohibition X khi C và không Y`, và nếu
+  `also_permits` thì thêm `permission X khi C và Y` (id «.p»); ngoại lệ chỉ đi theo norm cấm. Kết quả vẫn qua `check` và người
+  duyệt như mọi bản nháp. Test: bản đã duyệt của Điều 18, 16 khoản 1, 15 khoản 1 viết dưới dạng mục «requirement» dịch ra đúng
+  từng norm đã duyệt; mọi bản đã duyệt dạng v4 vẫn hợp lược đồ v5.
+- **Quy tắc v4** = v3, thay E (dùng mục «requirement» cho điều kiện của một hoạt động; «obligation» chỉ cho việc phải làm tự nó)
+  và thêm I («không được», «cấm» là `prohibition`). Ví dụ Điều 18 trong câu lệnh được viết lại dưới dạng mục «requirement».
+- Bộ đo ghi thêm `articleN.compiled.json` (bản sau khi dịch mục «requirement»); `check` và so sánh chạy trên bản này.
+
+Câu lệnh: `python eval/localmodel/bench.py qwen3.5:9b --think off --schema --closed --requirement --label v5 --repair 2 --fewshot 2 --rules 4`
+(cả 15 điều, để thấy cả phần đích lẫn phần không được làm xấu đi). Đo tính chất: `python eval/localmodel/modality.py <thư mục>`.
+
+Dự đoán:
+- Tính chất ở sáu điều đích: từ 5/20 lên **≥ 14/20**. Điều 14 («không được tài trợ») và Điều 12 khoản 2–3 («không thể hiện»,
+  «không thực hiện») có thể vẫn sai nếu model không theo quy tắc I.
+- Tính chất ở chín điều còn lại: **không giảm quá 2 đơn vị** so với lần 7 (43/49). Rủi ro: model dùng «requirement» cho cả
+  nghĩa vụ thật (Điều 32–34: niêm yết, thu hồi, trách nhiệm), biến chúng thành cấm.
+- Qua `check` ≥ 13/15; norm giống bản đã duyệt **28–40/77** (lần 7: 26/77): đúng tính chất chưa có nghĩa là đúng điều kiện.
+- Thời gian 1,5–2,5 giờ (lược đồ lớn gấp đôi: Điều 15 khoảng 140 KB).
+
+Nếu tính chất ở sáu điều đích không lên tới 14/20, kết luận là đổi dạng đầu ra không đủ với model 9B, và hướng tiếp là tách
+hẳn bước chọn tính chất thành một câu hỏi riêng (arXiv:2601.09446) hoặc đo model lớn hơn.

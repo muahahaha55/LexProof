@@ -170,7 +170,30 @@ STEP3_RULES_V3 = STEP3_RULES_V2 + """G. KHÔNG đề xuất thuật ngữ mới:
    trong bảng thuật ngữ, KHÔNG mã hóa khoản đó: ghi nó vào «not_encoded» với lý do «cần thuật ngữ mới: …» (nói rõ thuật ngữ gì).
 H. «quote» của mỗi norm là nguyên văn toàn bộ chữ của đơn vị ở «source» (lược đồ chỉ cho đúng chữ đó).
 """
-RULES_BY_VERSION = {"1": STEP3_RULES, "2": STEP3_RULES_V2, "3": STEP3_RULES_V3}
+# v4 (with schema v5, after run 7): rule E did not work as a sentence (run 7: Điều 12, 14–18 still came out as obligations,
+# 5/20 units with the reviewed modality). The model now writes what the law says, «X requires Y», as an item of its own;
+# `outschema.compile_requirements` applies the convention. Rule I covers «không được» (Điều 14 in run 7).
+STEP3_RULES_V4 = STEP3_RULES_V3.replace(
+    "E. «X phải bảo đảm / phải đáp ứng Y» khi X là một hoạt động: mã hóa là CẤM X khi thiếu Y (như ví dụ Điều 18). Không mã hóa thành\n"
+    "   nghĩa vụ phải làm X. «obligation» chỉ cho một việc phải làm tự nó (như ví dụ Điều 34).",
+    "E. Khi luật nêu ĐIỀU KIỆN cho một hoạt động X: «X phải bảo đảm / phải đáp ứng / phải có / phải tuân thủ Y», «điều kiện (cấp phép)\n"
+    "   X bao gồm Y», hay điều có tiêu đề «Điều kiện …» mà các khoản là Y: KHÔNG dùng «prohibition» hay «obligation». Viết một mục\n"
+    "   «modality»: «requirement» với «act» = X, «context» = khi nào yêu cầu áp dụng (\"true\" nếu luôn áp dụng), «requirement» = Y\n"
+    "   (đúng như chữ luật, khẳng định), «also_permits» = true CHỈ KHI chữ luật nói đáp ứng Y thì được làm X (như «điều kiện cấp\n"
+    "   phép»), ngược lại false. Máy tự đổi mục này thành: CẤM X khi «context» và thiếu Y (và CHO PHÉP X khi «context» và đủ Y nếu\n"
+    "   «also_permits»). Xem ví dụ Điều 18. «obligation» chỉ cho một việc phải làm tự nó: niêm yết, thu hồi, báo cáo, tổ chức\n"
+    "   thực hiện (như ví dụ Điều 34).\n"
+    "I. «không được», «không» + động từ, «cấm», «nghiêm cấm» là «prohibition» của chính hành vi đó, không phải «obligation».")
+assert STEP3_RULES_V4 != STEP3_RULES_V3
+RULES_BY_VERSION = {"1": STEP3_RULES, "2": STEP3_RULES_V2, "3": STEP3_RULES_V3, "4": STEP3_RULES_V4}
+
+# The reviewed Điều 18 written as a v5 «requirement» item, shown as a worked example with rules v4. Test: compiling it
+# gives exactly the reviewed norm (pipeline/tests/test_outschema.py).
+V5_EXAMPLE_18 = [{"id": "18.1", "modality": "requirement", "act": "kinh_doanh_ruou_bia", "context": "true",
+                  "requirement": {"and": [{"not": {"sit": "ruou_bia_khong_bao_dam_tieu_chuan_quy_chuan_ky_thuat"}},
+                                          {"not": {"sit": "ruou_bia_khong_bao_dam_chat_luong"}},
+                                          {"not": {"sit": "ruou_bia_khong_bao_dam_an_toan_thuc_pham"}}]},
+                  "also_permits": False, "exceptions": [], "source": "Điều 18", "references": []}]
 
 EXAMPLE_ORDER = (18, 34, 14, 20)   # short reviewed translations: a prohibition from «phải bảo đảm», then obligations
 

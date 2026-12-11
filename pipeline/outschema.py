@@ -59,7 +59,60 @@ def closed_terms(doc_id):
     return acts, bools, enums, params
 
 
-def schema(seg, article, doc_id, doc_type, glossary_rel=None, closed=False):
+REQUIREMENT = "requirement"
+
+
+def _not(c):
+    """Negation, without a double «not», and with De Morgan when every conjunct is itself a negation (so «not (not a and
+    not b)» becomes «a or b», the shape the reviewed Điều 18 uses)."""
+    if isinstance(c, dict) and "not" in c:
+        return c["not"]
+    if isinstance(c, dict) and "and" in c and all(isinstance(x, dict) and "not" in x for x in c["and"]):
+        return {"or": [x["not"] for x in c["and"]]}
+    if c == "true":
+        return "false"
+    if c == "false":
+        return "true"
+    return {"not": c}
+
+
+def _conj(*parts):
+    """Conjunction of conditions, flattening nested «and» and dropping «true»."""
+    items = []
+    for p in parts:
+        if p == "true":
+            continue
+        items += p["and"] if isinstance(p, dict) and "and" in p else [p]
+    return "true" if not items else items[0] if len(items) == 1 else {"and": items}
+
+
+def compile_requirements(d):
+    """v5: turn every «requirement» item into the norms the project convention gives it (rule E of the step-3 rules,
+    the reviewed Điều 15, 16, 18): «X requires Y in context C» is a PROHIBITION of X when C and not Y; with
+    `also_permits` (the law says meeting Y lets one do X, as in «điều kiện cấp phép»), also a PERMISSION of X when C and Y,
+    with id «<id>.p». Exceptions go to the prohibition only. Deterministic and UNTRUSTED like the rest of the pipeline: the
+    output still goes through `translate.check` and the reviewer. Returns a new dict; raises ValueError on a malformed item."""
+    import copy
+    out = copy.deepcopy(d)
+    norms = []
+    for x in out.get("norms", []):
+        if x.get("modality") != REQUIREMENT:
+            norms.append(x)
+            continue
+        for k in ("id", "act", "context", "requirement", "also_permits", "source", "quote"):
+            if k not in x:
+                raise ValueError("mục «requirement» %r thiếu trường %s" % (x.get("id"), k))
+        base = {"act": x["act"], "source": x["source"], "quote": x["quote"], "references": x.get("references", [])}
+        norms.append(dict(base, id=x["id"], modality="prohibition", condition=_conj(x["context"], _not(x["requirement"])),
+                          exceptions=x.get("exceptions", [])))
+        if x["also_permits"]:
+            norms.append(dict(base, id=x["id"] + ".p", modality="permission", condition=_conj(x["context"], x["requirement"]),
+                              exceptions=[]))
+    out["norms"] = norms
+    return out
+
+
+def schema(seg, article, doc_id, doc_type, glossary_rel=None, closed=False, requirement=False):
     """Schema for the answer to `translate.make_prompt` (glossary mode when `glossary_rel` is given).
 
     v2 (after run 2): `references` take only legal units (no «nhánh», no «tiêu đề», as `translate.check` wants), and the
@@ -110,8 +163,25 @@ def schema(seg, article, doc_id, doc_type, glossary_rel=None, closed=False):
                                "act": {"$ref": "#/$defs/act"}, "condition": {"$ref": "#/$defs/cond"},
                                "exceptions": {"type": "array", "items": {"$ref": "#/$defs/cond"}},
                                "source": src, "quote": quote, "references": {"$ref": "#/$defs/refs"}}}
+    def requirement_for(src, quote):
+        return {"type": "object", "additionalProperties": False,
+                "required": ["id", "modality", "act", "context", "requirement", "also_permits", "exceptions", "source",
+                             "quote", "references"],
+                "properties": {"id": TEXT, "modality": {"const": REQUIREMENT}, "act": {"$ref": "#/$defs/act"},
+                               "context": {"$ref": "#/$defs/cond"}, "requirement": {"$ref": "#/$defs/cond"},
+                               "also_permits": {"type": "boolean"},
+                               "exceptions": {"type": "array", "items": {"$ref": "#/$defs/cond"}},
+                               "source": src, "quote": quote, "references": {"$ref": "#/$defs/refs"}}}
+    if requirement and not closed:
+        raise ValueError("mục «requirement» (v5) chỉ dùng với lược đồ đóng (v4)")
     if closed:
-        norm = {"anyOf": [norm_for({"const": u}, {"const": unit_quote(seg, u)}) for u in own["enum"]]}
+        alts = []
+        for u in own["enum"]:
+            src, quote = {"const": u}, {"const": unit_quote(seg, u)}
+            alts.append(norm_for(src, quote))
+            if requirement:   # v5 (after run 7): the model may write «X requires Y», compiled by compile_requirements
+                alts.append(requirement_for(src, quote))
+        norm = {"anyOf": alts}
     else:
         norm = norm_for(own, TEXT)
     props = {"doc_id": {"const": doc_id}, "doc_type": {"const": doc_type},
