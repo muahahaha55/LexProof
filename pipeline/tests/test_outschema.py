@@ -194,5 +194,61 @@ class RequirementV5(unittest.TestCase):
                          [("prohibition", {"not": {"sit": "b"}}, [e]), ("permission", {"sit": "b"}, [])])
 
 
+class CoverRun11(unittest.TestCase):
+    """Run 11: with `cover`, every clause step 1 labelled as a rule needs an item, and `not_encoded` takes only the
+    units labelled «không mã hóa» (run 9 escaped the lock through it: Điều 12 khoản 2–3)."""
+
+    @classmethod
+    def setUpClass(cls):
+        import modstep as MS
+        cls.MS = MS
+        cls.seg = T.load_segmented("44/2019/QH14")
+        cls.G, cls.g, cls.rel = T.load_glossary("44/2019/QH14")
+
+    def cover(self, n, labels):
+        return OS.schema(self.seg, n, "44/2019/QH14", "law", self.rel, closed=True, requirement=True, locked=labels,
+                         cover=True)
+
+    def labels12(self):
+        MS = self.MS
+        lab = {u: MS.FORBID for u in MS.units(self.seg, 12)}
+        lab.update({"Điều 12 khoản 1": MS.NONE, "Điều 12 khoản 4": MS.COND, "Điều 12 khoản 5": MS.COND,
+                    "Điều 12 khoản 6": MS.NONE})
+        return lab
+
+    def test_every_rule_clause_is_required_and_not_encoded_is_closed(self):
+        s = self.cover(12, self.labels12())
+        self.assertNotIn("norms", s["properties"])
+        self.assertEqual(s["properties"]["norms_by_clause"]["required"],
+                         ["Điều 12 khoản 2", "Điều 12 khoản 3", "Điều 12 khoản 4", "Điều 12 khoản 5"])
+        free = s["properties"]["not_encoded"]["items"]["properties"]["clause"]["enum"]
+        self.assertIn("Điều 12 khoản 6", free)
+        self.assertNotIn("Điều 12 khoản 2", free)
+        self.assertNotIn("Điều 12 khoản 3 điểm a", free)
+
+    def test_run9_escape_is_refused_and_a_covering_answer_flattens(self):
+        lab = {u: self.MS.DUTY for u in self.MS.units(self.seg, 33)}
+        lab["Điều 33 khoản 3"] = self.MS.NONE     # lead-in only (reviewed: not encoded); its points still need items
+        s = self.cover(33, lab)
+        self.assertIn("Điều 33 khoản 3", s["properties"]["norms_by_clause"]["required"])
+        d = ClosedV4.accepted_v4(self, 33)
+        by = {}
+        for x in d["norms"]:
+            by.setdefault(OS.clause_of(x["source"]), []).append(x)
+        ans = {k: v for k, v in d.items() if k != "norms"}
+        ans["norms_by_clause"] = by
+        self.assertEqual(errors(ans, s, s), [])
+        flat = OS.compile_requirements(ans)
+        self.assertNotIn("norms_by_clause", flat)
+        self.assertEqual(flat["norms"], d["norms"])
+        self.assertEqual(T.check(flat), [])
+        k1 = sorted(by)[0]
+        escaped = dict(ans, norms_by_clause={k: v for k, v in by.items() if k != k1},
+                       not_encoded=[{"clause": k1, "reason": "không có act"}])
+        self.assertTrue(errors(escaped, s, s))
+        with self.assertRaises(ValueError):
+            OS.schema(self.seg, 33, "44/2019/QH14", "law", self.rel, closed=True, requirement=True, cover=True)
+
+
 if __name__ == "__main__":
     unittest.main()

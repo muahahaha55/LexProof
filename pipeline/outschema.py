@@ -24,6 +24,13 @@ def article_refs(seg, article):
 BRANCHES = ("i", "ii", "iii", "iv")
 
 
+def clause_of(ref):
+    """The clause a unit belongs to («Điều 12 khoản 3» for «Điều 12 khoản 3 điểm c nhánh (i)»); an article is its own."""
+    import re
+    m = re.match(r"^Điều \d+ khoản \d+", ref)
+    return m.group(0) if m else ref
+
+
 def ref_schema(units):
     """A unit of the article, or a branch («nhánh (i)», project notation) of one of its clauses or points (v3: only of a
     unit that exists; v2 allowed any number, and the model wrote branches of points that do not exist)."""
@@ -94,6 +101,8 @@ def compile_requirements(d):
     output still goes through `translate.check` and the reviewer. Returns a new dict; raises ValueError on a malformed item."""
     import copy
     out = copy.deepcopy(d)
+    if "norms_by_clause" in out:   # run 11 (`cover`): one list per clause; flatten in schema order
+        out["norms"] = [x for v in out.pop("norms_by_clause").values() for x in v]
     norms = []
     for x in out.get("norms", []):
         if x.get("modality") != REQUIREMENT:
@@ -112,7 +121,7 @@ def compile_requirements(d):
     return out
 
 
-def schema(seg, article, doc_id, doc_type, glossary_rel=None, closed=False, requirement=False, locked=None):
+def schema(seg, article, doc_id, doc_type, glossary_rel=None, closed=False, requirement=False, locked=None, cover=False):
     """Schema for the answer to `translate.make_prompt` (glossary mode when `glossary_rel` is given).
 
     v2 (after run 2): `references` take only legal units (no «nhánh», no «tiêu đề», as `translate.check` wants), and the
@@ -176,9 +185,11 @@ def schema(seg, article, doc_id, doc_type, glossary_rel=None, closed=False, requ
         raise ValueError("mục «requirement» (v5) chỉ dùng với lược đồ đóng (v4)")
     if locked is not None and not requirement:
         raise ValueError("khóa tính chất (lần 9) cần lược đồ v5")
+    if cover and locked is None:
+        raise ValueError("bắt phủ từng khoản (lần 11) cần khóa tính chất")
     if closed:
         import modstep as MS   # noqa: E402
-        alts = []
+        alts, groups = [], {}
         for u in own["enum"]:
             src, quote = {"const": u}, {"const": unit_quote(seg, u)}
             if locked is None:
@@ -197,6 +208,9 @@ def schema(seg, article, doc_id, doc_type, glossary_rel=None, closed=False, requ
                 n = norm_for(src, quote)
                 n["properties"]["modality"] = {"const": next(iter(MS.MODALITIES[lab]))}
                 alts.append(n)
+            else:
+                continue
+            groups.setdefault(clause_of(u), []).append(alts[-1])
         norm = {"anyOf": alts} if alts else {"type": "object", "maxItems": 0}
     else:
         norm = norm_for(own, TEXT)
@@ -208,6 +222,23 @@ def schema(seg, article, doc_id, doc_type, glossary_rel=None, closed=False, requ
                                                        "properties": {"clause": own, "reason": TEXT}}},
              "assumptions": {"type": "array", "items": TEXT, "maxItems": 30}}
     required = ["doc_id", "doc_type", "effective", "article", "atoms", "norms", "not_encoded", "assumptions"]
+    if cover:
+        # run 11 (after run 9): every clause with a unit step 1 labelled as a rule gets at least one item, sourced at
+        # that clause or one of its points / branches (Ollama ignores «prefixItems» and «contains», so the coverage is
+        # an object with one required list per clause; `compile_requirements` flattens it). `not_encoded` takes only
+        # the units step 1 labelled «không mã hóa» (or left unlabelled): in run 9 it was the way out of the lock.
+        del props["norms"]
+        props["norms_by_clause"] = {"type": "object", "additionalProperties": False, "required": list(groups),
+                                    "properties": {k: {"type": "array", "items": {"anyOf": v}, "minItems": 1,
+                                                       "maxItems": 2 * len(v) + 2} for k, v in groups.items()}}
+        free = [r for r in own["enum"] if MS.label_of(locked, r) not in (MS.FORBID, MS.DUTY, MS.COND, MS.COND_PERMIT,
+                                                                           MS.PERMIT)]
+        ne = props["not_encoded"]
+        if free:
+            ne["items"]["properties"]["clause"] = {"enum": free}
+        else:
+            ne["maxItems"] = 0
+        required[required.index("norms")] = "norms_by_clause"
     if glossary_rel is None:
         atom = {"type": "object", "additionalProperties": False, "required": ["name", "source", "domain"],
                 "properties": {"name": SNAKE, "source": own, "domain": domain}}

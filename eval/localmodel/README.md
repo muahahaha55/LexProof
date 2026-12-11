@@ -444,3 +444,23 @@ nhóm đồng thuận cao hơn ở nhóm bất đồng. Giới hạn: khoảng 4
 
 Câu lệnh: `python eval/localmodel/bench.py qwen3.5:9b --think off --schema --closed --requirement --locked eval/localmodel/out/qwen3.5_9b-modstep --label v5 --repair 2 --fewshot 2 --rules 4 --temperature 0.7 --seed 1`,
 rồi `python eval/localmodel/disagree.py <thư mục lần 9 bước 2> <thư mục mẫu>`.
+
+### Lần 11 (ghi trước khi chạy, 2026-12-12): bắt phủ từng khoản, đóng lối `not_encoded`
+
+Sửa đúng hai chỗ lần 9 thua (xem phần phân tích sau kết quả lần 9), không đổi gì khác: cùng nhãn bước 1
+(`out/qwen3.5_9b-modstep/`), cùng câu lệnh bước 2, thêm `--cover` (`outschema.schema(..., cover=True)`):
+- mỗi khoản có ít nhất một đơn vị bước 1 gán loại quy định (không phải «không mã hóa») **phải** có ít nhất một mục, nguồn đặt ở
+  khoản đó hoặc một điểm / nhánh của nó, tính chất vẫn khóa theo nhãn. Ollama bỏ qua `prefixItems` và `contains` (thử trực tiếp:
+  lược đồ đòi `["A","B",…]` mà model trả `["Z","Z","Z"]`), nên câu trả lời đổi dạng: `norms_by_clause` là một đối tượng, mỗi khoản
+  một danh sách bắt buộc (`minItems` 1); `compile_requirements` trải phẳng lại thành `norms` trước `check`;
+- `not_encoded` chỉ nhận các đơn vị bước 1 gán «không mã hóa» (hoặc không có nhãn: tiêu đề, đoạn dẫn không nhãn).
+
+Giới hạn nói trước: lần này tin nhãn bước 1 hoàn toàn, nên ba đơn vị bước 1 gán sai (12.4, 16.3, 17.1) vẫn sai, và một khoản bước 1
+gán nhầm là quy định sẽ bị ép có norm (có thể thành norm thừa). Lệch cấp nguồn (nhánh / điểm / khoản) không được sửa ở đây.
+
+Câu lệnh: `python eval/localmodel/bench.py qwen3.5:9b --think off --schema --closed --requirement --locked eval/localmodel/out/qwen3.5_9b-modstep --cover --label v5 --repair 2 --fewshot 2 --rules 4`,
+rồi `modality.py`, `semeq.py` trên thư mục đó.
+
+Dự đoán: tính chất **≥ 55/69**, sáu điều đích **≥ 13/20** (lần 9: 50/69, 7/20); qua `check` ≥ 13/15; norm giống ≥ 27/77 (lần 9:
+24/77); hành vi quyết định giống ≥ 22/48 (lần 9: 20/48); 1,5–2,5 giờ. Nếu tính chất lên mà hành vi quyết định giống không lên thì
+chỗ nghẽn đã chuyển hẳn sang điều kiện, và bước tiếp là đo trên model lớn hơn chứ không thêm ràng buộc lược đồ.
