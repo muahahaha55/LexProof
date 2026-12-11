@@ -43,6 +43,18 @@ class AskWords(unittest.TestCase):
         self.assertEqual(seen[0][1]["fmt"]["properties"]["acts"]["items"]["enum"], ["uong_ruou_bia", "khong_ro"])
         self.assertIs(seen[0][1]["think"], False)
 
+    def test_v3_restates_first_and_has_no_example_from_the_question_set(self):
+        s = AW.act_schema_v3(["ban_ruou_bia"])
+        self.assertEqual(list(s["properties"])[0], "dien_giai")
+        self.assertEqual(s["required"][0], "dien_giai")
+        qs = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "eval", "askwords", "questions.json"),
+                            encoding="utf-8"))
+        extra = AW.ACT_PROMPT_V3.replace(AW.ACT_PROMPT.split("Trả về JSON")[0], "")
+        for q in qs:
+            for w in ("quán nhậu", "nhậu", "căng tin", "tạp hóa"):
+                if w in q["q"].lower():
+                    self.assertNotIn(w, extra.lower())
+
     def test_no_act(self):
         gen, _ = fake([{"acts": ["khong_ro"], "evidence": ""}])
         with mock.patch.object(AW.LM, "generate", gen):

@@ -55,6 +55,23 @@ def act_schema(acts):
                            "evidence": {"type": "string", "maxLength": 300}}}
 
 
+# v3 (eval/askwords run 3, after run 2 where the right act was in the three candidates 20/20 but first only 12/20): the
+# model first restates the question in the words of the law (arXiv:2410.12154: infer the legal concept behind an everyday
+# question before matching), then picks. The restatement is never shown as an answer and never used as evidence.
+ACT_PROMPT_V3 = ACT_PROMPT.replace(
+    "Trả về JSON {{\"acts\"",
+    "Trước khi chọn, viết «dien_giai»: một câu nói lại câu hỏi bằng từ ngữ của luật: AI làm HÀNH VI GÌ, với ai, ở đâu, bằng\n"
+    "cách nào. Chọn hành vi theo câu đó, không theo từ đời thường của câu hỏi.\n\nTrả về JSON {{\"dien_giai\": \"...\", \"acts\"")
+assert ACT_PROMPT_V3 != ACT_PROMPT
+
+
+def act_schema_v3(acts):
+    s = act_schema(acts)
+    s["properties"] = dict({"dien_giai": {"type": "string", "maxLength": 300}}, **s["properties"])
+    s["required"] = ["dien_giai"] + s["required"]
+    return s
+
+
 def fact_schema(atoms):
     props = {a["name"]: {"type": "object", "required": ["value", "evidence"], "additionalProperties": False,
                          "properties": {"value": {"enum": list(a["labels"]) + [UNKNOWN]},
@@ -85,13 +102,14 @@ def grounded(evidence, question):
     return bool(e) and e in norm(question)
 
 
-def extract(menu, question, glosses=None, model="qwen3.5:9b"):
+def extract(menu, question, glosses=None, model="qwen3.5:9b", rewrite=False):
     """{"act", "alternatives", "act_evidence", "facts": {name: {"value", "evidence"}}, "dropped": [names]}, or "act": None."""
     gl = glosses or {}
     acts = [e["act"] for e in menu["acts"]]
-    a = json.loads(LM.generate(model, ACT_PROMPT.format(
+    a = json.loads(LM.generate(model, (ACT_PROMPT_V3 if rewrite else ACT_PROMPT).format(
         none=NO_ACT, question=question,
-        acts="\n".join("- %s: %s" % (x, gl.get(x, x.replace("_", " "))) for x in acts)), think=False, fmt=act_schema(acts)))
+        acts="\n".join("- %s: %s" % (x, gl.get(x, x.replace("_", " "))) for x in acts)), think=False,
+        fmt=act_schema_v3(acts) if rewrite else act_schema(acts)))
     cands = []
     for x in a.get("acts") or []:
         if x in acts and x not in cands:

@@ -26,6 +26,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="qwen3.5:9b")
     ap.add_argument("--label", default="")
+    ap.add_argument("--rewrite", action="store_true", help="v3: restate the question in the law's words before picking the act")
     a = ap.parse_args(argv)
     qs = json.load(open(os.path.join(HERE, "questions.json"), encoding="utf-8"))
     mn, gl = ASK.menu("law44"), W.ask_glosses("law44")
@@ -33,7 +34,7 @@ def main(argv=None):
     rows = []
     for q in qs:
         t0 = time.time()
-        ex = AW.extract(mn, q["q"], gl, model=a.model)
+        ex = AW.extract(mn, q["q"], gl, model=a.model, rewrite=a.rewrite)
         secs = time.time() - t0
         got = {k: v["value"] for k, v in ex["facts"].items()}
         act_ok = ex["act"] == q["act"]

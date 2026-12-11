@@ -70,3 +70,17 @@ Chạy: `python eval/askwords/run.py --label v2`
 Dự đoán đúng ba trên bốn. Sai: hành vi khớp nhất **giảm** 14 → 12 (khi phải nêu ba hành vi, model đổi thứ tự ở Q09, Q17, Q18,
 đúng thêm ở Q08). Nhưng hành vi đúng luôn nằm trong ba đề xuất (20/20), và trang web cho chọn lại bằng một nút, nên với người dùng
 có kiểm thì cách mới tốt hơn. Bộ lọc phủ định giảm «thêm» từ 16 xuống 5. Vẫn là đo trên cùng bộ câu đã dùng để sửa: lạc quan.
+
+## Lần 3 (ghi trước khi chạy, 2026-12-11): nói lại câu hỏi bằng từ của luật trước khi chọn hành vi
+
+Đổi (chỉ bước chọn hành vi; bước sự kiện như lần 2): model viết trước «dien_giai», một câu nói lại câu hỏi bằng từ ngữ của
+luật (ai làm hành vi gì, với ai, ở đâu, bằng cách nào), rồi mới chọn tối đa 3 hành vi (`askwords.extract(..., rewrite=True)`,
+arXiv:2410.12154). Câu nói lại không hiện như câu trả lời và không dùng làm căn cứ cho sự kiện. Câu lệnh không có ví dụ lấy từ
+bộ câu hỏi (test kiểm). Trang web giữ cách lần 2 cho tới khi có số đo.
+
+**Giới hạn:** cùng bộ 20 câu do AI soạn, đã dùng để sửa ở lần 2: kết quả lạc quan, chỉ là phép đo hồi quy.
+
+Dự đoán: hành vi khớp nhất đúng **≥ 15/20** (lần 2: 12/20); hành vi đúng trong 3 đề xuất vẫn **20/20**; sự kiện đúng không
+giảm quá 1 (16/25); thời gian ≤ 25 phút.
+
+Chạy: `python eval/askwords/run.py --rewrite --label v3`
