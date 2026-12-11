@@ -243,6 +243,18 @@ Chi tiết thiết kế: [design-core.md](design-core.md). Ma trận truy vết:
 
 Nhóm theo đặc tính chất lượng **ISO/IEC 25010**.
 
+
+### FR17 — Hỏi một tình huống
+- **Phát biểu**: Với một module đã duyệt, người dùng chọn một hành vi và các sự kiện (từ bảng atom đã duyệt, hoặc qua câu hỏi bằng
+  lời mà model đọc thành sự kiện để người dùng xác nhận) và nhận câu trả lời của bản mã hóa: cấm, bắt buộc, được phép, xung đột,
+  không norm nào áp dụng (kèm phạm vi), không biết (kèm sự kiện còn thiếu), ngoài phạm vi; kèm norm, nguồn, trạng thái duyệt.
+- **Ưu tiên**: Should ([ADR-0040](decisions/0040-question-in-words.md); B1, W4 trong `plan.md`)
+- **AC**: câu trả lời bằng câu trả lời của bộ chạy ca có định lý (`runCase_pass_sound`, `runCaseScoped`) trên mọi ca của hai bộ ca;
+  không tự điền sự kiện; có thể xuất một tệp Lean mà kernel kiểm, chỉ dùng tiên đề cho phép; model không bao giờ đưa ra câu trả lời.
+- **Kiểm chứng**: Test (`pipeline/tests/test_ask.py`: 37/37 ca nhóm «bán», 70/70 ca `Law44`; `test_askwords.py`); đo việc đọc câu
+  hỏi ở `eval/askwords/`
+- **Trạng thái**: **Implemented** (2026-12-10): `pipeline/ask.py`, `askwords.py`, trang `/ask` của `web.py`. Chất lượng đọc câu hỏi
+  bằng lời mới đo trên bộ câu hỏi do AI soạn (không độc lập).
 ### 2.1 Functional suitability (đúng đắn chức năng)
 
 #### N1 — Soundness
