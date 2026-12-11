@@ -188,6 +188,28 @@ tìm kiếm), chưa đủ để nhận là mới.
 |---|---|---|
 | Trợ lý ảo CLS («Make in Viet Nam»), bài vjst.vn ngày 23/6/2025 | Dùng AI để rà văn bản, so «giữa các điều khoản trong cùng một văn bản để phát hiện mâu thuẫn nội tại» và với văn bản gốc, rút thời gian rà từ giờ xuống phút | Chỉ là bài giới thiệu sản phẩm; chưa thấy phương pháp, dữ liệu hay số đo công bố. Khác LexProof ở chỗ không có chứng minh kiểm được và không nói gì về độ trung thực. Nên so khi có thông tin |
 
+### K. Lời giải cho các vấn đề đang gặp (tìm 2026-12-11, chỉ đọc tóm tắt)
+
+Tìm theo bốn vấn đề cụ thể: (P1) model dịch sai tính chất ở Điều 12, 14–18; (P2) model nhỏ trên máy kém trung thực; (P3) đọc câu
+hỏi chọn sai hành vi ở đề xuất đầu; (P4) chưa có mâu thuẫn thật và còn ít người duyệt độc lập. Chỉ ghi công trình chưa có ở các mục trên.
+
+| Công trình | Nói gì | Với LexProof |
+|---|---|---|
+| Park, Lee, Choi. *Deontological Keyword Bias*. 2025. [arXiv:2506.11068](https://arxiv.org/abs/2506.11068) | LLM coi hơn 90% tình huống là nghĩa vụ khi câu có từ tình thái («must»); giảm bằng ví dụ mẫu kèm suy luận. | P1: giải thích một phần vì sao «phải đáp ứng điều kiện» bị dịch thành `obligation`. |
+| Thatikonda, Han, Buntine, Shareghi. *Improving Symbolic Translation of Language Models for Logical Reasoning*. 2026. [arXiv:2601.09446](https://arxiv.org/abs/2601.09446) | Model nhỏ dịch tốt hơn khi tách hai bước (sinh vị từ, rồi dịch) và thêm bộ kiểm cho từng loại lỗi. | P1, P2: tách bước «chọn tính chất và dạng câu» khỏi bước điền điều kiện. |
+| Vossel, Mossakowski, Gehrke. *Advancing NL Formalization to FOL with Fine-tuned LLMs*. 2025. [arXiv:2509.22338](https://arxiv.org/abs/2509.22338) | Cho sẵn danh sách vị từ tăng 15–20%; nút thắt là trích vị từ, không phải cấu trúc logic. | P2: khớp với việc bảng thuật ngữ đóng đã đưa qua `check` lên 15/15. |
+| Hou, Erata, Lilien, Torkamani. *Stratified Consistency Distillation*. 2026. [arXiv:2608.30258](https://arxiv.org/abs/2608.30258) | Sinh K bản dịch, gom theo tương đương ngữ nghĩa; độ phân tán thấp thì bỏ phiếu, cao thì bỏ (abstain); dùng nhãn này tinh chỉnh model nhỏ. | P2: LexProof kiểm được tương đương **chính xác** trên miền hữu hạn, nên độ phân tán đo được mà không cần LLM chấm. |
+| Wang, Luo, Fu, Dong, Cai. *SCP-NL2TL: Selective Conformal Prediction*. 2026. [arXiv:2608.05439](https://arxiv.org/abs/2608.05439) | Hai tín hiệu độc lập (dịch ngược, độ phân tán của các lần dịch) cùng hiệu chỉnh conformal để quyết nhận hay bỏ, có cận tỉ lệ nhận nhầm. | P2: khung cho «nhận / chuyển người duyệt» theo từng điều. |
+| Hall, Eiers. *Neurosymbolic Auditing of NL Software Requirements* (VERIMED). 2026. [arXiv:2605.13817](https://arxiv.org/abs/2605.13817) | Các bản dịch độc lập không tương đương nhau là dấu hiệu câu gốc mơ hồ; phản ví dụ cụ thể làm vòng sửa hiệu quả hơn nhiều so với thông báo chung. | P2, P4: chỗ model bất đồng có thể là chỗ luật mơ hồ, đáng cho người duyệt. |
+| Shebzukhov. *Improving Lean4 Autoformalization via Cycle Consistency Fine-tuning*. 2026. [arXiv:2603.24372](https://arxiv.org/abs/2603.24372) | LoRA trên Qwen3.5-2B, GRPO với thưởng dịch vòng. | P2, dài hạn: tinh chỉnh khi có đủ bản đã duyệt (hiện 77 norm). |
+| Liu, Kodakandla, Srivastva, Farooque. *VeriTrans*. 2026. [arXiv:2604.10341](https://arxiv.org/abs/2604.10341) | Dịch vòng làm cổng nhận; tinh chỉnh với 100–150 ví dụ tăng 1–1,5 điểm. | P2: cổng nhận có ngưỡng là nút chỉnh độ phủ / độ đúng. |
+| As Sami, Tang, Lam, Licato. *CLASH*. 2026. [arXiv:2611.36774](https://arxiv.org/abs/2611.36774) | Hai bước: truy hồi cặp điều khoản nghi mâu thuẫn, rồi kiểm từng cặp trong ngữ cảnh văn bản; tìm được 5 mâu thuẫn thật trong quy chế công khai. | P4: nguồn ứng viên cho bộ «mâu thuẫn đã biết» (B8); LexProof kiểm lại ứng viên. |
+| Lovering và cs. *On Finding Inconsistencies in Documents* (FIND). 2025. [arXiv:2512.18601](https://arxiv.org/abs/2512.18601) | Chuyên gia chèn mâu thuẫn; model tốt nhất tìm lại 64%. | P4: cách làm bộ đo gieo mâu thuẫn do người viết, làm mốc so với LLM thuần. |
+| Cunha, Macedo. *Validating Formal Specifications with LLM-generated Test Cases*. 2025. [arXiv:2510.23350](https://arxiv.org/abs/2510.23350) | Sinh ca dương / âm từ yêu cầu bằng lời, độc lập với bản đặc tả; bắt được nhiều đặc tả sai do người viết. | P4: ca sinh từ chữ luật (không nhìn bản mã hóa) là phép kiểm độ trung thực rẻ, người chỉ duyệt ca. |
+| Gogani-Khiabani và cs. *LLM Agentic Approach for Legal-Critical Software*. 2025. [arXiv:2509.13471](https://arxiv.org/abs/2509.13471) | Kiểm thử biến dị (metamorphic) cho phần mềm luật: so kết quả giữa các tình huống gần nhau, không cần đáp án. | P4: quan hệ kiểu «thêm điều kiện ngoại lệ không được biến cấm thành bắt buộc» kiểm được mà không cần nhãn. |
+| Nguyen và cs. *Exploiting LLMs' Reasoning to Infer Implicit Concepts in Legal IR*. 2024. [arXiv:2410.12154](https://arxiv.org/abs/2410.12154) | LLM suy ra khái niệm pháp lý ngầm trong câu hỏi đời thường rồi mở rộng truy vấn. | P3: cho model viết lại câu hỏi bằng từ của luật trước khi chọn hành vi. |
+| Duong và cs. *ViLegalNLI*. 2026. [arXiv:2605.00116](https://arxiv.org/abs/2605.00116) | 42 012 cặp suy diễn trên văn bản luật tiếng Việt. | Nguồn dữ liệu tiếng Việt; chưa dùng trực tiếp. |
+
 ## 3. LexProof đứng ở đâu
 
 Theo abstract (không phải đánh giá đầy đủ từng hệ thống):
