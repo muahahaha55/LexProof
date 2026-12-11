@@ -1,0 +1,21 @@
+id	act_got	act_ok	facts	right	wrong	missed	extra	dropped	secs
+Q01	uong_ruou_bia	1	1	1	0	0	trong_gio_lam_viec_hoc_tap=sai	6	120
+Q02	ban_ruou_bia	1	1	1	0	0		6	61
+Q03	uong_ruou_bia	0	1	0	0	1	dia_diem_duoc_phep_kinh_doanh=đúng;tuoi_nguoi_uong=từ đủ 18 tuổi trở lên	7	70
+Q04	ban_ruou_bia	1	1	1	0	0		7	61
+Q05	ban_ruou_bia	1	1	1	0	0	dia_diem_co_so_y_te=sai	6	61
+Q06	xui_giuc_ep_buoc_uong_ruou_bia	1	0	0	0	0		0	7
+Q07	uong_ruou_bia	0	1	0	0	1	dia_diem_bao_tro_xa_hoi=sai;dia_diem_cai_nghien_giam_giu=sai;dia_diem_cham_soc_vui_choi=sai;dia_diem_co_so_giao_duc=sai;dia_diem_co_so_y_te=sai	1	74
+Q08	to_chuc_thuc_hien_nghiem_quy_dinh_khong_uong_ruou_bia_trong_gio_lam_viec_tai_noi_lam_viec	0	2	0	0	2		0	10
+Q09	ban_ruou_bia_bang_may_tu_dong	1	0	0	0	0		0	7
+Q10	dung_ruou_bia_lam_qua_khuyen_mai	0	1	1	0	0		0	14
+Q11	quang_cao_ruou_bia	1	3	2	1	0	do_con_nguong_5_5=từ 5,5 độ trở lên;phuong_tien_quang_cao_la_phuong_tien_giao_thong=sai;phuong_tien_quang_cao_ngoai_troi=sai;quang_cao_tren_moi_truong_dien_tu=sai;quang_cao_tren_phuong_tien_quang_cao_ngoai_troi=sai;quang_cao_trong_chuong_trinh_hoat_dong_van_hoa_san_khau_dien_anh_the_thao=sai	4	175
+Q12	quang_cao_ruou_bia	1	2	2	0	0		5	218
+Q13	su_dung_lao_dong_truc_tiep_san_xuat_mua_ban_ruou_bia	1	1	1	0	0		0	19
+Q14	ban_ruou_bia	0	2	0	0	2		0	64
+Q15	nhap_lau_ruou_bia	0	1	0	0	1		0	5
+Q16	van_chuyen_ruou_bia	1	1	1	0	0		0	29
+Q17	tai_tro_bang_san_pham_ruou_bia	1	1	0	0	1		1	13
+Q18	yeu_cau_nguoi_mua_xuat_trinh_giay_to_chung_minh_tuoi	1	1	1	0	0		0	20
+Q19	mo_moi_diem_ban_ruou_bia_tieu_dung_tai_cho	1	2	1	0	1	trong_ban_kinh_100m_tu_khuon_vien_co_so_y_te=sai	0	27
+Q20	ban_ruou_bia	1	2	2	0	0		7	76

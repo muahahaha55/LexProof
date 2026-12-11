@@ -15,3 +15,31 @@ tự động, tài trợ); sự kiện nói rõ đúng ≥ 75%, sai ≤ 2; «th�
 khoảng 30 phút.
 
 Chạy: `python eval/askwords/run.py`
+
+## Kết quả lần 1 (2026-12-11, Qwen3.5-9B trên máy, `results-qwen3.5_9b-2026-12-11.tsv`)
+
+| Chỉ số | Dự đoán | Kết quả |
+|---|---|---|
+| Hành vi đúng | ≥ 16/20 | **14/20** |
+| Sự kiện câu hỏi nói rõ: đúng | ≥ 75% | **15/25 (60%)** |
+| Sai giá trị | ≤ 2 | **1** |
+| Bị bỏ trống | | 9 (7 trong số đó vì chọn sai hành vi, nên không có ô cho sự kiện đó) |
+| «Thêm» (điền sự kiện câu hỏi không nói rõ) | khoảng 1 mỗi câu | 16 trên 20 câu, dồn vào 2 câu (Q07: 5, Q11: 6) |
+| Bị bộ lọc căn cứ bỏ | | 50 |
+| Thời gian | khoảng 30 phút | 19 phút |
+
+Dự đoán sai ở hai chỉ số chính. Sáu lỗi chọn hành vi:
+- Q07 (lái xe khi có nồng độ cồn) → `uong_ruou_bia` thay vì `dieu_khien_phuong_tien_giao_thong`;
+- Q08 (nhân viên uống bia trong giờ làm) → nghĩa vụ của tổ chức thay vì `uong_ruou_bia`;
+- Q14 (kinh doanh rượu giả) → `ban_ruou_bia` thay vì `kinh_doanh_ruou_bia`;
+- Q15 (giữ bia nhập lậu) → `nhap_lau_ruou_bia` thay vì `tang_tru_ruou_bia`;
+- Q03 (tôi mua rượu) → `uong_ruou_bia`; đáp án `ban_ruou_bia` vì luật điều chỉnh việc bán, nhưng câu hỏi nói từ phía người mua;
+- Q10 (khuyến mại tặng rượu 40 độ) → `dung_ruou_bia_lam_qua_khuyen_mai`. **Ghi chú sau khi chạy:** đáp án `khuyen_mai_ruou_bia`
+  của người soạn có thể sai; hành vi model chọn khớp Điều 5 khoản 9 nhánh (ii) hơn. Không sửa số đếm đã ghi trước.
+
+«Thêm» ở Q11: từ «báo giấy» model điền sai (không phải) cho 5 loại phương tiện quảng cáo khác, cùng một câu trích làm căn cứ. Bộ
+lọc căn cứ không chặn được loại suy luận này vì câu trích có thật trong câu hỏi.
+
+Kết luận: model đọc đúng sự kiện khi đã chọn đúng hành vi (sai giá trị chỉ 1), nhưng **chọn hành vi** là chỗ yếu (14/20). Hướng sửa
+có lý do từ lỗi, chưa làm: cho người dùng xem 3 hành vi model cho là gần nhất thay vì một; chỉ giữ sự kiện «sai» khi câu trích nói
+rõ phủ định. Câu hỏi do AI soạn nên đây vẫn là phép đo hồi quy; sửa xong phải đo trên một bộ câu hỏi mới.
