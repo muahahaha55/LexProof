@@ -1,0 +1,54 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 34,
+ "norms": [
+  {
+   "id": "34.1.a",
+   "modality": "obligation",
+   "act": "giao_duc_giam_sat_nhac_nho_thanh_vien_chua_du_18_khong_uong_ruou_bia",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 34 khoản 1",
+   "quote": "Giáo dục, giám sát, nhắc nhở thành viên chưa đủ 18 tuổi không uống rượu, bia, các thành viên khác trong gia đình hạn chế uống rượu, bia; động viên, giúp đỡ người nghiện rượu, bia trong gia đình cai nghiện rượu, bia.",
+   "references": []
+  },
+  {
+   "id": "34.2",
+   "modality": "obligation",
+   "act": "huong_dan_thanh_vien_gia_dinh_ky_nang_tu_choi_uong_ung_xu_nguoi_say_nghien",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 34 khoản 2",
+   "quote": "Hướng dẫn các thành viên trong gia đình kỹ năng từ chối uống rượu, bia; kỹ năng nhận biết, ứng xử, xử trí khi gặp người say rượu, bia, người nghiện rượu, bia và thực hiện các biện pháp phòng, chống tác hại của rượu, bia.",
+   "references": []
+  },
+  {
+   "id": "34.3",
+   "modality": "obligation",
+   "act": "gia_dinh_tham_gia_cung_co_quan_to_chuc_cong_dong_phong_chong_tac_hai_ruou_bia",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 34 khoản 3",
+   "quote": "Tham gia với các cơ quan, tổ chức và cộng đồng thực hiện phòng, chống tác hại của rượu, bia.",
+   "references": []
+  }
+ ],
+ "not_encoded": [],
+ "assumptions": [
+  "Điều 34 chỉ gồm 3 khoản, mỗi khoản là một nghĩa vụ bắt buộc ('bắt' thành viên gia đình làm việc gì đó), không có điều kiện ngoại lệ hay cấm đoán hành vi cụ thể nào khác trong điều này.",
+  "Các act được chọn đều khớp hoàn toàn với các id trong bảng thuật ngữ đã cung cấp cho từng hành động: giáo dục/giám sát đối với thiếu niên (khoản 1), hướng dẫn kỹ năng từ chối/xử lý (khoản 2), tham gia cộng đồng (khoản 3).",
+  "Không cần đề xuất mục mới vì toàn bộ nội dung có thể ánh xạ trực tiếp vào các mục đã duyệt.",
+  "Tiêu đề điều 'Trách nhiệm của gia đình' xác định chủ thể thực hiện là thành viên gia đình, phù hợp với các act đã chọn."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ }
+}

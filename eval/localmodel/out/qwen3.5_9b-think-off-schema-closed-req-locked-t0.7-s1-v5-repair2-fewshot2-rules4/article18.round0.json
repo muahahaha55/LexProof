@@ -1,0 +1,57 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 18,
+  "norms": [
+    {
+      "id": "18.1",
+      "modality": "requirement",
+      "act": "ban_ruou_bia",
+      "context": "true",
+      "requirement": "true",
+      "also_permits": false,
+      "exceptions": [
+        {
+          "sit": "dia_diem_co_so_y_te"
+        },
+        {
+          "sit": "dia_diem_co_so_giao_duc"
+        },
+        {
+          "sit": "dia_diem_cham_soc_vui_choi"
+        },
+        {
+          "sit": "dia_diem_cai_nghien_giam_giu"
+        },
+        {
+          "sit": "dia_diem_bao_tro_xa_hoi"
+        },
+        {
+          "sit": "dia_diem_noi_lam_viec_co_quan"
+        }
+      ],
+      "source": "Điều 18",
+      "quote": "Rượu, bia được kinh doanh, lưu hành tại Việt Nam phải bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng sản phẩm, hàng hóa và an toàn thực phẩm theo quy định của pháp luật.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Tiêu đề Điều 18 «Bảo đảm chất lượng, an toàn thực phẩm đối với rượu, bia» cho biết tính chất bắt buộc (quy tắc 7).",
+    "Điều 18 không nêu rõ các khoản, chỉ có một đoạn duy nhất. Trong ngữ cảnh của Luật này, các điều cấm về việc bán rượu bia tại trường học, bệnh viện... quy định tại Điều 19. Đoạn này thiết lập yêu cầu chung về chất lượng an toàn thực phẩm cho mọi hành vi «ban_ruou_bia».",
+    "Không mã hóa các ngoại lệ địa điểm (trường học, bệnh viện...) vào điều kiện của norm này vì chúng là giới hạn địa lý cho phép bán (Điều 19), không phải là ngoại lệ cho yêu cầu chất lượng. Yêu cầu chất lượng vẫn tồn tại nhưng có thể được quy định chi tiết hoặc miễn trừ theo luật khác tại các điểm đó.",
+    "«requirement» = true vì chữ «phải bảo đảm». Điều này đồng nghĩa với việc nếu không bảo đảm thì hành vi bán bị cấm (qua logic của máy kiểm tra: CẤM X khi thiếu Y).",
+    "Không dùng «prohibition» cho chính từ ngữ vì luật nói «phải», nhưng hiệu quả pháp lý là ràng buộc chất lượng.",
+    "Các điều kiện như «rượu, bia không bảo đảm an toàn thực phẩm» đã được mã hóa trong bảng thuật ngữ (ruou_bia_khong_bao_dam_an_toan_thuc_pham) để dùng trong các điều khoản phạt hoặc xử lý khác, không cần đưa vào norm này."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

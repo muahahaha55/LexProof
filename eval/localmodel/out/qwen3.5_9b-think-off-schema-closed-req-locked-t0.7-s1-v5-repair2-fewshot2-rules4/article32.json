@@ -1,0 +1,109 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 32,
+  "norms": [
+    {
+      "id": "32.1",
+      "modality": "obligation",
+      "act": "tu_choi_cung_cap_dich_vu_cho_nguoi_tiep_tuc_vi_pham",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 32 khoản 4",
+      "quote": "Thu hồi và xử lý rượu, bia không bảo đảm chất lượng, an toàn thực phẩm do cơ sở mình sản xuất, mua bán theo quy định của pháp luật về an toàn thực phẩm.",
+      "references": [
+        "Điều 5 khoản 12"
+      ]
+    },
+    {
+      "id": "32.2",
+      "modality": "obligation",
+      "act": "cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 32 khoản 2",
+      "quote": "Cung cấp thông tin đầy đủ, chính xác về hoạt động kinh doanh của cơ sở theo yêu cầu của cơ quan có thẩm quyền.",
+      "references": []
+    },
+    {
+      "id": "32.3",
+      "modality": "prohibition",
+      "act": "su_dung_lao_dong_truc_tiep_kinh_doanh_quang_cao_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 32 khoản 3",
+      "quote": "Không sử dụng lao động là người chưa đủ 18 tuổi trực tiếp tham gia vào việc kinh doanh, quảng cáo rượu, bia.",
+      "references": []
+    },
+    {
+      "id": "32.4.i",
+      "modality": "obligation",
+      "act": "niem_yet_thong_bao_khong_ban_cho_nguoi_chua_du_18",
+      "condition": {"sit": "co_so_ban_ruou_bia"},
+      "exceptions": [],
+      "source": "Điều 32 khoản 5",
+      "quote": "Cơ sở bán rượu, bia phải niêm yết thông báo không bán rượu, bia cho người chưa đủ 18 tuổi. Trường hợp nghi ngờ về độ tuổi của người mua rượu, bia thì người bán có quyền yêu cầu người mua xuất trình giấy tờ chứng minh.",
+      "references": []
+    },
+    {
+      "id": "32.4.ii",
+      "modality": "obligation",
+      "act": "yeu_cau_nguoi_mua_xuat_trinh_giay_to_chung_minh_tuoi",
+      "condition": {"sit": "nghi_ngo_ve_do_tuoi_nguoi_mua"},
+      "exceptions": [],
+      "source": "Điều 32 khoản 5",
+      "quote": "Cơ sở bán rượu, bia phải niêm yết thông báo không bán rượu, bia cho người chưa đủ 18 tuổi. Trường hợp nghi ngờ về độ tuổi của người mua rượu, bia thì người bán có quyền yêu cầu người mua xuất trình giấy tờ chứng minh.",
+      "references": []
+    },
+    {
+      "id": "32.5",
+      "modality": "obligation",
+      "act": "nhac_nho_thong_tin_khach_hang_khong_dieu_khien_phuong_tien",
+      "condition": {"sit": "co_so_ban_ruou_bia_tieu_dung_tai_cho"},
+      "exceptions": [],
+      "source": "Điều 32 khoản 6",
+      "quote": "Cơ sở bán rượu, bia tiêu dùng tại chỗ nhắc nhở và có hình thức thông tin phù hợp đối với khách hàng về việc không điều khiển phương tiện giao thông, hỗ trợ khách hàng thuê, sử dụng phương tiện giao thông công cộng sau khi uống rượu, bia.",
+      "references": []
+    },
+    {
+      "id": "32.6",
+      "modality": "obligation",
+      "act": "ho_tro_khach_hang_su_dung_phuong_tien_cong_cong",
+      "condition": {"and": [{"sit": "co_so_ban_ruou_bia_tieu_dung_tai_cho"}, {"sit": "khach_hang_da_uong_ruou_bia"}]},
+      "exceptions": [],
+      "source": "Điều 32 khoản 6",
+      "quote": "Cơ sở bán rượu, bia tiêu dùng tại chỗ nhắc nhở và có hình thức thông tin phù hợp đối với khách hàng về việc không điều khiển phương tiện giao thông, hỗ trợ khách hàng thuê, sử dụng phương tiện giao thông công cộng sau khi uống rượu, bia.",
+      "references": []
+    },
+    {
+      "id": "32.7",
+      "modality": "prohibition",
+      "act": "mo_moi_diem_ban_ruou_bia_tieu_dung_tai_cho",
+      "condition": {"and": [{"sit": "mo_moi_ke_tu_ngay_luat_co_hieu_luc"}, {"or": [{"sit": "trong_ban_kinh_100m_tu_khuon_vien_co_so_y_te"}, {"sit": "trong_ban_kinh_100m_tu_khuon_vien_co_so_mam_non_pho_thong"}]}]},
+      "exceptions": [],
+      "source": "Điều 32 khoản 7",
+      "quote": "Kể từ ngày Luật này có hiệu lực, không được mở mới điểm bán rượu, bia để tiêu dùng tại chỗ trong bán kính 100 m tính từ khuôn viên của cơ sở y tế, nhà trẻ, trường mẫu giáo, trường mầm non, cơ sở giáo dục phổ thông.",
+      "references": []
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 32 khoản 1",
+      "reason": "Khoản này quy định nghĩa vụ tuân thủ chung các pháp luật về điều kiện kinh doanh, quảng cáo, an toàn thực phẩm... và bảo đảm thông tin chính xác. Không có act cụ thể nào trong bảng thuật ngữ cho 'tuân thủ pháp luật chung' hoặc 'bảo đảm thông tin chính xác khoa học'. Theo quy tắc G (không đề xuất thuật ngữ mới), khoản này không được mã hóa mà để vào not_encoded. Chữ 'khoa học' thuộc khái niệm mở, cũng không có act tương ứng."
+    }
+  ],
+  "assumptions": [
+    "Khoản 1 Điều 32 quy định về tuân thủ các pháp luật khác (quảng cáo, an toàn thực phẩm...). Do không có act cụ thể nào trong bảng cho 'tuân thủ pháp luật chung' và đây là mệnh lệnh tổng quát nên đã được đưa vào not_encoded theo quy tắc G.",
+    "Điều 32 khoản 5: Đoạn văn bản gộp hai yêu cầu (niêm yết và yêu cầu giấy tờ). Tôi đã tách ra thành hai norm riêng biệt dựa trên điều kiện logic."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

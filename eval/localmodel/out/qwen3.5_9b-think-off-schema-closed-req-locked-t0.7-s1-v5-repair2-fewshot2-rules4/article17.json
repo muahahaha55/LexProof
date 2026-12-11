@@ -1,0 +1,43 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 17,
+  "norms": [
+    {
+      "id": "17.1",
+      "modality": "obligation",
+      "act": "san_xuat_ruou_thu_cong",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 17 khoản 1",
+      "quote": "Hộ gia đình, cá nhân sản xuất rượu thủ công không nhằm mục đích kinh doanh phải có bản kê khai gửi Ủy ban nhân dân cấp xã về lượng rượu được sản xuất, phạm vi sử dụng, cam kết bảo đảm an toàn thực phẩm và không bán rượu ra thị trường theo mẫu do Bộ trưởng Bộ Công Thương quy định. Việc kê khai không phải nộp phí, lệ phí.",
+      "references": []
+    },
+    {
+      "id": "17.2",
+      "modality": "obligation",
+      "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 17 khoản 2",
+      "quote": "Ủy ban nhân dân các cấp hướng dẫn việc thực hiện các quy định của pháp luật về an toàn thực phẩm; báo cáo sản lượng và tình hình bảo đảm an toàn thực phẩm đối với sản xuất rượu thủ công không nhằm mục đích kinh doanh trên địa bàn.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 17 khoản 1 quy định nghĩa vụ kê khai cho việc sản xuất rượu thủ công không nhằm mục đích kinh doanh; hành vi chính được mã hóa là 'san_xuat_ruou_thu_cong' (bảng thuật ngữ) với điều kiện bắt buộc có bản kê khai.",
+    "Điều 17 khoản 2 quy định nghĩa vụ của Ủy ban nhân dân hướng dẫn và báo cáo, được mã hóa bằng act 'to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia' (ngắn gọn nhất trong bảng) vì không có act cụ thể nào cho việc 'hướng dẫn' hoặc 'báo cáo sản lượng' riêng lẻ.",
+    "Không có khoản 3 và 4 trong Điều 17 được cung cấp trong văn bản đầu vào, nên chỉ mã hóa các khoản 1 và 2."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

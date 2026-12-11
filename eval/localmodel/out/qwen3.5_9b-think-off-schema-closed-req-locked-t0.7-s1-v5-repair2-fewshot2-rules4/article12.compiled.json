@@ -1,0 +1,230 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 12,
+ "norms": [
+  {
+   "id": "12.1",
+   "modality": "obligation",
+   "act": "quang_cao_ruou_bia",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 12 khoản 4",
+   "quote": "Quảng cáo phải có cảnh báo để phòng, chống tác hại của rượu, bia.",
+   "references": []
+  },
+  {
+   "id": "12.5.1",
+   "modality": "obligation",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "quang_cao_tren_moi_truong_dien_tu"
+     },
+     {
+      "not": {
+       "sit": "co_he_thong_chan_loc_kiem_soat_tuoi_truy_cap"
+      }
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 12 khoản 4",
+   "quote": "Quảng cáo phải có cảnh báo để phòng, chống tác hại của rượu, bia.",
+   "references": []
+  },
+  {
+   "id": "12.5.2",
+   "modality": "obligation",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "quang_cao_tren_moi_truong_dien_tu"
+     },
+     {
+      "sit": "co_he_thong_chan_loc_kiem_soat_tuoi_truy_cap"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 12 khoản 4",
+   "quote": "Quảng cáo phải có cảnh báo để phòng, chống tác hại của rượu, bia.",
+   "references": []
+  },
+  {
+   "id": "12.6",
+   "modality": "obligation",
+   "act": "quang_cao_ruou_bia",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 12 khoản 4",
+   "quote": "Quảng cáo phải có cảnh báo để phòng, chống tác hại của rượu, bia.",
+   "references": []
+  },
+  {
+   "id": "12.2.a",
+   "modality": "prohibition",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "noi_dung_khuyen_khich_uong_ruou_bia"
+     },
+     {
+      "or": [
+       {
+        "sit": "noi_dung_ruou_bia_tao_truong_thanh_thanh_dat_than_thien_hap_dan_gioi_tinh"
+       },
+       {
+        "sit": "quang_cao_co_canh_bao_tac_hai_ruou_bia"
+       }
+      ]
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 12 khoản 2 điểm a",
+   "quote": "Có thông tin, hình ảnh nhằm khuyến khích uống rượu, bia; thông tin rượu, bia có tác dụng tạo sự trưởng thành, thành đạt, thân thiện, hấp dẫn về giới tính; hướng đến trẻ em, học sinh, sinh viên, thanh niên, phụ nữ mang thai;",
+   "references": []
+  },
+  {
+   "id": "12.2.b",
+   "modality": "prohibition",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "su_dung_nguoi_chua_du_18_hoac_hinh_anh_trong_quang_cao"
+     },
+     {
+      "or": [
+       {
+        "sit": "su_dung_nguoi_chua_du_18_hoac_hinh_anh_trong_quang_cao"
+       },
+       {
+        "sit": "su_dung_nguoi_chua_du_18_hoac_hinh_anh_trong_quang_cao"
+       }
+      ]
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 12 khoản 2 điểm b",
+   "quote": "Sử dụng vật dụng, hình ảnh, biểu tượng, âm nhạc, nhân vật trong phim, nhãn hiệu sản phẩm dành cho trẻ em, học sinh, sinh viên; sử dụng người chưa đủ 18 tuổi hoặc hình ảnh của người chưa đủ 18 tuổi trong quảng cáo rượu, bia.",
+   "references": []
+  },
+  {
+   "id": "12.3.a",
+   "modality": "prohibition",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "phuong_tien_quang_cao_la_phuong_tien_giao_thong"
+     },
+     {
+      "sit": "su_dung_nguoi_chua_du_18_hoac_hinh_anh_trong_quang_cao"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 12 khoản 3 điểm b",
+   "quote": "Phương tiện giao thông;",
+   "references": []
+  },
+  {
+   "id": "12.3.b",
+   "modality": "prohibition",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "phuong_tien_quang_cao_la_bao_noi_bao_hinh"
+     },
+     {
+      "and": [
+       {
+        "sit": "trong_khung_gio_18_den_21_gio"
+       },
+       {
+        "or": [
+         {
+          "sit": "quang_cao_co_san_trong_chuong_trinh_the_thao_ban_quyen_tiep_song_truc_tiep_nuoc_ngoai"
+         },
+         {
+          "sit": "thuoc_truong_hop_ngoai_le_khac_theo_quy_dinh_chinh_phu_khung_gio_18_21"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "or": [
+       {
+        "sit": "trong_thoi_gian_giang_day_hoc_tap_lam_viec_cua_co_so_giao_duc"
+       },
+       {
+        "sit": "trong_thoi_gian_lam_viec_cua_co_quan_to_chuc"
+       }
+      ]
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 12 khoản 3 điểm c",
+   "quote": "Báo nói, báo hình ngay trước, trong và ngay sau chương trình dành cho trẻ em; trong thời gian từ 18 giờ đến 21 giờ hằng ngày, trừ trường hợp quảng cáo có sẵn trong các chương trình thể thao mua bản quyền tiếp sóng trực tiếp từ nước ngoài và trường hợp khác theo quy định của Chính phủ;",
+   "references": []
+  },
+  {
+   "id": "12.3.c",
+   "modality": "prohibition",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "phuong_tien_quang_cao_ngoai_troi"
+     },
+     {
+      "sit": "vi_pham_kich_thuoc_khoang_cach_tu_khuon_vien_co_so_lan_can"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 12 khoản 3 điểm d",
+   "quote": "Phương tiện quảng cáo ngoài trời vi phạm quy định về kích thước, khoảng cách đặt phương tiện quảng cáo tính từ khuôn viên của cơ sở giáo dục, cơ sở, khu vực chăm sóc, nuôi dưỡng, vui chơi, giải trí dành cho người chưa đủ 18 tuổi.",
+   "references": []
+  }
+ ],
+ "not_encoded": [
+  {
+   "clause": "Điều 12 khoản 1",
+   "reason": "Khoản này nêu nguyên tắc chung ('tuân thủ các quy định của Luật này và quy định khác của pháp luật về quảng cáo') mà không liệt kê hành vi cụ thể. Việc mã hóa nó thành 'obligation' với act 'quang_cao_ruou_bia' là trùng lặp với các khoản 2-6 đã mã hóa riêng từng trường hợp cấm hoặc bắt buộc. Nguyên tắc chung này được ngầm hiểu qua các điều kiện cụ thể của các khoản sau."
+  },
+  {
+   "clause": "Điều 12 khoản 5",
+   "reason": "Khoản 5 quy định về 'hệ thống công nghệ chặn lọc' và 'phần mềm kiểm soát tuổi'. Bảng thuật ngữ có 'co_he_thong_chan_loc_kiem_soat_tuoi_truy_cap' nhưng đây là một khái niệm tham số (parameter) hoặc tình huống (situation) mô tả trạng thái tồn tại hệ thống, không phải là hành động cụ thể như 'cung cấp phần mềm'. Việc mã hóa quy định này đòi hỏi một hành động mới ('co_he_thong_chan_loc') chưa có trong bảng. Theo quy tắc G và H, không tự thêm act mới vào điều kiện nếu thiếu thuật ngữ chuẩn."
+  },
+  {
+   "clause": "Điều 12 khoản 6",
+   "reason": "Khoản này là quyền hạn của Chính phủ ('Chính phủ quy định chi tiết...'). Đây là một mệnh lệnh hành chính, không phải là hành vi kinh doanh hay quảng cáo cụ thể để kiểm tra nhất quán trong ngữ cảnh này. Không có act tương ứng."
+  }
+ ],
+ "assumptions": [
+  "Điều 12 khoản 1: Không mã hóa thành norm riêng vì mang tính nguyên tắc chung, không liệt kê hành vi cụ thể cấm hay bắt buộc như các khoản sau. Nguyên tắc tuân thủ pháp luật quảng cáo được ngầm hiểu qua việc tuân thủ các điều kiện cụ thể của khoản 2-6.",
+  "Điều 12 khoản 4: Quy định về cảnh báo là một yêu cầu bắt buộc áp dụng cho mọi quảng cáo rượu, bia (bất kể nơi phát hành). Tuy nhiên, để phân biệt với quy định của khoản 5 (chỉ áp dụng cho môi trường điện tử), tôi đã chia nhỏ norm trong 'norms' thành các mục xử lý riêng biệt: một là bắt buộc cảnh báo chung (12.4); hai là bắt buộc cảnh báo kèm hệ thống chặn lọc trên môi trường điện tử; ba là bắt buộc cảnh báo nhưng không có hệ thống chặn lọc (trường hợp vi phạm).",
+  "Điều 12 khoản 5: Quy định về hệ thống chặn lọc và kiểm soát tuổi được mã hóa như một điều kiện của hành vi quảng cáo trên môi trường điện tử. Tuy nhiên, vì thiếu act cụ thể cho việc 'cung cấp/hệ thống chặn lọc' trong bảng thuật ngữ, tôi không tự đề xuất act mới mà để nguyên trạng thái hệ thống làm điều kiện (situation/parameter) và ghi vào not_encoded lý do cần thuật ngữ mới nếu muốn mã hóa đầy đủ.",
+  "Điều 12 khoản 6: Không mã hóa vì đây là mệnh lệnh quy định chi tiết của Chính phủ, không phải hành vi cụ thể của chủ thể kinh doanh/quảng cáo để kiểm tra."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ }
+}

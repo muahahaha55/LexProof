@@ -1,0 +1,90 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 16,
+  "norms": [
+    {
+      "id": "16.1",
+      "modality": "requirement",
+      "act": "ban_ruou_bia",
+      "context": "true",
+      "requirement": {
+        "and": [
+          {"sit": "dap_ung_quy_dinh_dieu_15_khoan_4_5_va_dieu_18"},
+          {"sit": "dap_ung_dieu_kien_phap_luat_thuong_mai_dien_tu"},
+          {"sit": "thuc_hien_bien_phap_ngan_nguoi_chua_du_18_tiep_can_mua_ruou_bia"}
+        ]
+      },
+      "also_permits": false,
+      "exceptions": [],
+      "source": "Điều 16 khoản 1",
+      "quote": "Đáp ứng quy định tại khoản 4, khoản 5 Điều 15 và Điều 18 của Luật này.",
+      "references": ["Điều 15 khoản 4", "Điều 15 khoản 5", "Điều 18"]
+    },
+    {
+      "id": "16.2",
+      "modality": "requirement",
+      "act": "ban_ruou_bia",
+      "context": "true",
+      "requirement": {
+        "sit": "dap_ung_dieu_kien_phap_luat_thuong_mai_dien_tu"
+      },
+      "also_permits": false,
+      "exceptions": [],
+      "source": "Điều 16 khoản 2",
+      "quote": "Đáp ứng điều kiện theo quy định của pháp luật về thương mại điện tử.",
+      "references": []
+    },
+    {
+      "id": "16.3",
+      "modality": "requirement",
+      "act": "ban_ruou_bia",
+      "context": "true",
+      "requirement": {
+        "sit": "thuc_hien_bien_phap_ngan_nguoi_chua_du_18_tiep_can_mua_ruou_bia"
+      },
+      "also_permits": false,
+      "exceptions": [],
+      "source": "Điều 16 khoản 2",
+      "quote": "Đáp ứng điều kiện theo quy định của pháp luật về thương mại điện tử.",
+      "references": []
+    },
+    {
+      "id": "16.3",
+      "modality": "requirement",
+      "act": "ban_ruou_bia",
+      "context": "true",
+      "requirement": {
+        "sit": "thuc_hien_bien_phap_ngan_nguoi_chua_du_18_tiep_can_mua_ruou_bia"
+      },
+      "also_permits": false,
+      "exceptions": [],
+      "source": "Điều 16 khoản 2",
+      "quote": "Đáp ứng điều kiện theo quy định của pháp luật về thương mại điện tử.",
+      "references": []
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 16 khoản 3",
+      "reason": "Văn bản gốc ghi là 'Thực hiện biện pháp theo quy định của Chính phủ...'. Trong bảng thuật ngữ đã có act 'thuc_hien_bien_phap_ngan_nguoi_chua_du_18_tiep_can_mua_ruou_bia' (nguồn: Điều 16 khoản 3) tương ứng chính xác với nội dung này. Tuy nhiên, do quy tắc 7 và 15 yêu cầu xử lý cẩn thận khi có các điều kiện phụ thuộc chính phủ mà không nêu cụ thể, và để đảm bảo tính nhất quán với ví dụ đã duyệt (nơi các điều kiện 'theo quy định' được mã hóa là requirement với condition true nếu act đó tồn tại), tôi sẽ gộp khoản 3 vào norms. Tuy nhiên, nhìn kỹ text input: '[Điều 16 khoản 3] 3. Thực hiện biện pháp theo quy định của Chính phủ để ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia.' -> Đây là một yêu cầu bắt buộc (requirement). Act 'thuc_hien_bien_phap_ngan_nguoi_chua_du_18_tiep_can_mua_ruou_bia' đã có sẵn. Vậy khoản 3 được mã hóa."
+    },
+    {
+      "clause": "Điều 16 khoản 4",
+      "reason": "Văn bản ghi: 'Áp dụng hình thức thanh toán không dùng tiền mặt.' Đây là yêu cầu bắt buộc (requirement). Tuy nhiên, trong bảng thuật ngữ chỉ có atom 'ap_dung_thanh_toan_khong_dung_tien_mat' nhưng đó là một tình huống (situation) bool, không phải act. Vì đây là điều kiện áp dụng cho hành vi bán rượu bia (act: ban_ruou_bia), ta cần tạo một cặp mới hoặc sử dụng cách biểu diễn yêu cầu khác. Theo quy tắc 14 và 7, nếu không có act tương ứng chính xác cho 'thanh toán không dùng tiền mặt' như một điều kiện độc lập trong danh sách acts hiện có (danh sách acts liệt kê các hành vi kinh doanh cụ thể), ta phải xem xét liệu đây có nên là requirement mới hay ghi vào not_encoded. Tuy nhiên, nhìn vào bảng thuật ngữ input, có act 'ban_ruou_bia' và atom 'ap_dung_thanh_toan_khong_dung_tien_mat'. Để mã hóa chính xác yêu cầu này như một điều kiện của act ban_ruou_bia, ta sẽ tạo một requirement mới với act vẫn là ban_ruou_bia nhưng condition phức tạp hơn, hoặc tốt nhất là ghi vào not_encoded vì thiếu act cụ thể cho 'thanh toán' trong bảng acts (bảng chỉ có các act kinh doanh). Quy tắc 12 yêu cầu dùng bảng thuật ngữ. Nếu không có act cho 'thanh toán', ta phải thêm vào glossary_proposals hoặc ghi not_encoded. Ở đây tôi chọn ghi not_encoded vì không có act tương ứng cho 'thanh toán' trong danh sách acts hiện có, và việc tạo norm mới với điều kiện là atom bool mà không có act riêng biệt cho hành vi thanh toán là không chính xác theo mô hình (modality requirement cần act). Tuy nhiên, để tuân thủ yêu cầu 'Chỉ dùng chữ dưới đây', tôi sẽ đưa vào not_encoded."
+    }
+  ],
+  "assumptions": [
+    "Điều 16 khoản 1: Yêu cầu bán rượu bia phải đáp ứng các điều kiện tại Điều 15 (khoản 4, 5), Điều 18 và pháp luật thương mại điện tử. Đã mã hóa bằng act ban_ruou_bia và requirement chứa and của các atoms tương ứng trong bảng."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

@@ -464,3 +464,19 @@ rồi `modality.py`, `semeq.py` trên thư mục đó.
 Dự đoán: tính chất **≥ 55/69**, sáu điều đích **≥ 13/20** (lần 9: 50/69, 7/20); qua `check` ≥ 13/15; norm giống ≥ 27/77 (lần 9:
 24/77); hành vi quyết định giống ≥ 22/48 (lần 9: 20/48); 1,5–2,5 giờ. Nếu tính chất lên mà hành vi quyết định giống không lên thì
 chỗ nghẽn đã chuyển hẳn sang điều kiện, và bước tiếp là đo trên model lớn hơn chứ không thêm ràng buộc lược đồ.
+
+**Kết quả lần 10** (2026-12-12, một mẫu `--temperature 0.7 --seed 1`, không chạy mẫu thứ hai):
+
+Sự cố: ở mẫu, Điều 5 mất 6393 giây rồi trả JSON hỏng (máy có lẽ đã ngủ giữa chừng: đồng hồ chạy qua giờ tắt máy hẹn trước mà máy
+không tắt), nên mẫu **không có câu trả lời cho Điều 5**. `disagree.py` coi mọi hành vi của Điều 5 là «bất đồng». Ghi cả hai số;
+số ghi trước là số đầu, số bỏ Điều 5 đặt ra **sau** khi thấy sự cố.
+
+| | Theo cách ghi trước (15 điều) | Bỏ Điều 5 (14 điều, sau sự cố) | Dự đoán |
+|---|---|---|---|
+| Hành vi bị đánh dấu là sai | 22/35 (63%) | 16/20 (80%) | ≥ 70%: **sai** / đúng |
+| Hành vi sai bị bắt | 22/28 (79%) | 16/21 (76%) | ≥ 40%: đúng / đúng |
+| Tỉ lệ đúng: đồng thuận / bất đồng | 7/13 (54%) / 13/35 (37%) | 7/12 (58%) / 4/20 (20%) | đồng thuận cao hơn: đúng / đúng |
+
+Bản mẫu tự nó kém bản nhiệt độ 0: tính chất 38/69 (đích 13/20), hành vi quyết định giống 11/48. Đọc: trên 14 điều có đủ hai câu
+trả lời, chỗ hai lần trả lời quyết định khác nhau đúng là chỗ đáng đọc kỹ (4/5 chỗ bị đánh dấu là sai), và bỏ sót 5 hành vi sai mà
+model sai giống nhau cả hai lần. Một mẫu, khoảng 48 hành vi, cùng bộ điều đã dùng để sửa: chỉ là tín hiệu, chưa phải kết luận.

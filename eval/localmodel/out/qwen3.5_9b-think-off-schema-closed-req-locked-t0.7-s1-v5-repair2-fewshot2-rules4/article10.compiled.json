@@ -1,0 +1,132 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 10,
+ "norms": [
+  {
+   "id": "10.1",
+   "modality": "prohibition",
+   "act": "uong_ruou_bia",
+   "condition": {
+    "sit": "dia_diem_co_so_y_te"
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 1",
+   "quote": "Cơ sở y tế.",
+   "references": []
+  },
+  {
+   "id": "10.2",
+   "modality": "prohibition",
+   "act": "uong_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "dia_diem_co_so_giao_duc"
+     },
+     {
+      "sit": "trong_thoi_gian_giang_day_hoc_tap_lam_viec_cua_co_so_giao_duc"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 2",
+   "quote": "Cơ sở giáo dục trong thời gian giảng dạy, học tập, làm việc.",
+   "references": []
+  },
+  {
+   "id": "10.3",
+   "modality": "prohibition",
+   "act": "uong_ruou_bia",
+   "condition": {
+    "sit": "dia_diem_cham_soc_vui_choi"
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 3",
+   "quote": "Cơ sở, khu vực chăm sóc, nuôi dưỡng, vui chơi, giải trí dành cho người chưa đủ 18 tuổi.",
+   "references": []
+  },
+  {
+   "id": "10.4",
+   "modality": "prohibition",
+   "act": "uong_ruou_bia",
+   "condition": {
+    "sit": "dia_diem_cai_nghien_giam_giu"
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 4",
+   "quote": "Cơ sở cai nghiện, cơ sở giáo dục bắt buộc, trường giáo dưỡng, cơ sở giam giữ phạm nhân và cơ sở giam giữ khác.",
+   "references": []
+  },
+  {
+   "id": "10.5",
+   "modality": "prohibition",
+   "act": "uong_ruou_bia",
+   "condition": {
+    "sit": "dia_diem_bao_tro_xa_hoi"
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 5",
+   "quote": "Cơ sở bảo trợ xã hội.",
+   "references": []
+  },
+  {
+   "id": "10.6",
+   "modality": "prohibition",
+   "act": "uong_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "dia_diem_noi_lam_viec_co_quan"
+     },
+     {
+      "sit": "trong_thoi_gian_lam_viec_cua_co_quan_to_chuc"
+     }
+    ]
+   },
+   "exceptions": [
+    {
+     "not": {
+      "sit": "dia_diem_duoc_phep_kinh_doanh"
+     }
+    }
+   ],
+   "source": "Điều 10 khoản 6",
+   "quote": "Nơi làm việc của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, đơn vị sự nghiệp công lập trong thời gian làm việc, trừ địa điểm được phép kinh doanh rượu, bia.",
+   "references": []
+  },
+  {
+   "id": "10.7",
+   "modality": "prohibition",
+   "act": "uong_ruou_bia",
+   "condition": {
+    "sit": "dia_diem_co_so_y_te"
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 7",
+   "quote": "Các địa điểm công cộng theo quy định của Chính phủ.",
+   "references": []
+  }
+ ],
+ "not_encoded": [
+  {
+   "clause": "Điều 10",
+   "reason": "Chữ «quy định của Chính phủ» ở khoản 7 dẫn chiếu văn bản khác; nội dung chi tiết không có trong đoạn văn được cung cấp nên ghi vào not_encoded."
+  }
+ ],
+ "assumptions": [
+  "Tiêu đề Điều 10 là danh sách các địa điểm cấm, nên mỗi khoản quy định một trường hợp cụ thể.",
+  "Khoản 6 có từ «trừ», được xử lý là ngoại lệ (exception) cho lệnh cấm.",
+  "Atom dia_diem_co_so_y_te ở khoản 7 dùng lại atom của bảng thuật ngữ để đại diện cho điều kiện địa điểm, dù thực tế là tham chiếu văn bản khác."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ }
+}

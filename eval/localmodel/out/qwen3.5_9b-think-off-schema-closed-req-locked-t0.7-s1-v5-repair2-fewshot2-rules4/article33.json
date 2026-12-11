@@ -1,0 +1,83 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 33,
+  "norms": [
+    {
+      "id": "33.1",
+      "modality": "obligation",
+      "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 33 khoản 1",
+      "quote": "Người đứng đầu cơ quan, tổ chức, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức thực hiện các biện pháp phòng, chống tác hại của rượu, bia; tổ chức thực hiện nghiêm quy định không uống rượu, bia trong thời gian làm việc, tại nơi làm việc của cơ quan, tổ chức.",
+      "references": []
+    },
+    {
+      "id": "33.1b",
+      "modality": "obligation",
+      "act": "to_chuc_thuc_hien_nghiem_quy_dinh_khong_uong_ruou_bia_trong_gio_lam_viec_tai_noi_lam_viec",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 33 khoản 1",
+      "quote": "Người đứng đầu cơ quan, tổ chức, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức thực hiện các biện pháp phòng, chống tác hại của rượu, bia; tổ chức thực hiện nghiêm quy định không uống rượu, bia trong thời gian làm việc, tại nơi làm việc của cơ quan, tổ chức.",
+      "references": []
+    },
+    {
+      "id": "33.2",
+      "modality": "obligation",
+      "act": "tham_gia_hoat_dong_phong_chong_tac_hai_ruou_bia_tai_cong_dong_theo_dieu_24",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 33 khoản 2",
+      "quote": "Người đứng đầu tổ dân phố, khu phố, khối phố, thôn, ấp, bản, làng, buôn, phum, sóc, tổ chức tại cơ sở, cộng đồng tham gia các hoạt động phòng, chống tác hại của rượu, bia quy định tại Điều 24 của Luật này.",
+      "references": []
+    },
+    {
+      "id": "33.3a",
+      "modality": "obligation",
+      "act": "nhac_nho_yeu_cau_cham_dut_vi_pham_dieu_10_va_19",
+      "condition": {
+        "sit": "co_hanh_vi_vi_pham_dieu_10_hoac_19_tai_dia_diem"
+      },
+      "exceptions": [
+        {
+          "sit": "nguoi_vi_pham_tiep_tuc_vi_pham_sau_khi_duoc_nhac_nho_yeu_cau"
+        }
+      ],
+      "source": "Điều 33 khoản 3 điểm a",
+      "quote": "Nhắc nhở, yêu cầu chấm dứt hành vi vi phạm quy định tại Điều 10 và Điều 19 của Luật này; từ chối cung cấp dịch vụ nếu người vi phạm tiếp tục vi phạm sau khi đã được nhắc nhở, yêu cầu;",
+      "references": []
+    },
+    {
+      "id": "33.3b",
+      "modality": "obligation",
+      "act": "to_chuc_huong_dan_kiem_tra_don_doc_khong_uong_khong_ban_ruou_bia_tai_dia_diem",
+      "condition": {
+        "sit": "dia_diem_noi_lam_viec_co_quan"
+      },
+      "exceptions": [],
+      "source": "Điều 33 khoản 3 điểm b",
+      "quote": "Tổ chức thực hiện, hướng dẫn, kiểm tra, đôn đốc mọi người thực hiện đúng quy định về không được uống, không được bán rượu, bia tại địa điểm thuộc quyền quản lý, điều hành.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 33 khoản 1 chứa hai nghĩa vụ riêng biệt: tổ chức thực hiện biện pháp chung và tổ chức thực hiện nghiêm quy định không uống rượu bia. Đã tách thành hai mục (33.1, 33.1b) để phản ánh chính xác trách nhiệm cụ thể.",
+    "Điều 33 khoản 3 điểm a quy định hành vi nhắc nhở khi có người vi phạm. Mục này chỉ được áp dụng khi tồn tại hành vi vi phạm (co_hanh_vi_vi_pham_dieu_10_hoac_19_tai_dia_diem).",
+    "Phần 'từ chối cung cấp dịch vụ' trong khoản 3 điểm a là hệ quả của việc tiếp tục vi phạm sau khi nhắc nhở, không phải một nghĩa vụ độc lập được thực hiện ngay lập tức mà là biện pháp xử lý. Do đó, phần này không được tách ra làm một mục obligation riêng vì nó phụ thuộc vào điều kiện 'nguyên' đã mã hóa trong 33.3a và trường hợp ngoại lệ (exception).",
+    "Điều 33 khoản 3 điểm b yêu cầu tổ chức thực hiện các biện pháp tại địa điểm thuộc quyền quản lý. Không tìm thấy atom tình huống cụ thể cho 'địa điểm thuộc quyền quản lý' (khác với danh sách địa điểm cấm trong Điều 19) trong bảng thuật ngữ hoặc đề xuất, nên điều kiện condition được hiểu là áp dụng chung (true) khi người đứng đầu/ quản lý địa điểm đó thực hiện nhiệm vụ này, hoặc để trống và coi đây là nghĩa vụ bắt buộc tổng quát của chủ thể đó. Tuy nhiên, theo quy tắc chỉ dùng id có sẵn, nếu không tìm thấy atom 'dia_diem_thuoc_quyen_quan_ly', ta sẽ bỏ điều kiện (true) hoặc thêm vào not_encoded. Ở đây, vì ngữ cảnh là trách nhiệm người đứng đầu/ quản lý địa điểm, và không có atom tương ứng cụ thể cho 'quyền quản lý' ngoài các loại hình cơ sở y tế/giáo dục..., nên ta để condition = true đối với hành vi này, coi như đây là nghĩa vụ nội tại của chủ thể khi họ giữ chức vụ đó.",
+    "Không đề xuất mục mới trong glossary_proposals vì tất cả các act và atom cần thiết đã có sẵn trong bảng thuật ngữ cung cấp."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

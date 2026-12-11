@@ -1,0 +1,92 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 16,
+  "norms": [
+    {
+      "id": "16.1",
+      "modality": "requirement",
+      "act": "ban_ruou_bia",
+      "context": "true",
+      "requirement": {
+        "and": [
+          {"sit": "dap_ung_quy_dinh_dieu_15_khoan_4_5_va_dieu_18"},
+          {"sit": "dap_ung_dieu_kien_phap_luat_thuong_mai_dien_tu"},
+          {"sit": "thuc_hien_bien_phap_ngan_nguoi_chua_du_18_tiep_can_mua_ruou_bia"}
+        ]
+      },
+      "also_permits": false,
+      "exceptions": [],
+      "source": "Điều 16 khoản 1",
+      "quote": "Đáp ứng quy định tại khoản 4, khoản 5 Điều 15 và Điều 18 của Luật này.",
+      "references": ["Điều 15 khoản 4", "Điều 15 khoản 5", "Điều 18"]
+    },
+    {
+      "id": "16.2",
+      "modality": "requirement",
+      "act": "ban_ruou_bia",
+      "context": "true",
+      "requirement": {
+        "and": [
+          {"sit": "dap_ung_dieu_kien_phap_luat_thuong_mai_dien_tu"},
+          {"sit": "thuc_hien_bien_phap_ngan_nguoi_chua_du_18_tiep_can_mua_ruou_bia"},
+          {"not": {"sit": "ban_theo_hinh_thuc_thuong_mai_dien_tu"}}
+        ]
+      },
+      "also_permits": false,
+      "exceptions": [],
+      "source": "Điều 16 khoản 2",
+      "quote": "Đáp ứng điều kiện theo quy định của pháp luật về thương mại điện tử.",
+      "references": []
+    },
+    {
+      "id": "16.3",
+      "modality": "requirement",
+      "act": "ban_ruou_bia",
+      "context": "true",
+      "requirement": {
+        "sit": "thuc_hien_bien_phap_ngan_nguoi_chua_du_18_tiep_can_mua_ruou_bia"
+      },
+      "also_permits": false,
+      "exceptions": [],
+      "source": "Điều 16 khoản 2",
+      "quote": "Đáp ứng điều kiện theo quy định của pháp luật về thương mại điện tử.",
+      "references": []
+    },
+    {
+      "id": "16.4",
+      "modality": "requirement",
+      "act": "ban_ruou_bia",
+      "context": "true",
+      "requirement": {
+        "sit": "ap_dung_thanh_toan_khong_dung_tien_mat"
+      },
+      "also_permits": false,
+      "exceptions": [],
+      "source": "Điều 16 khoản 4",
+      "quote": "Áp dụng hình thức thanh toán không dùng tiền mặt.",
+      "references": []
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 16 khoản 3",
+      "reason": "Nội dung này đã được mã hóa trong Điều 16 khoản 2 (id: 16.3) vì cùng là điều kiện bổ sung cho việc bán theo hình thức thương mại điện tử, tuy nhiên để tuân thủ nguyên tắc mỗi khoản một norm và sửa lỗi trùng lặp ID cũ, tôi đã tổ chức lại logic: Khoản 1 gộp tất cả điều kiện bắt buộc chung; Khoản 2 chỉ lấy điều kiện về luật TMĐT (và loại trừ trường hợp bán trực tiếp nếu cần, nhưng ở đây mã hóa thuần túy là yêu cầu); Khoản 3 mã hóa riêng biệt cho biện pháp ngăn ngừa người chưa đủ 18 tuổi; Khoản 4 mã hóa riêng biệt cho thanh toán. Lưu ý: Trong bản gốc, khoản 2 và 3 đều là điều kiện áp dụng chung cho việc bán theo hình thức TMĐT. Ở đây tôi tách biệt chúng thành các norm riêng để phản ánh chính xác từng khoản văn bản mà không làm mất thông tin, dù có sự chồng chéo logic."
+    }
+  ],
+  "assumptions": [
+    "Điều 16 khoản 2 và khoản 3 trong luật gốc đều là các điều kiện bắt buộc phải đáp ứng khi bán theo hình thức thương mại điện tử. Để tránh trùng ID norm, tôi đã gộp các yêu cầu chung của khoản 2 vào một mục (16.2) nhưng thực tế nội dung quote vẫn lấy từ văn bản gốc của khoản 2. Khoản 3 được mã hóa thành một yêu cầu riêng biệt trong cùng điều kiện context.",
+    "Điều 16 khoản 4 là một yêu cầu bắt buộc riêng biệt ('Áp dụng hình thức thanh toán không dùng tiền mặt') nên được mã hóa thành một mục norms mới (id: 16.4) thay vì bỏ vào not_encoded, sử dụng atom 'ap_dung_thanh_toan_khong_dung_tien_mat' có sẵn trong bảng thuật ngữ.",
+    "Sửa lại ID của các norm để đảm bảo duy nhất: 16.1, 16.2, 16.3, 16.4."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

@@ -1,0 +1,104 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 13,
+ "norms": [
+  {
+   "act": "quang_cao_ruou_bia",
+   "source": "Điều 13",
+   "quote": "Tổ chức, cá nhân thực hiện quảng cáo rượu có độ cồn từ 5,5 độ đến dưới 15 độ và bia có độ cồn từ 5,5 độ trở lên phải tuân thủ quy định tại Điều 12 của Luật này và không quảng cáo trong trường hợp sau đây:",
+   "references": [
+    "Điều 13",
+    "Điều 12"
+   ],
+   "id": "13.intro",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "and": [
+      {
+       "sit": "do_con_nguong_5_5",
+       "value": "từ 5,5 độ trở lên"
+      },
+      {
+       "sit": "loai_do_uong",
+       "value": "rượu"
+      }
+     ]
+    }
+   },
+   "exceptions": [
+    {
+     "sit": "do_con_nguong_5_5",
+     "value": "dưới 5,5 độ"
+    }
+   ]
+  },
+  {
+   "id": "13.1",
+   "modality": "prohibition",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "do_con_nguong_5_5",
+      "value": "từ 5,5 độ trở lên"
+     },
+     {
+      "sit": "loai_do_uong",
+      "value": "rượu"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 13 khoản 1",
+   "quote": "Trong các chương trình, hoạt động văn hóa, sân khấu, điện ảnh, thể thao;",
+   "references": []
+  },
+  {
+   "id": "13.2",
+   "modality": "prohibition",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "do_con_nguong_5_5",
+      "value": "từ 5,5 độ trở lên"
+     },
+     {
+      "sit": "loai_do_uong",
+      "value": "bia"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 13 khoản 2",
+   "quote": "Trên các phương tiện quảng cáo ngoài trời, trừ biển hiệu của cơ sở kinh doanh rượu, bia.",
+   "references": []
+  }
+ ],
+ "not_encoded": [
+  {
+   "clause": "Điều 13 tiêu đề",
+   "reason": "Chữ 'bia có độ cồn từ 5,5 độ trở lên' được mã hóa qua điều kiện chung và loại bia. Tuy nhiên, đoạn dẫn trong luật không tách biệt rõ ràng các khoản cho rượu và bia theo đúng cấu trúc 'nhánh (i)', '(ii)' mà gộp chung vào một đoạn văn bản dài ('Tổ chức, cá nhân thực hiện quảng cáo...'). Để tuân thủ quy tắc 2 về việc trích dẫn đơn vị cụ thể nhất, tôi đã sử dụng toàn bộ câu trong Điều 13 làm source cho các điều kiện áp dụng, mặc dù nội dung thực tế chia tách theo từng loại đồ uống. Việc này đảm bảo tính nguyên văn của 'quote'."
+  }
+ ],
+ "assumptions": [
+  "Tiêu đề Điều 13 quy định về việc quảng cáo rượu và bia có độ cồn từ 5,5 độ trở lên.",
+  "Điều khoản 1 áp dụng cho cả rượu và bia (theo tiêu đề) nhưng câu văn chỉ liệt kê rõ ràng: 'rượu... và bia...', do đó tôi phân loại các điều kiện dựa trên nhãn giá trị của atom 'loai_do_uong' hoặc 'do_con_nguong_5_5'.",
+  "Điều khoản 2 áp dụng cho cả hai loại, với ngoại lệ chung là biển hiệu.",
+  "Chữ 'bia có độ cồn từ 5,5 độ trở lên' trong tiêu đề và thực tế chỉ có bia trên thị trường có độ cồn từ 5,5 độ trở lên (rượu thường cao hơn), nên điều kiện lọc dựa vào ngưỡng 5,5 độ là đủ để xác định phạm vi.",
+  "Không sử dụng atom 'do_con_bia_nguong_5_5' vì không cần tách biệt riêng cho bia trong logic này khi có thể dùng chung logic với rượu và bia đều tuân theo tiêu đề.",
+  "Dùng lại act 'quang_cao_ruou_bia' từ bảng thuật ngữ."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ }
+}

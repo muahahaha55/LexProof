@@ -1,0 +1,41 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 14,
+ "norms": [
+  {
+   "id": "14.1",
+   "modality": "prohibition",
+   "act": "tai_tro_bang_san_pham_ruou_bia",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 14",
+   "quote": "Tổ chức, cá nhân kinh doanh rượu, bia thực hiện tài trợ phải tuân thủ các quy định của pháp luật có liên quan đến việc tài trợ và không được tài trợ bằng sản phẩm rượu, bia.",
+   "references": []
+  }
+ ],
+ "not_encoded": [
+  {
+   "clause": "Điều 14",
+   "reason": "Phần «Tổ chức, cá nhân kinh doanh rượu, bia thực hiện tài trợ phải tuân thủ các quy định của pháp luật có liên quan đến việc tài trợ» là một mệnh lệnh chung (tuân thủ pháp luật) không tạo ra hành vi cụ thể mới để mã hóa trong bảng thuật ngữ. Đây là nghĩa vụ tuân thủ tổng quát, không phải là một điều kiện kỹ thuật cụ thể (act) như «cung cấp thông tin» hay «niêm yết». Do đó, chỉ mã hóa phần cấm cụ thể «tài trợ bằng sản phẩm rượu, bia»."
+  }
+ ],
+ "assumptions": [
+  "Chủ thể của Điều 14 là «Tổ chức, cá nhân kinh doanh rượu, bia thực hiện tài trợ». Vì tất cả các act trong bảng đều có trạng thái [approved], nên điều kiện áp dụng luôn là true (không cần thêm atom về chủ thể cụ thể trừ khi luật phân biệt rõ ràng giữa tổ chức/không tổ chức ở khoản khác; nhưng ở đây mệnh đề «Tổ chức, cá nhân kinh doanh rượu, bia thực hiện tài trợ» bao hàm cả hai và hành vi bị cấm là «tài trợ bằng sản phẩm».",
+  "Chữ «không được tài trợ bằng sản phẩm rượu, bia» được hiểu là lệnh cấm (prohibition) của hành vi «tai_tro_bang_san_pham_ruou_bia».",
+  "Phần đầu câu «phải tuân thủ các quy định của pháp luật có liên quan đến việc tài trợ» không đủ cụ thể để tạo ra một norm riêng biệt trong lược đồ này (không phải là act mới, chỉ là yêu cầu tuân thủ chung), nên không được mã hóa thành norm riêng mà chỉ tập trung vào lệnh cấm rõ ràng.",
+  "Không có trường hợp ngoại lệ («exceptions») được nêu trong Điều 14.",
+  "Đoạn văn bản cung cấp chỉ gồm một câu duy nhất cho Điều 14 (không chia khoản rõ ràng như các điều khác, nhưng dựa trên tiêu đề «Điều 14» và nội dung).",
+  "Ngày hiệu lực giả định là 2020-01-01 vì luật này ban hành năm 2019."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ }
+}

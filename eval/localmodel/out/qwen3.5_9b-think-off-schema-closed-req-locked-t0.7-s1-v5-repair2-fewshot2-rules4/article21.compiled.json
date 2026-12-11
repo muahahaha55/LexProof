@@ -1,0 +1,69 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 21,
+ "norms": [
+  {
+   "id": "21.1",
+   "modality": "prohibition",
+   "act": "uong_ruou_bia",
+   "condition": {
+    "sit": "dia_diem_co_so_giao_duc"
+   },
+   "exceptions": [],
+   "source": "Điều 21 khoản 1",
+   "quote": "Người điều khiển phương tiện giao thông không uống rượu, bia trước và trong khi tham gia giao thông.",
+   "references": [
+    "Điều 21 khoản 3"
+   ]
+  },
+  {
+   "id": "21.2",
+   "modality": "obligation",
+   "act": "thuc_hien_bien_phap_phong_ngua_phat_hien_ngan_chan_nguoi_dieu_khien_phuong_tien_van_tai_uong_ruou_bia",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 21 khoản 2",
+   "quote": "Người đứng đầu cơ sở kinh doanh vận tải, chủ phương tiện giao thông vận tải có trách nhiệm chủ động thực hiện biện pháp phòng ngừa, phát hiện, ngăn chặn người điều khiển phương tiện vận tải uống rượu, bia ngay trước và trong khi tham gia giao thông.",
+   "references": []
+  },
+  {
+   "id": "21.3",
+   "modality": "obligation",
+   "act": "to_chuc_huong_dan_kiem_tra_don_doc_khong_uong_khong_ban_ruou_bia_tai_dia_diem",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 21 khoản 3",
+   "quote": "Cơ quan, người có thẩm quyền có trách nhiệm kiểm tra nồng độ cồn trong máu, hơi thở của người điều khiển phương tiện giao thông đang tham gia giao thông hoặc gây ra tai nạn giao thông.",
+   "references": []
+  },
+  {
+   "id": "21.4",
+   "modality": "obligation",
+   "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+   "condition": {
+    "sit": "chu_the_la_dn_htx_lhhtx_hkd_thanh_lap_hop_phap"
+   },
+   "exceptions": [],
+   "source": "Điều 21 khoản 4",
+   "quote": "Bộ Giao thông vận tải có trách nhiệm xây dựng nội dung và tổ chức việc đào tạo về phòng, chống tác hại của rượu, bia trong chương trình đào tạo cấp bằng, chứng chỉ, giấy phép điều khiển phương tiện giao thông thuộc phạm vi quản lý.",
+   "references": []
+  }
+ ],
+ "not_encoded": [],
+ "assumptions": [
+  "Điều 21 khoản 1: Áp dụng nguyên tắc cấm uống rượu bia cho người điều khiển phương tiện. Do không có Act cụ thể cho 'người điều khiển', tôi mã hóa thành cấm hành vi 'uong_ruou_bia' (uống rượu bia) trong ngữ cảnh tham gia giao thông, giả định rằng nếu một người đang điều khiển mà uống thì họ đã thực hiện hành vi uống rượu bia. Điều này phù hợp với Act 'uong_ruou_bia' có nguồn từ Điều 5 khoản 2 và 5.",
+  "Điều 21 khoản 4: Chủ thể là 'Bộ Giao thông vận tải'. Trong bảng thuật ngữ, 'chu_the_la_dn_htx_lhhtx_hkd_thanh_lap_hop_phap' bao gồm các tổ chức nhà nước. Tôi sử dụng Act này để chỉ chủ thể thực hiện nghĩa vụ đào tạo, mặc dù tên Act chung chung hơn là 'Bộ Giao thông vận tải'.",
+  "Điều 21 khoản 1 không có dẫn chiếu rõ ràng đến khoản 3 trong văn bản gốc (khoản 3 nói về trách nhiệm của cơ quan có thẩm quyền), nhưng tôi thêm references tới khoản 3 để phản ánh mối liên hệ chức năng giữa việc cấm uống và việc kiểm tra nồng độ cồn."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ }
+}
