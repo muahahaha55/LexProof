@@ -182,6 +182,12 @@ Nhận xét: các công trình trên **chọn** hoặc **đặc trưng** một p
 phương án kèm chứng minh kernel và danh sách chính xác tình huống đổi kết quả. Khảo sát còn mỏng (chỉ tóm tắt, tìm bằng công cụ
 tìm kiếm), chưa đủ để nhận là mới.
 
+### J. Công cụ trong nước (ghi 2026-12-11, chưa thẩm định)
+
+| Công trình | Nói gì | Ghi chú |
+|---|---|---|
+| Trợ lý ảo CLS («Make in Viet Nam»), bài vjst.vn ngày 23/6/2025 | Dùng AI để rà văn bản, so «giữa các điều khoản trong cùng một văn bản để phát hiện mâu thuẫn nội tại» và với văn bản gốc, rút thời gian rà từ giờ xuống phút | Chỉ là bài giới thiệu sản phẩm; chưa thấy phương pháp, dữ liệu hay số đo công bố. Khác LexProof ở chỗ không có chứng minh kiểm được và không nói gì về độ trung thực. Nên so khi có thông tin |
+
 ## 3. LexProof đứng ở đâu
 
 Theo abstract (không phải đánh giá đầy đủ từng hệ thống):

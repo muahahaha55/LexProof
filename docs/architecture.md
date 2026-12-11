@@ -141,17 +141,22 @@ flowchart TB
     style rev fill:#08427b,stroke:#052e56,color:#fff
 ```
 
-Trạng thái cài đặt của từng khối:
+Trạng thái cài đặt của từng khối (cập nhật 2026-12-11; chi tiết từng việc ở `plan.md`):
 
 | Khối | Trạng thái |
 |---|---|
-| `Core` (`Finite`, `Norm`, `Cond` + `wf`, `Atoms.valid`) | **Implemented** |
-| `Verify` (`Conflict`, `cands`, `check`, `analyze`, định lý (a)–(f), smoke, 9 nhóm test) | **Implemented** |
-| Validator (`Verify/Validate.lean`: `Finding`, `validate`) | **Implemented** — [ADR-0017](decisions/0017-wellformedness-validator-first.md) |
-| `Laws` | **Planned** — thư mục rỗng |
-| `Cert` (`Cert/Audit.lean`: `#audit_axioms`, `#audit_encapsulation`) | **Implemented** — chạy trong mỗi `lake build`, làm build đỏ khi vi phạm. Đề xuất cho phần quy mô: [ADR-0020](decisions/0020-untrusted-search-kernel-certificate.md) |
-| Segmenter, Glossary, Translator, Back-translator | **Planned** — `pipeline/` rỗng |
-| Ca chuyên gia, báo cáo, truy vấn, phiên bản | **Planned** — `eval/`, `reports/` rỗng |
+| `Core` (`Finite`, `Norm`, `Cond` + `wf`, `Atoms.valid`, `ClauseRef`, văn bản và quan hệ Level 2) | **Implemented** |
+| `Verify` (`analyzeP`, `analyzeReport`, ca thử `runCase` / `runCaseScoped`, cạnh kéo theo, lỗi soạn thảo, Level 2 lát cắt thời gian) | **Implemented** |
+| Validator (`Verify/Validate.lean`) | **Implemented** — [ADR-0017](decisions/0017-wellformedness-validator-first.md) |
+| `Laws` | **Implemented** cho Luật 44 (15 điều đã duyệt, module gộp `Law44`); văn bản 91/2025/QH15 và 105/2017/NĐ-CP mới có bảng thuật ngữ nháp |
+| `Cert` (`#audit_axioms`, `#audit_encapsulation`) | **Implemented** — chạy trong mỗi `lake build` |
+| Segmenter, Glossary, Translator (dán tay; model mở qua Ollama với lược đồ JSON; OpenRouter đã viết, chưa chạy) | **Implemented** (`pipeline/segment.py`, `glossary.py`, `translate.py`, `localmodel.py`, `outschema.py`) |
+| Back-translator | **Partial** — câu đọc lại tất định trên phiếu duyệt (`promote.sentence`, B4); hướng A của ADR-0019 |
+| Cổng duyệt | **Partial** — `promote.py` từ chối phiếu chưa xong; `gate.py` kiểm lại mọi module ghi «đã duyệt» trong CI (B5) |
+| Truy vấn kèm chứng minh | **Implemented** — `ask.py` (dòng lệnh và trang `/ask`), xuất chứng minh kernel (B1) |
+| Báo cáo | **Implemented** — `report.py` (tệp trong `reports/`), trang `/read` (`readout.py`) |
+| Giao diện web trên máy | **Implemented** — `web.py` ([ADR-0039](decisions/0039-local-web-system.md), [ADR-0040](decisions/0040-question-in-words.md)): đọc kết quả, hỏi tình huống (có hỏi bằng lời qua model, model chỉ đọc câu hỏi), tải văn bản, dịch, duyệt, đưa vào thư viện |
+| Phiên bản văn bản | **Partial** — Level 2 (ADR-0035, 0036), tạm dừng tới 01/01/2027 |
 
 ## 6. Khung nhìn thời gian chạy — hai vòng phản hồi
 
