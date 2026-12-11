@@ -54,3 +54,19 @@ rõ phủ định. Câu hỏi do AI soạn nên đây vẫn là phép đo hồi 
 Dự đoán: hành vi khớp nhất đúng 14–16/20 (không đổi nhiều); hành vi đúng nằm trong 3 đề xuất ≥ 18/20; «thêm» ≤ 8; sai giá trị ≤ 2.
 
 Chạy: `python eval/askwords/run.py --label v2`
+
+**Kết quả lần 2** (2026-12-11, `results-qwen3.5_9b-2026-12-11-v2.tsv`):
+
+| Chỉ số | Lần 1 | Dự đoán lần 2 | Lần 2 |
+|---|---|---|---|
+| Hành vi khớp nhất đúng | 14/20 | 14–16/20 | **12/20** |
+| Hành vi đúng nằm trong 3 đề xuất | — | ≥ 18/20 | **20/20** |
+| Sự kiện nói rõ: đúng | 15/25 | | 16/25 |
+| Sai giá trị | 1 | ≤ 2 | 1 |
+| «Thêm» | 16 | ≤ 8 | **5** |
+| Bị bộ lọc bỏ | 50 | | 80 |
+| Thời gian | 19 phút | | 20 phút |
+
+Dự đoán đúng ba trên bốn. Sai: hành vi khớp nhất **giảm** 14 → 12 (khi phải nêu ba hành vi, model đổi thứ tự ở Q09, Q17, Q18,
+đúng thêm ở Q08). Nhưng hành vi đúng luôn nằm trong ba đề xuất (20/20), và trang web cho chọn lại bằng một nút, nên với người dùng
+có kiểm thì cách mới tốt hơn. Bộ lọc phủ định giảm «thêm» từ 16 xuống 5. Vẫn là đo trên cùng bộ câu đã dùng để sửa: lạc quan.

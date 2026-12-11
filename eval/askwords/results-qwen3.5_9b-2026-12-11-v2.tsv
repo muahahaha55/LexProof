@@ -1,0 +1,21 @@
+id	act_got	act_ok	facts	right	wrong	missed	extra	dropped	secs
+Q01	uong_ruou_bia	1	1	1	0	0		7	69
+Q02	ban_ruou_bia	1	1	1	0	0		6	70
+Q03	uong_ruou_bia	0	1	0	0	1	dia_diem_duoc_phep_kinh_doanh=đúng;tuoi_nguoi_uong=từ đủ 18 tuổi trở lên	7	77
+Q04	ban_ruou_bia	1	1	1	0	0		7	67
+Q05	ban_ruou_bia	1	1	1	0	0		7	73
+Q06	xui_giuc_ep_buoc_uong_ruou_bia	1	0	0	0	0		0	8
+Q07	uong_ruou_bia	0	1	0	0	1		6	87
+Q08	uong_ruou_bia	1	2	2	0	0	nguoi_uong_thuoc_doi_tuong_dieu_5_khoan_5=đúng;trong_thoi_gian_lam_viec_cua_co_quan_to_chuc=đúng	8	89
+Q09	ban_ruou_bia	0	0	0	0	0		0	71
+Q10	dung_ruou_bia_lam_qua_khuyen_mai	0	1	1	0	0		0	18
+Q11	quang_cao_ruou_bia	1	3	2	1	0	do_con_nguong_5_5=từ 5,5 độ trở lên	9	162
+Q12	quang_cao_ruou_bia	1	2	2	0	0		5	137
+Q13	su_dung_lao_dong_truc_tiep_san_xuat_mua_ban_ruou_bia	1	1	1	0	0		0	18
+Q14	ban_ruou_bia	0	2	0	0	2		0	64
+Q15	nhap_lau_ruou_bia	0	1	0	0	1		0	8
+Q16	van_chuyen_ruou_bia	1	1	1	0	0		0	31
+Q17	cung_cap_ruou_bia	0	1	0	0	1		0	15
+Q18	ban_ruou_bia	0	1	0	0	1		10	66
+Q19	mo_moi_diem_ban_ruou_bia_tieu_dung_tai_cho	1	2	1	0	1		1	29
+Q20	ban_ruou_bia	1	2	2	0	0		7	71
