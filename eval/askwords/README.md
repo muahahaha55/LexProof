@@ -84,3 +84,19 @@ Dự đoán: hành vi khớp nhất đúng **≥ 15/20** (lần 2: 12/20); hành
 giảm quá 1 (16/25); thời gian ≤ 25 phút.
 
 Chạy: `python eval/askwords/run.py --rewrite --label v3`
+
+**Kết quả lần 3** (2026-12-12, một đợt, `results-qwen3.5_9b-2026-12-12-v3.tsv`):
+
+| Chỉ số | Lần 2 | Dự đoán | **Lần 3** |
+|---|---|---|---|
+| Hành vi khớp nhất đúng | 12/20 | ≥ 15/20 | **15/20**: đúng |
+| Hành vi đúng nằm trong 3 đề xuất | 20/20 | 20/20 | **19/20**: sai |
+| Sự kiện nói rõ: đúng | 16/25 | không dưới 15/25 | **18/25**: đúng |
+| Sai giá trị | 1 | | 1 |
+| «Thêm» | 5 | | 3 |
+| Bị bộ lọc bỏ | 80 | | 73 |
+| Thời gian | 20 phút | ≤ 25 phút | **18 phút**: đúng |
+
+Dự đoán đúng ba trên bốn. Sai hành vi khớp nhất ở Q07, Q09, Q10, Q14, Q17; một câu (trong năm câu đó) không còn hành vi đúng
+trong ba đề xuất, nên với trang web (người dùng chọn lại trong ba đề xuất) lần 3 kém lần 2 ở đúng một câu. Vẫn là đo trên cùng
+bộ câu do AI soạn đã dùng để sửa: lạc quan. Trang web chưa đổi sang cách lần 3; đổi hay không cần bộ câu hỏi mới để đo thật.
