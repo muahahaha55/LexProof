@@ -389,3 +389,24 @@ thể nằm ở tình huống không thể xảy ra; công cụ in ví dụ đ�
 
 Ví dụ lần 8, Điều 16: tính chất đúng cả 4 khoản nhưng model bỏ bối cảnh «bán qua thương mại điện tử», nên cấm cả việc bán
 thường khi thiếu điều kiện (15/32 tình huống khác). Đúng tính chất là cần nhưng chưa đủ: điều kiện mới quyết định.
+
+### Lần 10 (ghi trước khi chạy, 2026-12-12): bất đồng giữa các lần trả lời có chỉ ra chỗ sai không
+
+Câu hỏi: với một văn bản mới (chưa có bản duyệt), máy có tự biết chỗ nào bản nháp dễ sai để người duyệt đọc kỹ không? Theo
+arXiv:2608.30258, 2608.05439, 2605.13817: cho model trả lời nhiều lần, chỗ các câu trả lời **quyết định khác nhau** là chỗ
+đáng ngờ. LexProof so được hai câu trả lời **chính xác** trên mọi tình huống (`semdiff`), không cần LLM chấm.
+
+Cách làm: bản gốc là bước 2 của lần 9 (nhiệt độ 0). Chạy lại đúng câu lệnh đó với `--temperature 0.7 --seed 1` (cùng nhãn bước
+1). Với mỗi hành vi của bản đã duyệt: «bất đồng» khi hai câu trả lời quyết định khác nhau cho nó; «đúng» khi bản gốc quyết định
+như bản đã duyệt (`eval/localmodel/disagree.py`). Bảng 2×2 theo hành vi. Một mẫu thứ hai (`--seed 2`) chỉ chạy nếu còn giờ
+trước 03:30; nếu có thì báo riêng, không thay số của một mẫu.
+
+Thử công cụ trước khi chạy (không phải phép đo, chỉ để biết công cụ chạy): dùng lần 8 làm «bản gốc» và lần 7 làm «mẫu» (hai câu
+lệnh khác nhau, không phải hai mẫu): 18 hành vi bị đánh dấu thì 17 sai; bắt được 17/27 hành vi sai.
+
+Dự đoán (một mẫu): trong các hành vi bị đánh dấu, **≥ 70%** là sai; bất đồng bắt được **≥ 40%** số hành vi sai; tỉ lệ đúng ở
+nhóm đồng thuận cao hơn ở nhóm bất đồng. Giới hạn: khoảng 48 hành vi, một mẫu, cùng model; lỗi tương quan giữa các mẫu
+(arXiv:2610.30059) làm bất đồng bỏ sót những chỗ model sai **một cách nhất quán**.
+
+Câu lệnh: `python eval/localmodel/bench.py qwen3.5:9b --think off --schema --closed --requirement --locked eval/localmodel/out/qwen3.5_9b-modstep --label v5 --repair 2 --fewshot 2 --rules 4 --temperature 0.7 --seed 1`,
+rồi `python eval/localmodel/disagree.py <thư mục lần 9 bước 2> <thư mục mẫu>`.

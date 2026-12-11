@@ -73,9 +73,15 @@ def main(argv=None):
     ap.add_argument("--locked", metavar="DIR",
                     help="run 9 step 2 (needs --requirement): lock each unit to the kind of rule step 1 chose, read from "
                          "DIR/articleN.labels.json (written by modstep_eval.py); an article without labels is skipped")
+    ap.add_argument("--temperature", type=float, help="run 10: sample instead of temperature 0 (local model only)")
+    ap.add_argument("--seed", type=int, help="run 10: sampling seed")
     ap.add_argument("--max-usd", type=float, default=2.0, help="OpenRouter: stop before the next article once this much is spent")
     a = ap.parse_args(argv)
     seg = T.load_segmented(DOC)
+    if a.temperature is not None:
+        if a.model.startswith("openrouter:"):
+            raise SystemExit("--temperature chỉ dùng cho model trên máy")
+        LM.SAMPLING.update({"temperature": a.temperature, "seed": a.seed if a.seed is not None else 0})
     accepted = {n: json.load(open(os.path.join(ROOT, "eval", "translate", f + ".llm.json"), encoding="utf-8"))
                 for n, f in ACCEPTED.items()}
     G, g, rel = T.load_glossary(DOC)
@@ -87,7 +93,7 @@ def main(argv=None):
     if a.requirement:   # the worked example of rule E (v4) shows the v5 form of Điều 18
         accepted[18] = dict(accepted[18], norms=[dict(x, quote=OS.unit_quote(seg, x["source"])) for x in LM.V5_EXAMPLE_18])
     think = None if a.think is None else a.think == "on"
-    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "") + ("-closed" if a.closed else "") + ("-req" if a.requirement else "") + ("-locked" if a.locked else "") + ("-" + a.label if a.label else "") + ("-repair%d" % a.repair if a.repair else "") + ("-fewshot%d" % a.fewshot if a.fewshot else "") + ("" if not a.rules else "-rules" if a.rules == "1" else "-rules" + a.rules)
+    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "") + ("-closed" if a.closed else "") + ("-req" if a.requirement else "") + ("-locked" if a.locked else "") + ("" if a.temperature is None else "-t%g-s%d" % (a.temperature, a.seed or 0)) + ("-" + a.label if a.label else "") + ("-repair%d" % a.repair if a.repair else "") + ("-fewshot%d" % a.fewshot if a.fewshot else "") + ("" if not a.rules else "-rules" if a.rules == "1" else "-rules" + a.rules)
     out_dir = os.path.join(HERE, "out", re.sub(r"[^\w.-]", "_", a.model) + tag)
     os.makedirs(out_dir, exist_ok=True)
     res_path = os.path.join(HERE, "results.tsv")

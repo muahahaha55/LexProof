@@ -97,6 +97,8 @@ def spent():
 # bound a looping answer ran until the 1-hour timeout and returned nothing (run 5, Điều 21). A cut answer is unreadable
 # JSON, which the repair loop reports like any other finding.
 NUM_PREDICT = 16384
+# Sampling for the disagreement measurement (W2 run 10): empty means temperature 0, as in every run before it.
+SAMPLING = {}
 
 
 def generate_ollama(model, prompt, timeout=3600, think=None, fmt="json", num_ctx=32768):
@@ -104,7 +106,7 @@ def generate_ollama(model, prompt, timeout=3600, think=None, fmt="json", num_ctx
     mode of a model that has one (Qwen3.5); None leaves the field out (a model without it rejects the field). `fmt`: "json", or
     a JSON Schema the answer must follow (constrained decoding, `outschema.py`)."""
     req_body = {"model": model, "prompt": prompt, "stream": False, "format": fmt,
-                "options": {"temperature": 0, "num_ctx": num_ctx, "num_predict": NUM_PREDICT}}
+                "options": dict({"temperature": 0, "num_ctx": num_ctx, "num_predict": NUM_PREDICT}, **SAMPLING)}
     if think is not None:
         req_body["think"] = think
     body = json.dumps(req_body).encode("utf-8")
