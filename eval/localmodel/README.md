@@ -341,3 +341,35 @@ Kết luận: đổi dạng đầu ra giúp đúng ở chỗ chữ luật tự g
 một câu «phải …» là điều kiện của một hoạt động. Đúng như phương án đã ghi trước: bước tiếp là tách hẳn việc chọn tính chất
 thành một câu hỏi riêng cho từng đơn vị (cấm / nghĩa vụ / điều kiện / cho phép), rồi khóa tính chất đó trong lược đồ khi viết
 norm; hoặc đo model lớn hơn.
+
+### Lần 9 (ghi trước khi chạy, 2026-12-11): tách bước chọn tính chất
+
+Phương án dự phòng đã ghi ở lần 8. Hai bước, cùng model (Qwen3.5-9B trên máy, không suy nghĩ, nhiệt độ 0):
+
+- **Bước 1** (`pipeline/modstep.py`, đo bằng `eval/localmodel/modstep_eval.py`): một câu hỏi riêng cho mỗi điều, chỉ hỏi loại
+  quy định của từng đơn vị (đoạn dẫn, khoản, điểm): «cấm», «nghĩa vụ», «điều kiện», «điều kiện cấp phép», «cho phép», «không
+  mã hóa». Mỗi đơn vị trả «ly_do» (một câu) rồi «loai». Lược đồ chỉ cho đúng các nhãn đó. Hướng dẫn định nghĩa từng nhãn bằng
+  ví dụ **tự đặt, không lấy từ Luật 44** (test kiểm câu ví dụ không có trong văn bản). Giới hạn phải nói trước: hướng dẫn do AI
+  viết sau khi đã thấy lỗi của lần 7, 8 trên chính 15 điều này, như quy tắc A–F; và một nhãn cho một đơn vị không nói được hai
+  nhánh khác loại của cùng một khoản (Điều 32 khoản 5: nhánh (i) nghĩa vụ, nhánh (ii) cho phép), nên điểm tối đa là 68/69.
+- **Bước 2** (`bench.py --locked`): như lần 8 (lược đồ v5, quy tắc v4, 2 vòng sửa, 2 ví dụ), nhưng lược đồ khóa mỗi đơn vị vào
+  đúng loại bước 1 đã chọn: «cấm» / «nghĩa vụ» / «cho phép» chỉ cho norm thường với đúng tính chất đó; «điều kiện» / «điều
+  kiện cấp phép» chỉ cho mục «requirement» với `also_permits` false / true; «không mã hóa» không cho norm nào. Nhãn bước 1 đọc
+  từ tệp, nên bước 2 dùng đúng nhãn đã đo.
+
+Cách đo bước 1: một đơn vị đã duyệt khớp khi các tính chất mà nhãn đại diện («điều kiện» = cấm; «điều kiện cấp phép» = cấm +
+cho phép) bằng đúng tập tính chất của các norm đã duyệt ở đơn vị đó (nhánh tính theo đơn vị của nó). Mốc so: lần 7 48/69,
+lần 8 51/69 (sáu điều đích 5/20, 7/20).
+
+Câu lệnh:
+`python eval/localmodel/modstep_eval.py qwen3.5:9b` rồi
+`python eval/localmodel/bench.py qwen3.5:9b --think off --schema --closed --requirement --locked eval/localmodel/out/qwen3.5_9b-modstep --label v5 --repair 2 --fewshot 2 --rules 4`
+và `python eval/localmodel/modality.py <thư mục bước 2>`.
+
+Dự đoán:
+- Bước 1: **≥ 55/69** đơn vị đúng, sáu điều đích **≥ 13/20**; dưới 10 phút cho 15 điều. Chỗ dễ sai nhất: Điều 33 (trách nhiệm
+  của người đứng đầu: nghĩa vụ hay không mã hóa) và Điều 12 khoản 4, 5 (điều kiện hay nghĩa vụ).
+- Bước 2: tính chất (`modality.py`) **không thấp hơn bước 1 quá 3 đơn vị** (lược đồ khóa, chỉ còn lệch do nguồn đặt ở điểm thay
+  vì khoản như Điều 15 lần 8); qua `check` ≥ 13/15 (khóa có thể ép một khoản «không mã hóa» mà bản duyệt có norm, khi đó
+  model phải để ngoài); norm giống **26–38/77**; 1–2 giờ.
+- Nếu bước 1 dưới 50/69 thì bước 2 không đáng chạy: model 9B không phân loại được, và hướng tiếp là model lớn hơn.

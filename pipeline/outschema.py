@@ -112,7 +112,7 @@ def compile_requirements(d):
     return out
 
 
-def schema(seg, article, doc_id, doc_type, glossary_rel=None, closed=False, requirement=False):
+def schema(seg, article, doc_id, doc_type, glossary_rel=None, closed=False, requirement=False, locked=None):
     """Schema for the answer to `translate.make_prompt` (glossary mode when `glossary_rel` is given).
 
     v2 (after run 2): `references` take only legal units (no «nhánh», no «tiêu đề», as `translate.check` wants), and the
@@ -174,19 +174,35 @@ def schema(seg, article, doc_id, doc_type, glossary_rel=None, closed=False, requ
                                "source": src, "quote": quote, "references": {"$ref": "#/$defs/refs"}}}
     if requirement and not closed:
         raise ValueError("mục «requirement» (v5) chỉ dùng với lược đồ đóng (v4)")
+    if locked is not None and not requirement:
+        raise ValueError("khóa tính chất (lần 9) cần lược đồ v5")
     if closed:
+        import modstep as MS   # noqa: E402
         alts = []
         for u in own["enum"]:
             src, quote = {"const": u}, {"const": unit_quote(seg, u)}
-            alts.append(norm_for(src, quote))
-            if requirement:   # v5 (after run 7): the model may write «X requires Y», compiled by compile_requirements
-                alts.append(requirement_for(src, quote))
-        norm = {"anyOf": alts}
+            if locked is None:
+                alts.append(norm_for(src, quote))
+                if requirement:   # v5 (after run 7): the model may write «X requires Y», compiled by compile_requirements
+                    alts.append(requirement_for(src, quote))
+                continue
+            # run 9: the kind of rule chosen in step 1 (modstep) is the only one step 2 may write for this unit; a unit
+            # labelled «không mã hóa», or a heading, gets no norm (it can still go to not_encoded)
+            lab = MS.label_of(locked, u)
+            if lab in (MS.COND, MS.COND_PERMIT):
+                r = requirement_for(src, quote)
+                r["properties"]["also_permits"] = {"const": lab == MS.COND_PERMIT}
+                alts.append(r)
+            elif lab in (MS.FORBID, MS.DUTY, MS.PERMIT):
+                n = norm_for(src, quote)
+                n["properties"]["modality"] = {"const": next(iter(MS.MODALITIES[lab]))}
+                alts.append(n)
+        norm = {"anyOf": alts} if alts else {"type": "object", "maxItems": 0}
     else:
         norm = norm_for(own, TEXT)
     props = {"doc_id": {"const": doc_id}, "doc_type": {"const": doc_type},
              "effective": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}, "article": {"const": article},
-             "norms": {"type": "array", "items": norm, "maxItems": cap},
+             "norms": {"type": "array", "items": norm, "maxItems": cap if "anyOf" in norm or not closed else 0},
              "not_encoded": {"type": "array", "maxItems": cap, "items": {"type": "object", "additionalProperties": False,
                                                        "required": ["clause", "reason"],
                                                        "properties": {"clause": own, "reason": TEXT}}},

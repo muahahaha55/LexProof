@@ -70,6 +70,9 @@ def main(argv=None):
     ap.add_argument("--closed", action="store_true", help="schema v4: terms closed to the glossary, quote = unit text")
     ap.add_argument("--requirement", action="store_true",
                     help="schema v5 (needs --closed): «X requires Y» items, compiled by outschema.compile_requirements")
+    ap.add_argument("--locked", metavar="DIR",
+                    help="run 9 step 2 (needs --requirement): lock each unit to the kind of rule step 1 chose, read from "
+                         "DIR/articleN.labels.json (written by modstep_eval.py); an article without labels is skipped")
     ap.add_argument("--max-usd", type=float, default=2.0, help="OpenRouter: stop before the next article once this much is spent")
     a = ap.parse_args(argv)
     seg = T.load_segmented(DOC)
@@ -84,7 +87,7 @@ def main(argv=None):
     if a.requirement:   # the worked example of rule E (v4) shows the v5 form of Điều 18
         accepted[18] = dict(accepted[18], norms=[dict(x, quote=OS.unit_quote(seg, x["source"])) for x in LM.V5_EXAMPLE_18])
     think = None if a.think is None else a.think == "on"
-    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "") + ("-closed" if a.closed else "") + ("-req" if a.requirement else "") + ("-" + a.label if a.label else "") + ("-repair%d" % a.repair if a.repair else "") + ("-fewshot%d" % a.fewshot if a.fewshot else "") + ("" if not a.rules else "-rules" if a.rules == "1" else "-rules" + a.rules)
+    tag = ("-plain" if a.plain else "") + ("" if a.think is None else "-think-" + a.think) + ("-schema" if a.schema else "") + ("-closed" if a.closed else "") + ("-req" if a.requirement else "") + ("-locked" if a.locked else "") + ("-" + a.label if a.label else "") + ("-repair%d" % a.repair if a.repair else "") + ("-fewshot%d" % a.fewshot if a.fewshot else "") + ("" if not a.rules else "-rules" if a.rules == "1" else "-rules" + a.rules)
     out_dir = os.path.join(HERE, "out", re.sub(r"[^\w.-]", "_", a.model) + tag)
     os.makedirs(out_dir, exist_ok=True)
     res_path = os.path.join(HERE, "results.tsv")
@@ -97,6 +100,13 @@ def main(argv=None):
                 print("DỪNG: đã tiêu %.3f USD (giới hạn --max-usd %.2f); các điều còn lại chưa chạy" % (LM.spent(), a.max_usd))
                 break
             calls_before = len(LM.USAGE)
+            locked = None
+            if a.locked:
+                lp = os.path.join(a.locked, "article%d.labels.json" % n)
+                if not os.path.exists(lp):
+                    print("Điều %d: không có nhãn bước 1, bỏ qua" % n)
+                    continue
+                locked = json.load(open(lp, encoding="utf-8"))
             prompt = T.make_prompt(seg, n, None if a.plain else (g, rel))
             if a.rules:
                 prompt += "\n" + LM.RULES_BY_VERSION[a.rules]
@@ -108,7 +118,7 @@ def main(argv=None):
             history = []
             try:
                 fmt = OS.schema(seg, n, DOC, "law", None if a.plain else rel, closed=a.closed,
-                                requirement=a.requirement) if a.schema else "json"
+                                requirement=a.requirement, locked=locked) if a.schema else "json"
                 answer, history = LM.translate_with_repair(a.model, prompt, findings, rounds=a.repair, think=think, fmt=fmt)
             except Exception as e:   # noqa: BLE001 - recorded, the run goes on
                 answer = "LỖI: %r" % e
