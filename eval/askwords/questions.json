@@ -1,0 +1,22 @@
+[
+ {"id": "Q01", "q": "Em tôi 16 tuổi uống bia ở nhà vào tối thứ Bảy thì có vi phạm gì không?", "act": "uong_ruou_bia", "facts": {"tuoi_nguoi_uong": "chưa đủ 18 tuổi"}},
+ {"id": "Q02", "q": "Quán nhậu bán bia cho một học sinh 16 tuổi thì có bị cấm không?", "act": "ban_ruou_bia", "facts": {"tuoi_nguoi_nhan": "chưa đủ 18 tuổi"}},
+ {"id": "Q03", "q": "Tôi 30 tuổi, mua một chai rượu ở cửa hàng tạp hóa gần nhà có sao không?", "act": "ban_ruou_bia", "facts": {"tuoi_nguoi_nhan": "từ đủ 18 tuổi trở lên"}},
+ {"id": "Q04", "q": "Bệnh viện có được bán bia trong căng tin không?", "act": "ban_ruou_bia", "facts": {"dia_diem_co_so_y_te": "đúng"}},
+ {"id": "Q05", "q": "Một trường đại học mở quầy bán rượu trong khuôn viên trường thì có được không?", "act": "ban_ruou_bia", "facts": {"dia_diem_co_so_giao_duc": "đúng"}},
+ {"id": "Q06", "q": "Anh A ép bạn uống thêm rượu dù bạn đã từ chối, như vậy có vi phạm không?", "act": "xui_giuc_ep_buoc_uong_ruou_bia", "facts": {}},
+ {"id": "Q07", "q": "Tài xế xe tải đã uống bia, trong hơi thở có nồng độ cồn, vẫn lái xe về nhà thì sao?", "act": "dieu_khien_phuong_tien_giao_thong", "facts": {"co_nong_do_con_trong_mau_hoac_hoi_tho": "đúng"}},
+ {"id": "Q08", "q": "Nhân viên văn phòng uống bia trong giờ làm việc ở cơ quan thì có bị cấm không?", "act": "uong_ruou_bia", "facts": {"trong_gio_lam_viec_hoc_tap": "đúng", "dia_diem_noi_lam_viec_co_quan": "đúng"}},
+ {"id": "Q09", "q": "Cửa hàng có được đặt máy bán bia tự động ngoài vỉa hè không?", "act": "ban_ruou_bia_bang_may_tu_dong", "facts": {}},
+ {"id": "Q10", "q": "Công ty khuyến mại tặng rượu 40 độ cho khách mua hàng thì có được không?", "act": "khuyen_mai_ruou_bia", "facts": {"do_con": "từ 15 độ trở lên"}},
+ {"id": "Q11", "q": "Một doanh nghiệp quảng cáo rượu vang 12 độ trên báo giấy thì có bị cấm không?", "act": "quang_cao_ruou_bia", "facts": {"do_con": "dưới 15 độ", "loai_do_uong": "rượu", "phuong_tien_quang_cao_la_bao_noi_bao_hinh": "đúng"}},
+ {"id": "Q12", "q": "Quảng cáo bia trên truyền hình lúc 19 giờ tối có vi phạm không?", "act": "quang_cao_ruou_bia", "facts": {"loai_do_uong": "bia", "trong_khung_gio_18_den_21_gio": "đúng"}},
+ {"id": "Q13", "q": "Một cơ sở thuê lao động 17 tuổi để trực tiếp bán rượu thì có được không?", "act": "su_dung_lao_dong_truc_tiep_san_xuat_mua_ban_ruou_bia", "facts": {"tuoi_nguoi_lao_dong": "chưa đủ 18 tuổi"}},
+ {"id": "Q14", "q": "Kinh doanh rượu giả thì có bị cấm không?", "act": "kinh_doanh_ruou_bia", "facts": {"loai_do_uong": "rượu", "ruou_bia_gia": "đúng"}},
+ {"id": "Q15", "q": "Người dân giữ trong nhà mấy thùng bia nhập lậu thì có vi phạm gì không?", "act": "tang_tru_ruou_bia", "facts": {"ruou_bia_nhap_lau": "đúng"}},
+ {"id": "Q16", "q": "Xe khách chở hộ mấy can rượu không rõ nguồn gốc thì có bị cấm không?", "act": "van_chuyen_ruou_bia", "facts": {"ruou_bia_khong_ro_nguon_goc_xuat_xu": "đúng"}},
+ {"id": "Q17", "q": "Một hãng bia tài trợ cho giải bóng đá bằng cách tặng bia cho khán giả thì sao?", "act": "tai_tro_bang_san_pham_ruou_bia", "facts": {"chu_the_la_to_chuc_ca_nhan_kinh_doanh_ruou_bia": "đúng"}},
+ {"id": "Q18", "q": "Người bán có được yêu cầu khách xuất trình căn cước khi nghi khách chưa đủ tuổi mua rượu không?", "act": "yeu_cau_nguoi_mua_xuat_trinh_giay_to_chung_minh_tuoi", "facts": {"nghi_ngo_ve_do_tuoi_nguoi_mua": "đúng"}},
+ {"id": "Q19", "q": "Năm 2023 có người muốn mở quán nhậu mới cách cổng trường tiểu học 50 mét thì có được không?", "act": "mo_moi_diem_ban_ruou_bia_tieu_dung_tai_cho", "facts": {"mo_moi_ke_tu_ngay_luat_co_hieu_luc": "đúng", "trong_ban_kinh_100m_tu_khuon_vien_co_so_mam_non_pho_thong": "đúng"}},
+ {"id": "Q20", "q": "Bán rượu qua sàn thương mại điện tử cho người mua đã đủ 18 tuổi thì cần điều kiện gì?", "act": "ban_ruou_bia", "facts": {"ban_theo_hinh_thuc_thuong_mai_dien_tu": "đúng", "tuoi_nguoi_nhan": "từ đủ 18 tuổi trở lên"}}
+]
