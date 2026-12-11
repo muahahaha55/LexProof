@@ -373,3 +373,19 @@ Dự đoán:
   vì khoản như Điều 15 lần 8); qua `check` ≥ 13/15 (khóa có thể ép một khoản «không mã hóa» mà bản duyệt có norm, khi đó
   model phải để ngoài); norm giống **26–38/77**; 1–2 giờ.
 - Nếu bước 1 dưới 50/69 thì bước 2 không đáng chạy: model 9B không phân loại được, và hướng tiếp là model lớn hơn.
+
+### Thước đo thêm sau lần 8: hành vi quyết định giống (`semeq.py`, không ghi trước)
+
+`pipeline/semdiff.py` so hai bản dịch theo **việc chúng quyết định**: với mỗi hành vi, trong mọi tổ hợp giá trị của các atom hai
+bên dùng, tập tính chất áp dụng có như nhau không (arXiv:2605.25186). Không xét ràng buộc giữa các atom, nên một khác biệt có
+thể nằm ở tình huống không thể xảy ra; công cụ in ví dụ để người đọc. Đây là thước đo đặt ra **sau** lần 8, không thay các số
+đã ghi trước; đo lại trên các lần cũ để có mốc:
+
+| Lần | Hành vi quyết định giống bản đã duyệt | Sáu điều đích |
+|---|---|---|
+| 5 | 23/48 | 0/9 |
+| 7 | 23/48 | 0/9 |
+| 8 | 21/48 | 0/9 |
+
+Ví dụ lần 8, Điều 16: tính chất đúng cả 4 khoản nhưng model bỏ bối cảnh «bán qua thương mại điện tử», nên cấm cả việc bán
+thường khi thiếu điều kiện (15/32 tình huống khác). Đúng tính chất là cần nhưng chưa đủ: điều kiện mới quyết định.
