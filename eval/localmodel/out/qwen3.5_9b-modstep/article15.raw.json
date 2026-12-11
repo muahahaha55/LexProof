@@ -1,0 +1,62 @@
+{
+  "Điều 15 khoản 1": {
+    "ly_do": "Tiêu đề 'Điều kiện cấp phép sản xuất rượu' và nội dung liệt kê các yêu cầu bắt buộc để được cấp phép.",
+    "loai": "điều kiện cấp phép"
+  },
+  "Điều 15 khoản 1 điểm a": {
+    "ly_do": "Thuộc phần liệt kê điều kiện cấp phép, nêu yêu cầu về việc thành lập doanh nghiệp.",
+    "loai": "điều kiện cấp phép"
+  },
+  "Điều 15 khoản 1 điểm b": {
+    "ly_do": "Thuộc phần liệt kê điều kiện cấp phép, nêu yêu cầu về dây chuyền máy móc và quy trình công nghệ.",
+    "loai": "điều kiện cấp phép"
+  },
+  "Điều 15 khoản 1 điểm c": {
+    "ly_do": "Thuộc phần liệt kê điều kiện cấp phép, nêu yêu cầu bảo đảm an toàn thực phẩm và môi trường.",
+    "loai": "điều kiện cấp phép"
+  },
+  "Điều 15 khoản 1 điểm d": {
+    "ly_do": "Thuộc phần liệt kê điều kiện cấp phép, nêu yêu cầu về nhân viên kỹ thuật có trình độ phù hợp.",
+    "loai": "điều kiện cấp phép"
+  },
+  "Điều 15 khoản 2": {
+    "ly_do": "Tiêu đề 'Điều kiện cấp phép sản xuất rượu thủ công' và nội dung liệt kê các yêu cầu để được cấp phép.",
+    "loai": "điều kiện cấp phép"
+  },
+  "Điều 15 khoản 2 điểm a": {
+    "ly_do": "Thuộc phần liệt kê điều kiện cấp phép, nêu yêu cầu về chủ thể (doanh nghiệp, hộ kinh doanh...) được thành lập hợp pháp.",
+    "loai": "điều kiện cấp phép"
+  },
+  "Điều 15 khoản 2 điểm b": {
+    "ly_do": "Thuộc phần liệt kê điều kiện cấp phép, nêu yêu cầu bảo đảm an toàn thực phẩm.",
+    "loai": "điều kiện cấp phép"
+  },
+  "Điều 15 khoản 3": {
+    "ly_do": "Tiêu đề 'Điều kiện đối với hộ gia đình, cá nhân...' và nội dung liệt kê các yêu cầu để được sản xuất bán cho cơ sở có giấy phép.",
+    "loai": "điều kiện cấp phép"
+  },
+  "Điều 15 khoản 3 điểm a": {
+    "ly_do": "Thuộc phần liệt kê điều kiện, nêu yêu cầu về hợp đồng và đăng ký với UBND cấp xã.",
+    "loai": "điều kiện cấp phép"
+  },
+  "Điều 15 khoản 3 điểm b": {
+    "ly_do": "Thuộc phần liệt kê điều kiện, nêu yêu cầu bảo đảm an toàn thực phẩm.",
+    "loai": "điều kiện cấp phép"
+  },
+  "Điều 15 khoản 4": {
+    "ly_do": "Tiêu đề 'Điều kiện cấp phép mua bán rượu' và nội dung liệt kê các yêu cầu để được cấp phép mua bán.",
+    "loai": "điều kiện cấp phép"
+  },
+  "Điều 15 khoản 4 điểm a": {
+    "ly_do": "Thuộc phần liệt kê điều kiện cấp phép, nêu yêu cầu đăng ký kinh doanh.",
+    "loai": "điều kiện cấp phép"
+  },
+  "Điều 15 khoản 4 điểm b": {
+    "ly_do": "Thuộc phần liệt kê điều kiện cấp phép, nêu yêu cầu đáp ứng điều kiện theo từng loại hình mua bán.",
+    "loai": "điều kiện cấp phép"
+  },
+  "Điều 15 khoản 5": {
+    "ly_do": "Nhiệm vụ của Chính phủ là quy định chi tiết và quản lý rượu dưới 5,5 độ, không trực tiếp cấm, bắt hay cho phép hành vi cụ thể trong điều này.",
+    "loai": "không mã hóa"
+  }
+}

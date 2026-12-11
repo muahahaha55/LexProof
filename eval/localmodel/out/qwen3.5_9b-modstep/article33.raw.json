@@ -1,0 +1,22 @@
+{
+  "Điều 33 khoản 1": {
+    "ly_do": "sử dụng cụm từ 'có trách nhiệm tổ chức thực hiện' và 'tổ chức thực hiện nghiêm quy định không uống rượu, bia', bắt buộc chủ thể phải làm việc đó",
+    "loai": "nghĩa vụ"
+  },
+  "Điều 33 khoản 2": {
+    "ly_do": "sử dụng cấu trúc 'có trách nhiệm... tham gia các hoạt động...",
+    "loai": "nghĩa vụ"
+  },
+  "Điều 33 khoản 3": {
+    "ly_do": "tiêu đề khoản nêu rõ 'có trách nhiệm sau đây', xác định nghĩa vụ của chủ thể",
+    "loai": "nghĩa vụ"
+  },
+  "Điều 33 khoản 3 điểm a": {
+    "ly_do": "chứa mệnh lệnh 'yêu cầu chấm dứt hành vi vi phạm' và 'từ chối cung cấp dịch vụ', bắt buộc phải thực hiện các hành động này",
+    "loai": "nghĩa vụ"
+  },
+  "Điều 33 khoản 3 điểm b": {
+    "ly_do": "nêu rõ trách nhiệm 'Tổ chức thực hiện, hướng dẫn, kiểm tra, đôn đốc', bắt buộc chủ thể phải làm các việc này",
+    "loai": "nghĩa vụ"
+  }
+}

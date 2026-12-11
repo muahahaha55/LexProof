@@ -1,0 +1,30 @@
+{
+  "Điều 10 khoản 1": {
+    "ly_do": "cụm 'Cơ sở y tế' nằm trong danh sách địa điểm cấm uống rượu, bia",
+    "loai": "cấm"
+  },
+  "Điều 10 khoản 2": {
+    "ly_do": "cụm 'Cơ sở giáo dục...' nằm trong danh sách địa điểm cấm uống rượu, bia",
+    "loai": "cấm"
+  },
+  "Điều 10 khoản 3": {
+    "ly_do": "cụm 'Cơ sở... dành cho người chưa đủ 18 tuổi' nằm trong danh sách địa điểm cấm uống rượu, bia",
+    "loai": "cấm"
+  },
+  "Điều 10 khoản 4": {
+    "ly_do": "cụm 'Cơ sở cai nghiện... và cơ sở giam giữ khác' nằm trong danh sách địa điểm cấm uống rượu, bia",
+    "loai": "cấm"
+  },
+  "Điều 10 khoản 5": {
+    "ly_do": "cụm 'Cơ sở bảo trợ xã hội' nằm trong danh sách địa điểm cấm uống rượu, bia",
+    "loai": "cấm"
+  },
+  "Điều 10 khoản 6": {
+    "ly_do": "cụm 'Nơi làm việc của cơ quan nhà nước...' nằm trong danh sách địa điểm cấm uống rượu, bia (trừ trường hợp đặc biệt)",
+    "loai": "cấm"
+  },
+  "Điều 10 khoản 7": {
+    "ly_do": "cụm 'Các địa điểm công cộng theo quy định của Chính phủ' nằm trong danh sách địa điểm cấm uống rượu, bia",
+    "loai": "cấm"
+  }
+}

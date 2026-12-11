@@ -1,0 +1,54 @@
+{
+  "Điều 5 khoản 1": {
+    "ly_do": "sử dụng từ 'nghiêm cấm' và liệt kê hành vi bị cấm",
+    "loai": "cấm"
+  },
+  "Điều 5 khoản 2": {
+    "ly_do": "mô tả hành vi bị cấm (người chưa đủ 18 tuổi uống rượu, bia)",
+    "loai": "cấm"
+  },
+  "Điều 5 khoản 3": {
+    "ly_do": "sử dụng từ 'nghiêm cấm' đối với các hành vi bán, cung cấp cho người dưới 18",
+    "loai": "cấm"
+  },
+  "Điều 5 khoản 4": {
+    "ly_do": "mô tả hành vi bị nghiêm cấm (sử dụng lao động chưa đủ 18 tuổi)",
+    "loai": "cấm"
+  },
+  "Điều 5 khoản 5": {
+    "ly_do": "nêu rõ các đối tượng 'không được' uống rượu, bia trong giờ làm/học",
+    "loai": "cấm"
+  },
+  "Điều 5 khoản 6": {
+    "ly_do": "mô tả hành vi bị nghiêm cấm (điều khiển phương tiện có nồng độ cồn)",
+    "loai": "cấm"
+  },
+  "Điều 5 khoản 7": {
+    "ly_do": "sử dụng từ 'nghiêm cấm' đối với hành vi quảng cáo rượu có độ cồn cao",
+    "loai": "cấm"
+  },
+  "Điều 5 khoản 8": {
+    "ly_do": "mô tả hành vi bị nghiêm cấm (cung cấp thông tin sai sự thật)",
+    "loai": "cấm"
+  },
+  "Điều 5 khoản 9": {
+    "ly_do": "sử dụng từ 'nghiêm cấm' đối với các hành vi khuyến mại rượu bia độ cồn cao",
+    "loai": "cấm"
+  },
+  "Điều 5 khoản 10": {
+    "ly_do": "mô tả hành vi bị nghiêm cấm (sử dụng nguyên liệu, phụ gia không phép)",
+    "loai": "cấm"
+  },
+  "Điều 5 khoản 11": {
+    "ly_do": "nêu các hành vi bị nghiêm cấm (kinh doanh không giấy phép, bán tự động)",
+    "loai": "cấm"
+  },
+  "Điều 5 khoản 12": {
+    "ly_do": "mô tả hành vi bị nghiêm cấm (kinh doanh rượu giả, nhập lậu)",
+    "loai": "cấm"
+  },
+  "Điều 5 khoản 13": {
+    "ly_do": "quy định chung về các hành vi bị cấm khác do luật định",
+    "loai": "cấm"
+  }
+}

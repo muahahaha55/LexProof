@@ -1,0 +1,50 @@
+{
+  "Điều 12 khoản 1": {
+    "ly_do": "phải tuân thủ",
+    "loai": "điều kiện"
+  },
+  "Điều 12 khoản 2": {
+    "ly_do": "không thể hiện",
+    "loai": "cấm"
+  },
+  "Điều 12 khoản 2 điểm a": {
+    "ly_do": "nhằm khuyến khích / hướng đến",
+    "loai": "cấm"
+  },
+  "Điều 12 khoản 2 điểm b": {
+    "ly_do": "sử dụng",
+    "loai": "cấm"
+  },
+  "Điều 12 khoản 3": {
+    "ly_do": "Không thực hiện quảng cáo trên các phương tiện quảng cáo trong trường hợp sau đây",
+    "loai": "cấm"
+  },
+  "Điều 12 khoản 3 điểm a": {
+    "ly_do": "Sự kiện, phương tiện... dành cho người chưa đủ 18 tuổi...",
+    "loai": "cấm"
+  },
+  "Điều 12 khoản 3 điểm b": {
+    "ly_do": "Phương tiện giao thông",
+    "loai": "cấm"
+  },
+  "Điều 12 khoản 3 điểm c": {
+    "ly_do": "trên báo nói, báo hình ngay trước, trong và ngay sau chương trình dành cho trẻ em; trong thời gian từ 18 giờ đến 21 giờ...",
+    "loai": "cấm"
+  },
+  "Điều 12 khoản 3 điểm d": {
+    "ly_do": "Phương tiện quảng cáo ngoài trời vi phạm quy định về kích thước, khoảng cách...",
+    "loai": "cấm"
+  },
+  "Điều 12 khoản 4": {
+    "ly_do": "phải có cảnh báo",
+    "loai": "nghĩa vụ"
+  },
+  "Điều 12 khoản 5": {
+    "ly_do": "phải có hệ thống công nghệ chặn lọc, phần mềm kiểm soát tuổi",
+    "loai": "điều kiện"
+  },
+  "Điều 12 khoản 6": {
+    "ly_do": "Chính phủ quy định chi tiết",
+    "loai": "không mã hóa"
+  }
+}

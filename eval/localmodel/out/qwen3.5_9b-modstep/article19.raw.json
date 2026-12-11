@@ -1,0 +1,26 @@
+{
+  "Điều 19 khoản 1": {
+    "ly_do": "Cấm bán rượu, bia tại cơ sở y tế",
+    "loai": "cấm"
+  },
+  "Điều 19 khoản 2": {
+    "ly_do": "Cấm bán rượu, bia tại cơ sở giáo dục",
+    "loai": "cấm"
+  },
+  "Điều 19 khoản 3": {
+    "ly_do": "Cấm bán rượu, bia tại các khu vực dành cho người chưa đủ 18 tuổi",
+    "loai": "cấm"
+  },
+  "Điều 19 khoản 4": {
+    "ly_do": "Cấm bán rượu, bia tại cơ sở cai nghiện, giam giữ và giáo dục bắt buộc",
+    "loai": "cấm"
+  },
+  "Điều 19 khoản 5": {
+    "ly_do": "Cấm bán rượu, bia tại cơ sở bảo trợ xã hội",
+    "loai": "cấm"
+  },
+  "Điều 19 khoản 6": {
+    "ly_do": "Cấm bán rượu, bia tại nơi làm việc của cơ quan nhà nước và tổ chức chính trị (trừ địa điểm được phép)",
+    "loai": "cấm"
+  }
+}
