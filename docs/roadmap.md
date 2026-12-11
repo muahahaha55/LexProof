@@ -42,7 +42,7 @@ Việc kỹ thuật trước đóng gói: xong (FR9, 2026-11-25). Còn lại: N1
 | 4 | Bộ ca của người học luật, trả lời độc lập (FR12) | chưa; phụ thuộc người ngoài |
 | 5 | Kiểm trên cả văn bản và qua quan hệ giữa hành vi: module gộp `Law44`, cạnh kéo theo (ADR-0029), dấu hiệu lỗi soạn thảo (ADR-0030), báo cáo `law44` | **xong** (2026-11-25); Phong bác E9, E10 (ứng viên Điều 32 × Điều 5 không còn), chọn cách đọc R2; Điều 15 dịch lại lần 3, dấu hiệu 15.2 hết |
 | 6 | FR9: phản ví dụ bằng lời | **xong** (2026-11-25) |
-| 7 | Đóng gói: demo một lệnh (`pipeline/demo.py`), `README.md`, báo cáo dự án (`docs/report/bao-cao-du-an.pdf`, 25 trang) và slide | **xong** (2026-11-26). **Level 1 tạm coi là xong** (2026-11-27) |
+| 7 | Đóng gói: demo một lệnh (`pipeline/demo.py`), `README.md`, báo cáo dự án (bản chi tiết 25 trang: `docs/report/bao-cao-du-an-2026-11.pdf`; bản ngắn cập nhật 2026-12-11: `docs/report/bao-cao-du-an.pdf`) và slide | **xong** (2026-11-26). **Level 1 tạm coi là xong** (2026-11-27) |
 
 Sau bước 1 và 2: có hệ thống cơ bản chạy từ đầu đến cuối. Bước 3–5: mở rộng và bằng chứng chất lượng.
 

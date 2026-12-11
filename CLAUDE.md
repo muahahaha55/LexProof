@@ -100,7 +100,7 @@ file and leave this list as pointers only.
   gap between the current evidence and the Q1 bar; not a decision.
 - `docs/research-plan.md` — phase 2: contribution claim, RQ1–RQ6, evaluation
   design, risks, Level 2 research ideas I1–I8 (§8); not a decision. Workstreams and open decisions: `docs/roadmap.md`.
-- `docs/report/` — project report (LaTeX + PDF, Level 1) and the shared HLD/LLD
+- `docs/report/` — project report: short version (about 10 pages, updated 2026-12-11) and the detailed 2026-11 version, and the shared HLD/LLD
   figures (`fig-*.tex`).
 
 Read first: `docs/traceability.md` for what is actually proven versus trusted —

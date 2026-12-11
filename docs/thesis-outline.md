@@ -1,7 +1,7 @@
 # Dàn ý khóa luận
 
 Cập nhật: 2026-11-27. Tài liệu làm việc: dàn ý khóa luận tốt nghiệp. Khóa luận dùng **báo cáo dự án**
-([docs/report/bao-cao-du-an.pdf](report/bao-cao-du-an.pdf), kết quả Level 1) làm nền, cộng các chương mới của giai đoạn 2
+([docs/report/bao-cao-du-an-2026-11.pdf](report/bao-cao-du-an-2026-11.pdf), bản chi tiết kết quả Level 1; bản ngắn cập nhật: [bao-cao-du-an.pdf](report/bao-cao-du-an.pdf)) làm nền, cộng các chương mới của giai đoạn 2
 ([roadmap.md](roadmap.md), mục «Giai đoạn 2»; [research-plan.md](research-plan.md)). Mỗi chương chỉ tới nguồn trong repo.
 Số liệu trích vào khóa luận phải lấy từ bản kết quả kiểm tra do `pipeline/report.py` sinh hoặc từ `eval/`, kèm commit.
 
