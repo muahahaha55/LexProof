@@ -1,0 +1,46 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 18,
+  "norms": [
+    {
+      "id": "18.1",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "and": [
+          {"sit": "ruou_bia_khong_bao_dam_tieu_chuan_quy_chuan_ky_thuat"},
+          {"sit": "ruou_bia_khong_bao_dam_chat_luong"},
+          {"sit": "ruou_bia_khong_bao_dam_an_toan_thuc_pham"}
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 18",
+      "quote": "Rượu, bia được kinh doanh, lưu hành tại Việt Nam phải bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng sản phẩm, hàng hóa và an toàn thực phẩm theo quy định của pháp luật.",
+      "references": []
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 18",
+      "reason": "Đoạn dẫn trong văn bản chỉ nêu nguyên tắc chung về việc bảo đảm chất lượng, an toàn thực phẩm. Không có các quy định cụ thể nào khác (như điều kiện cấp phép, hạn chế địa điểm...) được cung cấp trong đoạn trích này để mã hóa thành các norm riêng biệt hoặc not_encoded."
+    }
+  ],
+  "assumptions": [
+    "Tiêu đề Điều 18 nêu rõ mục tiêu là 'Bảo đảm chất lượng, an toàn thực phẩm'.",
+    "Nội dung khoản duy nhất trong đoạn trích là một yêu cầu bắt buộc (obligation) đối với hành vi bán rượu bia (act: ban_ruou_bia).",
+    "Điều kiện của yêu cầu này là việc bảo đảm các tiêu chuẩn và an toàn thực phẩm. Vì luật không định nghĩa cụ thể 'tiêu chuẩn' hay 'an toàn' là gì trong đoạn trích, nên sử dụng các atom tình huống phủ định chất lượng/an toàn (ruou_bia_khong_bao_dam_...) để biểu diễn điều kiện vi phạm dẫn đến cấm.",
+    "Không có các trường hợp ngoại lệ cụ thể được nêu trong đoạn trích này.",
+    "Các tham chiếu 'theo quy định của pháp luật' là dẫn chiếu chung, không chỉ rõ văn bản cụ thể nào nên bỏ qua khỏi references."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

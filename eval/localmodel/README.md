@@ -288,7 +288,7 @@ Vấn đề (lần 7, đo lại bằng `modality.py`): tính chất của model 
 quy ước của bản đã duyệt đổi câu đó thành CẤM X khi thiếu Y (Điều 15 thêm CHO PHÉP X khi đủ Y), còn model đọc theo mặt chữ
 thành `obligation`. Quy tắc E (lần 5, 7) nói đúng quy ước này bằng lời nhưng không có tác dụng. Một phép kiểm bằng từ khóa
 («cấm», «phải» trong chữ đơn vị) trên bản lần 7 đánh dấu 10/86 norm, phần lớn là báo nhầm: tính chất ở đây đến từ cách đọc
-cả điều, không từ một từ. Hướng giải theo `docs/related-work.md` mục K (arXiv:2506.11068, 2601.09446): đừng bắt model tự làm
+cả điều, không từ một từ. Hướng giải theo `docs/research.md#related-work` mục K (arXiv:2506.11068, 2601.09446): đừng bắt model tự làm
 phép đổi logic; cho model viết đúng điều luật nói, rồi một bước cố định làm phép đổi.
 
 Đổi so với lần 7 (cùng model, không suy nghĩ, 2 vòng sửa, 2 ví dụ, lược đồ đóng):
@@ -316,3 +316,28 @@ Dự đoán:
 
 Nếu tính chất ở sáu điều đích không lên tới 14/20, kết luận là đổi dạng đầu ra không đủ với model 9B, và hướng tiếp là tách
 hẳn bước chọn tính chất thành một câu hỏi riêng (arXiv:2601.09446) hoặc đo model lớn hơn.
+
+**Kết quả lần 8** (2026-12-11, một đợt, 80 phút):
+
+| Chỉ số | Lần 7 | **Lần 8** (v5 + quy tắc v4) | Dự đoán |
+|---|---|---|---|
+| JSON đọc được / qua `check` | 15/15 / 15/15 | **15/15 / 15/15** (Điều 13 sau một vòng) | ≥ 13/15 qua `check`: đúng |
+| Tính chất đúng, sáu điều đích (12, 14–18) | 5/20 | **7/20** | ≥ 14/20: **sai** |
+| Tính chất đúng, chín điều còn lại | 43/49 | **44/49** | không giảm quá 2: đúng |
+| Tính chất đúng, tổng | 48/69 | **51/69** | |
+| Norm giống bản đã duyệt | 26/77 | **26/77** | 28–40: **sai** |
+| Thời gian | 103 phút | **80 phút** | 1,5–2,5 giờ: sai (nhanh hơn) |
+
+Model dùng mục «requirement» **chỉ ở hai điều có tiêu đề «Điều kiện …»**: Điều 15 (10 mục, `also_permits` đúng) và Điều 16
+(4 mục, nay 4/4 đúng tính chất). Ở các câu «phải bảo đảm / phải có» không nằm dưới tiêu đề như vậy (Điều 12 khoản 4, 5; 17;
+18) model vẫn viết `obligation`; Điều 14 («không được tài trợ») vẫn là `obligation` với điều kiện "false", tức quy tắc I không
+có tác dụng. Điều 12 khoản 2–3 («không thể hiện», «không thực hiện») xấu đi: 3/9 (lần 7: 5/9).
+
+Lệch của cách đo (nói rõ, **không** thay số đã ghi trước): ở Điều 15 model đặt nguồn ở từng điểm (a, b, …), bản đã duyệt đặt
+ở khoản, nên cách đo theo đơn vị tính 0/4 dù tính chất ở mỗi khoản đều đúng (cấm và được phép). Đo lại sau khi gộp điểm về
+khoản (cách đo này đặt ra **sau** khi thấy kết quả, chỉ để tham khảo): sáu điều đích 10/15, tổng 51/56.
+
+Kết luận: đổi dạng đầu ra giúp đúng ở chỗ chữ luật tự gọi tên «điều kiện» (Điều 15, 16), nhưng model 9B không tự nhận ra
+một câu «phải …» là điều kiện của một hoạt động. Đúng như phương án đã ghi trước: bước tiếp là tách hẳn việc chọn tính chất
+thành một câu hỏi riêng cho từng đơn vị (cấm / nghĩa vụ / điều kiện / cho phép), rồi khóa tính chất đó trong lược đồ khi viết
+norm; hoặc đo model lớn hơn.

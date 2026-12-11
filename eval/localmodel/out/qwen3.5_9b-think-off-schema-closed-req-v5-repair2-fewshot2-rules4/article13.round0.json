@@ -1,0 +1,58 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 13,
+  "norms": [
+    {
+      "id": "13.1",
+      "modality": "obligation",
+      "act": "quang_cao_ruou_bia",
+      "condition": "true",
+      "exceptions": [
+        {
+          "sit": "quang_cao_trong_chuong_trinh_hoat_dong_van_hoa_san_khau_dien_anh_the_thao"
+        },
+        {
+          "sit": "quang_cao_tren_phuong_tien_quang_cao_ngoai_troi"
+        }
+      ],
+      "source": "Điều 13 khoản 1",
+      "quote": "Trong các chương trình, hoạt động văn hóa, sân khấu, điện ảnh, thể thao;",
+      "references": [
+        "Điều 12"
+      ]
+    },
+    {
+      "id": "13.2",
+      "modality": "prohibition",
+      "act": "quang_cao_ruou_bia",
+      "condition": "true",
+      "exceptions": [
+        {
+          "sit": "la_bien_hieu_cua_co_so_kinh_doanh_ruou_bia"
+        }
+      ],
+      "source": "Điều 13 khoản 2",
+      "quote": "Trên các phương tiện quảng cáo ngoài trời, trừ biển hiệu của cơ sở kinh doanh rượu, bia.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 13 khoản 1 quy định cấm quảng cáo trong các chương trình văn hóa, sân khấu, điện ảnh, thể thao. Điều kiện này được mã hóa là một ngoại lệ (exception) đối với nghĩa vụ tuân thủ quy định chung về quảng cáo rượu bia.",
+    "Điều 13 khoản 2 quy định cấm quảng cáo trên phương tiện ngoài trời, trừ trường hợp biển hiệu của cơ sở kinh doanh. Điều kiện này được mã hóa là một ngoại lệ (exception).",
+    "Chữ «phải tuân thủ quy định tại Điều 12» trong đoạn dẫn của Điều 13 khoản 1 được coi là yêu cầu chung về nội dung quảng cáo, không cần mã hóa thành norm riêng vì nó áp dụng cho mọi trường hợp quảng cáo rượu bia (trừ các ngoại lệ cụ thể).",
+    "Chữ «không quảng cáo trong trường hợp sau đây» xác lập tính chất cấm (prohibition) đối với các hành vi nằm trong danh sách khoản 1 và khoản 2.",
+    "«effective» = 2020-01-01 là ngày hiệu lực của Luật 44/2019/QH14."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

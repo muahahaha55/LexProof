@@ -1,0 +1,71 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 20,
+  "norms": [
+    {
+      "id": "20.1",
+      "modality": "prohibition",
+      "act": "ban_ruou_bia",
+      "condition": {
+        "and": [
+          {
+            "sit": "ruou_bia_gia"
+          },
+          {
+            "sit": "ruou_bia_khong_bao_dam_chat_luong"
+          },
+          {
+            "sit": "ruou_bia_khong_bao_dam_an_toan_thuc_pham"
+          },
+          {
+            "sit": "ruou_bia_nhap_lau"
+          },
+          {
+            "sit": "ruou_bia_khong_ro_nguon_goc_xuat_xu"
+          }
+        ]
+      },
+      "exceptions": [],
+      "source": "Điều 20 khoản 1",
+      "quote": "Rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ đều bị tịch thu, xử lý theo quy định của pháp luật.",
+      "references": []
+    },
+    {
+      "id": "20.2",
+      "modality": "obligation",
+      "act": "phoi_hop_tham_gia_voi_co_quan_phong_chong_ruou_bia_gia_nhap_lau",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 20 khoản 2",
+      "quote": "Tổ chức, cá nhân có trách nhiệm phối hợp, tham gia với cơ quan có thẩm quyền trong phòng, chống rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ.",
+      "references": []
+    },
+    {
+      "id": "20.3",
+      "modality": "obligation",
+      "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 20 khoản 3",
+      "quote": "Bộ Công Thương, Bộ Y tế, trong phạm vi nhiệm vụ, quyền hạn của mình, hướng dẫn việc bổ sung chất chỉ thị màu vào các sản phẩm cồn không dùng trong thực phẩm để phân biệt với cồn thực phẩm và phòng ngừa pha chế rượu từ sản phẩm cồn không được phép dùng trong thực phẩm.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 20 khoản 1 quy định về việc tịch thu và xử lý các loại rượu, bia cụ thể (giả, không đảm bảo chất lượng, nhập lậu...). Việc này được mã hóa là lệnh cấm (prohibition) đối với hành vi bán (ban_ruou_bia) khi sản phẩm thuộc một trong các danh mục bị xử lý. Nếu không bán thì không có hành vi tịch thu/xử lý theo quy định của khoản này.",
+    "Điều 20 khoản 3 đề cập đến việc hướng dẫn bổ sung chất chỉ thị màu và phòng ngừa pha chế rượu từ cồn không dùng trong thực phẩm. Hành động cụ thể 'bổ sung chất chỉ thị màu' hoặc 'phòng ngừa pha chế' chưa có act tương ứng trong bảng thuật ngữ, nên mã hóa toàn bộ nội dung khoản này thành nghĩa vụ tổ chức thực hiện biện pháp phòng chống tác hại của rượu, bia (to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia) để bao quát phạm vi nhiệm vụ của Bộ Công Thương và Bộ Y tế nêu trong khoản.",
+    "Các act 'cung_cap_ruou_bia', 'dung_ruou_bia_lam_qua_khuyen_mai' v.v. không được dùng cho Điều 20 vì điều này tập trung vào chất lượng, nguồn gốc và xử lý hậu quả (tịch thu) hơn là các hành vi kinh doanh thông thường hay khuyến mại."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

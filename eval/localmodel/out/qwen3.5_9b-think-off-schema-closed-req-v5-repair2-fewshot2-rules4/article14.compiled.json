@@ -1,0 +1,40 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 14,
+ "norms": [
+  {
+   "id": "14.1",
+   "modality": "obligation",
+   "act": "tai_tro_bang_san_pham_ruou_bia",
+   "condition": "false",
+   "exceptions": [],
+   "source": "Điều 14",
+   "quote": "Tổ chức, cá nhân kinh doanh rượu, bia thực hiện tài trợ phải tuân thủ các quy định của pháp luật có liên quan đến việc tài trợ và không được tài trợ bằng sản phẩm rượu, bia.",
+   "references": []
+  }
+ ],
+ "not_encoded": [],
+ "assumptions": [
+  "Tiêu đề Điều 14 cho biết tính chất (quản lý việc tài trợ) áp dụng cho toàn điều này (quy tắc 7).",
+  "Khoản duy nhất của Điều 14 quy định hai mệnh lệnh: tuân thủ pháp luật liên quan và cấm tài trợ bằng sản phẩm rượu, bia.",
+  "Mệnh lệnh «tuân thủ các quy định...» là một yêu cầu chung, không có act cụ thể trong bảng thuật ngữ để mã hóa thành norm riêng biệt; việc này được ngầm hiểu qua việc thực hiện các hành vi kinh doanh hợp pháp khác.",
+  "Mệnh lệnh «không được tài trợ bằng sản phẩm rượu, bia» được mã hóa là một lệnh cấm (prohibition) đối với hành vi «tai_tro_bang_san_pham_ruou_bia».",
+  "Hành vi «tai_tro_bang_san_pham_ruou_bia» được định nghĩa trong bảng thuật ngữ là hoạt động tài trợ sử dụng chính sản phẩm rượu, bia làm vật tài trợ (nguồn: Điều 14).",
+  "Điều kiện của lệnh cấm này là hành vi xảy ra (true), nhưng để biểu diễn dưới dạng «prohibition» trong lược đồ JSON (theo ví dụ Điều 18 và quy tắc về điều kiện), ta sử dụng logic phủ định: nếu có hành vi thì không được phép. Tuy nhiên, theo quy tắc mô tả ở mục I («không được... là prohibition»), ta có thể mã hóa trực tiếp là lệnh cấm với điều kiện là sự tồn tại của hành vi.",
+  "Theo ví dụ Điều 18 và quy tắc về «requirement»/«prohibition», cách tốt nhất để mã hóa lệnh cấm là tạo một norm với modality «prohibition» (hoặc dùng logic phủ định trong requirement). Tuy nhiên, lược đồ JSON yêu cầu `modality` là `prohibition | obligation | permission`. Để tuân thủ chặt chẽ ví dụ Điều 18 (dùng `requirement` với `and` các phủ định), ta sẽ mã hóa lệnh cấm này dưới dạng một yêu cầu: «Tài trợ phải KHÔNG phải là tài trợ bằng sản phẩm rượu, bia».",
+  "Điều kiện của norm này là sự tồn tại của hành vi tài trợ (`tai_tro_bang_san_pham_ruou_bia` có thể hiểu là sự cố gắng thực hiện hoặc đã thực hiện). Nhưng trong ngữ cảnh kiểm tra, nếu `act` được định nghĩa là hành vi bị cấm, thì việc mã hóa thường là: `modality`: ",
+  "prohibition",
+  "condition”: "
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ }
+}

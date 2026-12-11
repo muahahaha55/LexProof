@@ -1,0 +1,60 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 17,
+ "norms": [
+  {
+   "id": "17.1",
+   "modality": "obligation",
+   "act": "san_xuat_ruou_thu_cong",
+   "condition": {
+    "and": [
+     {
+      "sit": "chu_the_la_ho_gia_dinh_ca_nhan"
+     },
+     {
+      "not": {
+       "sit": "muc_dich_kinh_doanh"
+      }
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 17 khoản 1",
+   "quote": "Hộ gia đình, cá nhân sản xuất rượu thủ công không nhằm mục đích kinh doanh phải có bản kê khai gửi Ủy ban nhân dân cấp xã về lượng rượu được sản xuất, phạm vi sử dụng, cam kết bảo đảm an toàn thực phẩm và không bán rượu ra thị trường theo mẫu do Bộ trưởng Bộ Công Thương quy định. Việc kê khai không phải nộp phí, lệ phí.",
+   "references": [
+    "Điều 17 khoản 2"
+   ]
+  },
+  {
+   "id": "17.2",
+   "modality": "obligation",
+   "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 17 khoản 2",
+   "quote": "Ủy ban nhân dân các cấp hướng dẫn việc thực hiện các quy định của pháp luật về an toàn thực phẩm; báo cáo sản lượng và tình hình bảo đảm an toàn thực phẩm đối với sản xuất rượu thủ công không nhằm mục đích kinh doanh trên địa bàn.",
+   "references": []
+  }
+ ],
+ "not_encoded": [],
+ "assumptions": [
+  "Tiêu đề Điều 17 cho biết đây là biện pháp quản lý (nghĩa vụ) đối với một nhóm chủ thể cụ thể, không phải lệnh cấm chung.",
+  "Khoản 1 quy định nghĩa vụ kê khai cho hộ gia đình/cá nhân sản xuất rượu thủ công KHÔNG nhằm mục đích kinh doanh. Hành vi 'sản xuất rượu thủ công' được mã hóa là act 'san_xuat_ruou_thu_cong'.",
+  "Điều kiện áp dụng khoản 1: chủ thể phải là 'hộ gia đình, cá nhân' (chu_the_la_ho_gia_dinh_ca_nhan) VÀ mục đích không phải kinh doanh (not muc_dich_kinh_doanh).",
+  "Khoản 2 quy định nghĩa vụ của Ủy ban nhân dân các cấp (tổ chức thực hiện biện pháp phòng chống tác hại, hướng dẫn, báo cáo).",
+  "Không có trường hợp ngoại lệ ('trừ...') được nêu trong văn bản.",
+  "Chữ 'không bán rượu ra thị trường' trong khoản 1 là một phần của cam kết/kê khai, không phải là điều kiện độc lập để xác định hành vi sản xuất; do đó không tách thành act riêng mà gộp vào nghĩa vụ kê khai.",
+  "Không đề xuất thuật ngữ mới vì các khái niệm 'hộ gia đình', 'cá nhân', 'mục đích kinh doanh' đã có trong bảng thuật ngữ hoặc được xử lý qua logic điều kiện."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ }
+}
