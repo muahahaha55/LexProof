@@ -34,6 +34,17 @@ tìm được đều thuộc loại N. Mâu thuẫn loại D có ghi điều kho
 Tòa án nhân dân, Tạp chí Dân chủ và Pháp luật, báo cáo rà soát theo Nghị quyết 206/2025/QH15, và chính các nghị quyết 66.x
 (nêu «vướng mắc» của từng điều luật). Việc này cần một người học luật; AI chỉ làm lượt lọc đầu.
 
+## Nguồn nên tìm tiếp (lượt tìm thứ hai, 2026-12-11)
+
+- **Báo cáo giải trình, tiếp thu, chỉnh lý dự thảo luật** (Ủy ban thường vụ Quốc hội, đoàn đại biểu Quốc hội, cơ quan soạn thảo):
+  ghi thẳng ý kiến kiểu «khoản X không thống nhất với khoản Y Điều Z» và cách đã sửa. Vì cả **dự thảo** lẫn **bản thông qua** đều
+  công khai, đây là đáp án có ghi điều khoản: chạy LexProof trên dự thảo và xem nó có tìm ra đúng chỗ người góp ý đã chỉ, rồi
+  kiểm bản thông qua không còn chỗ đó. Ví dụ tìm được: báo cáo giải trình dự thảo Luật Viễn thông (sửa đổi), dự thảo Luật Nhà giáo;
+  chưa đọc, chưa biết có ca loại D không.
+- Tạp chí Nghiên cứu lập pháp (lapphap.vn), Tạp chí Tòa án nhân dân, Tạp chí Dân chủ và Pháp luật: bài «bất cập» thường trích
+  điều khoản; phần lớn là loại N hoặc X, cần lọc.
+- Báo cáo rà soát theo Nghị quyết 206/2025/QH15 và các nghị quyết 66.x: phần lớn là X (giữa văn bản), dành cho Level 2.
+
 ## Ứng viên AI tự nhận ra khi đọc (KHÔNG phải đáp án độc lập)
 
 Ghi riêng để không lẫn với phần trên: đây là giả thuyết của người làm repo, dùng để thử công cụ, không dùng để đo.
