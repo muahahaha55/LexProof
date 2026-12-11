@@ -34,6 +34,8 @@ người học luật (FR12); Level 2 (nhiều văn bản, thứ bậc hiệu l�
 
 ## Cài đặt
 
+Người chỉ muốn dùng trang web (đọc kết quả, hỏi tình huống): xem [`docs/huong-dan-cai-dat.md`](docs/huong-dan-cai-dat.md).
+
 - **Lean 4** qua [elan](https://github.com/leanprover/elan); phiên bản được ghim trong `lean-toolchain` (`v4.35.0`). Không dùng Mathlib.
 - **Python 3.12**, chỉ thư viện chuẩn. Test dùng `pytest` (`pipeline/requirements-dev.txt`) hoặc `unittest`.
 - Windows (PowerShell) là môi trường phát triển; lệnh dưới đây chạy được trong PowerShell hoặc Git Bash.
@@ -42,7 +44,7 @@ người học luật (FR12); Level 2 (nhiều văn bản, thứ bậc hiệu l�
 
 ```
 lake build                              # kernel kiểm mọi định lý, audit axiom, audit đóng gói (~5–6 phút lần đầu)
-python pipeline/web.py                  # hệ thống web trên máy: http://127.0.0.1:8765 (tải luật lên, tách, dịch, kiểm; ADR-0039)
+python pipeline/web.py                  # web trên máy: http://127.0.0.1:8765 (đọc kết quả, hỏi tình huống, tải luật lên, dịch, duyệt; ADR-0039, ADR-0040)
 python pipeline/demo.py                 # một lệnh: build, báo cáo, gieo xung đột, cạnh, cách đọc, lỗi soạn thảo
 python pipeline/demo.py --no-build      # như trên, dùng bản đã build
 python pipeline/report.py --module law44 --status draft     # sinh báo cáo vào reports/

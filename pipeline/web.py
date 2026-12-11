@@ -453,24 +453,118 @@ def promote_job(slug):
 
 # ------------------------------------------------------------------ HTML
 
-CSS = """body{font-family:system-ui,Segoe UI,sans-serif;max-width:1100px;margin:24px auto;padding:0 16px;color:#1d1d1f;line-height:1.5}
-h1{font-size:1.5em}h2{font-size:1.2em;margin-top:1.6em}a{color:#0b57d0}
-table{border-collapse:collapse;width:100%;margin:8px 0}td,th{border:1px solid #d0d0d0;padding:4px 8px;text-align:left;vertical-align:top}
-th{background:#f3f3f3}.ok{color:#137333}.bad{color:#b3261e}.warn{color:#a05a00}.muted{color:#666}
-.banner{background:#fff4e5;border:1px solid #f0c36d;padding:8px 12px;margin:12px 0}
-pre,textarea{font-family:Consolas,monospace;font-size:13px}pre{background:#f7f7f7;padding:8px;overflow:auto;white-space:pre-wrap}
-textarea{width:100%;box-sizing:border-box}form.inline{display:inline}button{padding:4px 12px}
-.law{background:#fafafa;border-left:3px solid #999;padding:6px 12px;white-space:pre-wrap}
-.box{background:#f4f8ff;border:1px solid #a8c7fa;padding:4px 14px}"""
+CSS = """:root{--bg:#f5f6f8;--card:#fff;--ink:#1d2330;--muted:#667085;--line:#e3e6ec;--brand:#2b55c9;--brand2:#e9efff;
+--red:#b42318;--redbg:#fef3f2;--blue:#1d4ed8;--bluebg:#eff4ff;--green:#067647;--greenbg:#ecfdf3;--amber:#b54708;--amberbg:#fffaeb;
+--violet:#6941c6;--violetbg:#f4f3ff;--grey:#475467;--greybg:#f2f4f7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Segoe UI",system-ui,sans-serif}
+a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline}
+.nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav .in{max-width:1120px;margin:auto;display:flex;align-items:center;gap:22px;padding:10px 20px}
+.brand{font-weight:700;font-size:18px;color:var(--ink)}.brand span{color:var(--brand)}
+.nav a.item{color:var(--muted);font-weight:500;padding:6px 2px;border-bottom:2px solid transparent}
+.nav a.item.on,.nav a.item:hover{color:var(--ink);border-bottom-color:var(--brand);text-decoration:none}
+.main{max-width:1120px;margin:auto;padding:24px 20px 40px}
+h1{font-size:26px;margin:4px 0 8px}h2{font-size:19px;margin:0 0 10px}h3{font-size:16px;margin:18px 0 8px}
+.lead{color:var(--muted);font-size:16px;margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:0 0 16px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:16px}
+.tile{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;color:var(--ink)}
+.tile:hover{border-color:var(--brand);text-decoration:none;box-shadow:0 2px 8px rgba(43,85,201,.12)}
+.tile b{display:block;font-size:17px;margin-bottom:4px}.tile .ico{font-size:24px}
+.muted{color:var(--muted)}.small{font-size:13px}.ok{color:var(--green)}.bad{color:var(--red)}.warn{color:var(--amber)}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--muted);font-weight:600;background:#fafbfc}
+input,select,textarea{font:inherit;border:1px solid #cfd4dc;border-radius:8px;padding:7px 10px;background:#fff;max-width:100%}
+textarea{width:100%}input:focus,select:focus,textarea:focus{outline:2px solid var(--brand2);border-color:var(--brand)}
+button,.btn{font:inherit;font-weight:600;background:var(--brand);color:#fff;border:0;border-radius:8px;padding:9px 18px;cursor:pointer}
+button:hover{filter:brightness(1.08)}button:disabled{background:#98a2b3;cursor:wait}
+button.ghost{background:#fff;color:var(--brand);border:1px solid var(--brand)}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600;white-space:nowrap}
+.b-pro{background:var(--redbg);color:var(--red)}.b-obl{background:var(--bluebg);color:var(--blue)}.b-per{background:var(--greenbg);color:var(--green)}
+.b-clash{background:var(--amberbg);color:var(--amber)}.b-none{background:var(--greybg);color:var(--grey)}
+.b-unk{background:var(--violetbg);color:var(--violet)}.b-out{background:var(--amberbg);color:var(--amber)}.b-ok{background:var(--greenbg);color:var(--green)}
+.verdict{border-radius:12px;padding:16px 20px;margin-bottom:14px;border:1px solid}
+.verdict .big{font-size:24px;font-weight:700}.v-pro{background:var(--redbg);border-color:#fecdca;color:var(--red)}
+.v-obl{background:var(--bluebg);border-color:#c7d7fe;color:var(--blue)}.v-per{background:var(--greenbg);border-color:#abefc6;color:var(--green)}
+.v-clash,.v-out{background:var(--amberbg);border-color:#fedf89;color:var(--amber)}.v-none{background:var(--greybg);border-color:#d0d5dd;color:var(--grey)}
+.v-unk{background:var(--violetbg);border-color:#d9d6fe;color:var(--violet)}.verdict p{color:var(--ink);margin:6px 0 0}
+.note{background:var(--amberbg);border:1px solid #fedf89;border-radius:10px;padding:10px 14px;margin:12px 0}
+.info{background:var(--bluebg);border:1px solid #c7d7fe;border-radius:10px;padding:10px 14px;margin:12px 0}
+.chips a{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;background:#fff;color:var(--ink)}
+.chips a.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.law{color:var(--muted);font-size:13.5px;border-left:3px solid var(--line);padding-left:10px;margin-top:4px}
+.fact td:first-child{width:46%}.fact .id{font-family:Consolas,monospace;font-size:12px;color:var(--muted)}
+.fact tr.read td{background:#f6f9ff}.ev{font-size:12.5px;color:var(--brand)}
+.steps{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}.steps div{flex:1;min-width:140px;background:#fff;border:1px solid var(--line);
+border-radius:10px;padding:8px 12px;font-size:13.5px}.steps b{display:block;font-size:15px}.steps .done{border-color:#abefc6;background:var(--greenbg)}
+pre{background:#f8f9fb;border:1px solid var(--line);border-radius:8px;padding:10px;overflow:auto;white-space:pre-wrap;font:12.5px/1.5 Consolas,monospace}
+details summary{cursor:pointer;color:var(--brand);margin:6px 0}code{font:12.5px Consolas,monospace;background:#f2f4f7;border-radius:4px;padding:1px 5px}
+.foot{max-width:1120px;margin:auto;padding:0 20px 30px;color:var(--muted);font-size:12.5px}
+form.inline{display:inline}.banner{background:var(--amberbg);border:1px solid #fedf89;border-radius:10px;padding:10px 14px;margin:12px 0}
+.box{background:var(--bluebg);border:1px solid #c7d7fe;border-radius:10px;padding:10px 16px;margin:12px 0}
+.row{display:flex;gap:16px;flex-wrap:wrap;margin:10px 0}.row label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--muted)}
+.row label input,.row label select{color:var(--ink)}"""
 
 E = html.escape
 
+NAV = [("/ask", "Hỏi tình huống"), ("/read", "Đọc kết quả"), ("/docs", "Văn bản & dịch"), ("/help", "Cách đọc kết quả")]
+WAIT_JS = """<script>document.querySelectorAll('form[data-wait]').forEach(function(f){f.addEventListener('submit',function(){
+var b=f.querySelector('button[type=submit],button:not([type])');if(b){b.disabled=true;b.textContent=f.getAttribute('data-wait');}});});</script>"""
 
-def page(title, body, refresh=None):
+
+def page(title, body, refresh=None, active=None):
     head = '<meta http-equiv="refresh" content="%d">' % refresh if refresh else ""
-    return ("<!DOCTYPE html><html lang=vi><head><meta charset=utf-8>%s<title>%s</title><style>%s</style></head><body>"
-            '<p class=muted><a href="/">LexProof</a> · hệ thống thử trên máy · mọi kết quả trước khi duyệt là BẢN NHÁP</p>%s'
-            "</body></html>") % (head, E(title), CSS, body)
+    nav = "".join('<a class="item%s" href="%s">%s</a>' % (" on" if href == active else "", href, label) for href, label in NAV)
+    return ("<!DOCTYPE html><html lang=vi><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>"
+            "%s<title>%s · LexProof</title><style>%s</style></head><body>"
+            '<div class=nav><div class=in><a class=brand href="/">Lex<span>Proof</span></a>%s</div></div>'
+            "<div class=main>%s</div><div class=foot>LexProof chạy trên máy của bạn. Kết quả nói về <b>bản mã hóa</b> của văn bản "
+            "(kernel Lean kiểm), không phải ý kiến pháp lý. Mọi bản dịch chưa duyệt là BẢN NHÁP.</div>%s</body></html>") % (
+        head, E(title), CSS, nav, body, WAIT_JS)
+
+
+VERDICT = {  # status → (css, big words, one-line meaning)
+    "forbidden": ("pro", "BỊ CẤM", "Có norm cấm áp dụng cho tình huống này và không bị norm nào khác thắng."),
+    "required": ("obl", "BẮT BUỘC", "Có norm buộc phải làm việc này trong tình huống này."),
+    "explicitlyPermitted": ("per", "ĐƯỢC PHÉP", "Có norm cho phép rõ ràng, và không có norm cấm nào cùng áp dụng."),
+    "clash": ("clash", "MÂU THUẪN", "Hai norm khắc nhau (ví dụ cấm và cho phép) cùng áp dụng mà không có quy tắc ưu tiên: văn bản tự mâu thuẫn ở đây."),
+    "noNormApplies": ("none", "KHÔNG NORM NÀO ÁP DỤNG", "Không norm nào đã mã hóa nói về tình huống này. Điều đó KHÔNG có nghĩa là hợp pháp."),
+}
+MOD_BADGE = {"prohibition": ("pro", "Cấm"), "obligation": ("obl", "Bắt buộc"), "permission": ("per", "Được phép")}
+
+
+def status_vi(s):
+    """The review status `ReviewStatus.label` prints, in Vietnamese."""
+    import re as _re
+    s = s.replace("TRẠNG THÁI DUYỆT: ", "")
+    m = _re.match(r"reviewed by (.*) on (\d{4}-\d{2}-\d{2})", s)
+    if m:
+        return "Đã duyệt: %s, %s" % (m.group(1), "/".join(reversed(m.group(2).split("-"))))
+    return "BẢN NHÁP, chưa có người duyệt" if "DRAFT" in s.upper() else s
+
+
+def mod_badge(m):
+    c, w = MOD_BADGE[m]
+    return '<span class="badge b-%s">%s</span>' % (c, w)
+
+
+def help_page():
+    rows = [("pro", "Bị cấm", "Có norm cấm áp dụng."), ("obl", "Bắt buộc", "Có norm buộc phải làm."),
+            ("per", "Được phép", "Có norm cho phép rõ ràng, không norm cấm nào cùng áp dụng."),
+            ("clash", "Mâu thuẫn", "Hai norm khắc nhau cùng áp dụng, không có ưu tiên: đây là thứ LexProof đi tìm."),
+            ("none", "Không norm nào áp dụng", "Phần đã mã hóa không nói gì về tình huống. Không có nghĩa là hợp pháp."),
+            ("unk", "Không biết", "Thiếu sự kiện mà norm cần đọc. Hệ thống không tự đoán; hãy chọn thêm sự kiện."),
+            ("out", "Ngoài phạm vi", "Khoản bạn hỏi không được mã hóa (có lý do), nên công cụ không trả lời về nó.")]
+    body = "<h1>Cách đọc kết quả</h1><p class=lead>LexProof đổi từng điều luật thành dữ liệu (norm), rồi để Lean kernel kiểm bằng " \
+           "chứng minh toán học. Mỗi câu trả lời có một trong bảy dạng:</p><div class=card><table>%s</table></div>" % "".join(
+               '<tr><td style="width:220px"><span class="badge b-%s">%s</span></td><td>%s</td></tr>' % r for r in rows)
+    body += """<div class=card><h2>Ba điều cần nhớ</h2><ol>
+<li><b>Kết quả là của bản mã hóa.</b> Kernel chứng minh rằng các norm nói như vậy; việc norm có đúng nghĩa luật hay không là do
+người duyệt kiểm. Mỗi trang ghi ai đã duyệt và ngày nào.</li>
+<li><b>Không đoán.</b> Thiếu sự kiện thì trả «không biết»; khái niệm mở («hợp lý», «dành cho trẻ em») là do bạn chọn.</li>
+<li><b>Model chỉ đọc câu hỏi.</b> Khi hỏi bằng lời, Qwen chỉ đổi câu hỏi thành sự kiện để bạn kiểm; câu trả lời luôn do Lean tính.</li>
+</ol></div>"""
+    return page("Cách đọc kết quả", body, active="/help")
 
 
 def md_to_html(md):
@@ -519,25 +613,42 @@ def md_to_html(md):
 
 
 def home_page(msg=""):
-    rows = "".join('<tr><td><a href="/d/%s">%s</a></td><td>%s</td><td>%s</td><td>%s</td></tr>'
+    body = ('<h1>Văn bản luật có tự mâu thuẫn không?</h1><p class=lead>LexProof đổi từng điều luật thành dữ liệu, rồi để '
+            '<b>Lean kernel</b> kiểm bằng chứng minh toán học: điều nào cấm, bắt buộc hay cho phép, có chỗ nào hai điều khắc nhau. '
+            'Mọi thứ chạy trên máy này.</p>%s<div class=grid>'
+            '<a class=tile href="/ask"><span class=ico>💬</span><b>Hỏi một tình huống</b><span class=muted>Gõ câu hỏi bằng lời '
+            'thường. Model đọc câu hỏi thành sự kiện để bạn kiểm; câu trả lời do Lean tính, kèm điều khoản và chứng minh.</span></a>'
+            '<a class=tile href="/read"><span class=ico>📖</span><b>Đọc kết quả</b><span class=muted>Văn bản đã duyệt: kernel đã '
+            'kiểm được gì, từng điều nói gì, khoản nào chưa mã hóa và vì sao.</span></a>'
+            '<a class=tile href="/docs"><span class=ico>📄</span><b>Thêm văn bản mới</b><span class=muted>Tải PDF/.docx lên, '
+            'tách điều khoản, dịch (dán tay hoặc model trên máy), kiểm bằng Lean, duyệt, rồi đưa vào thư viện.</span></a>'
+            '</div>') % msg
+    mods = ASK.all_modules()
+    rows = "".join('<tr><td><b>%s</b></td><td><a href="/read/%s">Đọc kết quả</a> · <a href="/ask/%s">Hỏi tình huống</a></td></tr>'
+                   % (E(v["title"]), E(v["module"]), E(k)) for k, v in sorted(mods.items()) if v.get("module"))
+    body += "<div class=card><h2>Văn bản đã duyệt</h2><table>%s</table></div>" % (rows or "<tr><td class=muted>chưa có</td></tr>")
+    body += '<p class=small><a href="/help">Cách đọc kết quả →</a> · Model trên máy: %s</p>' % E(LM.status())
+    return page("Trang chủ", body)
+
+
+def docs_page(msg=""):
+    rows = "".join('<tr><td><a href="/d/%s"><b>%s</b></a></td><td>%s</td><td>%s</td><td class=muted>%s</td></tr>'
                    % (E(m["slug"]), E(m["doc_id"]), E(m["title"]), E(DOC_TYPES.get(m["doc_type"], m["doc_type"])), E(m["created"]))
                    for m in all_docs())
-    lm = LM.status()
-    body = "<h1>LexProof: kiểm tra nhất quán trong một văn bản luật</h1>%s" % msg
-    body += ('<p><a href="/read"><b>Đọc kết quả</b></a> của các văn bản đã duyệt (kernel đã kiểm gì, từng điều nói gì) · '
-             '<a href="/ask"><b>Hỏi một tình huống</b></a>: cấm, bắt buộc hay được phép?</p>')
-    body += ("<h2>Văn bản đã tải</h2><table><tr><th>Số hiệu</th><th>Tên</th><th>Loại</th><th>Tải lúc</th></tr>%s</table>"
-             % (rows or '<tr><td colspan=4 class=muted>chưa có</td></tr>'))
-    body += """<h2>Tải văn bản mới</h2>
-<form method=post action=/upload enctype=multipart/form-data>
-<p>Tệp: <input type=file name=file accept=".pdf,.docx,.txt" required> <span class=muted>PDF có lớp chữ (bản Công báo), .docx hoặc .txt; PDF ảnh quét bị từ chối</span></p>
-<p>Số hiệu: <input name=doc_id placeholder="ví dụ 52/2014/QH13" required>
- Loại: <select name=doc_type>%s</select>
- Ngày hiệu lực: <input name=effective placeholder="YYYY-MM-DD" required></p>
-<p>Tên văn bản: <input name=title size=70 placeholder="ví dụ Luật Hôn nhân và gia đình" required></p>
-<p><button>Tải lên và tách điều khoản</button></p></form>""" % "".join('<option value=%s>%s</option>' % (k, v) for k, v in DOC_TYPES.items())
-    body += "<h2>Model dịch chạy trên máy</h2><p>%s</p>" % E(lm)
-    return page("LexProof", body)
+    body = ('<h1>Văn bản & dịch</h1><p class=lead>Đưa một văn bản mới qua cả quy trình: tải lên → tách điều khoản → dịch → '
+            'kiểm bằng Lean → duyệt từng norm → đưa vào thư viện.</p>%s') % msg
+    body += ("<div class=card><h2>Văn bản đã tải</h2><table><tr><th>Số hiệu</th><th>Tên</th><th>Loại</th><th>Tải lúc</th></tr>%s</table></div>"
+             % (rows or '<tr><td colspan=4 class=muted>Chưa có văn bản nào. Tải một văn bản ở dưới.</td></tr>'))
+    body += """<div class=card id=upload><h2>Tải văn bản mới</h2>
+<form method=post action=/upload enctype=multipart/form-data data-wait="Đang tách điều khoản…">
+<p><input type=file name=file accept=".pdf,.docx,.txt" required><br><span class="muted small">PDF có lớp chữ (bản Công báo), .docx hoặc .txt. PDF ảnh quét sẽ bị từ chối.</span></p>
+<div class=row><label>Số hiệu<input name=doc_id placeholder="ví dụ 52/2014/QH13" required></label>
+<label>Loại<select name=doc_type>%s</select></label>
+<label>Ngày hiệu lực<input name=effective type=date required></label></div>
+<div class=row><label style="flex:1">Tên văn bản<input name=title placeholder="ví dụ Luật Hôn nhân và gia đình" required></label></div>
+<p><button>Tải lên và tách điều khoản</button></p></form></div>""" % "".join('<option value=%s>%s</option>' % (k, v) for k, v in DOC_TYPES.items())
+    body += "<p class=small>Model dịch trên máy: %s</p>" % E(LM.status())
+    return page("Văn bản & dịch", body, active="/docs")
 
 
 def doc_page(slug):
@@ -597,7 +708,18 @@ def doc_page(slug):
         reps = sorted(f for f in os.listdir(runs) if f.endswith(".md") or f.startswith("da-duyet-"))
         if reps:
             body += "<h2>Báo cáo</h2><p>%s</p>" % " · ".join('<a href="/d/%s/report/%s">%s</a>' % (slug, E(r), E(r)) for r in reps)
-    return page(m["title"], body)
+    name_ = module_name(slug)
+    steps = [("1. Tách điều khoản", "%d điều" % len(seg["articles"]), True),
+             ("2. Dịch", "%d điều qua kiểm tra" % ok_count, ok_count > 0),
+             ("3. Kiểm bằng Lean", "bản nháp", os.path.isdir(os.path.join(doc_dir(slug), "runs"))),
+             ("4. Duyệt", "%d điều đã duyệt" % reviewed, reviewed > 0),
+             ("5. Vào thư viện", "xong" if os.path.exists(os.path.join(P.LAWS, name_ + ".lean")) else "chưa",
+              os.path.exists(os.path.join(P.LAWS, name_ + ".lean")))]
+    bar = "<div class=steps>%s</div>" % "".join('<div class="%s"><b>%s</b>%s</div>' % ("done" if ok else "", E(t), E(x))
+                                                for t, x, ok in steps)
+    i = body.find("</h1>") + len("</h1>")
+    body = '<p class=small><a href="/docs">← văn bản</a></p>' + body[:i] + bar + body[i:]
+    return page(m["title"], body, active="/docs")
 
 
 def article_page(slug, n, msg=""):
@@ -723,7 +845,7 @@ def parse_multipart(ctype, body):
     return form
 
 
-# ------------------------------------------------------------------ ask one situation (B1 on the web)
+# ------------------------------------------------------------------ ask one situation (B1 on the web, ADR-0040)
 
 ASK_MENUS = {}
 ASK_GLOSS = {"law44": "data/glossary/44-2019-QH14.json"}
@@ -744,59 +866,131 @@ def ask_glosses(mod):
     return {e["id"]: e["gloss"] for e in g["acts"] + g["atoms"]}
 
 
+def norm_words(mod):
+    """{module norm id: readout entry (sentence, quote, source)} for a module with a reading page; {} otherwise."""
+    name = ASK.all_modules()[mod].get("module")
+    if not name:
+        return {}
+    try:
+        d = RO.readout(name)
+    except (ValueError, RuntimeError):
+        return {}
+    out = {}
+    for n in d["norms"]:
+        out["Điều %d:%s" % (n["article"], n["id"])] = n
+        out[n["id"]] = n
+    return out
+
+
 def ask_home():
-    rows = "".join('<li><a href="/ask/%s">%s</a></li>' % (k, E(v["title"])) for k, v in sorted(ASK.all_modules().items()))
-    return page("Hỏi một tình huống", "<h1>Hỏi một tình huống</h1><p>Chọn hành vi và các sự kiện; công cụ trả lời bản mã hóa "
-                "nói gì (cấm, bắt buộc, được phép, xung đột, không norm nào áp dụng, không biết, ngoài phạm vi), kèm norm và "
-                "nguồn. Không dùng LLM. Kết quả là của <b>bản mã hóa</b>, không phải kết luận về luật.</p><ul>%s</ul>" % rows)
+    tiles = "".join('<a class=tile href="/ask/%s"><b>%s</b><span class=muted>Hỏi bằng lời hoặc chọn sự kiện</span></a>'
+                    % (k, E(v["title"])) for k, v in sorted(ASK.all_modules().items()))
+    return page("Hỏi tình huống", "<h1>Hỏi một tình huống</h1><p class=lead>Chọn văn bản. Bạn mô tả tình huống; công cụ cho biết "
+                "bản mã hóa của văn bản nói gì: cấm, bắt buộc, được phép, mâu thuẫn, không norm nào áp dụng, không biết hay "
+                "ngoài phạm vi, kèm điều khoản. <a href='/help'>Cách đọc kết quả</a></p><div class=grid>%s</div>" % tiles,
+                active="/ask")
 
 
-def ask_page(mod, act=None, q=None, result=None, proof=None, note="", question=""):
+def verdict_html(mod, act, out, gl):
+    res, sc, a = out["res"], out["res"]["scope"], out["res"]["answer"]
+    words = norm_words(mod)
+    h = ""
+    if sc["kind"] == "outOfScope":
+        why = sc.get("reason") or "Điều này không có norm nào trong bản mã hóa."
+        h += ('<div class="verdict v-out"><div class=big>NGOÀI PHẠM VI</div><p>Khoản <b>%s</b> không được mã hóa nên công cụ không '
+              'trả lời về nó. Lý do: %s</p><p class=small>Đây không phải câu trả lời về luật.</p></div>') % (E(sc["clause"]), E(why))
+    elif a["kind"] == "unknown":
+        miss = "".join("<li><b>%s</b> <span class=id>%s</span></li>" % (E(P.short(gl.get(m, m.replace("_", " ")))), E(m))
+                       for m in a["missing"])
+        hidden = "".join('<input type=hidden name="%s:%s" value="%s">' % (kind, E(k), E(v))
+                         for kind, bucket in (("s", out["q"]["situation"]), ("p", out["q"]["params"])) for k, v in bucket.items())
+        again = ('<form method=post action="/ask/%s" data-wait="Lean đang tính…"><input type=hidden name=act value="%s">%s'
+                 '<input type=hidden name=clause value="%s"><input type=hidden name=assume_normal value=1>'
+                 '<button>Dùng giá trị bình thường cho các sự kiện còn trống</button></form>') % (
+            mod, E(act), hidden, E(out["q"].get("clause") or "")) if mod == "law44" else ""
+        h += ('<div class="verdict v-unk"><div class=big>KHÔNG BIẾT</div><p>Các norm của hành vi này cần biết thêm %d sự kiện mà '
+              'bạn chưa chọn. Hệ thống không tự đoán. Chọn chúng ở bảng dưới, hoặc dùng giá trị bình thường.</p>%s'
+              '<details><summary>Các sự kiện còn thiếu</summary><ul class=fact>%s</ul></details></div>') % (len(a["missing"]), again, miss)
+    elif a["kind"] == "malformed":
+        h += '<div class="verdict v-unk"><div class=big>KHÔNG CHẠY ĐƯỢC</div><p>%s</p></div>' % E(a["why"])
+    else:
+        css, big, meaning = VERDICT[a["status"]]
+        h += '<div class="verdict v-%s"><div class=big>%s</div><p>%s</p></div>' % (css, big, meaning)
+        if res["applying"]:
+            items = []
+            for n in res["applying"]:
+                w = words.get(n["id"], {})
+                items.append("<li>%s <b>%s</b> <span class=muted>· %s</span>%s</li>" % (
+                    mod_badge(n["modality"]), E(w.get("sentence") or n["id"]), E(n["source"]),
+                    '<div class=law>«%s»</div>' % E(w["quote"]) if w.get("quote") else ""))
+            h += "<h3>Vì sao: các norm áp dụng</h3><ul>%s</ul>" % "".join(items)
+        if a["status"] == "noNormApplies":
+            entry = next(e for e in ask_menu(mod)["acts"] if e["act"] == act)
+            srcs = "; ".join(sorted({n["source"] for n in entry["norms"]}))
+            h += ('<div class=note><b>Phạm vi.</b> Với hành vi này, bản mã hóa chỉ gồm: %s. %s</div>' % (
+                E(srcs), "Khoản bạn hỏi («%s») nằm trong phần đã mã hóa." % E(sc["clause"]) if sc["kind"] == "inScope"
+                else "Bạn chưa nêu khoản; ghi khoản ở ô «Khoản đang hỏi» để kiểm phạm vi."))
+        elif sc["kind"] == "inScope":
+            h += "<p class=small>Phạm vi: khoản «%s» có trong phần đã mã hóa.</p>" % E(sc["clause"])
+    if sc["kind"] == "badClause":
+        h += "<div class=note>Không đọc được khoản «%s». Viết dạng «Điều 5 khoản 3» hoặc «Điều 5 khoản 3 điểm a».</div>" % E(sc["clause"])
+    if out["assumed"]:
+        h += ("<details><summary>Đã dùng %d giả định «giá trị bình thường» (không phải sự kiện bạn chọn)</summary><ul>%s</ul></details>"
+              % (len(out["assumed"]), "".join("<li>%s</li>" % E(x) for x in out["assumed"])))
+    if out.get("proof"):
+        h += '<p class="%s">🔒 %s</p>' % ("ok" if out.get("proof_ok") else "warn", E(out["proof"]))
+    h += "<details><summary>Câu trả lời đầy đủ dạng chữ</summary><pre>%s</pre></details>" % E(out["text"])
+    return '<div class=card><h2>Kết quả</h2>%s</div>' % h
+
+
+def ask_page(mod, act=None, q=None, outcome=None, extracted=None, question="", msg=""):
     mn = ask_menu(mod)
     gl = ask_glosses(mod)
-    body = '<p><a href="/ask">← các văn bản</a></p><h1>%s</h1><p class=muted>Trạng thái duyệt: %s</p>' % (
-        E(ASK.all_modules()[mod]["title"]), E(mn["status"]))
-    opts = "".join('<option value="%s"%s>%s</option>' % (E(e["act"]), " selected" if e["act"] == act else "",
-                                                          E(e["act"] + (" — " + gl[e["act"]] if e["act"] in gl else "")))
-                   for e in mn["acts"])
-    models = [m for m in LM.models() if not m.startswith("openrouter:")]
+    title = ASK.all_modules()[mod]["title"]
+    body = '<p class=small><a href="/ask">← các văn bản</a></p><h1>Hỏi một tình huống</h1>'
+    body += '<p class=lead>%s · <span class="badge b-ok">%s</span></p>%s' % (E(title), E(status_vi(mn["status"])), msg)
+    models = [m for m in LM.models()]
     if models:
-        body += ('<h2>Hỏi bằng lời</h2><form method=post action="/ask/%s/words"><textarea name=question rows=3 '
-                 'placeholder="Ví dụ: Em tôi 16 tuổi uống bia ở nhà vào tối thứ Bảy thì có vi phạm không?">%s</textarea>'
-                 '<p>Model: <select name=model>%s</select> <button>Đọc câu hỏi</button> <span class=muted>Model chỉ đọc câu hỏi '
-                 'thành hành vi và sự kiện để bạn kiểm; nó không trả lời. Mất khoảng 1–2 phút.</span></p></form>') % (
+        body += ('<div class=card><h2>① Mô tả tình huống bằng lời</h2><form method=post action="/ask/%s/words" '
+                 'data-wait="Model đang đọc câu hỏi (1–2 phút)…"><textarea name=question rows=3 placeholder="Ví dụ: Quán nhậu bán '
+                 'bia cho một học sinh 16 tuổi thì có vi phạm không?">%s</textarea><p>Model <select name=model>%s</select> '
+                 '<button>Đọc câu hỏi</button></p><p class="small muted">Model chỉ đổi câu hỏi thành hành vi và sự kiện để bạn kiểm ở '
+                 'bước ②. Nó không trả lời; câu trả lời do Lean tính.</p></form></div>') % (
             mod, E(question), "".join("<option>%s</option>" % E(m) for m in models))
     else:
-        body += "<p class=muted>Hỏi bằng lời cần model chạy trên máy: %s</p>" % E(LM.status())
-    body += '<h2>Hoặc chọn trực tiếp</h2><form method=get action="/ask/%s"><p>Hành vi: <select name=act>%s</select> <button>Chọn</button></p></form>' % (mod, opts)
-    body += note
+        body += "<div class=note>Hỏi bằng lời cần model chạy trên máy (Ollama). %s Bạn vẫn chọn trực tiếp được ở dưới.</div>" % E(LM.status())
+    if outcome:
+        body += verdict_html(mod, act, outcome, gl)
+    opts = "".join('<option value="%s"%s>%s</option>' % (E(e["act"]), " selected" if e["act"] == act else "",
+                                                          E(P.short(gl[e["act"]]) if e["act"] in gl else e["act"].replace("_", " ")))
+                   for e in mn["acts"])
+    body += ('<div class=card><h2>② Hành vi và sự kiện</h2><form method=get action="/ask/%s"><p>Hành vi: <select name=act style="max-width:560px">'
+             '<option value="">— chọn —</option>%s</select> <button class=ghost>Chọn</button></p></form>') % (mod, opts)
     entry = next((e for e in mn["acts"] if e["act"] == act), None)
     if entry is None:
-        return page("Hỏi", body)
+        return page("Hỏi: " + title, body + "</div>", active="/ask")
     q = q or {"situation": {}, "params": {}, "clause": ""}
-    if result:
-        body += "<h2>Kết quả</h2><div class=box>%s</div>" % "".join("<p>%s</p>" % E(x) for x in result.split("\n"))
-    if proof:
-        body += "<p class=ok>%s</p>" % E(proof)
-    body += ("<h2>Tình huống</h2><p>Norm của hành vi này: %s</p>" %
-             E("; ".join("%s (%s, %s)" % (n["id"], ASK.MOD[n["modality"]], n["source"]) for n in entry["norms"])))
+    ev = (extracted or {}).get("facts", {})
+    body += "<p class=small>Norm của hành vi này: %s</p>" % " ".join(
+        "%s <span class=muted>%s</span>" % (mod_badge(n["modality"]), E(n["source"])) for n in entry["norms"])
     rows = []
     for a in entry["atoms"]:
         bucket = q["situation"] if a["kind"] == "situation" else q["params"]
         sel = "".join('<option%s>%s</option>' % (" selected" if bucket.get(a["name"]) == lab else "", E(lab)) for lab in a["labels"])
-        rows.append('<tr><td><code>%s</code>%s</td><td>%s</td><td><select name="%s:%s"><option value="">(chưa chọn)</option>%s</select></td><td>%s</td></tr>'
-                    % (E(a["name"]), " <b>[khái niệm mở: bạn quyết]</b>" if a["kind"] == "parameter" else "",
-                       E(gl.get(a["name"], "")), "s" if a["kind"] == "situation" else "p", E(a["name"]), sel, E(a["source"])))
-    normal = ('<p><label><input type=checkbox name=assume_normal value=1> Sự kiện chưa chọn lấy giá trị «bình thường» của bộ ca '
-              '(mọi giả định dùng sẽ được in ra)</label></p>') if mod == "law44" else ""
-    body += ('<form method=post action="/ask/%s"><input type=hidden name=act value="%s"><table><tr><th>Sự kiện</th><th>Nghĩa</th>'
-             '<th>Giá trị</th><th>Nguồn</th></tr>%s</table>%s<p>Khoản đang hỏi (để kiểm phạm vi, có thể bỏ trống): '
-             '<input name=clause value="%s" placeholder="ví dụ Điều 5 khoản 2"></p>'
-             '<p><label><input type=checkbox name=proof value=1> Xuất chứng minh và cho Lean kernel kiểm</label></p>'
-             '<p><button>Hỏi</button></p></form>') % (mod, E(act), "".join(rows), normal, E(q.get("clause") or ""))
-    body += ("<p class=muted>Sự kiện để trống mà norm của hành vi cần đọc thì kết quả là «không biết»: hệ thống không tự "
-             "đoán. «Không norm nào áp dụng» không có nghĩa là hợp pháp.</p>")
-    return page("Hỏi: " + act, body)
+        read = ' <div class=ev>Qwen đọc: «%s»</div>' % E(ev[a["name"]]["evidence"]) if a["name"] in ev else ""
+        rows.append('<tr%s><td><b>%s</b>%s <div class=id>%s · %s</div>%s</td><td><select name="%s:%s"><option value="">'
+                    '(chưa chọn)</option>%s</select></td></tr>' % (
+                        " class=read" if a["name"] in ev else "", E(P.short(gl.get(a["name"], a["name"].replace("_", " ")))),
+                        ' <span class="badge b-unk">khái niệm mở: bạn quyết</span>' if a["kind"] == "parameter" else "",
+                        E(a["name"]), E(a["source"]), read, "s" if a["kind"] == "situation" else "p", E(a["name"]), sel))
+    normal = ('<p><label><input type=checkbox name=assume_normal value=1> Sự kiện để trống lấy <b>giá trị bình thường</b> '
+              '(người lớn, nơi bình thường, không lái xe…; mọi giả định dùng sẽ được ghi ra)</label></p>') if mod == "law44" else ""
+    body += ('<form method=post action="/ask/%s" data-wait="Lean đang tính…"><input type=hidden name=act value="%s">'
+             '<table class=fact><tr><th>Sự kiện</th><th>Giá trị</th></tr>%s</table>%s'
+             '<p><label>Khoản đang hỏi (không bắt buộc, để kiểm phạm vi)<br><input name=clause value="%s" placeholder="ví dụ Điều 5 khoản 2"></label></p>'
+             '<p><label><input type=checkbox name=proof value=1> Kèm chứng minh: cho Lean kernel kiểm câu trả lời (thêm vài giây)</label></p>'
+             '<p><button>Hỏi</button></p></form></div>') % (mod, E(act), "".join(rows), normal, E(q.get("clause") or ""))
+    return page("Hỏi: " + title, body, active="/ask")
 
 
 def ask_words(mod, form):
@@ -808,25 +1002,21 @@ def ask_words(mod, form):
     gl = ask_glosses(mod)
     ex = AW.extract(mn, question, gl, model=form.get("model") or "qwen3.5:9b")
     if ex["act"] is None:
-        note = ("<div class=box><p>Model không tìm được hành vi nào trong văn bản này khớp với câu hỏi. Hãy chọn trực tiếp "
-                "ở trên, hoặc hỏi lại rõ hơn.</p></div>")
-        return ask_page(mod, None, None, note=note, question=question)
-    items = "".join("<li><code>%s</code> = <b>%s</b> <span class=muted>(căn cứ: «%s»)</span></li>" % (
-        E(k), E(v["value"]), E(v["evidence"])) for k, v in ex["facts"].items())
-    dropped = ("<p class=warn>Model đưa giá trị cho %s nhưng căn cứ không có trong câu hỏi, nên đã bỏ (để trống).</p>"
-               % E(", ".join(ex["dropped"]))) if ex["dropped"] else ""
-    note = ("<div class=box><p><b>Model đọc câu hỏi như sau. Hãy kiểm rồi bấm «Hỏi» ở cuối trang.</b></p>"
-            "<p>Hành vi: <code>%s</code> <span class=muted>(căn cứ: «%s»%s)</span></p><ul>%s</ul>%s"
-            "<p class=muted>Sự kiện câu hỏi không nói thì để trống: kết quả sẽ là «không biết», trừ khi bạn tự chọn hoặc đánh "
-            "dấu «giá trị bình thường». Câu trả lời do bộ chạy ca của Lean tính, không phải do model.</p></div>") % (
-        E(ex["act"]), E(ex["act_evidence"]), "" if ex.get("act_grounded") else "; KHÔNG có trong câu hỏi",
-        items or "<li class=muted>(không có sự kiện nào câu hỏi nói rõ)</li>", dropped)
+        msg = ("<div class=note>Model không tìm được hành vi nào của văn bản này khớp với câu hỏi. Hãy chọn hành vi ở bước ②, "
+               "hoặc hỏi lại rõ hơn.</div>")
+        return ask_page(mod, None, None, question=question, msg=msg)
+    dropped = (" Model còn đưa giá trị cho %d sự kiện khác nhưng câu hỏi không nói tới, nên đã bỏ trống chúng." % len(ex["dropped"])
+               if ex["dropped"] else "")
+    msg = ("<div class=info><b>Model đọc câu hỏi như sau.</b> Hành vi: <b>%s</b> <span class=small>(căn cứ «%s»%s)</span>; "
+           "%d sự kiện có căn cứ trong câu hỏi (tô xanh ở bảng dưới).%s Hãy kiểm, sửa nếu cần, rồi bấm <b>Hỏi</b>.</div>") % (
+        E(P.short(gl.get(ex["act"], ex["act"]))), E(ex["act_evidence"]), "" if ex.get("act_grounded") else "; KHÔNG có trong câu hỏi",
+        len(ex["facts"]), dropped)
     q = {"situation": {}, "params": {}, "clause": ""}
     entry = next(e for e in mn["acts"] if e["act"] == ex["act"])
     kinds = {a["name"]: a["kind"] for a in entry["atoms"]}
     for k, v in ex["facts"].items():
         (q["situation"] if kinds.get(k) == "situation" else q["params"])[k] = v["value"]
-    return ask_page(mod, ex["act"], q, note=note, question=question)
+    return ask_page(mod, ex["act"], q, extracted=ex, question=question, msg=msg)
 
 
 def ask_post(mod, form):
@@ -835,34 +1025,29 @@ def ask_post(mod, form):
     entry = next((e for e in mn["acts"] if e["act"] == act), None)
     if entry is None:
         raise ValueError("không có hành vi «%s»" % act)
-    q = {"id": "Q", "act": act, "clause": (form.get("clause") or "").strip() or None,
-         "situation": {k[2:]: v for k, v in form.items() if k.startswith("s:") and v},
-         "params": {k[2:]: v for k, v in form.items() if k.startswith("p:") and v}}
+    chosen = {"id": "Q", "act": act, "clause": (form.get("clause") or "").strip() or None,
+              "situation": {k[2:]: v for k, v in form.items() if k.startswith("s:") and v},
+              "params": {k[2:]: v for k, v in form.items() if k.startswith("p:") and v}}
+    q = json.loads(json.dumps(chosen))
     assumed = ASK.assume_normal(mod, entry, q) if form.get("assume_normal") and mod == "law44" else []
     res = ASK.ask_many(mod, [q])[0]
     text = ASK.render(mod, mn, q, res)
     if assumed:
         text += "\nGIẢ ĐỊNH ĐÃ DÙNG (không phải sự kiện bạn chọn): " + "; ".join(assumed)
-    proof = None
+    out = {"res": res, "text": text, "assumed": assumed, "proof": None, "proof_ok": False, "q": chosen}
     if form.get("proof"):
         if res["answer"]["kind"] != "status" or res["scope"]["kind"] == "outOfScope":
-            proof = "Không xuất chứng minh: chỉ làm được khi có kết quả trong phạm vi (không phải «không biết» hay «ngoài phạm vi»)."
+            out["proof"] = "Không xuất chứng minh: chỉ làm được khi có kết quả trong phạm vi (không phải «không biết» hay «ngoài phạm vi»)."
         else:
             path = os.path.join(ASK.WORK, "proof-%s.lean" % datetime.datetime.now().strftime("%Y%m%d-%H%M%S"))
             ax = ASK.proof(mod, q, res["answer"]["status"], path)
-            proof = "Lean kernel đã kiểm tệp %s. %s" % (rel(path), ax)
-    if assumed:   # the form shows what the user chose, not the filled defaults
-        for kv in assumed:
-            k = kv.split(" = ", 1)[0]
-            q["situation"].pop(k, None)
-            q["params"].pop(k, None)
-    return ask_page(mod, act, q, text, proof)
+            out["proof"] = "Lean kernel đã kiểm chứng minh của câu trả lời này (tệp %s). %s" % (rel(path), ax)
+            out["proof_ok"] = True
+    chosen["clause"] = chosen["clause"] or ""
+    return ask_page(mod, act, chosen, outcome=out)
 
 
 # ------------------------------------------------------------------ read what the kernel checked (readout.py)
-
-MOD_WORDS = {"prohibition": "CẤM", "obligation": "BẮT BUỘC", "permission": "ĐƯỢC PHÉP"}
-
 
 def readable_modules():
     """{module name: ask key} for the modules that have a reading page."""
@@ -870,53 +1055,74 @@ def readable_modules():
 
 
 def read_home():
-    rows = "".join('<li><a href="/read/%s">%s</a></li>' % (E(m), E(ASK.all_modules()[k]["title"])) for m, k in sorted(readable_modules().items()))
-    return page("Đọc kết quả", "<h1>Đọc kết quả đã kiểm bằng Lean</h1><p>Các văn bản đã dịch, đã duyệt và đã đưa vào thư viện. "
-                "Mỗi trang cho biết bản mã hóa nói gì, kernel đã kiểm được điều gì, và phần nào chưa mã hóa.</p><ul>%s</ul>" % rows)
+    tiles = "".join('<a class=tile href="/read/%s"><b>%s</b><span class=muted>Kết luận, định lý kernel đã kiểm, từng điều bằng lời</span></a>'
+                    % (E(m), E(ASK.all_modules()[k]["title"])) for m, k in sorted(readable_modules().items()))
+    return page("Đọc kết quả", "<h1>Đọc kết quả đã kiểm bằng Lean</h1><p class=lead>Các văn bản đã dịch, đã có người duyệt và đã "
+                "vào thư viện. Mỗi trang cho biết bản mã hóa nói gì, kernel đã chứng minh điều gì, và phần nào chưa mã hóa.</p>"
+                "<div class=grid>%s</div>" % (tiles or "<p class=muted>Chưa có văn bản nào.</p>"), active="/read")
 
 
 def read_page(name, article=None):
     d = RO.readout(name)
     key = readable_modules()[name]
-    body = '<p><a href="/read">← các văn bản</a> · <a href="/ask/%s">Hỏi một tình huống trên văn bản này</a></p>' % E(key)
-    body += "<h1>%s</h1>" % E(ASK.all_modules()[key]["title"])
-    body += '<div class=banner><b>%s</b><br>Mọi điều dưới đây là về <b>bản mã hóa</b> của văn bản: kernel kiểm đúng các norm này, ' \
-            'còn việc norm có đúng nghĩa luật hay không chỉ dựa vào người duyệt.</div>' % E(d["status"])
+    title = ASK.all_modules()[key]["title"]
+    body = '<p class=small><a href="/read">← các văn bản</a></p><h1>%s</h1>' % E(title)
+    body += '<p class=lead><span class="badge b-ok">%s</span> · <a href="/ask/%s">Hỏi một tình huống trên văn bản này →</a></p>' % (
+        E(status_vi(d["status"])), E(key))
     if d["gate"]:
-        body += "<p class=bad>Cổng duyệt có phát hiện: %s</p>" % E("; ".join(d["gate"]))
+        body += "<div class=note><b>Cổng duyệt có phát hiện:</b> %s</div>" % E("; ".join(d["gate"]))
+    head = " ".join(d["headline"])
+    if "consistentOn" in head:
+        v = ('<div class="verdict v-per"><div class=big>Không tìm thấy mâu thuẫn</div><p>Trên phần đã mã hóa, không có hai norm '
+             'khắc nhau cùng áp dụng cho một tình huống. Kernel kiểm trên <b>mọi</b> tình huống có thể, không phải vài ví dụ.</p></div>')
+    elif "conflict" in head.lower():
+        v = '<div class="verdict v-clash"><div class=big>Có mâu thuẫn</div><p>%s</p></div>' % E(head)
+    else:
+        v = '<div class="verdict v-unk"><div class=big>Chưa kết luận được</div><p>%s</p></div>' % E(head)
     acts = [l for l in d["report"] if l.startswith("  · ")]
     clash = [l for l in acts if l.endswith("có cặp khắc nhau: có")]
-    body += "<h2>Kết luận</h2><p>%s</p>" % "<br>".join(E(l) for l in d["headline"])
-    body += ("<p class=warn>Độ rỗng: trong %d hành vi, chỉ %d hành vi có cả norm cấm lẫn norm được phép hoặc bắt buộc, tức là chỉ "
-             "ở đó hai norm <i>có thể</i> khắc nhau. Với %d hành vi còn lại, «nhất quán» đúng mà không phụ thuộc điều kiện nào.</p>"
-             % (len(acts), len(clash), len(acts) - len(clash)))
-    rows = []
-    for t in d["theorems"]:
-        ax = "chưa đọc được" if t["axioms"] is None else (", ".join(t["axioms"]) or "không dùng tiên đề nào")
-        rows.append("<tr><td><code>%s</code></td><td>%s<details><summary>phát biểu</summary><pre>%s</pre></details></td><td class=%s>%s</td></tr>"
-                    % (E(t["name"]), E(t["meaning"]) or '<span class=muted>(xem phát biểu)</span>', E(t["statement"]),
-                       "ok" if t["allowed"] else "bad", E(ax)))
-    body += ("<h2>Kernel đã kiểm</h2><p>Mỗi định lý dưới đây được Lean kernel kiểm khi build. Cột cuối là các tiên đề nó dùng "
-             "(chỉ được phép: propext, Classical.choice, Quot.sound; không sorry, không native_decide).</p>"
-             "<table><tr><th>Định lý</th><th>Nghĩa</th><th>Tiên đề</th></tr>%s</table>") % "".join(rows)
+    n_ok = sum(1 for n in d["norms"] if n["accepted"])
     arts = sorted({n["article"] for n in d["norms"]} | {RO.article_of(x["clause"]) for x in d["not_encoded"]})
-    links = " · ".join('<a href="/read/%s?article=%d">Điều %d</a>' % (E(name), a, a) for a in arts)
-    body += "<h2>Từng điều</h2><p>%s · <a href=\"/read/%s\">tất cả</a></p>" % (links, E(name))
-    show = [a for a in arts if article in (None, str(a))]
-    for a in show:
+    thm_ok = all(t["allowed"] for t in d["theorems"])
+    body += v + '<div class=grid>'
+    body += '<div class=card><h2>%d norm</h2><span class=muted>từ %d điều đã mã hóa; %d khoản để ngoài (có lý do)</span></div>' % (
+        n_ok, len({n["article"] for n in d["norms"]}), len(d["not_encoded"]))
+    body += '<div class=card><h2>%d định lý</h2><span class="%s">%s</span></div>' % (
+        len(d["theorems"]), "ok" if thm_ok else "bad",
+        "kernel đã kiểm; chỉ dùng 3 tiên đề chuẩn của Lean" if thm_ok else "có định lý dùng tiên đề ngoài danh sách cho phép")
+    body += ('<div class=card><h2>%d / %d hành vi</h2><span class=warn>có thể xung đột (vừa có norm cấm vừa có norm cho phép hay '
+             'bắt buộc). Với %d hành vi còn lại, «không mâu thuẫn» đúng sẵn, không phụ thuộc điều kiện.</span></div>') % (
+        len(clash), len(acts), len(acts) - len(clash))
+    body += "</div>"
+    chips = "".join('<a class="%s" href="/read/%s?article=%d">Điều %d</a>' % ("on" if article == str(a) else "", E(name), a, a)
+                    for a in arts)
+    body += '<div class=card><h2>Từng điều</h2><div class=chips><a class="%s" href="/read/%s">Tất cả</a>%s</div>' % (
+        "on" if article is None else "", E(name), chips)
+    for a in [x for x in arts if article in (None, str(x))]:
         ns = [n for n in d["norms"] if n["article"] == a]
         ne = [x for x in d["not_encoded"] if RO.article_of(x["clause"]) == a]
         body += "<h3>Điều %d</h3>" % a
         if ns:
-            body += "<table><tr><th>Khoản</th><th>Bản mã hóa nói</th><th>Chữ luật</th></tr>%s</table>" % "".join(
-                "<tr><td>%s</td><td>%s%s</td><td class=muted>«%s»</td></tr>" % (
-                    E(n["source"]), E(n["sentence"]),
-                    "" if n["accepted"] else " <span class=bad>[người duyệt BÁC: %s]</span>" % E(n["reason"]), E(n["quote"]))
-                for n in ns)
+            body += "<table>%s</table>" % "".join(
+                "<tr><td style='width:110px'>%s</td><td><b>%s</b>%s<div class=law>%s: «%s»</div></td></tr>" % (
+                    mod_badge(n["modality"]), E(n["sentence"]),
+                    "" if n["accepted"] else ' <span class="badge b-pro">người duyệt bác: %s</span>' % E(n["reason"]),
+                    E(n["source"]), E(n["quote"])) for n in ns)
         for x in ne:
-            body += "<p class=muted>Không mã hóa <b>%s</b>: %s</p>" % (E(x["clause"]), E(x["reason"]))
-    body += "<details><summary>Báo cáo đầy đủ của Lean (analyzeReport)</summary><pre>%s</pre></details>" % E("\n".join(d["report"]))
-    return page("Đọc: " + name, body)
+            body += '<p class=small><span class="badge b-none">không mã hóa</span> <b>%s</b>: %s</p>' % (E(x["clause"]), E(x["reason"]))
+    body += "</div>"
+    rows = []
+    for t in d["theorems"]:
+        ax = "chưa đọc được" if t["axioms"] is None else (", ".join(t["axioms"]) or "không dùng tiên đề nào")
+        rows.append("<tr><td><code>%s</code></td><td>%s<details><summary>phát biểu Lean</summary><pre>%s</pre></details></td>"
+                    "<td class=%s>%s</td></tr>" % (E(t["name"]), E(t["meaning"]) or '<span class=muted>(xem phát biểu)</span>',
+                                                  E(t["statement"]), "ok" if t["allowed"] else "bad", E(ax)))
+    body += ("<div class=card><h2>Kernel đã chứng minh</h2><p class=muted>Mỗi định lý được Lean kernel kiểm khi build. Chỉ được "
+             "dùng các tiên đề chuẩn propext, Classical.choice, Quot.sound; không sorry, không native_decide.</p>"
+             "<table><tr><th>Định lý</th><th>Nghĩa</th><th>Tiên đề</th></tr>%s</table>"
+             "<details><summary>Báo cáo đầy đủ của Lean (analyzeReport)</summary><pre>%s</pre></details></div>") % (
+        "".join(rows), E("\n".join(d["report"])))
+    return page("Đọc: " + name, body, active="/read")
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -962,6 +1168,10 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_html(home_page())
         if p == "/ask":
             return self.send_html(ask_home())
+        if p == "/docs":
+            return self.send_html(docs_page())
+        if p == "/help":
+            return self.send_html(help_page())
         m = re.match(r"^/ask/([\w-]+)$", p)
         if m and m.group(1) in ASK.all_modules():
             return self.send_html(ask_page(m.group(1), q.get("act", [None])[0]))
@@ -1022,7 +1232,7 @@ class Handler(BaseHTTPRequestHandler):
             try:
                 slug = create_doc(self.form())
             except ValueError as e:
-                return self.send_html(home_page('<p class=bad>Không nhận tệp: %s</p>' % E(str(e))), 400)
+                return self.send_html(docs_page('<div class=note>Không nhận tệp: %s</div>' % E(str(e))), 400)
             return self.redirect("/d/%s" % slug)
         m = re.match(r"^/d/([\w-]+)/a/(\d+)/(paste|model)$", p)
         if m and os.path.isdir(doc_dir(m.group(1))):
@@ -1060,6 +1270,14 @@ def main(argv=None):
     sys.stdout.reconfigure(encoding="utf-8")
     os.makedirs(WORK, exist_ok=True)
     srv = ThreadingHTTPServer(("127.0.0.1", a.port), Handler)
+
+    def warm():   # the reading data needs one Lean run per module (about 25 s): do it before the first visitor asks
+        for name in readable_modules():
+            try:
+                RO.readout(name)
+            except Exception:   # noqa: BLE001 - shown on the page when it is opened
+                pass
+    threading.Thread(target=warm, daemon=True).start()
     print("LexProof web: http://127.0.0.1:%d (Ctrl+C để dừng)" % a.port)
     try:
         srv.serve_forever()

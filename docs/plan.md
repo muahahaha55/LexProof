@@ -96,6 +96,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 
 ## Nhật ký
 
+- 2026-12-11: giao diện web làm lại cho dễ đọc (thanh điều hướng, kết quả bằng thẻ màu, «Vì sao» bằng câu đọc lại, nút dùng giá trị bình thường, trang «Cách đọc kết quả», thanh bước cho văn bản mới). Hướng dẫn cài cho người khác: `docs/huong-dan-cai-dat.md` (cách A: tự cài trên máy họ).
 - 2026-12-11: W2 lần 7 (lược đồ v4 đóng): qua `check` 9 → 15/15, giống 24 → 26/77, 103 phút. Lỗi còn lại là cách đọc (cấm thành bắt buộc; Điều 19 gộp điều kiện), không còn lỗi hình thức.
 - 2026-12-10: ADR-0040 (người phụ trách dự án chọn): web có trang đọc kết quả `/read` và hỏi bằng lời qua Qwen3.5-9B; model chỉ đổi câu hỏi thành sự kiện, câu trả lời tất định do kernel tính. CLAUDE.md đổi câu «chatbot sau Level 2».
 - 2026-12-10: W2: quy tắc v2 (atom tham số dùng `param`); `localmodel` gọi được OpenRouter (key từ biến môi trường, `data_collection: deny`, ghi chi phí, `--max-usd`); lần 6+ (API) ghi trước trong README. Chờ key.
