@@ -56,6 +56,8 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 | B3 | Điểm mù tên hành vi: danh mục hành vi (D49) và đề xuất cạnh kéo theo cho mọi cặp hành vi gần nghĩa; đo lại trên mutant M7a, M7b | số mutant M7 bị bắt trước/sau, có cạnh chờ duyệt | ✅ 2026-12-10: `pipeline/acts.py`: danh mục act, cảnh báo «lần đầu dùng act ở khoản» (in trên phiếu duyệt norm), cặp gần nghĩa và cạnh của chúng. Đo lại post-hoc (`docs/mutation-posthoc-acts.md`): M7a 3 → 14/18, M7b 0 → 18/18 có cảnh báo; 0 cảnh báo ở đối chứng lành và trên mọi bản dịch đã duyệt. Cạnh chờ duyệt: 11 của Luật 44, 18 mới cho 91/2025/QH15 (`docs/review/duyet-canh-keo-theo-91-2025-QH15.md`) |
 | B4 | Dịch ngược tiếng Việt từ norm để người duyệt đối chiếu (FR5, G2.2 đang Open) | phiếu duyệt in câu dịch ngược cạnh chữ luật | ✅ 2026-12-10: mục «1a. Đọc lại từng norm bằng lời» trên phiếu duyệt (`promote.sentence`, tất định, dùng giải thích của bảng thuật ngữ); 2 test |
 | B5 | Cổng duyệt cưỡng chế (G2.1): `promote` từ chối norm không có phiếu đã duyệt khớp sha256 | test chứng tỏ bản chưa duyệt bị từ chối | ✅ 2026-12-10: `pipeline/gate.py` (chạy trong CI qua test); 16 module ghi «đã duyệt» đều đạt; 3 test (module tự ghi «đã duyệt» không có phiếu, bản dịch đổi, người duyệt khác: đều bị từ chối) |
+| B7 | Văn bản thứ ba cho Level 1: Nghị định 105/2017/NĐ-CP (kinh doanh rượu; khác loại văn bản, có quyền và điều kiện cấp phép; là D4 của cụm Level 2 nên Level 2 dùng lại) | bảng thuật ngữ duyệt, dịch, duyệt norm, chạy | 🟡 2026-12-11: đã tách (`data/segmented/105-2017-ND-CP.json`, S1–S5 đạt), bảng thuật ngữ nháp 26 act, 47 atom (`docs/review/duyet-bang-thuat-ngu-105-2017-ND-CP.md`), chờ Phong sau văn bản 2 |
+| B8 | Bộ «mâu thuẫn đã biết» (`docs/known-defects.md`): mâu thuẫn trong một văn bản đã được công bố, phân loại D/R/S/X/N, đo tỉ lệ LexProof tìm lại | ≥ 10 ứng viên đã kiểm nguồn, các ứng viên D/R/S đã mã hóa và chạy | 🟡 2026-12-11: lượt tìm đầu 3 ứng viên (đều loại N); cần người học luật tìm có hệ thống |
 | B6 | ADR-0038 (sửa (b), (c)): làm sau B2, khi có xung đột thật để sửa | — | ⏸ P8 |
 
 ## Người phụ trách dự án
@@ -96,6 +98,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 
 ## Nhật ký
 
+- 2026-12-11: chốt văn bản thứ ba cho Level 1: Nghị định 105/2017/NĐ-CP (B7); mở bộ «mâu thuẫn đã biết» (B8) làm phép đo độc lập.
 - 2026-12-11: giao diện web làm lại cho dễ đọc (thanh điều hướng, kết quả bằng thẻ màu, «Vì sao» bằng câu đọc lại, nút dùng giá trị bình thường, trang «Cách đọc kết quả», thanh bước cho văn bản mới). Hướng dẫn cài cho người khác: `docs/huong-dan-cai-dat.md` (cách A: tự cài trên máy họ).
 - 2026-12-11: W2 lần 7 (lược đồ v4 đóng): qua `check` 9 → 15/15, giống 24 → 26/77, 103 phút. Lỗi còn lại là cách đọc (cấm thành bắt buộc; Điều 19 gộp điều kiện), không còn lỗi hình thức.
 - 2026-12-10: ADR-0040 (người phụ trách dự án chọn): web có trang đọc kết quả `/read` và hỏi bằng lời qua Qwen3.5-9B; model chỉ đổi câu hỏi thành sự kiện, câu trả lời tất định do kernel tính. CLAUDE.md đổi câu «chatbot sau Level 2».

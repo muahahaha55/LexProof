@@ -20,7 +20,8 @@ import re
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-SEGMENTED = {"44/2019/QH14": "data/segmented/44-2019-QH14.json", "91/2025/QH15": "data/segmented/91-2025-QH15.json"}
+SEGMENTED = {"44/2019/QH14": "data/segmented/44-2019-QH14.json", "91/2025/QH15": "data/segmented/91-2025-QH15.json",
+             "105/2017/NĐ-CP": "data/segmented/105-2017-ND-CP.json"}
 MODALITIES = {"prohibition": ".prohibition", "obligation": ".obligation", "permission": ".permission"}
 DOC_TYPES = {"law": ".law", "decree": ".decree", "circular": ".circular", "decision": ".decision"}
 
@@ -112,7 +113,8 @@ RULES = """1. Chỉ trả về MỘT khối JSON đúng lược đồ trên. Kh�
     nó thế nào (ví dụ: được phép làm việc đó khi đủ mọi điểm, hay bắt buộc phải có từng điểm), vì người duyệt cần thấy lựa chọn này."""
 
 # Glossary mode (ADR-0027 step 2): acts and atoms come from the per-document glossary; new terms are proposals.
-GLOSSARY = {"44/2019/QH14": "data/glossary/44-2019-QH14.json", "91/2025/QH15": "data/glossary/91-2025-QH15.json"}
+GLOSSARY = {"44/2019/QH14": "data/glossary/44-2019-QH14.json", "91/2025/QH15": "data/glossary/91-2025-QH15.json",
+            "105/2017/NĐ-CP": "data/glossary/105-2017-ND-CP.json"}
 
 SCHEMA_G = """{
   "doc_id": "44/2019/QH14", "doc_type": "law", "effective": "YYYY-MM-DD", "article": @N@,

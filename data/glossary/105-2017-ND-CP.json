@@ -1,0 +1,883 @@
+{
+ "doc_id": "105/2017/NĐ-CP",
+ "note": "Bảng hạt giống do AI (Claude) soạn ngày 2026-12-11 từ chữ nghị định (bản Công báo 2017), CHƯA DUYỆT. Level 1 đọc văn bản như khi ban hành; các văn bản sửa (Nghị định 17/2020/NĐ-CP) và tạm ngừng (Nghị quyết 66.18) là việc của Level 2. Chỉ gồm các khoản nhiều khả năng mang norm (Điều 4–18, 26, 27, 30–33); hồ sơ, thẩm quyền, thủ tục, trách nhiệm cơ quan nhà nước (Điều 19–25, 28, 29, 34–41) dự kiến để ngoài. Thời hạn (ngày, tháng) chưa mã hóa.",
+ "acts": [
+  {
+   "id": "kinh_doanh_ruou",
+   "gloss": "kinh doanh rượu nói chung (Điều 1 khoản 1: sản xuất, nhập khẩu, phân phối, bán buôn, bán lẻ, bán tiêu dùng tại chỗ). Dùng khi khoản nói «kinh doanh rượu» chung",
+   "sources": [
+    "Điều 4",
+    "Điều 7 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "san_xuat_ruou_cong_nghiep",
+   "gloss": "sản xuất rượu công nghiệp (trên dây chuyền máy móc, Điều 3 khoản 2)",
+   "sources": [
+    "Điều 4",
+    "Điều 8"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "san_xuat_ruou_thu_cong_kinh_doanh",
+   "gloss": "sản xuất rượu thủ công nhằm mục đích kinh doanh",
+   "sources": [
+    "Điều 4",
+    "Điều 9"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "san_xuat_ruou_thu_cong_ban_che_bien_lai",
+   "gloss": "sản xuất rượu thủ công để bán cho doanh nghiệp có Giấy phép sản xuất rượu công nghiệp để chế biến lại",
+   "sources": [
+    "Điều 4",
+    "Điều 10 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "phan_phoi_ruou",
+   "gloss": "phân phối rượu",
+   "sources": [
+    "Điều 4",
+    "Điều 11"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ban_buon_ruou",
+   "gloss": "bán buôn rượu",
+   "sources": [
+    "Điều 4",
+    "Điều 12"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ban_le_ruou",
+   "gloss": "bán lẻ rượu",
+   "sources": [
+    "Điều 4",
+    "Điều 13",
+    "Điều 15 khoản 2",
+    "Điều 16 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ban_ruou_tieu_dung_tai_cho",
+   "gloss": "bán rượu tiêu dùng tại chỗ (bán trực tiếp cho người mua để tiêu dùng tại địa điểm bán, Điều 3 khoản 5)",
+   "sources": [
+    "Điều 4",
+    "Điều 14",
+    "Điều 15 khoản 2",
+    "Điều 16 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ban_ruou",
+   "gloss": "bán rượu cho một người mua cụ thể (người mua và cách bán là atom); dùng cho các khoản nói ai được bán cho ai",
+   "sources": [
+    "Điều 7 khoản 5",
+    "Điều 15 khoản 1",
+    "Điều 16 khoản 1",
+    "Điều 17 khoản 4",
+    "Điều 18 khoản 2 điểm b",
+    "Điều 30 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "mua_ruou",
+   "gloss": "mua rượu (người bán là atom)",
+   "sources": [
+    "Điều 15 khoản 3",
+    "Điều 15 khoản 4",
+    "Điều 18 khoản 1 điểm a",
+    "Điều 18 khoản 3 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nhap_khau_ruou",
+   "gloss": "nhập khẩu rượu (rượu thành phẩm hay bán thành phẩm là atom)",
+   "sources": [
+    "Điều 18 khoản 2 điểm a",
+    "Điều 30 khoản 1",
+    "Điều 30 khoản 2",
+    "Điều 31"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "luu_thong_ruou",
+   "gloss": "đưa rượu ra lưu thông trên thị trường (trưng bày, mua, bán, lưu thông, tiêu thụ)",
+   "sources": [
+    "Điều 5 khoản 1",
+    "Điều 7 khoản 4",
+    "Điều 31"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cong_bo_hop_quy_hoac_phu_hop_attp",
+   "gloss": "công bố hợp quy (rượu đã có quy chuẩn kỹ thuật) hoặc công bố phù hợp quy định an toàn thực phẩm (chưa có quy chuẩn), và đăng ký bản công bố với cơ quan có thẩm quyền",
+   "sources": [
+    "Điều 5 khoản 1",
+    "Điều 5 khoản 2",
+    "Điều 17 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dan_tem_ghi_nhan_ruou",
+   "gloss": "dán tem và ghi nhãn hàng hóa rượu",
+   "sources": [
+    "Điều 6 khoản 1",
+    "Điều 17 khoản 1",
+    "Điều 30 khoản 3 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "su_dung_nguyen_lieu_san_xuat_ruou",
+   "gloss": "dùng cồn, nguyên liệu để sản xuất, pha chế rượu (loại nguyên liệu là atom)",
+   "sources": [
+    "Điều 7 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cho_thue_muon_giay_phep",
+   "gloss": "cho thuê, cho mượn Giấy phép kinh doanh rượu",
+   "sources": [
+    "Điều 7 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "quang_cao_khuyen_mai_ruou",
+   "gloss": "quảng cáo, khuyến mại rượu",
+   "sources": [
+    "Điều 7 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dang_ky_san_xuat_thu_cong_voi_ubnd_xa",
+   "gloss": "đăng ký sản xuất rượu thủ công với Ủy ban nhân dân cấp xã",
+   "sources": [
+    "Điều 4",
+    "Điều 17 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lam_thu_tuc_cap_phep_thu_cong_kinh_doanh",
+   "gloss": "làm thủ tục cấp Giấy phép sản xuất rượu thủ công nhằm mục đích kinh doanh",
+   "sources": [
+    "Điều 10 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "xuat_trinh_hop_dong_khi_kiem_tra",
+   "gloss": "xuất trình hợp đồng mua bán rượu với doanh nghiệp có giấy phép sản xuất công nghiệp khi bị kiểm tra trong lúc vận chuyển",
+   "sources": [
+    "Điều 17 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "niem_yet_ban_sao_giay_phep",
+   "gloss": "niêm yết bản sao hợp lệ giấy phép tại các địa điểm bán rượu",
+   "sources": [
+    "Điều 18 khoản 1 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "bao_cao_tinh_hinh_kinh_doanh_ruou",
+   "gloss": "gửi báo cáo tình hình sản xuất, kinh doanh rượu hằng năm (thời hạn trước 20/01 chưa mã hóa)",
+   "sources": [
+    "Điều 15 khoản 6",
+    "Điều 16 khoản 4",
+    "Điều 18 khoản 1 điểm c",
+    "Điều 32 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nop_ho_so_sua_doi_giay_phep",
+   "gloss": "gửi hồ sơ đề nghị cấp sửa đổi, bổ sung giấy phép",
+   "sources": [
+    "Điều 26 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nop_ho_so_cap_lai_giay_phep",
+   "gloss": "nộp hồ sơ đề nghị cấp lại giấy phép do hết hạn (trước khi hết hạn 30 ngày; thời hạn chưa mã hóa)",
+   "sources": [
+    "Điều 27 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nop_lai_giay_phep_bi_thu_hoi",
+   "gloss": "nộp bản gốc giấy phép cho cơ quan đã ra quyết định thu hồi (trong 05 ngày làm việc; thời hạn chưa mã hóa)",
+   "sources": [
+    "Điều 33 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thu_hoi_giay_phep",
+   "gloss": "cơ quan cấp phép thu hồi giấy phép",
+   "sources": [
+    "Điều 33 khoản 1",
+    "Điều 33 khoản 2"
+   ],
+   "status": "proposed"
+  }
+ ],
+ "atoms": [
+  {
+   "id": "loai_chu_the",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "doanh nghiệp",
+     "source": "Điều 8 khoản 1"
+    },
+    {
+     "label": "hợp tác xã, liên hiệp hợp tác xã",
+     "source": "Điều 9 khoản 1"
+    },
+    {
+     "label": "hộ kinh doanh",
+     "source": "Điều 9 khoản 1"
+    },
+    {
+     "label": "tổ chức, cá nhân khác",
+     "note": "phần bù: không thuộc ba loại trên (ví dụ cá nhân không đăng ký kinh doanh)"
+    }
+   ],
+   "gloss": "loại tổ chức của người thực hiện",
+   "sources": [
+    "Điều 8 khoản 1",
+    "Điều 9 khoản 1",
+    "Điều 13 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "duoc_thanh_lap_theo_phap_luat",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "tổ chức được thành lập theo quy định của pháp luật",
+   "sources": [
+    "Điều 8 khoản 1",
+    "Điều 9 khoản 1",
+    "Điều 11 khoản 1",
+    "Điều 12 khoản 1",
+    "Điều 13 khoản 1",
+    "Điều 14 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_giay_phep_san_xuat_cong_nghiep",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có Giấy phép sản xuất rượu công nghiệp",
+   "sources": [
+    "Điều 4",
+    "Điều 10 khoản 1",
+    "Điều 30 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_giay_phep_san_xuat_thu_cong_kinh_doanh",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có Giấy phép sản xuất rượu thủ công nhằm mục đích kinh doanh",
+   "sources": [
+    "Điều 4",
+    "Điều 14 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_giay_phep_phan_phoi",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có Giấy phép phân phối rượu",
+   "sources": [
+    "Điều 4",
+    "Điều 30 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_giay_phep_ban_buon",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có Giấy phép bán buôn rượu",
+   "sources": [
+    "Điều 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_giay_phep_ban_le",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có Giấy phép bán lẻ rượu",
+   "sources": [
+    "Điều 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_giay_phep_ban_tieu_dung_tai_cho",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có Giấy phép bán rượu tiêu dùng tại chỗ",
+   "sources": [
+    "Điều 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dung_noi_dung_giay_phep",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "việc kinh doanh đúng với nội dung ghi trong giấy phép (địa bàn, loại rượu, nhà cung cấp…)",
+   "sources": [
+    "Điều 7 khoản 1",
+    "Điều 18 khoản 1 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "da_dang_ky_voi_ubnd_xa",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "đã đăng ký sản xuất rượu thủ công với Ủy ban nhân dân cấp xã",
+   "sources": [
+    "Điều 4",
+    "Điều 17 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nguoi_mua",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "thương nhân có giấy phép phân phối, bán buôn, bán lẻ hoặc bán tiêu dùng tại chỗ",
+     "source": "Điều 15 khoản 1"
+    },
+    {
+     "label": "thương nhân mua rượu để xuất khẩu",
+     "source": "Điều 15 khoản 1"
+    },
+    {
+     "label": "doanh nghiệp có Giấy phép sản xuất rượu công nghiệp",
+     "source": "Điều 30 khoản 1"
+    },
+    {
+     "label": "người tiêu dùng mua trực tiếp",
+     "source": "Điều 18 khoản 4 điểm b"
+    },
+    {
+     "label": "tổ chức, cá nhân khác",
+     "note": "phần bù: người mua không thuộc các loại trên"
+    }
+   ],
+   "gloss": "người mua rượu",
+   "sources": [
+    "Điều 15 khoản 1",
+    "Điều 17 khoản 4",
+    "Điều 18 khoản 2 điểm b",
+    "Điều 30 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_hop_dong_mua_ban_che_bien_lai",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có hợp đồng mua bán rượu với doanh nghiệp có Giấy phép sản xuất rượu công nghiệp để chế biến lại",
+   "sources": [
+    "Điều 10 khoản 1",
+    "Điều 17 khoản 2",
+    "Điều 17 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "kenh_ban",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "trực tiếp tại địa điểm kinh doanh",
+     "source": "Điều 18 khoản 4 điểm b"
+    },
+    {
+     "label": "qua mạng Internet",
+     "source": "Điều 7 khoản 5"
+    },
+    {
+     "label": "bằng máy bán hàng tự động",
+     "source": "Điều 7 khoản 5"
+    },
+    {
+     "label": "cách khác",
+     "note": "phần bù"
+    }
+   ],
+   "gloss": "cách bán rượu",
+   "sources": [
+    "Điều 7 khoản 5",
+    "Điều 18 khoản 4 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tai_dia_diem_kinh_doanh_cua_minh",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "việc bán diễn ra tại địa điểm kinh doanh của chính thương nhân",
+   "sources": [
+    "Điều 15 khoản 2",
+    "Điều 16 khoản 2",
+    "Điều 18 khoản 2 điểm d",
+    "Điều 18 khoản 4 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "trong_dia_ban_duoc_cap_phep",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "việc bán diễn ra trong địa bàn tỉnh, thành phố mà giấy phép cho phép",
+   "sources": [
+    "Điều 18 khoản 2 điểm b",
+    "Điều 18 khoản 2 điểm d",
+    "Điều 18 khoản 3 điểm b",
+    "Điều 18 khoản 3 điểm d"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ruou_do_minh_san_xuat",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "rượu được bán là rượu do chính người bán sản xuất",
+   "sources": [
+    "Điều 15 khoản 1",
+    "Điều 15 khoản 2",
+    "Điều 16 khoản 1",
+    "Điều 16 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tuoi_nguoi_mua",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "dưới 18 tuổi",
+     "source": "Điều 7 khoản 5"
+    },
+    {
+     "label": "từ đủ 18 tuổi trở lên",
+     "note": "phần bù của «dưới 18 tuổi»"
+    }
+   ],
+   "gloss": "tuổi của người mua",
+   "sources": [
+    "Điều 7 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "do_con",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "dưới 15 độ",
+     "note": "phần bù của «từ 15 độ trở lên»"
+    },
+    {
+     "label": "từ 15 độ trở lên",
+     "source": "Điều 7 khoản 5"
+    }
+   ],
+   "gloss": "nồng độ cồn của rượu",
+   "sources": [
+    "Điều 7 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ruou_ban_thanh_pham",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "rượu là rượu bán thành phẩm (chưa hoàn thiện, làm nguyên liệu, Điều 3 khoản 4)",
+   "sources": [
+    "Điều 3 khoản 4",
+    "Điều 6 khoản 2",
+    "Điều 30 khoản 1",
+    "Điều 30 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ruou_nhap_khau",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "rượu là rượu nhập khẩu",
+   "sources": [
+    "Điều 6 khoản 1",
+    "Điều 6 khoản 2",
+    "Điều 30 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "muc_dich_san_xuat_ruou_thanh_pham",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "rượu bán thành phẩm được mua hoặc nhập để sản xuất rượu thành phẩm",
+   "sources": [
+    "Điều 15 khoản 3",
+    "Điều 30 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "da_co_quy_chuan_ky_thuat",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "loại rượu đã có quy chuẩn kỹ thuật",
+   "sources": [
+    "Điều 5 khoản 1",
+    "Điều 5 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "da_cong_bo_va_dang_ky",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "đã công bố (hợp quy hoặc phù hợp an toàn thực phẩm) và đăng ký bản công bố",
+   "sources": [
+    "Điều 5 khoản 1",
+    "Điều 5 khoản 2",
+    "Điều 30 khoản 3 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_tem_nhan_dung_quy_dinh",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "rượu có tem, nhãn đúng quy định",
+   "sources": [
+    "Điều 6 khoản 1",
+    "Điều 7 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ruou_khong_dat_chat_luong",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "rượu không bảo đảm tiêu chuẩn, chất lượng, an toàn thực phẩm",
+   "sources": [
+    "Điều 7 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ruou_khong_ro_nguon_goc",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "rượu không có nguồn gốc, xuất xứ rõ ràng",
+   "sources": [
+    "Điều 7 khoản 4",
+    "Điều 18 khoản 1 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nguyen_lieu_bi_cam",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "nguyên liệu là cồn thực phẩm không đạt quy chuẩn, cồn công nghiệp hoặc nguyên liệu bị cấm khác",
+   "sources": [
+    "Điều 7 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nhap_de_cong_bo_hop_quy",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "rượu được nhập khẩu để làm thủ tục cấp Giấy tiếp nhận bản công bố hợp quy / phù hợp an toàn thực phẩm",
+   "sources": [
+    "Điều 31"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dung_tich_khong_qua_3_lit_moi_nhan",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "tổng dung tích nhập không quá 03 lít trên một nhãn rượu",
+   "sources": [
+    "Điều 31"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "qua_cua_khau_quoc_te",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "rượu nhập khẩu qua cửa khẩu quốc tế",
+   "sources": [
+    "Điều 30 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "trai_quy_dinh_quang_cao_khuyen_mai",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "việc quảng cáo, khuyến mại trái quy định của pháp luật (nội dung do văn bản khác quy định)",
+   "sources": [
+    "Điều 7 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dien_tich_kho",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "dưới 50 m2",
+     "note": "phần bù của «từ 50 m2 trở lên» (Điều 12 khoản 2)"
+    },
+    {
+     "label": "từ 50 m2 đến dưới 150 m2",
+     "source": "Điều 12 khoản 2"
+    },
+    {
+     "label": "từ 150 m2 trở lên",
+     "source": "Điều 11 khoản 2"
+    }
+   ],
+   "gloss": "tổng diện tích sàn kho hàng thương nhân có quyền sử dụng hợp pháp",
+   "sources": [
+    "Điều 11 khoản 2",
+    "Điều 12 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dia_ban_he_thong_phan_phoi_tu_2_tinh",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "hệ thống phân phối trên địa bàn từ 02 tỉnh trở lên, mỗi tỉnh có ít nhất 01 thương nhân bán buôn",
+   "sources": [
+    "Điều 11 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "he_thong_ban_buon_it_nhat_3_ban_le",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "hệ thống bán buôn trong tỉnh đặt trụ sở với ít nhất 03 thương nhân bán lẻ",
+   "sources": [
+    "Điều 12 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_van_ban_gioi_thieu_nha_cung_cap",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có văn bản giới thiệu hoặc hợp đồng nguyên tắc của nhà cung cấp rượu",
+   "sources": [
+    "Điều 11 khoản 5",
+    "Điều 12 khoản 5",
+    "Điều 13 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dia_diem_kinh_doanh_co_dinh",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có quyền sử dụng hợp pháp địa điểm kinh doanh cố định, địa chỉ rõ ràng",
+   "sources": [
+    "Điều 13 khoản 2",
+    "Điều 14 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dap_ung_attp_moi_truong_pccc",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "bảo đảm các điều kiện về an toàn thực phẩm, bảo vệ môi trường, phòng cháy chữa cháy theo quy định (nội dung do văn bản khác quy định)",
+   "sources": [
+    "Điều 8 khoản 3",
+    "Điều 8 khoản 4",
+    "Điều 11 khoản 6",
+    "Điều 12 khoản 6",
+    "Điều 13 khoản 5",
+    "Điều 14 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ruou_tai_cho_do_thuong_nhan_co_phep_cung_cap",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "rượu bán tiêu dùng tại chỗ được cung cấp bởi thương nhân có giấy phép sản xuất, phân phối, bán buôn hoặc bán lẻ",
+   "sources": [
+    "Điều 14 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tu_san_xuat_de_ban_tai_cho",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "thương nhân tự sản xuất rượu để bán tiêu dùng tại chỗ",
+   "sources": [
+    "Điều 14 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ban_cho_dn_che_bien_lai",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "tổ chức, cá nhân sản xuất rượu thủ công có bán rượu cho doanh nghiệp có Giấy phép sản xuất rượu công nghiệp",
+   "sources": [
+    "Điều 10 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "bi_kiem_tra_khi_van_chuyen",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "đang vận chuyển rượu đến nơi tiêu thụ và bị cơ quan có thẩm quyền kiểm tra",
+   "sources": [
+    "Điều 17 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ly_do_thu_hoi",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "giả mạo hồ sơ",
+     "source": "Điều 33 khoản 1 điểm a"
+    },
+    {
+     "label": "không còn đáp ứng hoặc không thực hiện đúng điều kiện",
+     "source": "Điều 33 khoản 1 điểm b"
+    },
+    {
+     "label": "chấm dứt hoạt động",
+     "source": "Điều 33 khoản 1 điểm c"
+    },
+    {
+     "label": "cấp không đúng thẩm quyền",
+     "source": "Điều 33 khoản 1 điểm d"
+    },
+    {
+     "label": "không hoạt động 12 tháng liên tục",
+     "source": "Điều 33 khoản 1 điểm đ"
+    },
+    {
+     "label": "vi phạm Điều 7",
+     "source": "Điều 33 khoản 1 điểm e"
+    },
+    {
+     "label": "không có căn cứ nào",
+     "note": "phần bù"
+    }
+   ],
+   "gloss": "căn cứ thu hồi giấy phép theo Điều 33 khoản 1",
+   "sources": [
+    "Điều 33 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "noi_dung_giay_phep_thay_doi",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có thay đổi nội dung của giấy phép",
+   "sources": [
+    "Điều 26 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "giay_phep_sap_het_han",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "giấy phép sắp hết thời hạn hiệu lực và thương nhân muốn tiếp tục",
+   "sources": [
+    "Điều 27 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "da_nhan_quyet_dinh_thu_hoi",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "thương nhân đã nhận quyết định thu hồi giấy phép",
+   "sources": [
+    "Điều 33 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "day_chuyen_dap_ung_quy_mo",
+   "kind": "parameter",
+   "domain": "bool",
+   "gloss": "dây chuyền, thiết bị, quy trình công nghệ «đáp ứng quy mô dự kiến sản xuất» (khái niệm mở)",
+   "sources": [
+    "Điều 8 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "can_bo_ky_thuat_phu_hop",
+   "kind": "parameter",
+   "domain": "bool",
+   "gloss": "cán bộ kỹ thuật có trình độ, chuyên môn «phù hợp» với ngành, nghề sản xuất rượu (khái niệm mở)",
+   "sources": [
+    "Điều 8 khoản 6"
+   ],
+   "status": "proposed"
+  }
+ ]
+}
