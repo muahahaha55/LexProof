@@ -43,3 +43,14 @@ lọc căn cứ không chặn được loại suy luận này vì câu trích c�
 Kết luận: model đọc đúng sự kiện khi đã chọn đúng hành vi (sai giá trị chỉ 1), nhưng **chọn hành vi** là chỗ yếu (14/20). Hướng sửa
 có lý do từ lỗi, chưa làm: cho người dùng xem 3 hành vi model cho là gần nhất thay vì một; chỉ giữ sự kiện «sai» khi câu trích nói
 rõ phủ định. Câu hỏi do AI soạn nên đây vẫn là phép đo hồi quy; sửa xong phải đo trên một bộ câu hỏi mới.
+
+## Lần 2 (ghi trước khi chạy, 2026-12-11): sửa theo lỗi lần 1, đo lại trên CÙNG bộ câu
+
+Đổi: (a) model trả tối đa 3 hành vi, khớp nhất trước; trang web cho chọn hành vi khác bằng một nút (chỉ chạy lại bước sự kiện);
+(b) sự kiện bool «sai» chỉ được giữ khi câu trích tự nói phủ định («không», «chưa», «ngoài»…).
+
+**Giới hạn:** sửa dựa trên lỗi của chính bộ câu này rồi đo lại trên nó, nên kết quả **lạc quan**; cần một bộ câu mới để đo thật.
+
+Dự đoán: hành vi khớp nhất đúng 14–16/20 (không đổi nhiều); hành vi đúng nằm trong 3 đề xuất ≥ 18/20; «thêm» ≤ 8; sai giá trị ≤ 2.
+
+Chạy: `python eval/askwords/run.py --label v2`

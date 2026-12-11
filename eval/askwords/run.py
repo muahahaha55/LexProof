@@ -25,10 +25,11 @@ def main(argv=None):
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="qwen3.5:9b")
+    ap.add_argument("--label", default="")
     a = ap.parse_args(argv)
     qs = json.load(open(os.path.join(HERE, "questions.json"), encoding="utf-8"))
     mn, gl = ASK.menu("law44"), W.ask_glosses("law44")
-    tot = {"act_ok": 0, "facts": 0, "right": 0, "wrong": 0, "missed": 0, "extra": 0, "dropped": 0, "secs": 0.0}
+    tot = {"act_top3": 0, "act_ok": 0, "facts": 0, "right": 0, "wrong": 0, "missed": 0, "extra": 0, "dropped": 0, "secs": 0.0}
     rows = []
     for q in qs:
         t0 = time.time()
@@ -36,6 +37,7 @@ def main(argv=None):
         secs = time.time() - t0
         got = {k: v["value"] for k, v in ex["facts"].items()}
         act_ok = ex["act"] == q["act"]
+        tot["act_top3"] += q["act"] in [ex["act"]] + ex.get("alternatives", [])
         right = sum(1 for k, v in q["facts"].items() if got.get(k) == v)
         wrong = sum(1 for k, v in q["facts"].items() if k in got and got[k] != v)
         missed = sum(1 for k in q["facts"] if k not in got)
@@ -47,11 +49,13 @@ def main(argv=None):
                      ";".join("%s=%s" % (k, got[k]) for k in extra), len(ex["dropped"]), "%.0f" % secs])
         print("%s act %s (%s) đúng %d/%d sai %d thiếu %d thêm %s bỏ %d %.0fs" % (
             q["id"], ex["act"], "✓" if act_ok else "✗", right, len(q["facts"]), wrong, missed, extra or "-", len(ex["dropped"]), secs))
-    out = os.path.join(HERE, "results-%s-%s.tsv" % (a.model.replace(":", "_").replace("/", "_"), datetime.date.today().isoformat()))
+    out = os.path.join(HERE, "results-%s-%s%s.tsv" % (a.model.replace(":", "_").replace("/", "_"), datetime.date.today().isoformat(),
+                                                    "-" + a.label if a.label else ""))
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         f.write("id\tact_got\tact_ok\tfacts\tright\twrong\tmissed\textra\tdropped\tsecs\n")
         for r in rows:
             f.write("\t".join(str(x) for x in r) + "\n")
+    print("Trong 3 hành vi đề xuất có hành vi đúng: %d/%d" % (tot["act_top3"], len(qs)))
     print("TỔNG: hành vi đúng %d/%d; sự kiện đúng %d/%d, sai %d, thiếu %d; thêm %d; bỏ vì không có căn cứ %d; %.0f phút" % (
         tot["act_ok"], len(qs), tot["right"], tot["facts"], tot["wrong"], tot["missed"], tot["extra"], tot["dropped"], tot["secs"] / 60))
     return 0

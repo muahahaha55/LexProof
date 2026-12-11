@@ -1000,7 +1000,13 @@ def ask_words(mod, form):
         return ask_page(mod)
     mn = ask_menu(mod)
     gl = ask_glosses(mod)
-    ex = AW.extract(mn, question, gl, model=form.get("model") or "qwen3.5:9b")
+    model = form.get("model") or "qwen3.5:9b"
+    if form.get("act"):   # the user picked one of the other candidate acts: only the facts step runs again
+        others = [x for x in (form.get("alternatives") or "").split(",") if x and x != form["act"]]
+        ex = AW.extract_facts(mn, question, form["act"], gl, model, alternatives=others, act_evidence="(bạn chọn)")
+        ex["act_grounded"] = True
+    else:
+        ex = AW.extract(mn, question, gl, model=model)
     if ex["act"] is None:
         msg = ("<div class=note>Model không tìm được hành vi nào của văn bản này khớp với câu hỏi. Hãy chọn hành vi ở bước ②, "
                "hoặc hỏi lại rõ hơn.</div>")
@@ -1011,6 +1017,14 @@ def ask_words(mod, form):
            "%d sự kiện có căn cứ trong câu hỏi (tô xanh ở bảng dưới).%s Hãy kiểm, sửa nếu cần, rồi bấm <b>Hỏi</b>.</div>") % (
         E(P.short(gl.get(ex["act"], ex["act"]))), E(ex["act_evidence"]), "" if ex.get("act_grounded") else "; KHÔNG có trong câu hỏi",
         len(ex["facts"]), dropped)
+    if ex.get("alternatives"):
+        allc = ",".join([ex["act"]] + ex["alternatives"])
+        msg += "<div class=small>Hoặc ý bạn là: %s</div>" % " ".join(
+            ('<form class=inline method=post action="/ask/%s/words" data-wait="Model đang đọc lại (khoảng 1 phút)…">'
+             '<input type=hidden name=question value="%s"><input type=hidden name=model value="%s"><input type=hidden name=act value="%s">'
+             '<input type=hidden name=alternatives value="%s"><button class=ghost>%s</button></form>') % (
+                mod, E(question), E(model), E(x), E(allc), E(P.short(gl.get(x, x.replace("_", " ")))))
+            for x in ex["alternatives"])
     q = {"situation": {}, "params": {}, "clause": ""}
     entry = next(e for e in mn["acts"] if e["act"] == ex["act"])
     kinds = {a["name"]: a["kind"] for a in entry["atoms"]}

@@ -28,7 +28,7 @@ def fake(answers):
 
 class AskWords(unittest.TestCase):
     def test_grounded_facts_kept_others_dropped(self):
-        gen, seen = fake([{"act": "uong_ruou_bia", "evidence": "uống bia"},
+        gen, seen = fake([{"acts": ["uong_ruou_bia"], "evidence": "uống bia"},
                           {"facts": {"tuoi_nguoi_uong": {"value": "chưa đủ 18 tuổi", "evidence": "16 tuổi"},
                                      "trong_gio_lam_viec_hoc_tap": {"value": "sai", "evidence": "ngoài giờ làm"},
                                      "danh_cho_nguoi_chua_du_18": {"value": "không rõ", "evidence": ""}}}])
@@ -40,23 +40,41 @@ class AskWords(unittest.TestCase):
         schema = seen[1][1]["fmt"]["properties"]["facts"]["properties"]
         self.assertEqual(schema["tuoi_nguoi_uong"]["properties"]["value"]["enum"],
                          ["chưa đủ 18 tuổi", "từ đủ 18 tuổi trở lên", "không rõ"])
-        self.assertEqual(seen[0][1]["fmt"]["properties"]["act"]["enum"], ["uong_ruou_bia", "khong_ro"])
+        self.assertEqual(seen[0][1]["fmt"]["properties"]["acts"]["items"]["enum"], ["uong_ruou_bia", "khong_ro"])
         self.assertIs(seen[0][1]["think"], False)
 
     def test_no_act(self):
-        gen, _ = fake([{"act": "khong_ro", "evidence": ""}])
+        gen, _ = fake([{"acts": ["khong_ro"], "evidence": ""}])
         with mock.patch.object(AW.LM, "generate", gen):
             self.assertIsNone(AW.extract(MENU, "Thời tiết hôm nay thế nào?")["act"])
 
     def test_web_fills_form_but_does_not_answer(self):
         import web as W
-        gen, _ = fake([{"act": "uong_ruou_bia", "evidence": "uống bia"},
+        gen, _ = fake([{"acts": ["uong_ruou_bia"], "evidence": "uống bia"},
                        {"facts": {"tuoi_nguoi_uong": {"value": "chưa đủ 18 tuổi", "evidence": "16 tuổi"}}}])
         with mock.patch.object(AW.LM, "generate", gen):
             html_ = W.ask_words("law44", {"question": "Em 16 tuổi uống bia ở nhà", "model": "m"})
         self.assertIn("Model đọc câu hỏi như sau", html_)
         self.assertIn("<option selected>chưa đủ 18 tuổi</option>", html_)
         self.assertNotIn("KẾT QUẢ:", html_)
+
+
+    def test_sai_kept_only_when_the_evidence_says_not_and_alternatives_returned(self):
+        q = "Quảng cáo rượu trên báo giấy, không phải ngoài trời"
+        menu = {"acts": [{"act": "quang_cao", "norms": [], "atoms": [
+            {"kind": "situation", "name": "bao_giay", "labels": ["đúng", "sai"], "source": "x"},
+            {"kind": "situation", "name": "ngoai_troi", "labels": ["đúng", "sai"], "source": "x"},
+            {"kind": "situation", "name": "truyen_hinh", "labels": ["đúng", "sai"], "source": "x"}]},
+            {"act": "khac", "norms": [], "atoms": []}]}
+        gen, _ = fake([{"acts": ["quang_cao", "khac", "quang_cao"], "evidence": "Quảng cáo"},
+                       {"facts": {"bao_giay": {"value": "đúng", "evidence": "báo giấy"},
+                                  "ngoai_troi": {"value": "sai", "evidence": "không phải ngoài trời"},
+                                  "truyen_hinh": {"value": "sai", "evidence": "báo giấy"}}}])
+        with mock.patch.object(AW.LM, "generate", gen):
+            ex = AW.extract(menu, q)
+        self.assertEqual(ex["alternatives"], ["khac"])
+        self.assertEqual(set(ex["facts"]), {"bao_giay", "ngoai_troi"})
+        self.assertEqual(ex["dropped"], ["truyen_hinh"])
 
 
 if __name__ == "__main__":
