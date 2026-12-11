@@ -1,0 +1,241 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 32,
+  "norms": [
+    {
+      "id": "32.1",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 32 khoản 5 nhánh (i)",
+      "quote": "Cơ sở bán rượu, bia phải niêm yết thông báo không bán rượu, bia cho người chưa đủ 18 tuổi. Trường hợp nghi ngờ về độ tuổi của người mua rượu, bia thì người bán có quyền yêu cầu người mua xuất trình giấy tờ chứng minh.",
+      "references": [
+        "Điều 32 khoản 5"
+      ]
+    },
+    {
+      "id": "32.2",
+      "modality": "obligation",
+      "act": "niem_yet_thong_bao_khong_ban_cho_nguoi_chua_du_18",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 32 khoản 5 nhánh (i)",
+      "quote": "Cơ sở bán rượu, bia phải niêm yết thông báo không bán rượu, bia cho người chưa đủ 18 tuổi. Trường hợp nghi ngờ về độ tuổi của người mua rượu, bia thì người bán có quyền yêu cầu người mua xuất trình giấy tờ chứng minh.",
+      "references": [
+        "Điều 32 khoản 5"
+      ]
+    },
+    {
+      "id": "32.3",
+      "modality": "obligation",
+      "act": "yeu_cau_nguoi_mua_xuat_trinh_giay_to_chung_minh_tuoi",
+      "condition": {"sit": "nghi_ngo_ve_do_tuoi_nguoi_mua"},
+      "exceptions": [],
+      "source": "Điều 32 khoản 5 nhánh (ii)",
+      "quote": "Cơ sở bán rượu, bia phải niêm yết thông báo không bán rượu, bia cho người chưa đủ 18 tuổi. Trường hợp nghi ngờ về độ tuổi của người mua rượu, bia thì người bán có quyền yêu cầu người mua xuất trình giấy tờ chứng minh.",
+      "references": [
+        "Điều 32 khoản 5"
+      ]
+    },
+    {
+      "id": "32.4",
+      "modality": "obligation",
+      "act": "nhac_nho_thong_tin_khach_hang_khong_dieu_khien_phuong_tien",
+      "condition": {"sit": "co_so_ban_ruou_bia_tieu_dung_tai_cho"},
+      "exceptions": [],
+      "source": "Điều 32 khoản 6 nhánh (i)",
+      "quote": "Cơ sở bán rượu, bia tiêu dùng tại chỗ nhắc nhở và có hình thức thông tin phù hợp đối với khách hàng về việc không điều khiển phương tiện giao thông, hỗ trợ khách hàng thuê, sử dụng phương tiện giao thông công cộng sau khi uống rượu, bia.",
+      "references": [
+        "Điều 32 khoản 6"
+      ]
+    },
+    {
+      "id": "32.5",
+      "modality": "obligation",
+      "act": "ho_tro_khach_hang_su_dung_phuong_tien_cong_cong",
+      "condition": {"and": [{"sit": "co_so_ban_ruou_bia_tieu_dung_tai_cho"}, {"sit": "khach_hang_da_uong_ruou_bia"}]},
+      "exceptions": [],
+      "source": "Điều 32 khoản 6 nhánh (ii)",
+      "quote": "Cơ sở bán rượu, bia tiêu dùng tại chỗ nhắc nhở và có hình thức thông tin phù hợp đối với khách hàng về việc không điều khiển phương tiện giao thông, hỗ trợ khách hàng thuê, sử dụng phương tiện giao thông công cộng sau khi uống rượu, bia.",
+      "references": [
+        "Điều 32 khoản 6"
+      ]
+    },
+    {
+      "id": "32.6",
+      "modality": "prohibition",
+      "act": "mo_moi_diem_ban_ruou_bia_tieu_dung_tai_cho",
+      "condition": {"and": [{"sit": "mo_moi_ke_tu_ngay_luat_co_hieu_luc"}, {"sit": "trong_ban_kinh_100m_tu_khuon_vien_co_so_y_te"}]},
+      "exceptions": [],
+      "source": "Điều 32 khoản 7",
+      "quote": "Kể từ ngày Luật này có hiệu lực, không được mở mới điểm bán rượu, bia để tiêu dùng tại chỗ trong bán kính 100 m tính từ khuôn viên của cơ sở y tế, nhà trẻ, trường mẫu giáo, trường mầm non, cơ sở giáo dục phổ thông.",
+      "references": [
+        "Điều 32 khoản 7"
+      ]
+    },
+    {
+      "id": "32.7",
+      "modality": "prohibition",
+      "act": "mo_moi_diem_ban_ruou_bia_tieu_dung_tai_cho",
+      "condition": {"and": [{"sit": "mo_moi_ke_tu_ngay_luat_co_hieu_luc"}, {"sit": "trong_ban_kinh_100m_tu_khuon_vien_co_so_mam_non_pho_thong"}]},
+      "exceptions": [],
+      "source": "Điều 32 khoản 7",
+      "quote": "Kể từ ngày Luật này có hiệu lực, không được mở mới điểm bán rượu, bia để tiêu dùng tại chỗ trong bán kính 100 m tính từ khuôn viên của cơ sở y tế, nhà trẻ, trường mẫu giáo, trường mầm non, cơ sở giáo dục phổ thông.",
+      "references": [
+        "Điều 32 khoản 7"
+      ]
+    },
+    {
+      "id": "32.8",
+      "modality": "obligation",
+      "act": "cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan",
+      "condition": {"sit": "co_yeu_cau_cua_co_quan_co_tham_quyen"},
+      "exceptions": [],
+      "source": "Điều 32 khoản 2",
+      "quote": "Cung cấp thông tin đầy đủ, chính xác về hoạt động kinh doanh của cơ sở theo yêu cầu của cơ quan có thẩm quyền.",
+      "references": [
+        "Điều 32 khoản 2"
+      ]
+    },
+    {
+      "id": "32.9",
+      "modality": "obligation",
+      "act": "thu_hoi_xu_ly_ruou_bia",
+      "condition": {"and": [{"sit": "ruou_bia_khong_bao_dam_an_toan_thuc_pham"}, {"sit": "ruou_bia_do_co_so_minh_san_xuat_mua_ban"}]},
+      "exceptions": [],
+      "source": "Điều 32 khoản 4",
+      "quote": "Thu hồi và xử lý rượu, bia không bảo đảm chất lượng, an toàn thực phẩm do cơ sở mình sản xuất, mua bán theo quy định của pháp luật về an toàn thực phẩm.",
+      "references": [
+        "Điều 32 khoản 4"
+      ]
+    },
+    {
+      "id": "32.10",
+      "modality": "prohibition",
+      "act": "su_dung_lao_dong_truc_tiep_kinh_doanh_quang_cao_ruou_bia",
+      "condition": {"sit": "tuoi_nguoi_lao_dong", "value": "chưa đủ 18 tuổi"},
+      "exceptions": [],
+      "source": "Điều 32 khoản 3",
+      "quote": "Không sử dụng lao động là người chưa đủ 18 tuổi trực tiếp tham gia vào việc kinh doanh, quảng cáo rượu, bia.",
+      "references": [
+        "Điều 32 khoản 3"
+      ]
+    },
+    {
+      "id": "32.11",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {"and": [{"sit": "thong_tin_khong_chinh_xac_sai_su_that"}, {"sit": "ruou_bia_do_co_so_minh_san_xuat_mua_ban"}]},
+      "exceptions": [],
+      "source": "Điều 32 khoản 4",
+      "quote": "Thu hồi và xử lý rượu, bia không bảo đảm chất lượng, an toàn thực phẩm do cơ sở mình sản xuất, mua bán theo quy định của pháp luật về an toàn thực phẩm.",
+      "references": [
+        "Điều 32 khoản 4"
+      ]
+    },
+    {
+      "id": "32.12",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {"and": [{"sit": "ruou_bia_khong_bao_dam_chat_luong"}, {"sit": "ruou_bia_do_co_so_minh_san_xuat_mua_ban"}]},
+      "exceptions": [],
+      "source": "Điều 32 khoản 4",
+      "quote": "Thu hồi và xử lý rượu, bia không bảo đảm chất lượng, an toàn thực phẩm do cơ sở mình sản xuất, mua bán theo quy định của pháp luật về an toàn thực phẩm.",
+      "references": [
+        "Điều 32 khoản 4"
+      ]
+    },
+    {
+      "id": "32.13",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {"and": [{"sit": "ruou_bia_khong_ro_nguon_goc_xuat_xu"}, {"sit": "ruou_bia_do_co_so_minh_san_xuat_mua_ban"}]},
+      "exceptions": [],
+      "source": "Điều 32 khoản 4",
+      "quote": "Thu hồi và xử lý rượu, bia không bảo đảm chất lượng, an toàn thực phẩm do cơ sở mình sản xuất, mua bán theo quy định của pháp luật về an toàn thực phẩm.",
+      "references": [
+        "Điều 32 khoản 4"
+      ]
+    },
+    {
+      "id": "32.14",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {"and": [{"sit": "ruou_bia_gia"}, {"sit": "ruou_bia_do_co_so_minh_san_xuat_mua_ban"}]},
+      "exceptions": [],
+      "source": "Điều 32 khoản 4",
+      "quote": "Thu hồi và xử lý rượu, bia không bảo đảm chất lượng, an toàn thực phẩm do cơ sở mình sản xuất, mua bán theo quy định của pháp luật về an toàn thực phẩm.",
+      "references": [
+        "Điều 32 khoản 4"
+      ]
+    },
+    {
+      "id": "32.15",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {"and": [{"sit": "ruou_bia_nhap_lau"}, {"sit": "ruou_bia_do_co_so_minh_san_xuat_mua_ban"}]},
+      "exceptions": [],
+      "source": "Điều 32 khoản 4",
+      "quote": "Thu hồi và xử lý rượu, bia không bảo đảm chất lượng, an toàn thực phẩm do cơ sở mình sản xuất, mua bán theo quy định của pháp luật về an toàn thực phẩm.",
+      "references": [
+        "Điều 32 khoản 4"
+      ]
+    },
+    {
+      "id": "32.16",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {"and": [{"sit": "ruou_bia_khong_bao_dam_tieu_chuan_quy_chuan_ky_thuat"}, {"sit": "ruou_bia_do_co_so_minh_san_xuat_mua_ban"}]},
+      "exceptions": [],
+      "source": "Điều 32 khoản 4",
+      "quote": "Thu hồi và xử lý rượu, bia không bảo đảm chất lượng, an toàn thực phẩm do cơ sở mình sản xuất, mua bán theo quy định của pháp luật về an toàn thực phẩm.",
+      "references": [
+        "Điều 32 khoản 4"
+      ]
+    },
+    {
+      "id": "32.17",
+      "modality": "obligation",
+      "act": "ban_ruou_bia",
+      "condition": {"and": [{"sit": "ruou_bia_khong_bao_dam_an_toan_thuc_pham"}, {"sit": "ruou_bia_do_co_so_minh_san_xuat_mua_ban"}]},
+      "exceptions": [],
+      "source": "Điều 32 khoản 4",
+      "quote": "Thu hồi và xử lý rượu, bia không bảo đảm chất lượng, an toàn thực phẩm do cơ sở mình sản xuất, mua bán theo quy định của pháp luật về an toàn thực phẩm.",
+      "references": [
+        "Điều 32 khoản 4"
+      ]
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 32 khoản 1",
+      "reason": "Khoản này quy định nghĩa vụ tuân thủ chung (quy định pháp luật, quảng cáo, an toàn thực phẩm...). Do không có act cụ thể cho 'tuân thủ' hay các hành vi tổng quát như 'quảng cáo', 'an toàn thực phẩm' trong bảng thuật ngữ (chỉ có quang_cao_ruou_bia là hành vi quảng cáo), và vì khoản này mang tính chất tổng quát về việc tuân thủ các điều kiện pháp lý chung, nên không mã hóa trực tiếp thành một norm riêng biệt với act chung chung mà để người duyệt xem xét nếu cần thêm act mới hoặc mã hóa khác."
+    }
+  ],
+  "assumptions": [
+    "Điều 32 khoản 1 liệt kê các nghĩa vụ chung (tuân thủ pháp luật, quảng cáo, an toàn thực phẩm...). Do không có act cụ thể cho 'tuân thủ quy định' hay 'quảng cáo rượu bia' trong bảng thuật ngữ (chỉ có quang_cao_ruou_bia là hành vi quảng cáo), và vì khoản này mang tính chất tổng quát về việc tuân thủ các điều kiện pháp lý chung, nên tôi đã không mã hóa trực tiếp thành một norm riêng biệt với act chung chung mà tập trung vào các khoản cụ thể hơn (khoản 2-7) có act rõ ràng trong bảng. Tuy nhiên, nếu cần, 'quang_cao_ruou_bia' và 'khuyen_mai_ruou_bia' có thể áp dụng cho việc tuân thủ quảng cáo/khuyến mại ở khoản 1.",
+    "Điều 32 khoản 4 yêu cầu thu hồi rượu bia không đảm bảo chất lượng/an toàn. Tôi đã tách biệt các trường hợp: không đảm bảo an toàn thực phẩm, không đảm bảo chất lượng, không rõ nguồn gốc, hàng giả, hàng nhập lậu, không đạt tiêu chuẩn/kỹ thuật. Tất cả đều dẫn đến hành vi 'thu_hoi_xu_ly_ruou_bia'.",
+    "Điều 32 khoản 7 cấm mở mới điểm bán trong bán kính 100m từ cơ sở y tế hoặc cơ sở giáo dục/mầm non. Tôi đã tạo hai norm riêng cho từng loại cơ sở lân cận.",
+    "Điều 32 khoản 5 có hai nhánh: (i) niêm yết và (ii) yêu cầu giấy tờ khi nghi ngờ. Tôi đã mã hóa cả hai nhánh thành các norm riêng với điều kiện khác nhau.",
+    "Điều 32 khoản 6 áp dụng cho cơ sở bán rượu bia tiêu dùng tại chỗ, bao gồm việc nhắc nhở không lái xe và hỗ trợ phương tiện công cộng sau khi uống. Tôi đã tách thành hai hành vi: nhắc nhở và hỗ trợ.",
+    "Điều 32 khoản 3 cấm sử dụng lao động chưa đủ 18 tuổi trực tiếp tham gia kinh doanh/quảng cáo. Act 'su_dung_lao_dong_truc_tiep_kinh_doanh_quang_cao_ruou_bia' bao gồm cả kinh doanh và quảng cáo, phù hợp với nội dung khoản này.",
+    "Điều 32 khoản 2 yêu cầu cung cấp thông tin khi có yêu cầu của cơ quan. Tôi đã sử dụng act 'cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan' và điều kiện là 'co_yeu_cau_cua_co_quan_co_tham_quyen'.",
+    "Các act trong bảng thuật ngữ được sử dụng đúng như định nghĩa: 'ban_ruou_bia', 'cung_cap_ruou_bia', 'quang_cao_ruou_bia', v.v. Các hành vi cụ thể ở Điều 32 được ánh xạ vào các act phù hợp nhất.",
+    "Không có act nào trong bảng thuật ngữ cho 'tuân thủ quy định pháp luật về điều kiện kinh doanh' hay 'an toàn thực phẩm' nói chung, nên tôi đã không tạo norm riêng cho khoản 1 mà để người duyệt xem xét nếu cần thêm act mới hoặc mã hóa khác.",
+    "Các tham số (parameters) như 'danh_cho_nguoi_chua_du_18' không được sử dụng trong Điều 32 vì các điều kiện địa điểm ở khoản 7 là cụ thể (cơ sở y tế, cơ sở giáo dục...) chứ không phải khái niệm mở 'dành cho người chưa đủ 18 tuổi'.",
+    "Các act như 'dung_ruou_bia_lam_qua_khuyen_mai' hay 'tai_tro_bang_san_pham_ruou_bia' không xuất hiện trong Điều 32, nên không cần mã hóa.",
+    "Điều kiện 'mo_moi_ke_tu_ngay_luat_co_hieu_luc' được sử dụng cho khoản 7 để phản ánh tính thời điểm của lệnh cấm mở mới điểm bán."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

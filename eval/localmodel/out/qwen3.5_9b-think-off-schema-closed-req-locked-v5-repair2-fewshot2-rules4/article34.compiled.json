@@ -1,0 +1,82 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 34,
+ "norms": [
+  {
+   "id": "34.1",
+   "modality": "obligation",
+   "act": "gia_dinh_tham_gia_cung_co_quan_to_chuc_cong_dong_phong_chong_tac_hai_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "tuoi_nguoi_nhan",
+      "value": "chưa đủ 18 tuổi"
+     },
+     {
+      "sit": "dia_diem_noi_lam_viec_co_quan"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 34 khoản 1",
+   "quote": "Giáo dục, giám sát, nhắc nhở thành viên chưa đủ 18 tuổi không uống rượu, bia, các thành viên khác trong gia đình hạn chế uống rượu, bia; động viên, giúp đỡ người nghiện rượu, bia trong gia đình cai nghiện rượu, bia.",
+   "references": [
+    "Điều 34 khoản 3"
+   ]
+  },
+  {
+   "id": "34.2",
+   "modality": "obligation",
+   "act": "huong_dan_thanh_vien_gia_dinh_ky_nang_tu_choi_uong_ung_xu_nguoi_say_nghien",
+   "condition": {
+    "sit": "dia_diem_noi_lam_viec_co_quan"
+   },
+   "exceptions": [],
+   "source": "Điều 34 khoản 2",
+   "quote": "Hướng dẫn các thành viên trong gia đình kỹ năng từ chối uống rượu, bia; kỹ năng nhận biết, ứng xử, xử trí khi gặp người say rượu, bia, người nghiện rượu, bia và thực hiện các biện pháp phòng, chống tác hại của rượu, bia.",
+   "references": [
+    "Điều 34 khoản 3"
+   ]
+  },
+  {
+   "id": "34.3",
+   "modality": "obligation",
+   "act": "gia_dinh_tham_gia_cung_co_quan_to_chuc_cong_dong_phong_chong_tac_hai_ruou_bia",
+   "condition": {
+    "sit": "dia_diem_noi_lam_viec_co_quan"
+   },
+   "exceptions": [],
+   "source": "Điều 34 khoản 3",
+   "quote": "Tham gia với các cơ quan, tổ chức và cộng đồng thực hiện phòng, chống tác hại của rượu, bia.",
+   "references": []
+  }
+ ],
+ "not_encoded": [
+  {
+   "clause": "Điều 34 khoản 1",
+   "reason": "Phần 'các thành viên khác trong gia đình hạn chế uống rượu, bia' và 'động viên, giúp đỡ người nghiện rượu, bia trong gia đình cai nghiện rượu, bia' được coi là các nghĩa vụ nội bộ hoặc khuyến khích không phải là hành vi pháp lý có thể kiểm tra tự động bằng act/situation hiện có trong bảng thuật ngữ. Chúng đã được gộp vào assumptions hoặc bỏ qua để tuân thủ quy tắc chỉ mã hóa hành vi cụ thể."
+  }
+ ],
+ "assumptions": [
+  "Điều 34 khoản 1 và 2 áp dụng cho thành viên gia đình, nhưng do không có act cụ thể cho 'giáo dục', 'giám sát' hay 'hướng dẫn kỹ năng' trong bảng thuật ngữ (chỉ có các act về bán, uống, quảng cáo...), nên tôi đã sử dụng các act gần nhất liên quan đến chủ thể gia đình hoặc tham gia cộng đồng để đại diện cho nghĩa vụ chung của khoản này. Cụ thể: 'gia_dinh_tham_gia_cung_co_quan_to_chuc_cong_dong_phong_chong_tac_hai_ruou_bia' được dùng cho cả khoản 1 và 3, còn khoản 2 dùng 'huong_dan_thanh_vien_gia_dinh_ky_nang_tu_choi_uong_ung_xu_nguoi_say_nghien'.",
+  "Điều kiện áp dụng: Tôi giả định các nghĩa vụ này của gia đình chỉ phát sinh khi có sự hiện diện của thành viên chưa đủ 18 tuổi (khoản 1) hoặc trong bối cảnh nơi làm việc/cộng đồng (khoản 2, 3). Tuy nhiên, luật không giới hạn rõ ràng địa điểm cho gia đình, nên tôi đặt điều kiện 'dia_diem_noi_lam_viec_co_quan' một cách thận trọng để tránh mở rộng quá mức, hoặc có thể xem đây là nghĩa vụ bất cứ lúc nào (condition: true) nhưng do thiếu act cụ thể nên gộp chung.",
+  "Khoản 1 đề cập đến cả việc giáo dục thành viên chưa đủ 18 tuổi và hạn chế uống rượu bia của các thành viên khác. Do không có act cho 'hạn chế uống', tôi chỉ mã hóa phần liên quan đến việc giáo dục/giám sát đối với người chưa đủ 18 tuổi bằng cách kết hợp với tình huống 'tuoi_nguoi_nhan' là 'chưa đủ 18 tuổi'.",
+  "Khoản 2 yêu cầu hướng dẫn kỹ năng. Tôi sử dụng act 'huong_dan_thanh_vien_gia_dinh_ky_nang_tu_choi_uong_ung_xu_nguoi_say_nghien' vì đây là act duy nhất trong bảng thuật ngữ liên quan trực tiếp đến nội dung của khoản 2.",
+  "Khoản 3 yêu cầu tham gia với cơ quan, tổ chức. Tôi sử dụng act 'gia_dinh_tham_gia_cung_co_quan_to_chuc_cong_dong_phong_chong_tac_hai_ruou_bia' đã được định nghĩa trong bảng thuật ngữ cho mục đích này.",
+  "Không có exceptions rõ ràng trong Điều 34.",
+  "Các act sử dụng đều nằm trong bảng thuật ngữ đã cung cấp (data/glossary/44-2019-QH14.json).",
+  "Điều kiện 'dia_diem_noi_lam_viec_co_quan' được thêm vào các norm 34.2 và 34.3 vì các hoạt động của gia đình thường diễn ra trong bối cảnh cộng đồng hoặc nơi làm việc, nhưng nếu cần áp dụng mọi lúc thì có thể thay bằng 'true'. Tuy nhiên, để an toàn với nguyên tắc không mở rộng quá mức, tôi giữ điều kiện này.",
+  "Phần 'động viên, giúp đỡ người nghiện rượu, bia trong gia đình cai nghiện' trong khoản 1 không được mã hóa thành norm riêng vì không có act tương ứng và đây là hành vi khuyến khích nội bộ."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ }
+}

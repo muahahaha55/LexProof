@@ -1,0 +1,49 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 20,
+ "norms": [
+  {
+   "id": "20.1",
+   "modality": "obligation",
+   "act": "phoi_hop_tham_gia_voi_co_quan_phong_chong_ruou_bia_gia_nhap_lau",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 20 khoản 2",
+   "quote": "Tổ chức, cá nhân có trách nhiệm phối hợp, tham gia với cơ quan có thẩm quyền trong phòng, chống rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ.",
+   "references": []
+  },
+  {
+   "id": "20.3",
+   "modality": "obligation",
+   "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 20 khoản 3",
+   "quote": "Bộ Công Thương, Bộ Y tế, trong phạm vi nhiệm vụ, quyền hạn của mình, hướng dẫn việc bổ sung chất chỉ thị màu vào các sản phẩm cồn không dùng trong thực phẩm để phân biệt với cồn thực phẩm và phòng ngừa pha chế rượu từ sản phẩm cồn không được phép dùng trong thực phẩm.",
+   "references": []
+  }
+ ],
+ "not_encoded": [
+  {
+   "clause": "Điều 20 khoản 1",
+   "reason": "Khoản này quy định về biện pháp xử lý (tịch thu) đối với hàng giả/hàng lậu. Đây là hệ quả của việc phát hiện vi phạm, không phải là một nghĩa vụ hành động chủ động của doanh nghiệp hay cá nhân trong hoạt động kinh doanh bình thường. Không có act nào phù hợp để mã hóa."
+  }
+ ],
+ "assumptions": [
+  "Điều 20 khoản 1: Quy định về biện pháp xử lý (tịch thu) đối với hàng giả/hàng lậu. Đây là hệ quả của việc phát hiện vi phạm, không phải là một nghĩa vụ hành động chủ động của doanh nghiệp hay cá nhân trong hoạt động kinh doanh bình thường. Không có act nào phù hợp để mã hóa.",
+  "Điều 20 khoản 2: Quy định về nghĩa vụ phối hợp với cơ quan chức năng. Đã sử dụng act 'phoi_hop_tham_gia_voi_co_quan_phong_chong_ruou_bia_gia_nhap_lau' từ bảng thuật ngữ.",
+  "Điều 20 khoản 3: Quy định về hướng dẫn bổ sung chất chỉ thị màu và phòng ngừa pha chế rượu. Đã sử dụng act 'to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia' (nguồn: Điều 33 khoản 1) để biểu diễn nhiệm vụ của Bộ Công Thương/Bộ Y tế trong phạm vi nhiệm vụ, quyền hạn của mình, mặc dù đây là cơ quan nhà nước.",
+  "«effective» = 2020-01-01 lấy theo ngày hiệu lực đã biết của Luật 44/2019/QH14."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ }
+}

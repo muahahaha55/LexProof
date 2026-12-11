@@ -1,0 +1,89 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 12,
+  "norms": [
+    {
+      "id": "12.1",
+      "modality": "obligation",
+      "act": "quang_cao_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 12 khoản 4",
+      "quote": "Quảng cáo phải có cảnh báo để phòng, chống tác hại của rượu, bia.",
+      "references": []
+    },
+    {
+      "id": "12.5",
+      "modality": "requirement",
+      "act": "quang_cao_ruou_bia",
+      "context": "true",
+      "requirement": {
+        "and": [
+          {"sit": "quang_cao_tren_moi_truong_dien_tu"},
+          {"sit": "co_he_thong_chan_loc_kiem_soat_tuoi_truy_cap"}
+        ]
+      },
+      "also_permits": false,
+      "exceptions": [],
+      "source": "Điều 12 khoản 5",
+      "quote": "Quảng cáo trên báo điện tử, trang thông tin điện tử, phương tiện điện tử, thiết bị đầu cuối và thiết bị viễn thông khác phải có hệ thống công nghệ chặn lọc, phần mềm kiểm soát tuổi của người truy cập để ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin về rượu, bia.",
+      "references": []
+    },
+    {
+      "id": "12.6",
+      "modality": "obligation",
+      "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 12 khoản 4",
+      "quote": "Quảng cáo phải có cảnh báo để phòng, chống tác hại của rượu, bia.",
+      "references": []
+    },
+    {
+      "id": "12.6_detail_d",
+      "modality": "obligation",
+      "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+      "condition": {"param": "co_so_lan_can_danh_cho_nguoi_chua_du_18"},
+      "exceptions": [],
+      "source": "Điều 12 khoản 4",
+      "quote": "Quảng cáo phải có cảnh báo để phòng, chống tác hại của rượu, bia.",
+      "references": []
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 12 khoản 1",
+      "reason": "Khoản này quy định nguyên tắc chung về tuân thủ pháp luật quảng cáo. Không có act cụ thể trong bảng thuật ngữ cho hành vi 'tuân thủ các quy định khác'. Việc mã hóa sẽ làm mất đi tính tổng quát của điều khoản này hoặc buộc phải tạo act mới không nằm trong phạm vi dữ liệu hiện có."
+    },
+    {
+      "clause": "Điều 12 khoản 2",
+      "reason": "Khoản này liệt kê các nội dung cấm hiển thị (a, b). Đây là các quy định về nội dung quảng cáo. Không có act cụ thể nào trong bảng thuật ngữ cho 'quảng cáo không được có nội dung X'. Việc mã hóa sẽ yêu cầu tạo act mới hoặc sử dụng logic phủ định phức tạp mà không có act tương ứng."
+    },
+    {
+      "clause": "Điều 12 khoản 3",
+      "reason": "Khoản này liệt kê các trường hợp cấm quảng cáo (a, b, c, d). Tương tự khoản 2, đây là các quy định về địa điểm/thời điểm và nội dung bị cấm. Không có act cụ thể cho 'quảng cáo trên phương tiện X' hoặc 'quảng cáo trong sự kiện Y'. Việc mã hóa sẽ yêu cầu tạo act mới."
+    },
+    {
+      "clause": "Điều 12 khoản 6",
+      "reason": "Khoản này quy định Chính phủ ban hành văn bản chi tiết. Đây là điều khoản ủy quyền, không phải là một nghĩa vụ hay lệnh cấm cụ thể có thể mã hóa thành norm với act hiện có."
+    }
+  ],
+  "assumptions": [
+    "Điều 12 khoản 4 được mã hóa thành một nghĩa vụ (obligation) chung về việc quảng cáo phải có cảnh báo.",
+    "Điều 12 khoản 5 được mã hóa thành một yêu cầu (requirement) áp dụng cho trường hợp quảng cáo trên môi trường điện tử, với điều kiện là phải có hệ thống chặn lọc và kiểm soát tuổi. Điều này tương đương với việc cấm quảng cáo trên môi trường điện tử nếu thiếu hệ thống đó.",
+    "Các khoản 1, 2, 3 không được mã hóa thành các norm cụ thể vì thiếu act tương ứng trong bảng thuật ngữ cho các hành vi 'quảng cáo có nội dung X' hoặc 'quảng cáo trên phương tiện Y'.",
+    "Điều 12 khoản 6 là điều khoản ủy quyền, không mã hóa thành norm.",
+    "Các khái niệm mở như 'hướng đến trẻ em', 'dành cho người chưa đủ 18 tuổi' được xử lý qua các tham số (parameter) trong bảng thuật ngữ nếu cần thiết cho logic kiểm tra, nhưng do thiếu act cụ thể nên các khoản liên quan vẫn nằm trong not_encoded."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

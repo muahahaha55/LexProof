@@ -374,6 +374,39 @@ Dự đoán:
   model phải để ngoài); norm giống **26–38/77**; 1–2 giờ.
 - Nếu bước 1 dưới 50/69 thì bước 2 không đáng chạy: model 9B không phân loại được, và hướng tiếp là model lớn hơn.
 
+**Kết quả lần 9** (2026-12-11/12, một đợt mỗi bước, không ngắt; nhãn bước 1 ở `out/qwen3.5_9b-modstep/`):
+
+| Chỉ số | Lần 8 | **Lần 9** | Dự đoán |
+|---|---|---|---|
+| Bước 1: nhãn đúng, tổng / sáu điều đích | | **65/69 / 17/20**, 9,5 phút | ≥ 55, ≥ 13, < 10 phút: đúng cả ba |
+| Bước 2: JSON đọc được / qua `check` | 15/15 / 15/15 | **15/15 / 15/15** | ≥ 13/15 qua `check`: đúng |
+| Bước 2: tính chất đúng, tổng | 51/69 | **50/69** (thấp hơn bước 1 15 đơn vị) | không thấp hơn bước 1 quá 3: **sai** |
+| Bước 2: tính chất đúng, sáu điều đích | 7/20 | **7/20** | |
+| Norm giống bản đã duyệt (chặt / nới) | 26/77 / 26/77 | **24/77 / 25/77** | 26–38: **sai** |
+| Thời gian bước 2 | 80 phút | **103 phút** | 1–2 giờ: đúng |
+
+Bước 1 sai 4 đơn vị: Điều 12 khoản 4, 16 khoản 3, 17 khoản 1 (cả ba gán «nghĩa vụ», bản duyệt là điều kiện) và Điều 32 khoản 5
+nhánh (ii) (giới hạn một nhãn một đơn vị đã nói trước). Dự đoán chỗ dễ sai chỉ trúng Điều 12 khoản 4; Điều 33 đúng hết.
+
+Vì sao bước 2 mất 15 đơn vị (phân tích **sau** khi thấy kết quả, không thay số đã ghi trước). Xếp 19 đơn vị sai:
+- **3 sai tính chất**, cả 3 đúng là chỗ bước 1 gán sai (12.4, 17.1, 32.5(ii)). Ở mọi đơn vị model **có viết** norm, tính chất
+  đúng như nhãn: khóa lược đồ làm đúng việc của nó.
+- **8 bị đẩy vào `not_encoded`** dù nhãn là «cấm»: Điều 12 khoản 2–3 (7 đơn vị; lý do model ghi: «không có act cụ thể trong
+  bảng thuật ngữ cho nội dung quảng cáo X», trong khi bản duyệt dùng `quang_cao_ruou_bia` với atom về nội dung) và Điều 16
+  khoản 3. Lược đồ khóa **mục norm**, nhưng không khóa danh sách `not_encoded`, nên đó là lối thoát.
+- **8 lệch cấp nguồn**: model đặt nguồn ở khoản khi bản duyệt tách nhánh (Điều 33 khoản 1, 3a; 34 khoản 1), hoặc ở điểm khi bản
+  duyệt đặt ở khoản (Điều 15, như lần 8). Tính chất ở các đơn vị đó đều đúng. Gộp điểm về khoản như ở lần 8: 53/69, sáu điều
+  đích 10/20 (lần 8 đo cùng cách: 55/69, 11/20).
+- Không đơn vị nào bị bỏ mà không ghi lý do (lần 8: 2).
+
+Hành vi quyết định giống bản duyệt (`semeq.py`, thước đo đặt sau lần 8): **20/48**, sáu điều đích 0/9.
+
+Kết luận: tách bước chọn tính chất cho nhãn tốt (65/69), và khóa giữ đúng nhãn ở chỗ model viết norm; nhưng phép đo cuối
+không lên vì model né sang `not_encoded` và đặt nguồn khác cấp. Việc tiếp theo (chưa chạy, phải ghi trước như mọi lần): khi
+khóa, chỉ cho `not_encoded` nhận các đơn vị bước 1 gán «không mã hóa», và bắt mỗi đơn vị có nhãn khác phải có ít nhất một mục
+với đúng nguồn đó. Còn lỗi cấp nguồn (khoản / điểm / nhánh) là lỗi của cách đo nhiều hơn của model; nên đo thêm theo hành vi
+(`semeq`) thay vì theo đơn vị.
+
 ### Thước đo thêm sau lần 8: hành vi quyết định giống (`semeq.py`, không ghi trước)
 
 `pipeline/semdiff.py` so hai bản dịch theo **việc chúng quyết định**: với mỗi hành vi, trong mọi tổ hợp giá trị của các atom hai
@@ -386,6 +419,7 @@ thể nằm ở tình huống không thể xảy ra; công cụ in ví dụ đ�
 | 5 | 23/48 | 0/9 |
 | 7 | 23/48 | 0/9 |
 | 8 | 21/48 | 0/9 |
+| 9 (bước 2) | 20/48 | 0/9 |
 
 Ví dụ lần 8, Điều 16: tính chất đúng cả 4 khoản nhưng model bỏ bối cảnh «bán qua thương mại điện tử», nên cấm cả việc bán
 thường khi thiếu điều kiện (15/32 tình huống khác). Đúng tính chất là cần nhưng chưa đủ: điều kiện mới quyết định.

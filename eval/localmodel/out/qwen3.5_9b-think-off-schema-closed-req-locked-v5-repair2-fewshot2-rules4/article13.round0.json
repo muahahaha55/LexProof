@@ -1,0 +1,49 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 13,
+  "norms": [
+    {
+      "id": "13.1",
+      "modality": "prohibition",
+      "act": "quang_cao_ruou_bia",
+      "condition": "true",
+      "exceptions": [
+        {"sit": "la_bien_hieu_cua_co_so_kinh_doanh_ruou_bia"}
+      ],
+      "source": "Điều 13 khoản 1",
+      "quote": "Trong các chương trình, hoạt động văn hóa, sân khấu, điện ảnh, thể thao;",
+      "references": ["Điều 12"]
+    },
+    {
+      "id": "13.2",
+      "modality": "prohibition",
+      "act": "quang_cao_ruou_bia",
+      "condition": "true",
+      "exceptions": [
+        {"sit": "la_bien_hieu_cua_co_so_kinh_doanh_ruou_bia"}
+      ],
+      "source": "Điều 13 khoản 2",
+      "quote": "Trên các phương tiện quảng cáo ngoài trời, trừ biển hiệu của cơ sở kinh doanh rượu, bia.",
+      "references": ["Điều 12"]
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Tiêu đề Điều 13 xác định phạm vi áp dụng cho quảng cáo rượu có độ cồn từ 5,5 đến dưới 15 và bia từ 5,5 trở lên. Tuy nhiên, các khoản cụ thể (1 và 2) chỉ liệt kê các trường hợp cấm mà không lặp lại điều kiện về độ cồn trong câu văn của khoản. Theo quy tắc dịch thuật pháp lý chặt chẽ, nếu không có mệnh đề 'chỉ áp dụng cho...' hoặc 'đối với...', ta giả định các lệnh cấm này áp dụng cho toàn bộ đối tượng được nêu ở tiêu đề (rượu 5,5-dưới 15 và bia từ 5,5). Việc mã hóa độ cồn cụ thể vào điều kiện sẽ làm sai lệch văn bản gốc nếu khoản không ghi rõ.",
+    "Khoản 1 và 2 đều có cấu trúc 'Cấm X, trừ Y'. Trong lược đồ JSON, 'exceptions' chứa các điều kiện để lệnh cấm không áp dụng. Điều này tương đương với việc cho phép quảng cáo khi là biển hiệu (la_bien_hieu_cua_co_so_kinh_doanh_ruou_bia).",
+    "Điều kiện 'true' được sử dụng vì luật không đặt ra giới hạn thời gian hay địa điểm cụ thể nào khác ngoài các trường hợp liệt kê trong khoản.",
+    "Chữ 'Tổ chức, cá nhân thực hiện quảng cáo... phải tuân thủ quy định tại Điều 12...' là mệnh đề dẫn chiếu (reference) chứ không phải điều kiện logic cho lệnh cấm ở khoản này; lệnh cấm nằm ở câu tiếp theo 'và không quảng cáo trong trường hợp sau đây'.",
+    "Không đề xuất thuật ngữ mới vì tất cả các khái niệm cần thiết (quảng cáo, rượu, bia, biển hiệu) đều có trong bảng thuật ngữ."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

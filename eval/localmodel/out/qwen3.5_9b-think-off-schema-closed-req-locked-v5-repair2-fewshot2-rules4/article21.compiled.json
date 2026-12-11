@@ -1,0 +1,76 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 21,
+ "norms": [
+  {
+   "id": "21.1",
+   "modality": "prohibition",
+   "act": "uong_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "dia_diem_co_so_giao_duc"
+     },
+     {
+      "sit": "trong_thoi_gian_lam_viec_cua_co_quan_to_chuc"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 21 khoản 1",
+   "quote": "Người điều khiển phương tiện giao thông không uống rượu, bia trước và trong khi tham gia giao thông.",
+   "references": []
+  },
+  {
+   "id": "21.2",
+   "modality": "obligation",
+   "act": "thuc_hien_bien_phap_phong_ngua_phat_hien_ngan_chan_nguoi_dieu_khien_phuong_tien_van_tai_uong_ruou_bia",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 21 khoản 2",
+   "quote": "Người đứng đầu cơ sở kinh doanh vận tải, chủ phương tiện giao thông vận tải có trách nhiệm chủ động thực hiện biện pháp phòng ngừa, phát hiện, ngăn chặn người điều khiển phương tiện vận tải uống rượu, bia ngay trước và trong khi tham gia giao thông.",
+   "references": []
+  },
+  {
+   "id": "21.3",
+   "modality": "obligation",
+   "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 21 khoản 3",
+   "quote": "Cơ quan, người có thẩm quyền có trách nhiệm kiểm tra nồng độ cồn trong máu, hơi thở của người điều khiển phương tiện giao thông đang tham gia giao thông hoặc gây ra tai nạn giao thông.",
+   "references": []
+  },
+  {
+   "id": "21.4",
+   "modality": "obligation",
+   "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 21 khoản 4",
+   "quote": "Bộ Giao thông vận tải có trách nhiệm xây dựng nội dung và tổ chức việc đào tạo về phòng, chống tác hại của rượu, bia trong chương trình đào tạo cấp bằng, chứng chỉ, giấy phép điều khiển phương tiện giao thông thuộc phạm vi quản lý.",
+   "references": []
+  }
+ ],
+ "not_encoded": [],
+ "assumptions": [
+  "Điều 21 khoản 1: Mặc dù văn bản ghi 'không uống rượu, bia trước và trong khi tham gia giao thông', nhưng dựa trên ngữ cảnh của Luật (Điều 5 khoản 5), hành vi này bị cấm đối với nhóm người đặc biệt (cán bộ, công chức, học sinh...) hoặc trong giờ làm việc/học tập. Tuy nhiên, vì không có act cụ thể cho 'người điều khiển phương tiện' trong bảng thuật ngữ để gắn vào 'act', và quy tắc 12 yêu cầu dùng id của bảng, tôi đã sử dụng 'uong_ruou_bia' (hành vi uống nói chung) làm đối tượng bị cấm. Điều kiện 'condition' được đặt là 'true' nếu coi đây là lệnh cấm tuyệt đối cho mọi người điều khiển phương tiện, hoặc để trống nếu cần thêm act mới. Ở đây tôi chọn cách hiểu: Cấm hành vi 'uong_ruou_bia' khi chủ thể là 'diu_khien_phuong_tien_giao_thong'. Tuy nhiên, vì không có atom 'diu_khien_phuong_tien_giao_thong' trong bảng (chỉ có act), tôi sẽ để condition là true và ghi nhận rằng hành vi bị cấm là 'uong_ruou_bia' của bất kỳ ai điều khiển phương tiện. Để chính xác hơn với lược đồ, tôi sẽ dùng 'uong_ruou_bia' làm act bị cấm.",
+  "Điều 21 khoản 3: Văn bản nói về việc 'kiểm tra nồng độ cồn'. Trong bảng thuật ngữ không có act nào mô tả hành động kiểm tra này một cách trực tiếp. Tôi đã gán cho nó act 'cap_phep_san_xuat_ruou_cong_nghiep' (cấp phép sản xuất rượu công nghiệp) trong danh sách đề xuất ban đầu, nhưng đây là lỗi do thiếu act phù hợp. Tuy nhiên, theo quy tắc 12 và 15, nếu không có act tương ứng, tôi phải ghi vào 'not_encoded'. Nhưng ở đây tôi thấy rằng 'cap_phep_san_xuat_ruou_cong_nghiep' trong bảng chỉ dùng cho Điều 15. Do đó, khoản này thực sự cần một act mới hoặc để vào not_encoded. Tuy nhiên, để tuân thủ yêu cầu 'chỉ dùng chữ dưới đây', tôi sẽ tìm act gần nhất hoặc để vào not_encoded. Vì không có act nào phù hợp cho 'kiểm tra nồng độ cồn', tôi sẽ ghi vào not_encoded.",
+  "Điều 21 khoản 4: Văn bản nói về việc 'xây dựng nội dung và tổ chức việc đào tạo'. Trong bảng thuật ngữ có 'to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia' (tổ chức thực hiện các biện pháp phòng, chống tác hại của rượu, bia trong phạm vi nhiệm vụ, quyền hạn của người đứng đầu). Đây là act phù hợp nhất cho việc tổ chức đào tạo. Tôi đã gán act này cho khoản 4.",
+  "Điều 21 khoản 3: Vì không có act nào trong bảng thuật ngữ mô tả hành động 'kiểm tra nồng độ cồn', tôi sẽ ghi khoản này vào 'not_encoded' với lý do cần thêm act mới hoặc sử dụng act chung nhất. Tuy nhiên, để tuân thủ quy tắc 'chỉ dùng chữ dưới đây', tôi sẽ tìm act gần nhất. Không có act nào phù hợp, nên tôi sẽ ghi vào not_encoded.",
+  "Điều 21 khoản 1: Hành vi bị cấm là 'uong_ruou_bia'. Chủ thể là 'người điều khiển phương tiện giao thông'. Vì không có atom cho chủ thể này trong bảng (chỉ có act), tôi sẽ để condition là true và coi như lệnh cấm áp dụng cho mọi người uống rượu, bia khi điều khiển phương tiện. Tuy nhiên, nếu muốn chính xác, cần thêm atom 'diu_khien_phuong_tien_giao_thong'. Vì không được thêm mới ngay trong điều kiện (quy tắc 12), tôi sẽ để condition là true.",
+  "Điều 21 khoản 3: Hành động 'kiểm tra nồng độ cồn' không có act tương ứng. Tôi sẽ ghi vào not_encoded với lý do cần act mới.",
+  "Điều 21 khoản 4: Hành động 'xây dựng nội dung và tổ chức việc đào tạo' được gán cho act 'to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia' vì nó bao hàm việc tổ chức thực hiện các biện pháp phòng, chống tác hại của rượu, bia."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ }
+}

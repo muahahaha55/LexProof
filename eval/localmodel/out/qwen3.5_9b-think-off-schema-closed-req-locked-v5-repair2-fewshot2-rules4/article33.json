@@ -1,0 +1,85 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 33,
+  "norms": [
+    {
+      "id": "33.1",
+      "modality": "obligation",
+      "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 33 khoản 1",
+      "quote": "Người đứng đầu cơ quan, tổ chức, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức thực hiện các biện pháp phòng, chống tác hại của rượu, bia; tổ chức thực hiện nghiêm quy định không uống rượu, bia trong thời gian làm việc, tại nơi làm việc của cơ quan, tổ chức.",
+      "references": []
+    },
+    {
+      "id": "33.1.b",
+      "modality": "obligation",
+      "act": "to_chuc_thuc_hien_nghiem_quy_dinh_khong_uong_ruou_bia_trong_gio_lam_viec_tai_noi_lam_viec",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 33 khoản 1",
+      "quote": "Người đứng đầu cơ quan, tổ chức, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức thực hiện các biện pháp phòng, chống tác hại của rượu, bia; tổ chức thực hiện nghiêm quy định không uống rượu, bia trong thời gian làm việc, tại nơi làm việc của cơ quan, tổ chức.",
+      "references": []
+    },
+    {
+      "id": "33.2",
+      "modality": "obligation",
+      "act": "tham_gia_hoat_dong_phong_chong_tac_hai_ruou_bia_tai_cong_dong_theo_dieu_24",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 33 khoản 2",
+      "quote": "Người đứng đầu tổ dân phố, khu phố, khối phố, thôn, ấp, bản, làng, buôn, phum, sóc, tổ chức tại cơ sở, cộng đồng tham gia các hoạt động phòng, chống tác hại của rượu, bia quy định tại Điều 24 của Luật này.",
+      "references": []
+    },
+    {
+      "id": "33.3.a",
+      "modality": "obligation",
+      "act": "nhac_nho_thong_tin_khach_hang_khong_dieu_khien_phuong_tien",
+      "condition": {"and": [{"sit": "co_hanh_vi_vi_pham_dieu_10_hoac_19_tai_dia_diem"}, {"not": {"sit": "nguoi_vi_pham_tiep_tuc_vi_pham_sau_khi_duoc_nhac_nho_yeu_cau"}}]},
+      "exceptions": [],
+      "source": "Điều 33 khoản 3 điểm a",
+      "quote": "Nhắc nhở, yêu cầu chấm dứt hành vi vi phạm quy định tại Điều 10 và Điều 19 của Luật này; từ chối cung cấp dịch vụ nếu người vi phạm tiếp tục vi phạm sau khi đã được nhắc nhở, yêu cầu;",
+      "references": []
+    },
+    {
+      "id": "33.3.a.refuse",
+      "modality": "obligation",
+      "act": "tu_choi_cung_cap_dich_vu_cho_nguoi_tiep_tuc_vi_pham",
+      "condition": {"sit": "nguoi_vi_pham_tiep_tuc_vi_pham_sau_khi_duoc_nhac_nho_yeu_cau"},
+      "exceptions": [],
+      "source": "Điều 33 khoản 3 điểm a",
+      "quote": "Nhắc nhở, yêu cầu chấm dứt hành vi vi phạm quy định tại Điều 10 và Điều 19 của Luật này; từ chối cung cấp dịch vụ nếu người vi phạm tiếp tục vi phạm sau khi đã được nhắc nhở, yêu cầu;",
+      "references": []
+    },
+    {
+      "id": "33.3.b",
+      "modality": "obligation",
+      "act": "to_chuc_huong_dan_kiem_tra_don_doc_khong_uong_khong_ban_ruou_bia_tai_dia_diem",
+      "condition": "true",
+      "exceptions": [],
+      "source": "Điều 33 khoản 3 điểm b",
+      "quote": "Tổ chức thực hiện, hướng dẫn, kiểm tra, đôn đốc mọi người thực hiện đúng quy định về không được uống, không được bán rượu, bia tại địa điểm thuộc quyền quản lý, điều hành.",
+      "references": []
+    }
+  ],
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 33 khoản 1 chứa hai mệnh lệnh: (i) tổ chức thực hiện biện pháp chung; (ii) tổ chức thực hiện nghiêm quy định không uống rượu bia. Cả hai đều là nghĩa vụ của người đứng đầu, nên được mã hóa thành hai mục riêng biệt với cùng nguồn và quote.",
+    "Điều 33 khoản 3 điểm a có cấu trúc: 'Nhắc nhở...; từ chối... nếu...'. Điều này biểu thị một nghĩa vụ làm việc A (nhắc nhở) khi điều kiện X xảy ra, và một nghĩa vụ làm việc B (từ chối) khi điều kiện Y (tiếp tục vi phạm sau nhắc nhở) xảy ra. Tôi đã tách thành hai mục: một cho hành động nhắc nhở (với điều kiện có vi phạm nhưng chưa tiếp tục), một cho hành động từ chối (với điều kiện tiếp tục vi phạm).",
+    "Điều 33 khoản 3 điểm a yêu cầu 'từ chối cung cấp dịch vụ nếu người vi phạm tiếp tục vi phạm sau khi đã được nhắc nhở, yêu cầu'. Điều này ngụ ý rằng việc 'nhắc nhở' là bắt buộc trước khi có thể 'từ chối', nhưng trong ngữ cảnh kiểm tra tự động, tôi mã hóa hành động từ chối như một nghĩa vụ độc lập phát sinh khi điều kiện 'tiếp tục vi phạm sau khi đã được nhắc nhở' là đúng.",
+    "Các tham chiếu đến Điều 10 và Điều 19 trong quote được giữ nguyên vì chúng là phần của văn bản nguồn; các act tương ứng (vi phạm Điều 10/19) không có trong bảng thuật ngữ nên tôi sử dụng atom tình huống tổng hợp 'co_hanh_vi_vi_pham_dieu_10_hoac_19_tai_dia_diem' để đại diện cho việc có hành vi vi phạm tại địa điểm.",
+    "Không đề xuất thuật ngữ mới vì tất cả các khái niệm cần thiết (hành vi, địa điểm, trạng thái) đều đã có trong bảng thuật ngữ hoặc được biểu diễn bằng atom tình huống/điều kiện logic."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

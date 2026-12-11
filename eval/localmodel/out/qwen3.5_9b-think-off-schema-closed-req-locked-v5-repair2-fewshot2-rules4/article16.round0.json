@@ -1,0 +1,115 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 16,
+  "norms": [
+    {
+      "id": "16.1",
+      "modality": "requirement",
+      "act": "ban_ruou_bia",
+      "context": "true",
+      "requirement": {
+        "and": [
+          {"sit": "dap_ung_quy_dinh_dieu_15_khoan_4_5_va_dieu_18"},
+          {"sit": "dap_ung_dieu_kien_phap_luat_thuong_mai_dien_tu"},
+          {"sit": "thuc_hien_bien_phap_ngan_nguoi_chua_du_18_tiep_can_mua_ruou_bia"}
+        ]
+      },
+      "also_permits": false,
+      "exceptions": [],
+      "source": "Điều 16 khoản 1",
+      "quote": "Đáp ứng quy định tại khoản 4, khoản 5 Điều 15 và Điều 18 của Luật này.",
+      "references": ["Điều 16 khoản 3"]
+    },
+    {
+      "id": "16.2",
+      "modality": "requirement",
+      "act": "ban_ruou_bia",
+      "context": "true",
+      "requirement": {
+        "sit": "dap_ung_dieu_kien_phap_luat_thuong_mai_dien_tu"
+      },
+      "also_permits": false,
+      "exceptions": [],
+      "source": "Điều 16 khoản 2",
+      "quote": "Đáp ứng điều kiện theo quy định của pháp luật về thương mại điện tử.",
+      "references": []
+    },
+    {
+      "id": "16.3",
+      "modality": "requirement",
+      "act": "ban_ruou_bia",
+      "context": "true",
+      "requirement": {
+        "sit": "thuc_hien_bien_phap_ngan_nguoi_chua_du_18_tiep_can_mua_ruou_bia"
+      },
+      "also_permits": false,
+      "exceptions": [],
+      "source": "Điều 16 khoản 2",
+      "quote": "Đáp ứng điều kiện theo quy định của pháp luật về thương mại điện tử.",
+      "references": []
+    },
+    {
+      "id": "16.4",
+      "modality": "requirement",
+      "act": "ban_ruou_bia",
+      "context": "true",
+      "requirement": {
+        "sit": "ap_dung_thanh_toan_khong_dung_tien_mat"
+      },
+      "also_permits": false,
+      "exceptions": [],
+      "source": "Điều 16 khoản 4",
+      "quote": "Áp dụng hình thức thanh toán không dùng tiền mặt.",
+      "references": []
+    }
+  ],
+  "not_encoded": [
+    {
+      "clause": "Điều 16 khoản 3",
+      "reason": "Khoản này yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp."
+    }
+  ],
+  "assumptions": [
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp.",
+    "Điều 16 khoản 3 yêu cầu thực hiện biện pháp ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin và mua rượu, bia theo quy định của Chính phủ. Do nội dung cụ thể của các biện pháp này do văn bản khác (quy định của Chính phủ) quy định nên không thể mã hóa thành điều kiện logic cụ thể trong JSON mà chỉ có thể tham chiếu đến khái niệm mở hoặc ghi vào not_encoded nếu cần phân tích sâu hơn về nội dung biện pháp."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}
