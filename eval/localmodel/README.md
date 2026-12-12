@@ -465,6 +465,12 @@ Dự đoán: tính chất **≥ 55/69**, sáu điều đích **≥ 13/20** (lầ
 24/77); hành vi quyết định giống ≥ 22/48 (lần 9: 20/48); 1,5–2,5 giờ. Nếu tính chất lên mà hành vi quyết định giống không lên thì
 chỗ nghẽn đã chuyển hẳn sang điều kiện, và bước tiếp là đo trên model lớn hơn chứ không thêm ràng buộc lược đồ.
 
+Sửa trước khi có số đo (2026-12-12): lần chạy đầu bị bỏ sau Điều 5, vì một lỗi của lược đồ chứ không phải kết quả. Khi thay
+`norms` bằng `norms_by_clause`, mục mới bị dời xuống cuối danh sách thuộc tính, mà Ollama viết các khóa theo thứ tự đó; model
+viết `not_encoded` trước và lập luận trong một «reason» tới hết 16 384 token (vòng 0), vòng sửa mới ra câu trả lời. Như vậy là đổi
+hai thứ so với lần 9, trái với «không đổi gì khác». Đã sửa (mục mới ở đúng chỗ của `norms`, có test), xóa kết quả lần đầu và
+chạy lại từ đầu. Ollama cũng đã tự lên 0.40.21 → 0.40.22 trước lần này (cùng tệp model `56671c2ab938`).
+
 **Kết quả lần 10** (2026-12-12, một mẫu `--temperature 0.7 --seed 1`, không chạy mẫu thứ hai):
 
 Sự cố: ở mẫu, Điều 5 mất 6393 giây rồi trả JSON hỏng (máy có lẽ đã ngủ giữa chừng: đồng hồ chạy qua giờ tắt máy hẹn trước mà máy

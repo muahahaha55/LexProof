@@ -227,10 +227,12 @@ def schema(seg, article, doc_id, doc_type, glossary_rel=None, closed=False, requ
         # that clause or one of its points / branches (Ollama ignores «prefixItems» and «contains», so the coverage is
         # an object with one required list per clause; `compile_requirements` flattens it). `not_encoded` takes only
         # the units step 1 labelled «không mã hóa» (or left unlabelled): in run 9 it was the way out of the lock.
-        del props["norms"]
-        props["norms_by_clause"] = {"type": "object", "additionalProperties": False, "required": list(groups),
-                                    "properties": {k: {"type": "array", "items": {"anyOf": v}, "minItems": 1,
-                                                       "maxItems": 2 * len(v) + 2} for k, v in groups.items()}}
+        # same place as «norms» in the properties: Ollama writes the keys in this order, and with the list moved to the
+        # end the model wrote `not_encoded` first and argued in a «reason» for 16k tokens (first try of run 11, Điều 5)
+        cov = {"type": "object", "additionalProperties": False, "required": list(groups),
+               "properties": {k: {"type": "array", "items": {"anyOf": v}, "minItems": 1,
+                                  "maxItems": 2 * len(v) + 2} for k, v in groups.items()}}
+        props = {("norms_by_clause" if k == "norms" else k): (cov if k == "norms" else x) for k, x in props.items()}
         free = [r for r in own["enum"] if MS.label_of(locked, r) not in (MS.FORBID, MS.DUTY, MS.COND, MS.COND_PERMIT,
                                                                            MS.PERMIT)]
         ne = props["not_encoded"]

@@ -219,6 +219,9 @@ class CoverRun11(unittest.TestCase):
     def test_every_rule_clause_is_required_and_not_encoded_is_closed(self):
         s = self.cover(12, self.labels12())
         self.assertNotIn("norms", s["properties"])
+        plain = OS.schema(self.seg, 12, "44/2019/QH14", "law", self.rel, closed=True, requirement=True,
+                          locked=self.labels12())
+        self.assertEqual([k.replace("norms_by_clause", "norms") for k in s["properties"]], list(plain["properties"]))
         self.assertEqual(s["properties"]["norms_by_clause"]["required"],
                          ["Điều 12 khoản 2", "Điều 12 khoản 3", "Điều 12 khoản 4", "Điều 12 khoản 5"])
         free = s["properties"]["not_encoded"]["items"]["properties"]["clause"]["enum"]
