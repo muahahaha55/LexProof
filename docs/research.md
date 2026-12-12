@@ -654,3 +654,58 @@ Xem nhóm H. Chỉ cân nhắc khi `docs/experiments.md#scaling-analysis` cho th
 5. Chen và cs. (NormBench) 2026 — cho Ý tưởng 2.
 6. Bui & Tran (Vietnamese Legal Ontology) 2026 — dangling reference và nguồn văn bản tiếng Việt.
 7. Catala 2021 + CUTECat 2024 — mốc bắt buộc trong chương công trình liên quan.
+
+### 6. Ý tưởng lọc lại (2026-12-12)
+
+Tìm thêm trên arXiv, chỉ đọc tóm tắt; phần lớn bài năm 2026 là preprint. Một ý tưởng được giữ khi có đủ bốn thứ: bằng chứng từ chính
+dữ liệu của ta, chỗ khác với công trình đã tìm thấy, cách đo không cần người gán nhãn mới, và điều kiện bỏ. «Không tìm thấy» không có
+nghĩa là chưa ai làm.
+
+#### 6.1. Công trình gần mới thấy
+
+| Công trình | Nói gì | Ảnh hưởng |
+|---|---|---|
+| Hall, Eiers. *Neurosymbolic Auditing of NL Software Requirements* (VERIMED). [arXiv:2605.13817](https://arxiv.org/abs/2605.13817) | LLM dịch yêu cầu, SMT tìm mâu thuẫn và chỗ rỗng; hai lần dịch khác nhau là dấu hiệu mơ hồ; sửa theo phản ví dụ. | Hướng «yêu cầu / chính sách + LLM + bộ giải» đã đông. |
+| Tafese và cs. *Verifiable Checks for Business Rule Consistency* (SIRNA). [arXiv:2608.00396](https://arxiv.org/abs/2608.00396) | LLM + SMT kiểm tài liệu quy tắc khớp với cài đặt. | Như trên. |
+| An và cs. *A Neurosymbolic Approach to NL Formalization and Verification* (ARc). [arXiv:2511.09008](https://arxiv.org/abs/2511.09008) | Dịch chính sách nhiều lần, kiểm tương đương, dùng làm rào chắn. | Như trên. |
+| Acar, Goldweber. *Safe Autoformalization: Entailment Graphs*. [arXiv:2611.31571](https://arxiv.org/abs/2611.31571) | Nhiều công thức ứng viên, tìm biên đủ / cần và phần mơ hồ; chứng minh bằng Lean. | Ý tưởng 1 hẹp lại nhiều. |
+| Cornish và cs. *FaithformBench*. [arXiv:2608.10916](https://arxiv.org/abs/2608.10916) | Làm nhiễu đầu vào để đo bộ dịch có tự «sửa» câu sai không (toán). | Riêng phép thử phủ định không còn đủ mới. |
+| Alur, Moarref, Topcu. *Counter-Strategy Guided Refinement of GR(1) Specifications*. [arXiv:1308.4113](https://arxiv.org/abs/1308.4113) | Khai thác giả thiết môi trường còn thiếu từ phản ví dụ. | Kỹ thuật của ý tưởng B đã biết trong tổng hợp chương trình. |
+
+#### 6.2. Ý tưởng A (khuyến nghị): kiểm nhất quán bắt được lỗi dịch nào, và mù với lỗi nào
+
+- **Câu hỏi.** Khi một model dịch quy định, «bộ giải không thấy mâu thuẫn» bảo đảm được gì về bản dịch?
+- **Lý thuyết.** Đặc trưng lớp lỗi mà mọi phép kiểm xung đột không thể thấy. Ví dụ dễ thấy nhất: act chỉ có norm không thể trái nhau
+  (toàn cấm, hay chỉ bắt buộc và cho phép) thì sai điều kiện hay ngoại lệ không bao giờ sinh xung đột. Chứng minh trong Lean.
+- **Bằng chứng đang có.** Luật 44: 37/41 act không thể có xung đột. Mười luật thử: 35/35 cặp xung đột do bản dịch (AI phân loại, chờ Phong).
+  W2 lần 10: so hai lần trả lời bắt 16/21 hành vi sai.
+- **Cách đo, không cần người mới.** 407 đột biến và 15 điều đã duyệt làm đáp án: precision, recall của bốn tín hiệu (xung đột Lean,
+  `translate.check`, hai lần trả lời khác nhau, LLM tự chấm).
+- **Khác công trình đã thấy.** VERIMED, SIRNA, ARc dùng bộ giải để tìm lỗi; tóm tắt không nói bộ giải **bỏ sót** lớp nào.
+- **Điểm yếu.** Định lý đơn giản; giá trị nằm ở phép đo. Đáp án do một người duyệt, người đó đã xem bản nháp AI. Một mình định lý này
+  chưa phải đóng góp lý thuyết tầm A*.
+- **Bỏ khi:** tìm thấy bài đã đo recall của kiểm nhất quán trên lỗi autoformalization; hoặc trên đáp án thật, xung đột bắt dưới 10% lỗi
+  và không có gì để nói ngoài con số đó.
+
+#### 6.3. Ý tưởng B (dự bị): hỏi người đúng ràng buộc còn thiếu, từ phản ví dụ
+
+- **Câu hỏi.** Xung đột giả do hai sự kiện bị coi là độc lập (73/2021: «trái phép» và «được cơ quan có thẩm quyền cho phép») có khử được
+  bằng cách hỏi người duyệt «hai điều này có cùng đúng được không», rồi kiểm lại, kèm danh sách tình huống bị loại?
+- **Khác.** Kỹ thuật khai thác giả thiết đã có (GR(1)); phần khác chỉ là người trả lời trên sự kiện đời thường và chứng chỉ kernel.
+- **Bằng chứng còn mỏng:** 3 cặp từ một nguyên nhân duy nhất.
+- **Bỏ khi:** đếm trên mọi bản dịch đang có, dưới 5 nguyên nhân thuộc loại này.
+
+#### 6.4. Ý tưởng 1 sau khi tìm thêm
+
+«Cách đọc khác nhau, tình huống phân biệt đưa chuyên gia» đã có ở Vernie & Grabmair, VERIMED và Entailment Graphs. Phần chưa thấy chỉ
+còn: **kết luận xung đột** lượng hóa ∀/∃ trên các cách đọc. Giữ làm phần mở rộng, không làm đóng góp chính của một bài.
+
+#### 6.5. Đã loại
+
+- LLM + bộ giải kiểm mâu thuẫn trong yêu cầu hay chính sách, không có gì thêm: VERIMED, SIRNA, ARc.
+- Dịch vòng, tự nhất quán: Amrollahi và cs.; Li và cs. ([arXiv:2410.20936](https://arxiv.org/abs/2410.20936)).
+- Phân tích tác động khi sửa đổi, đứng riêng: phân tích tác động thay đổi của chính sách truy cập đã có từ lâu (Margrave; theo trí nhớ,
+  chưa tra lại).
+- Phát hiện «nhất quán rỗng», đứng riêng: vacuity detection là kỹ thuật cũ của model checking.
+- Chatbot, hỏi đáp pháp luật: không phải đóng góp (ADR-0040).
+
