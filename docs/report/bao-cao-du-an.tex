@@ -125,11 +125,11 @@
 \vspace{4pt}{\color{rule}\rule{\linewidth}{0.6pt}}
 
 \begin{keybox}
-\textbf{Tóm tắt.} LexProof đổi từng quy định của một văn bản luật thành dữ liệu có cấu trúc rồi để \textbf{kernel của Lean 4}
-kiểm một trong hai điều: phần đã mã hóa không có hai quy định nào trái nhau, hoặc có một tình huống cụ thể mà ở đó chúng trái nhau.
-Mỗi kết luận là một định lý máy kiểm lại được, kèm phạm vi đã mã hóa và tên người đã duyệt. AI chỉ soạn bản nháp; không có gì
-của AI đi vào thư viện luật mà chưa qua người duyệt. Văn bản đã hoàn tất: Luật Phòng, chống tác hại của rượu, bia
-(44/2019/QH14), với 77 quy định trên 15 điều, kết luận nhất quán trên phần đã mã hóa.
+\textbf{Tóm tắt.} LexProof chuyển các quy định của một văn bản luật thành dữ liệu có cấu trúc, rồi dùng \textbf{kernel của Lean 4}
+để kiểm xem trong phần đã chuyển có hai quy định nào trái nhau không. Khi có, hệ thống đưa ra một tình huống cụ thể làm chúng trái
+nhau. Khi không, kết luận là một định lý mà máy kiểm lại được, ghi rõ phần nào đã mã hóa và ai đã duyệt. AI chỉ soạn bản nháp, và
+bản nháp phải qua người duyệt mới được đưa vào thư viện luật. Văn bản đầu tiên đã xong là Luật Phòng, chống tác hại của rượu, bia
+(44/2019/QH14): 77 quy định trên 15 điều, nhất quán trên phần đã mã hóa.
 \end{keybox}
 
 % ================================================================ 1
@@ -137,10 +137,9 @@ của AI đi vào thư viện luật mà chưa qua người duyệt. Văn bản 
 
 \subsection{Mâu thuẫn bên trong một văn bản}
 
-Một văn bản luật là một tập quy định: điều này \emph{cấm}, điều kia \emph{bắt buộc}, điều khác \emph{cho phép} một việc trong
-điều kiện nhất định. Khi văn bản dài hàng chục điều, do nhiều người soạn qua nhiều vòng sửa, có thể xuất hiện \term{mâu thuẫn}:
-trong cùng một tình huống, hai điều đòi hỏi trái nhau mà văn bản không nói bên nào thắng. Hình~\ref{fig:venn} minh họa bằng
-hai điều giả định.
+Một văn bản luật gồm nhiều quy định, mỗi quy định \emph{cấm}, \emph{bắt buộc} hoặc \emph{cho phép} một việc trong điều kiện nhất
+định. Văn bản dài hàng chục điều, do nhiều người soạn và sửa qua nhiều vòng, có thể chứa \term{mâu thuẫn}: cùng một tình huống mà
+hai điều đòi hỏi trái nhau, và văn bản không nói điều nào được ưu tiên. Hình~\ref{fig:venn} cho một ví dụ với hai điều giả định.
 
 \begin{figure}[H]
 \centering
@@ -163,21 +162,20 @@ hai điều giả định.
   \node[anchor=west,text=ink,inner sep=2pt] at (0.55,-1.72) {tình huống chứng nhân: khách 17 tuổi, cửa hàng có giấy phép};
 \end{tikzpicture}
 \caption{Hai quy định giả định trên cùng hành vi «bán rượu, bia». Phần giao là các tình huống mà cả hai cùng áp dụng với tính chất
-trái nhau; chỉ cần một điểm trong phần giao là có xung đột. Với hai câu, người đọc thấy ngay; với vài chục điều có điều kiện và
-ngoại lệ lồng nhau, rà bằng tay dễ sót.}
+trái nhau. Chỉ cần một tình huống nằm trong phần giao là có xung đột. Hai quy định thì nhìn là thấy, còn vài chục điều với điều
+kiện và ngoại lệ lồng nhau thì rà bằng tay dễ sót.}
 \label{fig:venn}
 \end{figure}
 
-Chính xác hơn, hai quy định \term{xung đột} khi chúng nói về cùng một hành vi, có tính chất trái nhau (cấm với bắt buộc, hoặc cấm
+Hai quy định \term{xung đột} khi chúng nói về cùng một hành vi, có tính chất trái nhau (cấm với bắt buộc, hoặc cấm
 với cho phép), cùng áp dụng trong ít nhất một tình huống mà không ngoại lệ nào loại chúng, và văn bản không đặt thứ tự ưu tiên.
-LexProof còn kiểm \term{dẫn chiếu treo} (dẫn tới khoản không tồn tại) và ba \term{dấu hiệu lỗi soạn thảo}: quy định không bao
+LexProof cũng kiểm \term{dẫn chiếu treo} (dẫn tới khoản không tồn tại) và ba \term{dấu hiệu lỗi soạn thảo}: quy định không bao
 giờ áp dụng, quy định bị quy định khác che hết, ngoại lệ không bao giờ có tác dụng. Các dấu hiệu này được báo riêng và không
 ảnh hưởng tới kết luận về tính nhất quán.
 
 \subsection{Ba dạng kết luận}
 
-Mọi câu trả lời của LexProof thuộc đúng một trong ba dạng ở Hình~\ref{fig:outcomes}. Dạng thứ ba là có chủ ý: khi dữ liệu
-thiếu hoặc hỏng, hệ thống từ chối thay vì đoán.
+LexProof trả lời bằng một trong ba dạng ở Hình~\ref{fig:outcomes}. Nếu dữ liệu thiếu hoặc hỏng, câu trả lời là «không biết».
 
 \begin{figure}[H]
 \centering
@@ -202,16 +200,15 @@ thiếu hoặc hỏng, hệ thống từ chối thay vì đoán.
 
 \subsection{Phạm vi}
 
-LexProof không tư vấn pháp lý. Kết quả «không quy định nào áp dụng» không có nghĩa là hợp pháp, và hệ thống không bao giờ kết
-luận cả văn bản «đúng». Khái niệm mở như «hợp lý» hay «dành cho trẻ em» là \term{tham số} do người dùng chọn; hệ thống xét mọi
-giá trị của nó chứ không tự quyết. Phạm vi hiện tại là mâu thuẫn \emph{trong một văn bản} (Level 1). Mâu thuẫn \emph{giữa các văn
-bản}, ví dụ luật với nghị định hay văn bản cũ với văn bản mới, thuộc Level 2: phần lõi đã có, tạm dừng tới 01/01/2027.
+LexProof không tư vấn pháp lý. Kết quả «không quy định nào áp dụng» không có nghĩa là việc đó hợp pháp, và hệ thống không kết luận
+cả văn bản là «đúng». Khái niệm mở như «hợp lý» hay «dành cho trẻ em» là \term{tham số}: người dùng chọn giá trị, còn khi kiểm thì
+hệ thống xét mọi giá trị. Hiện hệ thống tìm mâu thuẫn \emph{trong một văn bản} (Level 1). Mâu thuẫn \emph{giữa các văn bản}, ví dụ
+luật với nghị định hay văn bản cũ với văn bản mới, thuộc Level 2. Phần lõi của Level 2 đã có và đang tạm dừng tới 01/01/2027.
 
 % ================================================================ 2
 \section{Giá trị của LexProof}
 
-Câu hỏi «văn bản này có tự mâu thuẫn không» có thể giao cho một người rà bằng tay, cho một chatbot, hoặc cho LexProof.
-Bảng~\ref{tab:value} so sánh ba cách.
+Bảng~\ref{tab:value} so sánh ba cách tìm mâu thuẫn trong một văn bản: người rà bằng tay, hỏi chatbot, và dùng LexProof.
 
 \begin{table}[H]
 \centering\small
@@ -227,33 +224,28 @@ Khi có mâu thuẫn & mô tả bằng lời & mô tả bằng lời, có thể 
 Phạm vi đã xét & thường không nói & không nói & điều đã mã hóa, khoản để ngoài và lý do\\
 Hỏi lại cùng câu & tùy người & có thể khác & luôn như nhau\\
 Khi thiếu thông tin & tự giả định & tự giả định & trả «không biết», nêu sự kiện còn thiếu\\
-Trách nhiệm về nghĩa luật & người rà & không ai & người duyệt, ghi tên, ngày và mã băm bản đã duyệt\\
+Trách nhiệm về nghĩa luật & người rà & không ai & người duyệt, có ghi tên và ngày duyệt\\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-Giá trị cốt lõi vì thế không nằm ở tốc độ mà ở chỗ \textbf{mỗi kết luận chắc chắn và kiểm lại được}: nó nói đúng điều đã chứng
-minh, trên đúng phần đã mã hóa, và ai cũng chạy lại được. Từ đó có thêm ba lợi ích.
-\begin{itemize}
-  \item \textbf{Tách bạch hai loại «đúng».} Máy bảo đảm phần logic; con người chịu trách nhiệm phần nghĩa luật (mục~\ref{sec:two}).
-  \item \textbf{Thu hẹp việc phải đọc.} Người duyệt đọc từng quy định đã được viết lại thành câu tiếng Việt, đặt cạnh chữ luật, và
-    những chỗ máy đánh dấu, thay vì đọc lại cả văn bản. Ở ví dụ mục~\ref{sec:ex2}, số cách đọc cần duyệt giảm từ 13 xuống 2.
-  \item \textbf{Dùng AI mà không phải tin AI.} AI giúp soạn nháp và đọc câu hỏi, nhưng câu trả lời luôn do bộ kiểm có chứng minh
-    tính ra.
-\end{itemize}
+Điểm mạnh của LexProof là kết luận kiểm lại được: ai cũng chạy lại được, và kết luận chỉ nói về phần đã mã hóa. Máy bảo đảm phần
+logic, còn việc bản mã hóa có đúng nghĩa luật hay không do người duyệt chịu trách nhiệm (mục~\ref{sec:two}). Người duyệt cũng đỡ
+phải đọc: họ xem từng quy định đã viết lại thành câu tiếng Việt, đặt cạnh chữ luật, cùng những chỗ máy đánh dấu. Ở ví dụ mục~\ref{sec:ex2},
+số cách đọc cần duyệt giảm từ 13 xuống 2. AI vẫn được dùng để soạn nháp và đọc câu hỏi, nhưng câu trả lời do bộ kiểm có chứng minh
+tính ra.
 
 % ================================================================ 3
 \section{Vai trò của Lean kernel}\label{sec:lean}
 
 \subsection{Kernel là gì}
 
-\term{Lean 4} vừa là ngôn ngữ lập trình vừa là \term{trợ lý chứng minh}: trong cùng một ngôn ngữ, ta viết chương trình, phát
-biểu tính chất của chương trình và chứng minh tính chất đó. Mọi chứng minh, dù người viết hay công cụ tự động sinh ra, đều phải qua
-\term{kernel}, một chương trình nhỏ đã được cộng đồng soát kỹ, chỉ làm một việc là kiểm từng bước suy luận. Kernel không cần thông
-minh, chỉ cần đúng; nhờ nhỏ nên nó tin được.
+\term{Lean 4} là ngôn ngữ lập trình và cũng là \term{trợ lý chứng minh}: ta viết chương trình, phát biểu tính chất của nó và chứng
+minh tính chất đó trong cùng một ngôn ngữ. Mọi chứng minh, do người viết hay công cụ sinh ra, đều phải qua \term{kernel}. Đây là
+một chương trình nhỏ, đã được cộng đồng soát kỹ, làm đúng một việc là kiểm từng bước suy luận.
 
 \begin{keybox}
-\textbf{Trong LexProof, kernel là nơi duy nhất tạo ra kết luận.} AI, các công cụ Python, phiếu duyệt và trang web chỉ chuẩn bị dữ
+Trong LexProof, mọi kết luận đều do kernel kiểm. AI, các công cụ hỗ trợ, phiếu duyệt và trang web chỉ chuẩn bị dữ
 liệu cho kernel hoặc trình bày điều kernel đã kiểm. Lỗi ở các phần đó có thể làm mất một kết luận (thành «không biết») hoặc làm bản
 mã hóa sai nghĩa, nhưng không thể khiến kernel chấp nhận một chứng minh sai.
 \end{keybox}
@@ -264,64 +256,41 @@ mã hóa sai nghĩa, nhưng không thể khiến kernel chấp nhận một ch�
 \centering\small
 \caption{Năm việc của Lean và kernel trong LexProof.}
 \label{tab:roles}
-\begin{tabularx}{\textwidth}{P{2.6cm}LP{4.9cm}}
+\begin{tabularx}{\textwidth}{P{4.2cm}L}
 \toprule
-\thead \textbf{Việc} & \textbf{Nội dung} & \textbf{Khai báo trong mã}\\
+\thead \textbf{Việc} & \textbf{Nội dung}\\
 \midrule
-1. Định nghĩa & «Norm», «áp dụng», «trái nhau», «xung đột» là các định nghĩa Lean ngắn, đọc được, độc lập với cách cài đặt
-bộ kiểm. & \code{Norm}, \code{Cond}, \code{Conflict}\\
-2. Chứng minh bộ kiểm, một lần cho mọi văn bản & Bộ kiểm có tối ưu (chỉ xét cặp cùng hành vi, chỉ xét sự kiện liên quan).
-Định lý liên kết chứng minh rằng «bộ kiểm báo nhất quán» kéo theo «không có xung đột nào». & \code{not\_conflict\_of\_consistentOnP},\newline
-\code{conflicts\_sound}, \code{conflicts\_complete}\\
-3. Kiểm từng văn bản & Kernel chạy bộ kiểm trên 77 quy định của Luật 44 và chấp nhận định lý riêng cho văn bản đó. &
-\code{Law44.consistent}, \code{Law44.no\_conflict}\\
-4. Kiểm từng câu trả lời & Với một tình huống người dùng hỏi, hệ thống sinh định lý «với đúng các sự kiện này, kết quả là
-\emph{bị cấm}», và kernel kiểm định lý đó. & \code{runCase\_pass\_sound}, tệp do \code{ask.py -{}-proof} sinh\\
-5. Gác cổng lúc build & Chỉ cho phép 3 tiên đề chuẩn; cấm \code{sorry} (chứng minh dở) và \code{native\_decide} (bỏ qua kernel);
-cấm gọi thẳng phần nội bộ của bộ kiểm. Vi phạm thì build thất bại. & \code{\#audit\_axioms},\newline \code{\#audit\_encapsulation}\\
+1. Định nghĩa & «Quy định», «áp dụng», «trái nhau», «xung đột» là các định nghĩa Lean ngắn, đọc được, độc lập với cách cài đặt bộ kiểm.\\
+2. Chứng minh bộ kiểm, một lần cho mọi văn bản & Bộ kiểm có tối ưu (chỉ xét cặp cùng hành vi, chỉ xét sự kiện liên quan). Đã có định lý
+rằng khi bộ kiểm báo «nhất quán» thì không có xung đột nào.\\
+3. Kiểm từng văn bản & Kernel chạy bộ kiểm trên 77 quy định của Luật 44 và chấp nhận định lý riêng cho văn bản đó.\\
+4. Kiểm từng câu trả lời & Với một tình huống người dùng hỏi, hệ thống sinh định lý «với đúng các sự kiện này, kết quả là \emph{bị cấm}», và
+kernel kiểm định lý đó.\\
+5. Gác cổng & Chỉ cho phép 3 tiên đề chuẩn của toán học. Chứng minh dở dang hoặc bỏ qua kernel thì hệ thống không biên dịch được.\\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-Phát biểu (rút gọn) của định lý chính về Luật 44:
+Định lý chính về Luật 44 phát biểu rằng với mọi cặp quy định của luật và mọi tình huống, tức mọi giá trị của 78 sự kiện và 9 khái niệm mở,
+hai quy định đó không xung đột. Số tổ hợp quá lớn để thử từng cái, nên kernel kiểm một lập luận đúng cho tất cả.
 
-\begin{Verbatim}
-theorem no_conflict :
-    ∀ n₁ ∈ norms, ∀ n₂ ∈ norms, ∀ (π : Valuation tP) (s : Valuation tS),
-      ¬ Conflict (atomsOf tS tP rS rP) n₁ n₂ π s
-\end{Verbatim}
+\subsection{Đúng về logic và đúng với luật}\label{sec:two}
 
-Đọc bằng lời: với mọi cặp quy định của Luật 44 và mọi tình huống, tức mọi giá trị của 78 sự kiện \code{s} và 9 khái niệm mở
-\code{π}, hai quy định đó không xung đột. Số tổ hợp quá lớn để thử từng cái; kernel không thử mà kiểm một lập luận đúng cho tất cả.
-
-Một câu trả lời cho người dùng cũng có thể kèm chứng minh. Dòng cuối dưới đây là Lean liệt kê các tiên đề mà chứng minh dựa vào:
-chỉ ba tiên đề chuẩn của toán học.
-
-\begin{Verbatim}
-theorem asked_status : ... ∧ statusOfApplying (...) = .forbidden
-'asked_status' depends on axioms: [propext, Classical.choice, Quot.sound]
-\end{Verbatim}
-
-\subsection{Hai loại «đúng»}\label{sec:two}
-
-Đây là ý quan trọng nhất để hiểu đúng vai trò của kernel.
+Có hai loại «đúng», và kernel chỉ bảo đảm được loại đầu.
 \begin{itemize}
-  \item \term{Đúng hình thức (soundness).} Nếu hệ thống nói «nhất quán», điều đó đúng về mặt toán học với bản mã hóa. Kernel bảo
-    đảm phần này.
-  \item \term{Trung thực với luật (faithfulness).} Bản mã hóa có đúng nghĩa chữ luật hay không thì không kernel nào chứng minh được;
-    chỉ con người đọc và đối chiếu mới kiểm được.
+  \item \term{Đúng hình thức (soundness):} khi hệ thống nói «nhất quán», điều đó đúng về mặt toán học đối với bản mã hóa.
+  \item \term{Trung thực với luật (faithfulness):} bản mã hóa có đúng nghĩa chữ luật hay không. Không chứng minh được điều này bằng
+    máy, phải có người đọc và đối chiếu.
 \end{itemize}
 
 \begin{cautionbox}
-Một chứng minh hoàn hảo trên một bản mã hóa sai nghĩa thì không có giá trị về luật. Vì vậy mọi quy định phải qua người duyệt;
-tên người duyệt và mã băm của bản đã duyệt được ghi vào thư viện, và mọi trang kết quả in trạng thái duyệt. Kernel giúp phần logic
-không còn phải tin, nhưng phần nghĩa luật thì vẫn phải tin con người.
+Chứng minh trên một bản mã hóa sai nghĩa không có giá trị về luật. Vì vậy mọi quy định phải qua người duyệt, tên người duyệt được
+ghi vào thư viện, và mọi trang kết quả đều in trạng thái duyệt.
 \end{cautionbox}
 
 \subsection{Người đọc phải tin những gì}
 
-Một hệ thống kiểm chứng chỉ tốt bằng những gì nó buộc người đọc phải tin. Hình~\ref{fig:trust} xếp các thành phần theo mức tin
-cậy; danh sách chi tiết nằm ở \code{docs/requirements.md}, mục «trust base».
+Hình~\ref{fig:trust} xếp các thành phần theo mức độ người đọc phải tin chúng.
 
 \begin{figure}[H]
 \centering
@@ -332,14 +301,14 @@ cậy; danh sách chi tiết nằm ở \code{docs/requirements.md}, mục «trus
   \draw[layer,accent!70,fill=leanFill]    (-3.0,-1.15) rectangle (3.0,1.15);
   \draw[layer,accent,fill=accent]         (-1.35,-0.6) rectangle (1.35,0.6);
   \node[align=center,text=white] at (0,0) {\textbf{Kernel Lean}\\3 tiên đề chuẩn};
-  \node[align=center,text=ink] at (0,0.88) {\textbf{Định nghĩa} \code{Conflict}, \code{applies}, \code{Incompatible}};
+  \node[align=center,text=ink] at (0,0.88) {\textbf{Định nghĩa}: «xung đột», «áp dụng», «trái nhau»};
   \node[align=center,text=ink] at (0,-0.88) {vài chục dòng, đọc được bằng mắt};
-  \node[align=center,text=ink] at (0,1.47) {\textbf{Dữ liệu đã duyệt}: quy định, ràng buộc sự kiện (\code{Atoms.valid}), cạnh kéo theo};
-  \node[align=center,text=ink] at (0,-1.47) {người duyệt chịu trách nhiệm, có phiếu và mã băm};
-  \node[align=center,text=ink] at (0,2.07) {\textbf{Không phải tin}: AI dịch, model đọc câu hỏi, công cụ Python, trang web,
+  \node[align=center,text=ink] at (0,1.47) {\textbf{Dữ liệu đã duyệt}: quy định, ràng buộc giữa các sự kiện, cạnh kéo theo};
+  \node[align=center,text=ink] at (0,-1.47) {người duyệt chịu trách nhiệm, có phiếu duyệt};
+  \node[align=center,text=ink] at (0,2.07) {\textbf{Không phải tin}: AI dịch, model đọc câu hỏi, công cụ hỗ trợ, trang web,
      phần tìm kiếm tối ưu};
-  \node[align=center,text=muted] at (0,-2.07) {lỗi ở đây chỉ làm mất kết luận hoặc làm build thất bại};
-  \node[anchor=west,text=muted,align=left] at (3.15,0.2) {tin, vì nhỏ\\và được kiểm\\mỗi lần build};
+  \node[align=center,text=muted] at (0,-2.07) {lỗi ở đây chỉ làm mất kết luận hoặc làm biên dịch thất bại};
+  \node[anchor=west,text=muted,align=left] at (3.15,0.2) {tin, vì nhỏ\\và được kiểm\\mỗi lần biên dịch};
   \node[anchor=east,text=muted,align=right] at (-3.15,0.2) {phải tin\\con người\\(nghĩa luật)};
 \end{tikzpicture}
 \caption{Các lớp tin cậy, từ trong ra ngoài. Chỉ hai lớp trong cùng liên quan tới tính đúng logic; lớp thứ ba quyết định độ trung
@@ -347,7 +316,7 @@ thực với luật; lớp ngoài cùng không cần tin.}
 \label{fig:trust}
 \end{figure}
 
-Bảng~\ref{tab:fail} nhìn cùng vấn đề từ phía ngược lại: khi một thành phần có lỗi thì điều gì xảy ra.
+Bảng~\ref{tab:fail} cho biết điều gì xảy ra khi từng thành phần có lỗi.
 
 \begin{table}[H]
 \centering\small
@@ -360,26 +329,27 @@ Bảng~\ref{tab:fail} nhìn cùng vấn đề từ phía ngược lại: khi m�
 AI dịch sai nghĩa & Bộ kiểm tự động hoặc người duyệt bác. Nếu lọt qua cả hai, kết luận vẫn đúng logic nhưng cho một bản mã hóa
 sai: rủi ro về độ trung thực, được ghi trên mọi kết quả.\\
 Model đọc sai câu hỏi & Người dùng thấy các sự kiện model đọc được và sửa trước khi hỏi; câu trả lời cho câu hỏi đã xác nhận vẫn đúng.\\
-Công cụ Python có lỗi & Mất kết luận (thành «không biết») hoặc build thất bại; không thể làm kernel chấp nhận một định lý sai.\\
-Sửa tay thư viện luật & Cổng duyệt trong CI từ chối module ghi «đã duyệt» mà phiếu không khớp mã băm.\\
-Thêm chứng minh dở hoặc tiên đề lạ & Build thất bại tại \code{\#audit\_axioms}.\\
+Công cụ hỗ trợ có lỗi & Mất kết luận (thành «không biết») hoặc biên dịch thất bại; không thể làm kernel chấp nhận một định lý sai.\\
+Sửa tay thư viện luật & Cổng duyệt từ chối phần ghi «đã duyệt» mà không khớp với phiếu duyệt.\\
+Thêm chứng minh dở hoặc tiên đề lạ & Biên dịch thất bại.\\
 \bottomrule
 \end{tabularx}
 \end{table}
 
 % ================================================================ 4
+\clearpage
 \section{Quy trình xử lý một văn bản}
 
 \begin{figure}[H]
 \centering
 \begin{tikzpicture}[box/.append style={text width=2.3cm,minimum height=1.05cm}]
-\node[box]  (law) at (0,0)       {Văn bản luật\\(Công báo, sha256)};
+\node[box]  (law) at (0,0)       {Văn bản luật\\(Công báo)};
 \node[box]  (seg) at (2.8,0)     {Tách điều,\\khoản, điểm};
 \node[ai]   (tr)  at (5.6,0)     {AI soạn nháp\\quy định};
 \node[box]  (chk) at (8.4,0)     {Kiểm tự động\\(lược đồ, trích dẫn)};
 \node[hum]  (rev) at (11.2,0)    {\textbf{Người duyệt}\\từng quy định};
-\node[box]  (gate) at (11.2,-2.0) {Cổng duyệt\\(mã băm, CI)};
-\node[lean] (lib) at (8.4,-2.0)  {\textbf{Thư viện luật}\\(module Lean)};
+\node[box]  (gate) at (11.2,-2.0) {Cổng duyệt\\(đối chiếu phiếu)};
+\node[lean] (lib) at (8.4,-2.0)  {\textbf{Thư viện luật}\\(Lean)};
 \node[lean] (ker) at (5.6,-2.0)  {\textbf{Kernel Lean}\\kiểm mọi kết luận};
 \node[box]  (read) at (2.8,-1.4) {Trang\\Đọc kết quả};
 \node[box]  (ask)  at (2.8,-2.65) {Trang Hỏi tình huống\\(+ chứng minh)};
@@ -394,7 +364,7 @@ Thêm chứng minh dở hoặc tiên đề lạ & Build thất bại tại \code
   \node[ai,text width=0.45cm,minimum height=0.28cm,inner sep=0pt]{}; & \node{AI, không được tin}; &
   \node[hum,text width=0.45cm,minimum height=0.28cm,inner sep=0pt]{}; & \node{con người}; &
   \node[lean,text width=0.45cm,minimum height=0.28cm,inner sep=0pt]{}; & \node{Lean}; &
-  \node[box,text width=0.45cm,minimum height=0.28cm,inner sep=0pt]{}; & \node{công cụ Python}; \\
+  \node[box,text width=0.45cm,minimum height=0.28cm,inner sep=0pt]{}; & \node{công cụ hỗ trợ}; \\
 };
 \end{tikzpicture}
 \caption{Luồng xử lý. Kết luận chỉ sinh ra ở ô «Kernel Lean»; hai trang web chỉ trình bày điều kernel đã kiểm.}
@@ -402,37 +372,38 @@ Thêm chứng minh dở hoặc tiên đề lạ & Build thất bại tại \code
 \end{figure}
 
 \begin{enumerate}[label=\textbf{\arabic*.}]
-  \item \textbf{Tách văn bản.} Bản Công báo, lưu kèm mã băm sha256, được tách thành điều, khoản, điểm; mỗi đơn vị có mã tham chiếu
+  \item \emph{Tách văn bản.} Bản Công báo được tách thành điều, khoản, điểm; mỗi đơn vị có mã tham chiếu
     như «Điều 5 khoản 3 điểm a». Năm phép kiểm tự động bảo đảm không đơn vị nào bị bỏ sót hay bịa thêm.
-  \item \textbf{Chốt bảng thuật ngữ.} Người duyệt chốt danh sách hành vi và sự kiện của văn bản, ví dụ hành vi
-    \code{ban\_ruou\_bia} và sự kiện \code{tuoi\_nguoi\_nhan} với hai giá trị «chưa đủ 18 tuổi» và «từ đủ 18 tuổi trở lên». Cùng
+  \item \emph{Chốt bảng thuật ngữ.} Người duyệt chốt danh sách hành vi và sự kiện của văn bản, ví dụ hành vi
+    «bán rượu, bia» và sự kiện «tuổi người nhận» với hai giá trị «chưa đủ 18 tuổi» và «từ đủ 18 tuổi trở lên». Cùng
     một khái niệm ở hai điều mang cùng một tên, nên máy so được.
-  \item \textbf{Soạn nháp.} AI đổi mỗi điều thành quy định theo bảng thuật ngữ. Đầu ra bị ràng buộc bằng một lược đồ chỉ cho dùng
+  \item \emph{Soạn nháp.} AI đổi mỗi điều thành quy định theo bảng thuật ngữ. Đầu ra bị ràng buộc bằng một lược đồ chỉ cho dùng
     tên có trong bảng, rồi bị kiểm: trích dẫn phải nguyên văn, mỗi khoản phải có quy định hoặc lý do để ngoài.
-  \item \textbf{Duyệt.} Phiếu duyệt hiện mỗi quy định thành một câu tiếng Việt do máy ghép theo khuôn (không dùng AI), đặt cạnh chữ
+  \item \emph{Duyệt.} Phiếu duyệt hiện mỗi quy định thành một câu tiếng Việt do máy ghép theo khuôn (không dùng AI), đặt cạnh chữ
     luật, chẳng hạn \emph{«CẤM bán rượu, bia, khi việc bán được thực hiện theo hình thức thương mại điện tử VÀ KHÔNG đáp ứng quy định
     tại khoản 4, khoản 5 Điều 15 và Điều 18»}. Khi một hành vi xuất hiện lần đầu ở một khoản, phiếu đánh dấu để người duyệt chú ý.
-    Người duyệt chấp nhận hoặc bác từng dòng; phiếu ghi mã băm của đúng bản được duyệt.
-  \item \textbf{Đưa vào thư viện.} Bản đã duyệt thành một module Lean. Build phải thành công, tức kernel kiểm xong mọi định lý;
-    nếu không, thay đổi bị hoàn tác. Cổng duyệt trong CI kiểm lại mọi module ghi «đã duyệt».
-  \item \textbf{Trình bày.} Trang web chạy trên máy (\code{127.0.0.1}) có hai chức năng. \emph{Đọc kết quả} hiển thị kết luận,
-    các định lý kèm tiên đề, từng quy định viết bằng lời cạnh chữ luật, và các khoản để ngoài. \emph{Hỏi tình huống} nhận một câu
-    hỏi như «Quán nhậu bán bia cho học sinh 16 tuổi thì sao?»; model Qwen3.5-9B chạy trên máy chỉ đọc câu hỏi thành hành vi và sự
-    kiện, người dùng xác nhận, rồi bộ kiểm trả lời kèm điều khoản và có thể xuất tệp chứng minh.
+    Người duyệt chấp nhận hoặc bác từng dòng, và phiếu gắn với đúng bản được duyệt.
+  \item \emph{Đưa vào thư viện.} Bản đã duyệt được đưa vào thư viện luật viết bằng Lean. Kernel phải kiểm xong mọi định lý;
+    nếu không, thay đổi bị hoàn tác.
+  \item \emph{Trình bày.} Một trang web chạy trên máy cá nhân có ba phần. \emph{Đọc kết quả} hiển thị kết luận, từng quy định viết
+    bằng lời cạnh chữ luật, và các khoản để ngoài. \emph{Hỏi tình huống} nhận một câu hỏi như «Quán nhậu bán bia cho học sinh 16 tuổi
+    thì sao?»; model Qwen3.5-9B chạy trên máy chỉ đọc câu hỏi thành hành vi và sự kiện, người dùng kiểm và sửa, rồi bộ kiểm trả lời
+    kèm điều khoản và có thể kèm chứng minh. \emph{Cách đọc kết quả} giải thích từng loại câu trả lời, gồm cả «ngoài phạm vi» (khoản
+    chưa mã hóa, không phải «được phép»). Mọi câu trả lời là của bản mã hóa đã duyệt, không phải ý kiến pháp lý.
 \end{enumerate}
 
 % ================================================================ 5
 \section{Hai ví dụ trên Luật 44}
 
-\subsection{Máy chỉ ra lỗi của chính bản mã hóa (Điều 15)}
+\subsection{Một lỗi trong bản mã hóa Điều 15}
 
 Lần kiểm lỗi soạn thảo đầu tiên cho thấy ngoại lệ «trừ trường hợp quy định tại khoản 3» của Điều 15 khoản 2 không bao giờ có tác
-dụng. Một công cụ Python đã tìm tình huống làm ngoại lệ đó có tác dụng (gọi là \emph{chứng nhân}, nếu tìm thấy thì kernel kiểm lại)
-nhưng không tìm được, nên mục này được ghi «không biết» chứ không bị coi là lỗi đã chứng minh.
+dụng. Một công cụ hỗ trợ đi tìm tình huống làm ngoại lệ có tác dụng (gọi là \emph{chứng nhân}, nếu tìm được thì kernel kiểm lại).
+Công cụ không tìm được, nên mục này được ghi «không biết», chưa phải lỗi đã chứng minh.
 
-Nguyên nhân lộ ra khi đọc lại: bản mã hóa đặt danh sách chủ thể của khoản 2 (doanh nghiệp, hợp tác xã, hộ kinh doanh) vào
-\emph{phạm vi} của quy định, trong khi luật ghi nó là \emph{điều kiện cấp phép}. Phạm vi đã loại hộ gia đình thì ngoại lệ dành cho
-hộ gia đình không còn chỗ để có tác dụng. Câu hỏi được chuyển cho người duyệt và Điều 15 được dịch lại.
+Đọc lại thì thấy nguyên nhân. Luật ghi danh sách chủ thể của khoản 2 (doanh nghiệp, hợp tác xã, hộ kinh doanh) là \emph{điều kiện
+cấp phép}, còn bản mã hóa đặt nó vào \emph{phạm vi} của quy định. Phạm vi đã loại hộ gia đình thì ngoại lệ dành cho hộ gia đình
+không còn chỗ để tác dụng. Câu hỏi được chuyển cho người duyệt và Điều 15 được dịch lại.
 
 \begin{table}[H]
 \centering\small
@@ -449,14 +420,14 @@ Hành vi có thể xung đột (có cả cấm và được phép) & 0 & 4\\
 \end{tabular}
 \end{table}
 
-Đây là lỗi của bản mã hóa chứ không phải của luật, và nó được phát hiện mà không ai phải đọc lại cả điều. Sau khi sửa, kết luận
-«nhất quán» của Luật 44 lần đầu có nội dung thật: có 4 hành vi mà xung đột là có thể xảy ra, thay vì 0.
+Lỗi này nằm ở bản mã hóa, không nằm ở luật, và được phát hiện mà không ai phải đọc lại cả điều. Trước khi sửa, Luật 44 không có
+hành vi nào vừa bị cấm vừa được phép, nên kết luận «nhất quán» gần như không nói gì. Sau khi sửa có 4 hành vi như vậy.
 
-\subsection{Máy tìm ứng viên mâu thuẫn, con người quyết (Điều 32 và Điều 5)}\label{sec:ex2}
+\subsection{Một ứng viên mâu thuẫn giữa Điều 32 và Điều 5}\label{sec:ex2}
 
 Hai hành vi khác tên vẫn có thể liên quan: «thu hồi rượu, bia» có thể kéo theo việc «vận chuyển» và «tàng trữ» chúng. Luật không
-viết thẳng những quan hệ này, nên chúng là \emph{cách đọc}, gọi là \term{cạnh kéo theo}; AI đề xuất, người duyệt quyết. Trong Lean,
-quy tắc «nghĩa vụ làm A kéo theo nghĩa vụ làm B» đã được chứng minh đúng một lần cho mọi cạnh.
+viết thẳng quan hệ này, nên đó là một \emph{cách đọc}, gọi là \term{cạnh kéo theo}. AI đề xuất cạnh và người duyệt quyết. Quy tắc
+«nghĩa vụ làm A kéo theo nghĩa vụ làm B» đã được chứng minh trong Lean một lần cho mọi cạnh.
 
 \begin{figure}[H]
 \centering
@@ -475,8 +446,8 @@ quy tắc «nghĩa vụ làm A kéo theo nghĩa vụ làm B» đã được ch�
 
 Với hai cạnh đó, kernel chứng minh có mâu thuẫn giữa Điều 32 khoản 4 (cơ sở kinh doanh \emph{phải} thu hồi rượu, bia không bảo đảm
 chất lượng do mình sản xuất, mua bán) và Điều 5 khoản 12 (\emph{cấm} tàng trữ, vận chuyển rượu, bia không bảo đảm chất lượng).
-Hệ thống chạy thêm ba cách đọc và cho kết luận dưới từng cách, không tự chọn. Người duyệt bác cả hai cạnh: rượu chưa bán ra có thể
-xử lý tại chỗ, còn «tàng trữ» là giữ để bán. Ứng viên bị loại, và quyết định được ghi lại, kiểm lại được.
+Hệ thống chạy thêm ba cách đọc, báo kết luận dưới từng cách và để người duyệt chọn. Người duyệt bác cả hai cạnh: rượu chưa bán ra có thể
+xử lý tại chỗ, còn «tàng trữ» là giữ để bán. Ứng viên bị loại và quyết định này được ghi lại.
 
 % ================================================================ 6
 \section{Kết quả đến nay}
@@ -492,7 +463,7 @@ xử lý tại chỗ, còn «tàng trữ» là giữ để bán. Ứng viên b�
 \end{tcbraster}
 
 21 điều còn lại là định nghĩa, chính sách hoặc việc của cơ quan nhà nước; người duyệt đồng ý để ngoài, và mỗi khoản để ngoài có lý
-do. Kết luận là \textbf{nhất quán trên phần đã mã hóa} (định lý \code{consistent} và \code{no\_conflict}). Về lỗi soạn thảo: cả 77
+do. Kết luận là nhất quán trên phần đã mã hóa. Về lỗi soạn thảo, cả 77
 quy định đều có tình huống áp dụng, không quy định nào bị che hết, 6/6 ngoại lệ có tác dụng. Bản mã hóa được duyệt qua 28 phiếu với
 gần 500 dòng quyết định. Hình~\ref{fig:norms} cho thấy các quy định phân bố theo điều và theo tính chất.
 
@@ -534,16 +505,16 @@ có quy định «được phép».}
 \end{figure}
 
 \begin{cautionbox}
-\textbf{Đọc kết luận đúng mức.} Trong 41 hành vi, chỉ 4 hành vi (đều ở Điều 15, về cấp phép) có cả quy định cấm lẫn quy định cho
-phép, nên chỉ ở đó hai quy định \emph{có thể} trái nhau. Với 37 hành vi còn lại, «nhất quán» đúng sẵn mà không cần xét điều kiện.
+Trong 41 hành vi, chỉ 4 hành vi (đều ở Điều 15, về cấp phép) có cả quy định cấm lẫn quy định cho
+phép, nên chỉ ở đó hai quy định mới \emph{có thể} trái nhau. Với 37 hành vi còn lại, «nhất quán» đúng sẵn mà không cần xét điều kiện.
 Trang kết quả in rõ con số này. Vì Luật 44 là một văn bản «dễ», hai văn bản tiếp theo được chọn để có nhiều quyền và ngoại lệ đan
 xen hơn (mục~\ref{sec:limits}).
 \end{cautionbox}
 
-\subsection{Bộ kiểm có bắt được lỗi không}
+\subsection{Thí nghiệm gieo lỗi}
 
-Để đo, ta gieo lỗi có chủ đích vào bản mã hóa Luật 44: 407 đột biến thuộc 25 loại, chia bốn nhóm theo kỳ vọng (Hình~\ref{fig:mut}).
-Ba cách tính độc lập (Lean, Python, \code{analyzeP}) cho cùng kết quả ở cả 407 đột biến và 3 bản gốc.
+Để đo khả năng bắt lỗi, chúng tôi gieo lỗi có chủ đích vào bản mã hóa Luật 44: 407 đột biến thuộc 25 loại, chia bốn nhóm theo kỳ vọng (Hình~\ref{fig:mut}).
+Ba cách tính độc lập cho cùng kết quả ở cả 407 đột biến và 3 bản gốc.
 
 \begin{figure}[H]
 \centering
@@ -571,26 +542,26 @@ Ba cách tính độc lập (Lean, Python, \code{analyzeP}) cho cùng kết qu�
 \node[anchor=west,font=\sffamily\footnotesize,text=ink] at (mut4) {54/54 im lặng, không báo nhầm};
 \end{tikzpicture}
 \caption{Kết quả gieo 407 đột biến. Nhóm A làm hỏng dữ liệu: bị bắt toàn bộ. Nhóm B đổi nghĩa mà dữ liệu vẫn hợp lệ, ví dụ đổi
-hành vi hay đổi sự kiện của một điều kiện: đây là phần chỉ người duyệt bắt được, và được liệt kê là điểm mù. Ở nhóm C, 10 trong 20
+hành vi hay đổi sự kiện của một điều kiện. Chỉ người duyệt bắt được loại này, và nó được ghi là điểm mù. Ở nhóm C, 10 trong 20
 lần báo là báo động giả do thiếu một ràng buộc giữa các sự kiện. Nhóm D không có báo nhầm.}
 \label{fig:mut}
 \end{figure}
 
 Ba phép đo khác bổ sung cho Hình~\ref{fig:mut}.
 \begin{itemize}
-  \item \textbf{Mâu thuẫn gieo vào luật thật.} Thêm một quy định «được phép» trái với một lệnh cấm: bộ kiểm bắt 23/23 trường hợp;
+  \item \emph{Mâu thuẫn gieo vào luật thật.} Thêm một quy định «được phép» trái với một lệnh cấm: bộ kiểm bắt 23/23 trường hợp;
     ở nhóm đối chứng, nơi hai quy định không bao giờ cùng áp dụng, báo nhầm 0/23.
-  \item \textbf{Cảnh báo cho người duyệt ở nhóm B.} Cảnh báo «hành vi lần đầu dùng ở khoản này» nâng số đột biến đổi hành vi được
+  \item \emph{Cảnh báo cho người duyệt ở nhóm B.} Cảnh báo «hành vi lần đầu dùng ở khoản này» nâng số đột biến đổi hành vi được
     cảnh báo từ 3/18 lên 14/18 (đổi sang hành vi có sẵn) và từ 0/18 lên 18/18 (đổi sang hành vi mới). Cảnh báo được thiết kế sau khi
     đã thấy kết quả, nên đây chỉ là số tham khảo.
-  \item \textbf{Công cụ hỏi tình huống.} Trên 107 tình huống của hai bộ ca kiểm thử, câu trả lời trùng với bộ chạy ca có định lý ở
+  \item \emph{Công cụ hỏi tình huống.} Trên 107 tình huống của hai bộ ca kiểm thử, câu trả lời trùng với bộ chạy ca có định lý ở
     cả 107.
 \end{itemize}
 
-\subsection{Model AI chạy trên máy dùng được đến đâu}
+\subsection{Thử model chạy trên máy}
 
 Model Qwen3.5-9B chạy trên GPU 6\,GB được đo trên chính 15 điều đã duyệt của Luật 44, mỗi lần đo đều ghi dự đoán trước khi chạy.
-Hình~\ref{fig:qwen} cho thấy ràng buộc đầu ra chặt dần đã xóa hết lỗi hình thức từ lần 7, nhưng độ giống bản đã duyệt dừng ở
+Theo Hình~\ref{fig:qwen}, từ lần 7 ràng buộc đầu ra đã xóa hết lỗi hình thức, còn độ giống bản đã duyệt dừng ở
 khoảng một phần ba rồi giảm nhẹ.
 
 \begin{figure}[!htbp]
@@ -623,7 +594,7 @@ khoảng một phần ba rồi giảm nhẹ.
 \addplot[fill=aiLine,draw=none] coordinates {(1,58) (2,88) (3,67) (4,196) (5,219) (6,103) (7,80) (8,103) (9,103)};
 \end{axis}
 \end{tikzpicture}
-\caption{Chín lần đo dịch 15 điều Luật 44 trên máy (lần 6 dành cho API, chưa chạy; lần 10 là phép đo khác, xem dưới). Lần 2–3
+\caption{Chín lần đo dịch 15 điều Luật 44 trên máy (không có lần 6; lần 10 là phép đo khác, xem dưới). Lần 2–3
 thêm lược đồ JSON, lần 4 thêm vòng sửa theo phát hiện của bộ kiểm, lần 5 thêm ví dụ mẫu, lần 7 dùng lược đồ «đóng» chỉ cho dùng tên
 trong bảng thuật ngữ, lần 8 thêm dạng «X cần điều kiện Y», lần 9 cho model chọn loại quy định trước rồi khóa, lần 11 bắt mỗi khoản có
 nhãn phải có quy định. Ngưỡng đặt trước: 12/15 điều qua kiểm và 40/77 quy định giống.}
@@ -633,8 +604,8 @@ nhãn phải có quy định. Ngưỡng đặt trước: 12/15 điều qua kiể
 Từ lần 7, lỗi còn lại là lỗi \emph{cách đọc}. Bảng~\ref{tab:qwen2} đo nó bằng hai thước: tính chất của từng đơn vị (cấm, bắt buộc,
 cho phép có đúng như bản duyệt không) và số hành vi mà bản dịch \emph{quyết định} giống bản duyệt trong mọi tình huống (so chính
 xác, không cần AI chấm). Tách việc chọn loại quy định thành một câu hỏi riêng cho model rồi khóa lại đã sửa được phần tính chất
-(sáu điều khó nhất từ 5/20 lên 15/20), nhưng số hành vi quyết định giống không lên. Chỗ nghẽn đã chuyển sang \emph{điều kiện}:
-model chọn sai sự kiện hoặc ghép sai. Với model 9B, thêm ràng buộc lược đồ không còn giúp được nữa.
+(sáu điều khó nhất từ 5/20 lên 15/20), nhưng số hành vi quyết định giống không lên. Lỗi còn lại chủ yếu ở \emph{điều kiện}:
+model chọn sai sự kiện hoặc ghép sai. Với model 9B, thêm ràng buộc lược đồ không còn giúp.
 
 \begin{table}[H]
 \centering\small
@@ -652,10 +623,10 @@ Quy định giống bản duyệt (77) & 26 & 26 & 24 & 20\\
 \end{tabular}
 \end{table}
 
-\textbf{Tự biết chỗ dễ sai.} Với văn bản mới chưa có bản duyệt để so, có thể cho model trả lời thêm một lần (lần 10) rồi so hai câu
+Với văn bản mới chưa có bản duyệt để so, có thể cho model trả lời thêm một lần (lần 10) rồi so hai câu
 trả lời theo cùng cách trên. Trên 14 điều có đủ hai câu trả lời, chỗ hai lần quyết định khác nhau đúng là chỗ sai ở 16/20 hành vi bị
-đánh dấu, và bắt được 16/21 hành vi sai; phần sót là chỗ model sai giống nhau cả hai lần. Đây là cách xếp thứ tự đọc cho người
-duyệt, không thay người duyệt.
+đánh dấu, và bắt được 16/21 hành vi sai; phần sót là chỗ model sai giống nhau cả hai lần. Cách này giúp người
+duyệt biết nên đọc chỗ nào trước.
 
 Ở việc đọc câu hỏi (Bảng~\ref{tab:askwords}), lần 3 cho model nói lại câu hỏi bằng từ của luật trước khi chọn hành vi: đề xuất đầu
 tiên đúng nhiều hơn, nhưng có một câu mà hành vi đúng không còn trong 3 đề xuất. Trang web vẫn dùng cách của lần 2, nơi người
@@ -670,7 +641,7 @@ dùng chọn lại bằng một cú bấm.
 \thead \textbf{Chỉ số} & \textbf{Lần 1} & \textbf{Lần 2 (3 đề xuất)} & \textbf{Lần 3 (nói lại trước)}\\
 \midrule
 Hành vi đúng ở đề xuất đầu tiên & 14/20 & 12/20 & 15/20\\
-Hành vi đúng nằm trong 3 đề xuất & — & 20/20 & 19/20\\
+Hành vi đúng nằm trong 3 đề xuất & không đo & 20/20 & 19/20\\
 Sự kiện câu hỏi nói rõ, đọc đúng & 15/25 & 16/25 & 18/25\\
 Sự kiện đọc sai giá trị & 1 & 1 & 1\\
 Sự kiện tự thêm (câu hỏi không nói) & 16 & 5 & 3\\
@@ -678,15 +649,15 @@ Sự kiện tự thêm (câu hỏi không nói) & 16 & 5 & 3\\
 \end{tabular}
 \end{table}
 
-Model nhỏ chạy trên máy cho bản nháp đúng hình thức nhưng còn sai nghĩa nhiều. Điều đó không làm sai kết luận của LexProof, vì
-không có gì của model vào thư viện mà chưa qua người duyệt; nó chỉ quyết định người duyệt phải sửa bao nhiêu. Bước tiếp theo là chạy đúng cách làm của
-lần 11 trên một model lớn hơn (GPU lớn trên Kaggle), để biết giới hạn ở điều kiện là do cỡ model hay do cách làm. Mọi bộ câu đo
-trên đây do AI soạn và đã dùng để sửa, nên các con số là lạc quan; phép đo thật là trên văn bản thứ hai.
+Model nhỏ cho bản nháp đúng hình thức nhưng còn sai nghĩa nhiều. Chất lượng bản nháp chỉ ảnh hưởng tới lượng việc người duyệt phải
+sửa, vì bản nháp chưa duyệt không được vào thư viện. Bước tiếp theo là chạy cách làm của lần 11 trên một model lớn hơn để biết lỗi
+ở điều kiện do cỡ model hay do cách làm. Các bộ câu đo ở trên do AI soạn và đã được dùng để sửa, nên con số là lạc quan. Muốn đo
+đúng phải dùng văn bản thứ hai.
 
 % ================================================================ 6a
 \subsection{Thử trên mười luật khác}\label{sec:ten}
 
-Để xem cả quy trình chạy ra sao trên văn bản mới, mười luật lấy từ Công báo được tách điều khoản. Mỗi luật chỉ chọn điều «hành vi bị
+Để thử cả quy trình trên văn bản mới, chúng tôi tách điều khoản của mười luật lấy từ Công báo. Mỗi luật chỉ chọn điều «hành vi bị
 nghiêm cấm» và vài điều về quyền, nghĩa vụ, tổng cộng 32 điều; Qwen3.5-9B trên máy dịch theo cách của lần đo 11. 31 điều dịch xong
 và qua bộ kiểm, được 310 quy định; một điều model lặp quá 60 phút nên bị dừng, tính là chưa mã hóa. Bảng thuật ngữ do AI soạn và bản
 dịch của model đều \textbf{chưa ai duyệt}, nên các kết quả ở Bảng~\ref{tab:ten} là \textbf{bản nháp}: chúng không phải định lý của thư
@@ -715,48 +686,27 @@ huống trái nhau.}
 \end{tabular}
 \end{table}
 
-AI đã đối chiếu cả 35 cặp với chữ luật và cho rằng \textbf{cả 35 đều do bản dịch sai}, không phải luật mâu thuẫn: 16 cặp do điều kiện
+AI đã đối chiếu 35 cặp xung đột với chữ luật và cho rằng cả 35 đều do bản dịch sai: 16 cặp do điều kiện
 sai hoặc bị bỏ, 7 do sai tính chất, 7 do mất chữ «không» (ví dụ «\emph{không} thực hiện thủ tục» bị cấm thành cấm làm thủ tục), 5 do
-gán nhầm hành vi. Đây mới là ý kiến của AI, đang chờ người duyệt xác nhận. Kết quả «0 xung đột» cũng không có nghĩa bản dịch đúng:
-ở vài luật có rất ít cặp để so (luật dữ liệu không có cặp nào). Các bản nháp này đã nạp được lên trang web để xem thử
-(\code{python eval/laws10/to\_web.py}).
-
-% ================================================================ 6b
-\section{Dùng thử}\label{sec:try}
-
-Mọi thứ chạy trên một máy Windows, không có máy chủ chung. Cài một lần: Git, Python 3.12, Lean (qua \code{elan}), rồi
-\code{git clone} repo và \code{lake build}; muốn hỏi bằng lời thì cài thêm Ollama và \code{ollama pull qwen3.5:9b}. Hướng dẫn
-từng bước và cách xử lý lỗi ở \code{docs/conventions.md}, mục «Cài LexProof trên một máy khác». Sau đó:
-
-\begin{keybox}
-\code{python pipeline/web.py}, rồi mở \code{http://127.0.0.1:8765} (chỉ mở được trên chính máy đó).
-\begin{itemize}
-  \item \textbf{Đọc kết quả}: văn bản đã duyệt, kernel đã chứng minh gì, từng điều nói gì. Không cần model.
-  \item \textbf{Hỏi tình huống}: gõ câu hỏi, bấm «Đọc câu hỏi», kiểm và sửa các sự kiện model đọc ra, rồi bấm «Hỏi». Có thể bỏ qua
-    model và chọn hành vi, sự kiện trực tiếp. Câu trả lời do bộ chạy ca có định lý tính; đánh dấu «Kèm chứng minh» để Lean kernel kiểm
-    lại chính câu trả lời đó.
-  \item \textbf{Cách đọc kết quả}: ý nghĩa của từng loại câu trả lời, gồm cả «ngoài phạm vi» (khoản chưa mã hóa, không phải «được phép»).
-\end{itemize}
-\end{keybox}
-
-Mọi câu trả lời là của \emph{bản mã hóa} đã duyệt (trang ghi rõ người duyệt và trạng thái), không phải ý kiến pháp lý.
+gán nhầm hành vi. Người duyệt chưa xác nhận ý kiến này. Kết quả «0 xung đột» cũng chưa cho biết bản dịch đúng, vì
+ở vài luật có rất ít cặp để so (luật dữ liệu không có cặp nào). Các bản nháp này đã xem thử được trên trang web.
 
 % ================================================================ 7
 \section{Giới hạn và hướng tiếp theo}\label{sec:limits}
 
 \begin{itemize}
-  \item \textbf{Mới một văn bản hoàn tất.} Hai văn bản đã được tách và có bảng thuật ngữ nháp, đang chờ duyệt: Luật Bảo vệ dữ liệu
+  \item Mới có một văn bản hoàn tất. Hai văn bản đã được tách và có bảng thuật ngữ nháp, đang chờ duyệt: Luật Bảo vệ dữ liệu
     cá nhân 91/2025/QH15, nhiều quyền, nghĩa vụ và ngoại lệ chéo; Nghị định 105/2017/NĐ-CP về kinh doanh rượu, có điều kiện cấp phép
     và ngưỡng số. Mười luật khác mới chạy ở mức nháp (mục~\ref{sec:ten}).
-  \item \textbf{Chưa tìm ra mâu thuẫn thật.} Bộ «mâu thuẫn đã biết» đang được lập từ các chỗ mâu thuẫn đã được công bố (bài tạp chí
+  \item Chưa tìm ra mâu thuẫn thật. Bộ «mâu thuẫn đã biết» đang được lập từ các chỗ mâu thuẫn đã được công bố (bài tạp chí
     luật, báo cáo giải trình dự thảo) để đo khả năng tìm lại. Lượt tìm đầu cho thấy phần lớn các «mâu thuẫn» được nhắc tới nằm ngoài
     mô hình cấm, bắt buộc, cho phép (định nghĩa, thang chế tài); điều này sẽ được báo cáo như một kết quả.
-  \item \textbf{Độ trung thực mới có một người duyệt}, và người đó đã xem bản nháp AI. Cần người gán nhãn độc lập.
-  \item \textbf{Mô hình hữu hạn.} Tình huống được mô tả bằng các sự kiện có hữu hạn giá trị; số lượng, thời hạn và ngày tháng hiện
+  \item Độ trung thực mới do một người duyệt, và người đó đã xem bản nháp AI. Cần thêm người gán nhãn độc lập.
+  \item Tình huống được mô tả bằng các sự kiện có hữu hạn giá trị; số lượng, thời hạn và ngày tháng hiện
     được mã hóa thành dải.
-  \item \textbf{Level 2}, tức mâu thuẫn giữa các văn bản theo thời gian và thứ bậc hiệu lực, đã có lõi và định lý trên cụm văn bản
+  \item Level 2, tức mâu thuẫn giữa các văn bản theo thời gian và thứ bậc hiệu lực, đã có lõi và định lý trên cụm văn bản
     về rượu, bia; mở lại từ 01/01/2027.
-  \item \textbf{Sửa lỗi có chứng minh}, trọng tâm giai đoạn sau: đề xuất sửa bản mã hóa và đề xuất sửa chữ luật, mỗi phương án kèm
+  \item Trọng tâm giai đoạn sau là sửa lỗi có chứng minh: đề xuất sửa bản mã hóa và đề xuất sửa chữ luật, mỗi phương án kèm
     chứng minh rằng mâu thuẫn đã hết và danh sách chính xác các tình huống đổi kết quả. Công cụ không tự chọn phương án.
 \end{itemize}
 
@@ -780,12 +730,5 @@ Cạnh kéo theo & Cách đọc «làm A thì nhất thiết làm B» giữa hai
 \bottomrule
 \end{tabularx}
 \end{table}
-
-\vfill
-{\color{rule}\rule{\linewidth}{0.4pt}}\par
-{\sffamily\footnotesize\color{muted}
-Mã nguồn: \code{LexProof/} (Lean, 61 tệp, khoảng 16\,000 dòng, 405 định lý, không \code{sorry}, không tiên đề lạ);
-\code{pipeline/} và \code{eval/} (Python, 213 kiểm thử); 40 quyết định thiết kế ở \code{docs/decisions.md}. Bản chi tiết (thuật toán, thiết kế lõi,
-nghiên cứu trường hợp): \code{docs/report/bao-cao-du-an-2026-11.pdf}.\par}
 
 \end{document}
