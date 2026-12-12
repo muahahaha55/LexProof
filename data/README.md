@@ -390,3 +390,35 @@ thúc chung, không bắt buộc chương, có mục), như `pipeline/web.py`. S
 
 **Lưu ý chung về siêu dữ liệu trang:** đã gặp ba trang Công báo có ngày hiệu lực sai so với chữ văn bản (98/2020, 64/2025, 206/2025).
 Ngày hiệu lực vào kho **chỉ** lấy từ điều hiệu lực của chính văn bản, ghi số điều.
+
+---
+
+## Mười luật cho phân tích nháp (eval/laws10), tải ngày 2026-12-12
+
+Chọn và tải theo yêu cầu của người phụ trách dự án (2026-12-12): 10 luật khác lĩnh vực, có điều cấm và quyền, nghĩa vụ, chỉ dùng
+cho **phân tích nháp** các điều chọn ở `eval/laws10/laws.json` (bảng thuật ngữ và bản dịch đều là nháp AI, chưa duyệt). Nguồn:
+trang văn bản trên `congbao.chinhphu.vn`, liên kết tải PDF của trang (máy chủ `g7.cdnchinhphu.vn`). **Chưa rà** văn bản sửa đổi.
+Luật 102/2016/QH13 (Trẻ em) bị loại vì PDF là ảnh quét; Luật 55/2010/QH12 (An toàn thực phẩm) bị loại vì bản trích dòng chạy
+trang khác mẫu và nhiều khoản sát lề, bộ tách không tách đúng.
+
+Bản trích `data/extracted/<số hiệu>.txt`: `pdftotext -enc UTF-8 -layout <pdf> -` (pdftotext 4.00), chuẩn hóa NFC, xuống dòng LF;
+luật in trên hai số Công báo thì nối bản trích của hai PDF theo thứ tự số. Bản tách `data/segmented/<số hiệu>.json`: bộ tách chung
+(`segment.segment`, như web, thêm `generic=True` cho hai trường hợp bố cục gặp ở đợt này: khối nối tiếp giữa hai số Công báo, và
+tiêu đề điều sát lề). S1, S2, S3, S5 đạt cho cả 10, trừ ghi chú ở cột cuối.
+
+| Văn bản | Tệp `data/raw/` | SHA-256 | Byte | Trang | Bản trích SHA-256 | Điều | Ghi chú |
+|---|---|---|---|---|---|---|---|
+| 09/2012/QH13 Luật Phòng, chống tác hại của thuốc lá (hiệu lực 2013-05-01) | `congbao-473-474-09-2012-QH13.pdf` | `03024c852d852e38e4ff711bfc0e76c5887378ddac31a18fc7f3c17b78785a33` | 308521 | 16 | `5b52f7fa561e4a9a1ec9ce2018517874958e2d871d788001cd8fe8ad69d18965` | 35 |  |
+| 73/2021/QH14 Luật Phòng, chống ma túy (hiệu lực 2022-01-01) | `congbao-567-568-73-2021-QH14.pdf` | `da2beda0e8d055277926550d577595b18c8862bcff1d44cb2138fd864a81433a` | 537045 | 31 | `ba9b82af141127b40edbe54ee99f254770c3c2cf7824193eb44fb6953e292658` | 55 |  |
+| 13/2022/QH15 Luật Phòng, chống bạo lực gia đình (hiệu lực 2023-07-01) | `congbao-909-910-13-2022-QH15.pdf` | `0307e1d0215584ed5df73ac68bfb20b560c318a7a6021ec7a3a6802cc353ff38` | 504743 | 33 | `0c26c4204ea84d5bf3dbfa92df9636c3573a762817c6ff47e20acb0a8d29fa79` | 56 |  |
+| 19/2023/QH15 Luật Bảo vệ quyền lợi người tiêu dùng (hiệu lực 2024-07-01) | `congbao-865-866-19-2023-QH15.pdf` | `d9d8d76b585eaf81c5e59f51f2c309a7c1e3797ee2b165d4c2fd38d83ad50a19` | 622946 | 54 | `01925b94402909e55f776f2cb1351a7021fac7e0fe8736d73915cb79f9fdc0e1` | 80 |  |
+| 20/2023/QH15 Luật Giao dịch điện tử (hiệu lực 2024-07-01) | `congbao-867-868-20-2023-QH15.pdf` | `2458d01d6453cd11ab7aaddbae36e988110754bcb53a59eda729987a63882914` | 514663 | 30 | `bcd5f85609a00427fdafa3392363a5480b8b1cbb4da11b95e2224c34c41fc54a` | 53 |  |
+| 26/2023/QH15 Luật Căn cước (hiệu lực 2024-07-01) | `congbao-35-36-26-2023-QH15.pdf` | `8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13` | 561074 | 30 | `0e3cff257b8befee8bea8a5139ece3d89516be9a248b92db73a8c07ca6cc51ef` | 46 |  |
+| 36/2024/QH15 Luật Trật tự, an toàn giao thông đường bộ (hiệu lực 2025-01-01) | `congbao-977-978-36-2024-QH15.pdf` | `e83b092fd1e93a63d3082424bd63e7ad99afcf39ba3729f6d82ce19fe8b33690` | 782574 | 21 | `18e1157f3c54b5b0186baafcf2751dca163aadbd403f448e3a33938c772302c5` | 89 | phần 1/2 |
+| 36/2024/QH15 Luật Trật tự, an toàn giao thông đường bộ (hiệu lực 2025-01-01) | `congbao-979-980-36-2024-QH15.pdf` | `55ba152f3abe925d9a75418c3e61bc0122824db41a0d2352053dbff2c6264f8c` | 751786 | 61 | ″ | ″ | phần 2/2 |
+| 53/2024/QH15 Luật Phòng, chống mua bán người (hiệu lực 2025-07-01) | `congbao-1529-1530-53-2024-QH15.pdf` | `b572dcf9a40ae0846c1d5fbafe7364c0da98b1a7e113ac4f8a2fad3794112856` | 653695 | 14 | `76b055ea440d58181f9d01bf764197b6b3cc2fb57e400490d0b6a1a1342496ea` | 63 | phần 1/2 |
+| 53/2024/QH15 Luật Phòng, chống mua bán người (hiệu lực 2025-07-01) | `congbao-1531-1532-53-2024-QH15.pdf` | `be9b13518697742c0065e048c90ca0c281425b84644bb1bc1aeb0ed11bc411d2` | 341288 | 18 | ″ | ″ | phần 2/2 |
+| 55/2024/QH15 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ (hiệu lực 2025-07-01) | `congbao-1535-1536-55-2024-QH15.pdf` | `1b1942dbf11e912a28ac2004d1f3cca3b6e7356796507dda7450ccf27a250462` | 429765 | 43 | `bae0991b6029156563f8fb5edf5c3324a26fa45ffae816fea5a6a49480b53794` | 55 | S3: Điều 53 khoản 3 chỉ có điểm d, đ (khoản sửa luật khác trích điểm) |
+| 60/2024/QH15 Luật Dữ liệu (hiệu lực 2025-07-01) | `congbao-1523-1524-60-2024-QH15.pdf` | `d77fc7c76798697a4ee95c2e72d2c942d473f3a32947d752e51de398237af446` | 373063 | 23 | `c02b105ebca55ab7559a4a572bbf0862eafd74f6c651d77d2c321fc3a1cb25f7` | 46 |  |
+
+Trang nguồn: 09/2012/QH13 `https://congbao.chinhphu.vn/van-ban/luat-so-09-2012-qh13-1875/11306.htm`; 13/2022/QH15 `https://congbao.chinhphu.vn/van-ban/luat-so-13-2022-qh15-38301.htm`; 19/2023/QH15 `https://congbao.chinhphu.vn/van-ban/luat-so-19-2023-qh15-39843.htm`; 20/2023/QH15 `https://congbao.chinhphu.vn/van-ban/luat-so-20-2023-qh15-39848.htm`; 26/2023/QH15 `https://congbao.chinhphu.vn/van-ban/luat-so-26-2023-qh15-40850.htm`; 36/2024/QH15 `https://congbao.chinhphu.vn/van-ban/luat-so-36-2024-qh15-42555.htm`; 53/2024/QH15 `https://congbao.chinhphu.vn/van-ban/luat-so-53-2024-qh15-43583.htm`; 55/2024/QH15 `https://congbao.chinhphu.vn/van-ban/luat-so-55-2024-qh15-43594.htm`; 60/2024/QH15 `https://congbao.chinhphu.vn/van-ban/luat-so-60-2024-qh15-43563.htm`; 73/2021/QH14 `https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-73-2021-qh14-33659.htm` (trang ghi nhầm loại «Nghị quyết»; PDF là Luật).

@@ -1,0 +1,203 @@
+{
+ "doc_id": "55/2024/QH15",
+ "note": "Bảng hạt giống do AI (Claude) soạn ngày 2026-12-12 từ chữ văn bản (bản Công báo), CHƯA DUYỆT. Chỉ phủ các điều chọn cho phân tích nháp eval/laws10 (Điều 14, 20); các điều khác chưa có thuật ngữ. Level 1: đọc văn bản như khi ban hành, chưa rà văn bản sửa đổi. Số lượng, thời hạn chưa mã hóa.",
+ "acts": [
+  {
+   "id": "co_y_gay_chay_no_xui_giuc",
+   "gloss": "cố ý gây cháy, nổ, tai nạn, sự cố hoặc kích động, xúi giục người khác gây cháy, nổ",
+   "sources": [
+    "Điều 14 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chong_doi_luc_luong_chua_chay",
+   "gloss": "xúc phạm, đe dọa, cản trở, chống đối lực lượng và người tham gia phòng cháy, chữa cháy, cứu nạn",
+   "sources": [
+    "Điều 14 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "loi_dung_nhiem_vu_chua_chay_vi_pham",
+   "gloss": "lợi dụng, lạm dụng nhiệm vụ hoặc việc tham gia phòng cháy, chữa cháy, cứu nạn để vi phạm pháp luật",
+   "sources": [
+    "Điều 14 khoản 3",
+    "Điều 14 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lam_gia_ket_qua_tham_dinh_nghiem_thu",
+   "gloss": "làm giả, làm sai lệch kết quả thẩm định thiết kế, nghiệm thu về phòng cháy và chữa cháy",
+   "sources": [
+    "Điều 14 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "bao_chay_gia",
+   "gloss": "báo cháy giả; báo tình huống cứu nạn, cứu hộ giả",
+   "sources": [
+    "Điều 14 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "kinh_doanh_hang_nguy_hiem_chay_no",
+   "gloss": "sản xuất, tàng trữ, vận chuyển, sử dụng, mua bán hàng hóa, chất, vật phẩm nguy hiểm về cháy, nổ",
+   "sources": [
+    "Điều 14 khoản 7"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chuyen_doi_cong_nang_cong_trinh",
+   "gloss": "chuyển đổi, bổ sung công năng sử dụng công trình, hạng mục công trình",
+   "sources": [
+    "Điều 14 khoản 8"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "kinh_doanh_phuong_tien_pccc",
+   "gloss": "kinh doanh phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ",
+   "sources": [
+    "Điều 14 khoản 9"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "pha_hoai_che_khuat_phuong_tien_loi_thoat",
+   "gloss": "chiếm đoạt, hủy hoại, tự ý thay đổi, che khuất phương tiện PCCC, biển báo; cản trở, làm mất tác dụng lối thoát nạn, ngăn cháy lan",
+   "sources": [
+    "Điều 14 khoản 10"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lan_chiem_can_tro_xe_chua_chay",
+   "gloss": "lấn chiếm, bố trí vật cản gây cản trở phương tiện chữa cháy, cứu nạn cơ giới",
+   "sources": [
+    "Điều 14 khoản 11"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "bao_dam_dieu_kien_an_toan_phong_chay_nha_o",
+   "gloss": "bảo đảm điều kiện an toàn phòng cháy của nhà ở: thiết bị điện an toàn, bếp, nơi thờ cúng, đốt vàng mã an toàn, không để chất dễ cháy gần nguồn lửa",
+   "sources": [
+    "Điều 20 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "bao_dam_dieu_kien_chua_chay_thoat_nan_nha_o",
+   "gloss": "có phương tiện phòng cháy, chữa cháy; bố trí, duy trì lối thoát nạn trong nhà ở",
+   "sources": [
+    "Điều 20 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thuc_hien_theo_tieu_chuan_quy_chuan",
+   "gloss": "thực hiện phòng cháy theo tiêu chuẩn, quy chuẩn kỹ thuật được viện dẫn hoặc theo Điều 23",
+   "sources": [
+    "Điều 20 khoản 3",
+    "Điều 20 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "trang_bi_binh_chua_chay_thiet_bi_bao_chay",
+   "gloss": "trang bị bình chữa cháy, thiết bị truyền tin báo cháy kết nối với cơ sở dữ liệu",
+   "sources": [
+    "Điều 20 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "huong_dan_ket_noi_thiet_bi_bao_chay",
+   "gloss": "hướng dẫn kết nối thiết bị truyền tin báo cháy",
+   "sources": [
+    "Điều 20 khoản 6"
+   ],
+   "status": "proposed"
+  }
+ ],
+ "atoms": [
+  {
+   "id": "trai_phep",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "không được phép (trái phép)",
+   "sources": [
+    "Điều 14 khoản 7"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dam_bao_an_toan_phong_chay_chua_chay",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "bảo đảm an toàn phòng cháy và chữa cháy theo quy định",
+   "sources": [
+    "Điều 14 khoản 8"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dung_tieu_chuan_quy_chuan_cong_bo",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "chất lượng đúng tiêu chuẩn công bố, quy chuẩn kỹ thuật",
+   "sources": [
+    "Điều 14 khoản 9"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "loai_nha_o",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "nhà ở thông thường (không thuộc khoản 3, 4)",
+     "source": "Điều 20 khoản 1"
+    },
+    {
+     "label": "nhà ở có quy chuẩn, tiêu chuẩn được viện dẫn",
+     "source": "Điều 20 khoản 3"
+    },
+    {
+     "label": "nhà ở trong danh mục cơ sở quản lý về phòng cháy",
+     "source": "Điều 20 khoản 4"
+    }
+   ],
+   "gloss": "nhà ở thuộc loại nào",
+   "sources": [
+    "Điều 20"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tai_tp_truc_thuoc_tw_khu_vuc_khong_dam_bao_ha_tang",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "nhà ở tại thành phố trực thuộc Trung ương, khu vực không bảo đảm hạ tầng giao thông hoặc nguồn nước chữa cháy",
+   "sources": [
+    "Điều 20 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_yeu_cau",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có yêu cầu",
+   "sources": [
+    "Điều 20 khoản 6"
+   ],
+   "status": "proposed"
+  }
+ ]
+}

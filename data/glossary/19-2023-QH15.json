@@ -1,0 +1,446 @@
+{
+ "doc_id": "19/2023/QH15",
+ "note": "Bảng hạt giống do AI (Claude) soạn ngày 2026-12-12 từ chữ văn bản (bản Công báo), CHƯA DUYỆT. Chỉ phủ các điều chọn cho phân tích nháp eval/laws10 (Điều 4, 5, 10, 18); các điều khác chưa có thuật ngữ. Level 1: đọc văn bản như khi ban hành, chưa rà văn bản sửa đổi. Số lượng, thời hạn chưa mã hóa.",
+ "acts": [
+  {
+   "id": "yeu_cau_cung_cap_hoa_don_thong_tin",
+   "gloss": "yêu cầu, được cung cấp hóa đơn, chứng từ, thông tin về sản phẩm, giao dịch, tổ chức kinh doanh",
+   "sources": [
+    "Điều 4 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lua_chon_thoa_thuan_giao_dich",
+   "gloss": "lựa chọn sản phẩm, người bán; quyết định tham gia hoặc không; thỏa thuận nội dung giao dịch",
+   "sources": [
+    "Điều 4 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "gop_y_voi_to_chuc_kinh_doanh",
+   "gloss": "góp ý với tổ chức, cá nhân kinh doanh",
+   "sources": [
+    "Điều 4 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "yeu_cau_boi_thuong_thiet_hai",
+   "gloss": "yêu cầu tổ chức, cá nhân kinh doanh bồi thường thiệt hại",
+   "sources": [
+    "Điều 4 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "khieu_nai_to_cao_khoi_kien",
+   "gloss": "khiếu nại, tố cáo, khởi kiện hoặc đề nghị tổ chức xã hội khởi kiện",
+   "sources": [
+    "Điều 4 khoản 7"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "kiem_tra_san_pham_truoc_khi_nhan",
+   "gloss": "kiểm tra sản phẩm, hàng hóa trước khi nhận",
+   "sources": [
+    "Điều 5 khoản 1",
+    "Điều 10 khoản 1 điểm i"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tieu_dung",
+   "gloss": "tiêu dùng sản phẩm, hàng hóa, dịch vụ",
+   "sources": [
+    "Điều 5 khoản 2",
+    "Điều 5 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thong_bao_san_pham_khong_an_toan",
+   "gloss": "thông tin cho cơ quan, tổ chức liên quan khi phát hiện sản phẩm không an toàn hoặc hành vi xâm phạm quyền người tiêu dùng",
+   "sources": [
+    "Điều 5 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lua_doi_gay_nham_lan_nguoi_tieu_dung",
+   "gloss": "lừa dối, gây nhầm lẫn người tiêu dùng bằng thông tin sai lệch, không đầy đủ, không chính xác",
+   "sources": [
+    "Điều 10 khoản 1 điểm a",
+    "Điều 10 khoản 2 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "quay_roi_nguoi_tieu_dung",
+   "gloss": "tiếp xúc người tiêu dùng trái ý muốn để giới thiệu, đề nghị giao kết hoặc cản trở sinh hoạt",
+   "sources": [
+    "Điều 10 khoản 1 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ep_buoc_mua_thanh_toan",
+   "gloss": "ép buộc người tiêu dùng mua hoặc thanh toán",
+   "sources": [
+    "Điều 10 khoản 1 điểm c",
+    "Điều 10 khoản 1 điểm d"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "den_bu_tra_tien_doi_san_pham",
+   "gloss": "đền bù, trả lại tiền hoặc đổi lại sản phẩm, hàng hóa, dịch vụ cho người tiêu dùng",
+   "sources": [
+    "Điều 10 khoản 1 điểm đ",
+    "Điều 10 khoản 1 điểm e"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "danh_trao_gian_lan_khi_giao_hang",
+   "gloss": "đánh tráo, gian lận sản phẩm khi giao hàng, cung cấp dịch vụ",
+   "sources": [
+    "Điều 10 khoản 1 điểm g"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cong_khai_tai_tro_nguoi_co_anh_huong",
+   "gloss": "thông báo trước, công khai việc tài trợ cho người có ảnh hưởng",
+   "sources": [
+    "Điều 10 khoản 1 điểm h"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ngan_can_kiem_tra_san_pham",
+   "gloss": "ngăn cản người tiêu dùng kiểm tra sản phẩm, hàng hóa, dịch vụ",
+   "sources": [
+    "Điều 10 khoản 1 điểm i"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "yeu_cau_mua_them_de_giao_ket",
+   "gloss": "yêu cầu mua thêm sản phẩm như điều kiện bắt buộc để giao kết hợp đồng",
+   "sources": [
+    "Điều 10 khoản 1 điểm k"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "quy_dinh_dieu_khoan_khong_duoc_phep",
+   "gloss": "quy định điều khoản không được phép (Điều 25) trong hợp đồng, hợp đồng theo mẫu, điều kiện giao dịch chung",
+   "sources": [
+    "Điều 10 khoản 1 điểm l"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "xu_ly_thong_tin_nguoi_tieu_dung",
+   "gloss": "thu thập, lưu trữ, chỉnh sửa, cập nhật, hủy bỏ thông tin của người tiêu dùng",
+   "sources": [
+    "Điều 10 khoản 1 điểm m"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "su_dung_thong_tin_nguoi_tieu_dung",
+   "gloss": "sử dụng thông tin của người tiêu dùng (gồm chia sẻ, tiết lộ, chuyển giao cho bên thứ ba)",
+   "sources": [
+    "Điều 10 khoản 1 điểm m",
+    "Điều 18 khoản 1",
+    "Điều 18 khoản 2",
+    "Điều 18 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "yeu_cau_dat_coc_de_tham_gia_da_cap",
+   "gloss": "yêu cầu đặt cọc, nộp tiền, mua hàng để tham gia bán hàng đa cấp",
+   "sources": [
+    "Điều 10 khoản 2 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "kinh_doanh_da_cap",
+   "gloss": "kinh doanh theo phương thức đa cấp, tổ chức giới thiệu, phát triển mạng lưới đa cấp",
+   "sources": [
+    "Điều 10 khoản 2 điểm c",
+    "Điều 10 khoản 2 điểm d",
+    "Điều 10 khoản 2 điểm đ"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ep_buoc_ngan_can_dung_nen_tang_khac",
+   "gloss": "ép buộc hoặc ngăn cản người tiêu dùng dùng nền tảng số trung gian khác làm điều kiện sử dụng dịch vụ",
+   "sources": [
+    "Điều 10 khoản 3 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "sap_xep_uu_tien_san_pham_tren_nen_tang",
+   "gloss": "sắp xếp ưu tiên lựa chọn sản phẩm giữa các người bán trên nền tảng số",
+   "sources": [
+    "Điều 10 khoản 3 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "an_hien_thi_sai_danh_gia",
+   "gloss": "ngăn hiển thị hoặc hiển thị không trung thực phản hồi, đánh giá của người tiêu dùng",
+   "sources": [
+    "Điều 10 khoản 3 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "can_tro_to_chuc_xa_hoi_bao_ve_ntd",
+   "gloss": "ngăn cản đăng ký, hoạt động, đánh giá, hiển thị phản hồi của tổ chức xã hội bảo vệ người tiêu dùng",
+   "sources": [
+    "Điều 10 khoản 3 điểm d"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ngan_go_ung_dung_ep_cai_dat",
+   "gloss": "ngăn gỡ bỏ phần mềm cài sẵn hoặc buộc cài đặt phần mềm kèm theo trên nền tảng số",
+   "sources": [
+    "Điều 10 khoản 3 điểm đ"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "loi_dung_bao_ve_ntd_xam_pham_loi_ich",
+   "gloss": "lợi dụng việc bảo vệ quyền lợi người tiêu dùng để xâm phạm lợi ích Nhà nước, tổ chức, cá nhân khác",
+   "sources": [
+    "Điều 10 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thong_bao_lai_khi_doi_muc_dich_su_dung",
+   "gloss": "thông báo lại cho người tiêu dùng trước khi thay đổi mục đích, phạm vi sử dụng thông tin",
+   "sources": [
+    "Điều 18 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cung_cap_co_che_lua_chon_cho_ntd",
+   "gloss": "có cơ chế để người tiêu dùng chọn cho phép hay không cho phép chia sẻ thông tin, dùng thông tin để quảng cáo",
+   "sources": [
+    "Điều 18 khoản 4"
+   ],
+   "status": "proposed"
+  }
+ ],
+ "atoms": [
+  {
+   "id": "chu_the",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "người tiêu dùng",
+     "source": "Điều 4"
+    },
+    {
+     "label": "tổ chức, cá nhân kinh doanh",
+     "source": "Điều 10 khoản 1"
+    },
+    {
+     "label": "tổ chức, cá nhân bán hàng đa cấp",
+     "source": "Điều 10 khoản 2"
+    },
+    {
+     "label": "tổ chức, cá nhân kinh doanh dịch vụ nền tảng số",
+     "source": "Điều 10 khoản 3"
+    },
+    {
+     "label": "người khác",
+     "note": "phần bù: không thuộc các nhãn trên"
+    }
+   ],
+   "gloss": "người thực hiện hành vi",
+   "sources": [
+    "Điều 4",
+    "Điều 5",
+    "Điều 10"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "trai_y_muon_nguoi_tieu_dung",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "trái với ý muốn của người tiêu dùng",
+   "sources": [
+    "Điều 10 khoản 1 điểm b",
+    "Điều 10 khoản 1 điểm c",
+    "Điều 10 khoản 1 điểm k"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_thoa_thuan_truoc",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có thỏa thuận trước với người tiêu dùng",
+   "sources": [
+    "Điều 10 khoản 1 điểm d"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "do_loi_hoac_san_pham_khong_dung_cam_ket",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "do nhầm lẫn của người kinh doanh hoặc sản phẩm không đúng đăng ký, niêm yết, quảng cáo, cam kết",
+   "sources": [
+    "Điều 10 khoản 1 điểm đ",
+    "Điều 10 khoản 1 điểm e"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "phap_luat_co_quy_dinh_khac",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "pháp luật có quy định khác",
+   "sources": [
+    "Điều 10 khoản 1 điểm i",
+    "Điều 10 khoản 2 điểm d"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "trai_quy_dinh_phap_luat",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "làm trái quy định của pháp luật",
+   "sources": [
+    "Điều 10 khoản 1 điểm m"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_giay_chung_nhan_da_cap",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có giấy chứng nhận đăng ký hoạt động bán hàng đa cấp",
+   "sources": [
+    "Điều 10 khoản 2 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "da_cap_mua_ban_hang_hoa",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "hoạt động đa cấp dựa trên giao dịch mua bán hàng hóa",
+   "sources": [
+    "Điều 10 khoản 2 điểm d",
+    "Điều 10 khoản 2 điểm đ"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cong_khai_tieu_chi_sap_xep",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có công khai tiêu chí sắp xếp, lựa chọn",
+   "sources": [
+    "Điều 10 khoản 3 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "danh_gia_vi_pham_phap_luat_dao_duc",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "phản hồi, đánh giá đó vi phạm pháp luật, trái đạo đức xã hội",
+   "sources": [
+    "Điều 10 khoản 3 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dung_dung_muc_dich_pham_vi_da_thong_bao",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "việc sử dụng thông tin chính xác, đúng mục đích, phạm vi đã thông báo",
+   "sources": [
+    "Điều 18 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nguoi_tieu_dung_dong_y",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "được người tiêu dùng đồng ý",
+   "sources": [
+    "Điều 18 khoản 1",
+    "Điều 18 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "truong_hop_mien_dong_y",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "có thỏa thuận riêng về mục đích, phạm vi khác",
+     "source": "Điều 18 khoản 3 điểm a"
+    },
+    {
+     "label": "để bán, cung cấp theo yêu cầu của người tiêu dùng, trong phạm vi đã đồng ý",
+     "source": "Điều 18 khoản 3 điểm b"
+    },
+    {
+     "label": "để thực hiện nghĩa vụ theo pháp luật",
+     "source": "Điều 18 khoản 3 điểm c"
+    },
+    {
+     "label": "không thuộc trường hợp nào",
+     "note": "phần bù: không thuộc các nhãn trên"
+    }
+   ],
+   "gloss": "trường hợp sử dụng thông tin không cần đồng ý",
+   "sources": [
+    "Điều 18 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thay_doi_muc_dich_pham_vi",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "thay đổi mục đích, phạm vi sử dụng thông tin đã thông báo",
+   "sources": [
+    "Điều 18 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_thu_thap_su_dung_thong_tin_ntd",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "tổ chức kinh doanh có thu thập, sử dụng thông tin người tiêu dùng",
+   "sources": [
+    "Điều 18 khoản 4"
+   ],
+   "status": "proposed"
+  }
+ ]
+}

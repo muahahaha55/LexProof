@@ -1,0 +1,247 @@
+{
+ "doc_id": "13/2022/QH15",
+ "note": "Bảng hạt giống do AI (Claude) soạn ngày 2026-12-12 từ chữ văn bản (bản Công báo), CHƯA DUYỆT. Chỉ phủ các điều chọn cho phân tích nháp eval/laws10 (Điều 5, 9, 10, 21); các điều khác chưa có thuật ngữ. Level 1: đọc văn bản như khi ban hành, chưa rà văn bản sửa đổi. Số lượng, thời hạn chưa mã hóa.",
+ "acts": [
+  {
+   "id": "thuc_hien_hanh_vi_bao_luc_gia_dinh",
+   "gloss": "thực hiện hành vi bạo lực gia đình (Điều 3)",
+   "sources": [
+    "Điều 5 khoản 1",
+    "Điều 10 khoản 1 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "kich_dong_giup_suc_cuong_ep_bao_luc_gia_dinh",
+   "gloss": "kích động, xúi giục, lôi kéo, dụ dỗ, giúp sức, cưỡng ép người khác thực hiện bạo lực gia đình",
+   "sources": [
+    "Điều 5 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "truyen_ba_thong_tin_kich_dong_bao_luc_gia_dinh",
+   "gloss": "sử dụng, truyền bá thông tin, tài liệu, hình ảnh, âm thanh nhằm kích động bạo lực gia đình",
+   "sources": [
+    "Điều 5 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tra_thu_nguoi_giup_do_bao_tin",
+   "gloss": "trả thù, đe dọa trả thù người giúp đỡ người bị bạo lực, người phát hiện, báo tin, tố giác, ngăn chặn",
+   "sources": [
+    "Điều 5 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "can_tro_phat_hien_bao_tin_xu_ly_bao_luc",
+   "gloss": "cản trở việc phát hiện, báo tin, tố giác, ngăn chặn và xử lý bạo lực gia đình",
+   "sources": [
+    "Điều 5 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "loi_dung_hoat_dong_phong_chong_bao_luc",
+   "gloss": "lợi dụng hoạt động phòng, chống bạo lực gia đình để làm trái pháp luật",
+   "sources": [
+    "Điều 5 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dung_tung_bao_che_khong_xu_ly_bao_luc",
+   "gloss": "dung túng, bao che, không xử lý, xử lý không đúng pháp luật đối với bạo lực gia đình",
+   "sources": [
+    "Điều 5 khoản 7"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "yeu_cau_bao_ve_ngan_chan_ho_tro",
+   "gloss": "yêu cầu cơ quan, người có thẩm quyền bảo vệ, áp dụng biện pháp ngăn chặn, bảo vệ, hỗ trợ",
+   "sources": [
+    "Điều 9 khoản 1 điểm a",
+    "Điều 9 khoản 1 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nhan_noi_tam_lanh_va_ho_tro",
+   "gloss": "được bố trí nơi tạm lánh, giữ bí mật, được cung cấp dịch vụ y tế, tư vấn, trợ giúp pháp lý, xã hội",
+   "sources": [
+    "Điều 9 khoản 1 điểm c",
+    "Điều 9 khoản 1 điểm d"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "yeu_cau_khac_phuc_boi_thuong",
+   "gloss": "yêu cầu người có hành vi bạo lực khắc phục hậu quả, bồi thường",
+   "sources": [
+    "Điều 9 khoản 1 điểm đ"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "khieu_nai_to_cao_khoi_kien",
+   "gloss": "khiếu nại, tố cáo, khởi kiện hành vi vi phạm pháp luật về phòng, chống bạo lực gia đình",
+   "sources": [
+    "Điều 9 khoản 1 điểm g"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cung_cap_thong_tin_ve_bao_luc_gia_dinh",
+   "gloss": "cung cấp thông tin, âm thanh, hình ảnh liên quan đến hành vi bạo lực gia đình cho cơ quan, người có thẩm quyền",
+   "sources": [
+    "Điều 9 khoản 2",
+    "Điều 21 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chap_hanh_bien_phap_cua_co_quan_co_tham_quyen",
+   "gloss": "chấp hành yêu cầu, quyết định của cơ quan, người có thẩm quyền về phòng ngừa, ngăn chặn, bảo vệ, hỗ trợ, xử lý",
+   "sources": [
+    "Điều 10 khoản 1 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dua_di_cap_cuu_cham_soc_nguoi_bi_bao_luc",
+   "gloss": "kịp thời đưa người bị bạo lực đi cấp cứu, điều trị; chăm sóc người bị bạo lực",
+   "sources": [
+    "Điều 10 khoản 1 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "boi_thuong_khac_phuc_hau_qua",
+   "gloss": "bồi thường thiệt hại, khắc phục hậu quả do mình gây ra",
+   "sources": [
+    "Điều 10 khoản 1 điểm d"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thuc_hien_quyen_giam_ho_dai_dien",
+   "gloss": "thực hiện quyền của người giám hộ, người đại diện theo pháp luật của người bị bạo lực theo Luật này",
+   "sources": [
+    "Điều 10 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "su_dung_dang_tai_am_thanh_hinh_anh_bao_luc",
+   "gloss": "sử dụng âm thanh, hình ảnh về hành vi bạo lực gia đình trong giải quyết vụ việc hoặc đăng tải trên phương tiện thông tin đại chúng, internet",
+   "sources": [
+    "Điều 21 khoản 2"
+   ],
+   "status": "proposed"
+  }
+ ],
+ "atoms": [
+  {
+   "id": "chu_the",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "người bị bạo lực gia đình",
+     "source": "Điều 9"
+    },
+    {
+     "label": "người giám hộ, người đại diện của người bị bạo lực gia đình",
+     "source": "Điều 9 khoản 2"
+    },
+    {
+     "label": "người có hành vi bạo lực gia đình",
+     "source": "Điều 10"
+    },
+    {
+     "label": "người khác",
+     "note": "phần bù: không thuộc các nhãn trên"
+    }
+   ],
+   "gloss": "người thực hiện hành vi",
+   "sources": [
+    "Điều 9",
+    "Điều 10",
+    "Điều 21"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_yeu_cau_cua_co_quan_co_tham_quyen",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có yêu cầu của cơ quan, tổ chức, cá nhân có thẩm quyền",
+   "sources": [
+    "Điều 9 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nguoi_bi_bao_luc_hoac_dai_dien_tu_choi",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người bị bạo lực (hoặc người giám hộ, đại diện) từ chối việc chăm sóc",
+   "sources": [
+    "Điều 10 khoản 1 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "la_giam_ho_dai_dien_cua_nguoi_bi_bao_luc",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người có hành vi bạo lực là người giám hộ hoặc đại diện theo pháp luật của người bị bạo lực",
+   "sources": [
+    "Điều 10 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "vu_viec_do_minh_thuc_hien",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "vụ việc bạo lực do chính người đó thực hiện",
+   "sources": [
+    "Điều 10 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nguoi_nhan_co_tham_quyen_giai_quyet",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người nhận là cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết vụ việc",
+   "sources": [
+    "Điều 21 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_dong_y_cua_nguoi_bi_bao_luc",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có sự đồng ý của người bị bạo lực gia đình hoặc người giám hộ, đại diện theo pháp luật",
+   "sources": [
+    "Điều 21 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "phap_luat_co_quy_dinh_khac",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "pháp luật có quy định khác",
+   "sources": [
+    "Điều 21 khoản 2"
+   ],
+   "status": "proposed"
+  }
+ ]
+}

@@ -37,6 +37,14 @@ CLOSING = re.compile(r"^\s+Luật này được Quốc hội")
 RUNNING_PAGE_GENERIC = re.compile(r"^\x0c?\s*(?:\d+\s+)?CÔNG BÁO/Số [^/]+/Ngày \d{1,2}-\d{1,2}-\d{4}(?:\s+\d+)?\s*$")
 SECTION = re.compile(r"^\s*Mục (\d+)\s*$")
 CLOSING_GENERIC = re.compile(r"^\s*(?:Luật này được Quốc hội|Pháp lệnh này được|Nơi nhận:|TM\. |KT\. )")
+# A law printed over two Công báo issues (generic mode): the first part ends with «(Xem tiếp Công báo số …)», the second
+# starts with the issue's signature and title block, ends it with «(Tiếp theo Công báo số …)» and repeats the open chapter
+# heading. Everything from the first marker to the second, and the repeated heading, is one «continuation» block.
+CONT_START = re.compile(r"^\s*\(Xem tiếp Công báo số [^)]*\)\s*$")
+CONT_END = re.compile(r"^\s*\(Tiếp theo Công báo số [^)]*\)\s*$")
+# An article heading printed at the left margin (no indent) at the top or bottom of a page (generic mode only; accepted
+# only as the next article number, so a wrapped reference «… tại\nĐiều 5. …» cannot start an article out of order).
+ARTICLE_FLUSH = re.compile(r"^Điều (\d+)\.\s+(\S.*)$")
 
 ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
 
@@ -55,11 +63,12 @@ def read_lines(path):
     return hashlib.sha256(raw).hexdigest(), text.split("\r\n") if "\r\n" in text else text.split("\n")
 
 
-def segment(lines, running=None, closing_pat=None, chapterless=False, sections=False):
+def segment(lines, running=None, closing_pat=None, chapterless=False, sections=False, generic=False):
     """Returns the document dict. `lines[i-1]` is line i. `running`, `closing_pat`: the patterns of the running page header and
     of the first line after the last article (default: the pinned ones of Luật 44). `chapterless`: a document with no
     «Chương» gets one pseudo-chapter (id "") at its first article. `sections`: «Mục N» lines and the uppercase title after
-    them are section headings (no node is made for a section)."""
+    them are section headings (no node is made for a section). `generic`: the two layout cases met in laws added on
+    2026-12-12 (a two-issue continuation block, an article heading at the left margin); see CONT_START, ARTICLE_FLUSH."""
     running = running or RUNNING_PAGE
     closing_re = closing_pat or CLOSING
     cls = {}                      # line number -> class
@@ -70,6 +79,8 @@ def segment(lines, running=None, closing_pat=None, chapterless=False, sections=F
     closing = False
     section_mode = False
     stray_paragraphs = 0          # indented, unnumbered paragraphs inside a clause/point
+    cont = False                  # inside a two-issue continuation block (generic)
+    cont_heading = False          # just after it: a repeat of the open chapter heading is still continuation
 
     def own(node, n):
         node["body_lines"].append(n)
@@ -82,6 +93,20 @@ def segment(lines, running=None, closing_pat=None, chapterless=False, sections=F
         if closing:
             cls[n] = "running_page" if running.match(line) else "signature"
             continue
+        if generic and (cont or CONT_START.match(line)):
+            cls[n] = "continuation"; head_cont = False
+            cont = not CONT_END.match(line)
+            cont_heading = not cont
+            continue
+        if cont_heading:
+            m = CHAPTER.match(line)
+            if m and cur_ch is not None and m.group(1) == cur_ch["id"]:
+                cls[n] = "continuation"
+                continue
+            if s.isupper() and n >= 2 and cls.get(n - 1) == "continuation" and CHAPTER.match(lines[n - 2]):
+                cls[n] = "continuation"
+                continue
+            cont_heading = False
         if running.match(line):
             cls[n] = "running_page"; head_cont = False
             continue
@@ -115,6 +140,10 @@ def segment(lines, running=None, closing_pat=None, chapterless=False, sections=F
             cls[n] = "chapter_heading"
             continue
         m = ARTICLE.match(line)
+        if not m and generic:
+            m = ARTICLE_FLUSH.match(line)
+            if m and not (articles and int(m.group(1)) == articles[-1]["number"] + 1):
+                m = None
         if m:
             title_mode = False
             cur_art = {"number": int(m.group(1)), "id": "Điều " + m.group(1), "chapter": cur_ch["id"],

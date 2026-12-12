@@ -1,0 +1,378 @@
+{
+ "doc_id": "09/2012/QH13",
+ "note": "Bảng hạt giống do AI (Claude) soạn ngày 2026-12-12 từ chữ văn bản (bản Công báo), CHƯA DUYỆT. Chỉ phủ các điều chọn cho phân tích nháp eval/laws10 (Điều 9, 11, 12, 13, 25); các điều khác chưa có thuật ngữ. Level 1: đọc văn bản như khi ban hành, chưa rà văn bản sửa đổi. Số lượng, thời hạn chưa mã hóa.",
+ "acts": [
+  {
+   "id": "kinh_doanh_thuoc_la_gia_nhap_lau",
+   "gloss": "sản xuất, mua bán, nhập khẩu, tàng trữ, vận chuyển thuốc lá giả, sản phẩm có hình thức như bao, gói, điếu thuốc lá; mua bán, tàng trữ, vận chuyển nguyên liệu thuốc lá, thuốc lá nhập lậu",
+   "sources": [
+    "Điều 9 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "quang_cao_khuyen_mai_tiep_thi_thuoc_la",
+   "gloss": "quảng cáo, khuyến mại thuốc lá; tiếp thị thuốc lá trực tiếp tới người tiêu dùng",
+   "sources": [
+    "Điều 9 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tai_tro_cua_to_chuc_kinh_doanh_thuoc_la",
+   "gloss": "tài trợ của tổ chức, cá nhân kinh doanh thuốc lá",
+   "sources": [
+    "Điều 9 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "hut_thuoc_la",
+   "gloss": "hút, sử dụng thuốc lá",
+   "sources": [
+    "Điều 9 khoản 4",
+    "Điều 9 khoản 7",
+    "Điều 11",
+    "Điều 12",
+    "Điều 13 khoản 1",
+    "Điều 13 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "mua_thuoc_la",
+   "gloss": "mua thuốc lá",
+   "sources": [
+    "Điều 9 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ban_thuoc_la",
+   "gloss": "bán thuốc lá",
+   "sources": [
+    "Điều 9 khoản 4",
+    "Điều 9 khoản 6",
+    "Điều 9 khoản 7",
+    "Điều 25 khoản 1",
+    "Điều 25 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cung_cap_thuoc_la",
+   "gloss": "cung cấp (không bán) thuốc lá cho người khác",
+   "sources": [
+    "Điều 9 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "su_dung_nguoi_chua_du_18_tuoi_mua_ban_thuoc_la",
+   "gloss": "sử dụng người chưa đủ 18 tuổi mua, bán thuốc lá",
+   "sources": [
+    "Điều 9 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "su_dung_hinh_anh_thuoc_la_tren_an_pham_tre_em",
+   "gloss": "sử dụng hình ảnh thuốc lá trên báo chí, xuất bản phẩm dành riêng cho trẻ em",
+   "sources": [
+    "Điều 9 khoản 8"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "van_dong_ep_buoc_nguoi_khac_hut_thuoc_la",
+   "gloss": "vận động, ép buộc người khác sử dụng thuốc lá",
+   "sources": [
+    "Điều 9 khoản 9"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "bo_tri_noi_danh_rieng_cho_nguoi_hut_thuoc_la",
+   "gloss": "bố trí, có nơi dành riêng cho người hút thuốc lá tại một địa điểm",
+   "sources": [
+    "Điều 12 khoản 1",
+    "Điều 12 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "bo_tan_mau_thuoc_la_dung_noi_quy_dinh",
+   "gloss": "giữ vệ sinh chung, bỏ tàn, mẩu thuốc lá đúng nơi quy định",
+   "sources": [
+    "Điều 13 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "treo_bien_khong_ban_thuoc_la_cho_nguoi_chua_du_18_tuoi",
+   "gloss": "treo biển thông báo không bán thuốc lá cho người chưa đủ 18 tuổi tại điểm bán",
+   "sources": [
+    "Điều 25 khoản 1 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "trung_bay_thuoc_la",
+   "gloss": "trưng bày thuốc lá tại điểm bán",
+   "sources": [
+    "Điều 25 khoản 1 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "to_chuc_cho_phep_ban_thuoc_la",
+   "gloss": "tổ chức hoặc cho phép (người khác) bán thuốc lá tại một địa điểm",
+   "sources": [
+    "Điều 25 khoản 2"
+   ],
+   "status": "proposed"
+  }
+ ],
+ "atoms": [
+  {
+   "id": "chu_the_chua_du_18_tuoi",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người thực hiện hành vi chưa đủ 18 tuổi",
+   "sources": [
+    "Điều 9 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nguoi_nhan_chua_du_18_tuoi",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người mua, người được cung cấp thuốc lá chưa đủ 18 tuổi",
+   "sources": [
+    "Điều 9 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ban_bang_may_tu_dong",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "bán bằng máy bán thuốc lá tự động",
+   "sources": [
+    "Điều 9 khoản 7"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tai_dia_diem_co_quy_dinh_cam",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "tại địa điểm có quy định cấm hút, bán thuốc lá (nói chung, không chỉ rõ điều nào)",
+   "sources": [
+    "Điều 9 khoản 7",
+    "Điều 13 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dia_diem",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "cơ sở y tế",
+     "source": "Điều 11 khoản 1 điểm a"
+    },
+    {
+     "label": "cơ sở giáo dục (trừ cao đẳng, đại học, học viện)",
+     "source": "Điều 11 khoản 1 điểm b"
+    },
+    {
+     "label": "cơ sở chăm sóc, nuôi dưỡng, vui chơi, giải trí dành riêng cho trẻ em",
+     "source": "Điều 11 khoản 1 điểm c"
+    },
+    {
+     "label": "cơ sở hoặc khu vực có nguy cơ cháy, nổ cao",
+     "source": "Điều 11 khoản 1 điểm d"
+    },
+    {
+     "label": "nơi làm việc",
+     "source": "Điều 11 khoản 2 điểm a"
+    },
+    {
+     "label": "trường cao đẳng, đại học, học viện",
+     "source": "Điều 11 khoản 2 điểm b"
+    },
+    {
+     "label": "địa điểm công cộng khác",
+     "source": "Điều 11 khoản 2 điểm c"
+    },
+    {
+     "label": "ô tô, tàu bay, tàu điện (giao thông công cộng)",
+     "source": "Điều 11 khoản 3"
+    },
+    {
+     "label": "khu vực cách ly của sân bay",
+     "source": "Điều 12 khoản 1 điểm a"
+    },
+    {
+     "label": "quán bar, karaoke, vũ trường, khách sạn, cơ sở lưu trú du lịch",
+     "source": "Điều 12 khoản 1 điểm b"
+    },
+    {
+     "label": "tàu thủy, tàu hỏa (giao thông công cộng)",
+     "source": "Điều 12 khoản 1 điểm c"
+    },
+    {
+     "label": "nơi khác (ví dụ nhà riêng)",
+     "note": "phần bù: không thuộc các nhãn trên"
+    }
+   ],
+   "gloss": "loại địa điểm nơi diễn ra hành vi",
+   "sources": [
+    "Điều 11",
+    "Điều 12 khoản 1",
+    "Điều 25 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "vi_tri",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "trong nhà",
+     "source": "Điều 11 khoản 1"
+    },
+    {
+     "label": "ngoài nhà, trong khuôn viên",
+     "source": "Điều 11 khoản 1"
+    },
+    {
+     "label": "ngoài khuôn viên",
+     "note": "phần bù: không thuộc các nhãn trên"
+    }
+   ],
+   "gloss": "vị trí so với tòa nhà của địa điểm",
+   "sources": [
+    "Điều 11 khoản 1",
+    "Điều 11 khoản 2",
+    "Điều 12 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tai_noi_danh_rieng_cho_nguoi_hut",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "ở trong nơi dành riêng cho người hút thuốc lá",
+   "sources": [
+    "Điều 12 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "noi_danh_rieng_co_phong_thong_khi_tach_biet",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "nơi dành riêng có phòng và hệ thống thông khí tách biệt",
+   "sources": [
+    "Điều 12 khoản 2 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "noi_danh_rieng_co_dung_cu_chua_tan_va_bien_bao",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "nơi dành riêng có dụng cụ chứa mẩu, tàn thuốc và biển báo",
+   "sources": [
+    "Điều 12 khoản 2 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "noi_danh_rieng_co_thiet_bi_phong_chay",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "nơi dành riêng có thiết bị phòng cháy, chữa cháy",
+   "sources": [
+    "Điều 12 khoản 2 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_tre_em_phu_nu_mang_thai_nguoi_benh_nguoi_cao_tuoi",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "trong nhà có trẻ em, phụ nữ mang thai, người bệnh, người cao tuổi",
+   "sources": [
+    "Điều 13 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_giay_phep_ban_thuoc_la",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người bán có giấy phép bán thuốc lá",
+   "sources": [
+    "Điều 25 khoản 1 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "loai_nguoi_ban",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "doanh nghiệp, đại lý bán buôn, đại lý bán lẻ",
+     "source": "Điều 25 khoản 1 điểm a"
+    },
+    {
+     "label": "điểm bán lẻ",
+     "source": "Điều 25 khoản 1 điểm b"
+    },
+    {
+     "label": "người khác",
+     "note": "phần bù: không thuộc các nhãn trên"
+    }
+   ],
+   "gloss": "loại người bán thuốc lá",
+   "sources": [
+    "Điều 25 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "trung_bay_qua_mot_bao_tut_hop_moi_nhan_hieu",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "trưng bày quá một bao, một tút hoặc một hộp của một nhãn hiệu",
+   "sources": [
+    "Điều 25 khoản 1 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ngoai_cong_co_so_tre_em_y_te_trong_100m",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "phía ngoài cổng nhà trẻ, trường học, viện nghiên cứu y học, bệnh viện, nhà hộ sinh, trung tâm y tế dự phòng, trạm y tế xã trong phạm vi 100 m",
+   "sources": [
+    "Điều 25 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thuoc_truong_hop_tai_tro_dieu_16",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "khoản tài trợ thuộc trường hợp được phép theo Điều 16",
+   "sources": [
+    "Điều 9 khoản 3"
+   ],
+   "status": "proposed"
+  }
+ ]
+}

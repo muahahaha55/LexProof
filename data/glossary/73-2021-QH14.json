@@ -1,0 +1,274 @@
+{
+ "doc_id": "73/2021/QH14",
+ "note": "Bảng hạt giống do AI (Claude) soạn ngày 2026-12-12 từ chữ văn bản (bản Công báo), CHƯA DUYỆT. Chỉ phủ các điều chọn cho phân tích nháp eval/laws10 (Điều 5, 12, 22, 24); các điều khác chưa có thuật ngữ. Level 1: đọc văn bản như khi ban hành, chưa rà văn bản sửa đổi. Số lượng, thời hạn chưa mã hóa.",
+ "acts": [
+  {
+   "id": "trong_cay_co_chat_ma_tuy",
+   "gloss": "trồng cây có chứa chất ma túy",
+   "sources": [
+    "Điều 5 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "huong_dan_trong_cay_co_chat_ma_tuy",
+   "gloss": "hướng dẫn trồng cây có chứa chất ma túy",
+   "sources": [
+    "Điều 5 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "hoat_dong_voi_chat_ma_tuy_tien_chat",
+   "gloss": "nghiên cứu, giám định, kiểm nghiệm, sản xuất, tàng trữ, vận chuyển, bảo quản, mua bán, phân phối, xử lý, trao đổi, xuất nhập khẩu, quá cảnh chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần và các chất kể ở Điều 5 khoản 2",
+   "sources": [
+    "Điều 5 khoản 2",
+    "Điều 12 khoản 1 điểm a",
+    "Điều 12 khoản 1 điểm b",
+    "Điều 12 khoản 1 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chiem_doat_chat_ma_tuy_tien_chat",
+   "gloss": "chiếm đoạt chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần …",
+   "sources": [
+    "Điều 5 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "quan_ly_cap_phat_chat_ma_tuy_tien_chat",
+   "gloss": "giao nhận, quản lý, kiểm soát, lưu giữ, cấp phát, bảo quản chất ma túy, tiền chất",
+   "sources": [
+    "Điều 5 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cho_phep_nguoi_khac_su_dung_thuoc_gay_nghien",
+   "gloss": "cho phép người sử dụng chất ma túy, thuốc gây nghiện, thuốc hướng thần",
+   "sources": [
+    "Điều 5 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "su_dung_chat_ma_tuy",
+   "gloss": "sử dụng chất ma túy",
+   "sources": [
+    "Điều 5 khoản 5",
+    "Điều 12 khoản 1 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "to_chuc_su_dung_chat_ma_tuy",
+   "gloss": "tổ chức sử dụng chất ma túy",
+   "sources": [
+    "Điều 5 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cuong_buc_loi_keo_nguoi_khac_su_dung_ma_tuy",
+   "gloss": "cưỡng bức, lôi kéo người khác sử dụng chất ma túy",
+   "sources": [
+    "Điều 5 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chua_chap_ho_tro_su_dung_ma_tuy",
+   "gloss": "chứa chấp, hỗ trợ việc sử dụng chất ma túy",
+   "sources": [
+    "Điều 5 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "kinh_doanh_dung_cu_san_xuat_su_dung_ma_tuy",
+   "gloss": "sản xuất, tàng trữ, vận chuyển, mua bán phương tiện, dụng cụ dùng vào việc sản xuất hoặc sử dụng trái phép chất ma túy",
+   "sources": [
+    "Điều 5 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "can_tro_xet_nghiem_quan_ly_cai_nghien",
+   "gloss": "chống lại hoặc cản trở xét nghiệm chất ma túy, xác định tình trạng nghiện, quản lý người sử dụng, cai nghiện, quản lý sau cai nghiện",
+   "sources": [
+    "Điều 5 khoản 7"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tra_thu_can_tro_nguoi_phong_chong_ma_tuy",
+   "gloss": "trả thù hoặc cản trở người thực thi nhiệm vụ, người tham gia phòng, chống ma túy",
+   "sources": [
+    "Điều 5 khoản 8"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "loi_dung_chuc_vu_vi_pham_phap_luat_ma_tuy",
+   "gloss": "lợi dụng chức vụ, quyền hạn, nghề nghiệp để vi phạm pháp luật về phòng, chống ma túy",
+   "sources": [
+    "Điều 5 khoản 9"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "huong_dan_quang_cao_tiep_thi_ma_tuy",
+   "gloss": "hướng dẫn sản xuất, hướng dẫn sử dụng trái phép chất ma túy; quảng cáo, tiếp thị chất ma túy",
+   "sources": [
+    "Điều 5 khoản 10"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ky_thi_nguoi_su_dung_cai_nghien_ma_tuy",
+   "gloss": "kỳ thị người sử dụng trái phép chất ma túy, người cai nghiện, người sau cai nghiện",
+   "sources": [
+    "Điều 5 khoản 11"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "xet_nghiem_chat_ma_tuy_trong_co_the",
+   "gloss": "xét nghiệm chất ma túy trong cơ thể một người (tự tiến hành hoặc đề nghị người có chuyên môn)",
+   "sources": [
+    "Điều 22 khoản 1",
+    "Điều 22 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "gui_ket_qua_xet_nghiem_duong_tinh_cho_ubnd_xa",
+   "gloss": "gửi kết quả xét nghiệm dương tính đến Chủ tịch UBND cấp xã nơi người đó cư trú",
+   "sources": [
+    "Điều 22 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "bao_dam_kinh_phi_xet_nghiem",
+   "gloss": "bảo đảm kinh phí xét nghiệm chất ma túy trong cơ thể",
+   "sources": [
+    "Điều 22 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cung_cap_thong_tin_su_dung_ma_tuy_cho_cong_an_xa",
+   "gloss": "cung cấp đầy đủ, chính xác thông tin về hành vi sử dụng trái phép chất ma túy của mình cho công an cấp xã nơi cư trú",
+   "sources": [
+    "Điều 24 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chap_hanh_quan_ly_cua_ubnd_xa",
+   "gloss": "chấp hành việc quản lý của UBND cấp xã",
+   "sources": [
+    "Điều 24 khoản 2"
+   ],
+   "status": "proposed"
+  }
+ ],
+ "atoms": [
+  {
+   "id": "duoc_co_quan_co_tham_quyen_cho_phep",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "hoạt động được cơ quan quản lý nhà nước có thẩm quyền cho phép (ngược lại là «trái phép»)",
+   "sources": [
+    "Điều 12 khoản 1",
+    "Điều 5 khoản 2",
+    "Điều 5 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "trai_quy_dinh_phap_luat",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "làm trái quy định của pháp luật",
+   "sources": [
+    "Điều 5 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tinh_trang_nguoi_duoc_xet_nghiem",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "bị phát hiện sử dụng trái phép chất ma túy",
+     "source": "Điều 22 khoản 1 điểm a"
+    },
+    {
+     "label": "có căn cứ cho rằng có hành vi sử dụng trái phép chất ma túy",
+     "source": "Điều 22 khoản 1 điểm b"
+    },
+    {
+     "label": "người sử dụng trái phép đang trong thời hạn quản lý",
+     "source": "Điều 22 khoản 1 điểm c"
+    },
+    {
+     "label": "đang bị áp dụng biện pháp giáo dục tại xã, đang cai nghiện, điều trị thay thế hoặc quản lý sau cai nghiện",
+     "source": "Điều 22 khoản 1 điểm d"
+    },
+    {
+     "label": "không thuộc trường hợp nào",
+     "note": "phần bù: không thuộc các nhãn trên"
+    }
+   ],
+   "gloss": "người có thể bị xét nghiệm thuộc trường hợp nào",
+   "sources": [
+    "Điều 22 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nguoi_thuc_hien_co_tham_quyen_xet_nghiem",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người tiến hành là người đứng đầu cơ sở cai nghiện, cơ sở điều trị thay thế hoặc người có thẩm quyền xử phạt hành vi sử dụng trái phép",
+   "sources": [
+    "Điều 22 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ket_qua_xet_nghiem_duong_tinh",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "kết quả xét nghiệm dương tính",
+   "sources": [
+    "Điều 22 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dang_cai_nghien_bat_buoc",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người có kết quả dương tính đang cai nghiện ma túy bắt buộc",
+   "sources": [
+    "Điều 22 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "la_nguoi_su_dung_trai_phep_chat_ma_tuy",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "chủ thể là người sử dụng trái phép chất ma túy",
+   "sources": [
+    "Điều 24"
+   ],
+   "status": "proposed"
+  }
+ ]
+}

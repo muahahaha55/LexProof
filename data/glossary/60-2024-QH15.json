@@ -1,0 +1,175 @@
+{
+ "doc_id": "60/2024/QH15",
+ "note": "Bảng hạt giống do AI (Claude) soạn ngày 2026-12-12 từ chữ văn bản (bản Công báo), CHƯA DUYỆT. Chỉ phủ các điều chọn cho phân tích nháp eval/laws10 (Điều 10, 11); các điều khác chưa có thuật ngữ. Level 1: đọc văn bản như khi ban hành, chưa rà văn bản sửa đổi. Số lượng, thời hạn chưa mã hóa.",
+ "acts": [
+  {
+   "id": "loi_dung_xu_ly_du_lieu_xam_pham",
+   "gloss": "lợi dụng xử lý, quản trị dữ liệu, kinh doanh sản phẩm dữ liệu để xâm phạm lợi ích quốc gia, quyền, lợi ích hợp pháp",
+   "sources": [
+    "Điều 10 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "can_tro_tan_cong_he_thong_du_lieu",
+   "gloss": "cản trở, ngăn chặn quá trình xử lý dữ liệu; tấn công, chiếm đoạt, phá hoại cơ sở dữ liệu, hệ thống thông tin",
+   "sources": [
+    "Điều 10 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "gia_mao_lam_sai_lech_du_lieu_co_quan_nha_nuoc",
+   "gloss": "giả mạo, cố ý làm sai lệch, làm mất, hư hỏng dữ liệu trong cơ sở dữ liệu của cơ quan Đảng, Nhà nước, Mặt trận, tổ chức chính trị - xã hội",
+   "sources": [
+    "Điều 10 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cung_cap_du_lieu",
+   "gloss": "cung cấp dữ liệu theo quy định của pháp luật",
+   "sources": [
+    "Điều 10 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thu_thap_tao_lap_du_lieu",
+   "gloss": "thu thập, tạo lập dữ liệu",
+   "sources": [
+    "Điều 11 khoản 1",
+    "Điều 11 khoản 2 điểm a",
+    "Điều 11 khoản 2 điểm b",
+    "Điều 11 khoản 2 điểm d",
+    "Điều 11 khoản 2 điểm đ",
+    "Điều 11 khoản 3 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "so_hoa_tao_lap_du_lieu_quan_ly_nha_nuoc",
+   "gloss": "tạo lập, số hóa dữ liệu phục vụ quản lý nhà nước, quốc phòng, an ninh, thủ tục hành chính, dịch vụ công",
+   "sources": [
+    "Điều 11 khoản 2 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chiu_trach_nhiem_ve_du_lieu_minh_thu_thap",
+   "gloss": "chịu trách nhiệm đối với dữ liệu do mình thu thập, tạo lập",
+   "sources": [
+    "Điều 11 khoản 3 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "quyet_dinh_lo_trinh_so_hoa",
+   "gloss": "quyết định lộ trình tạo lập, số hóa dữ liệu",
+   "sources": [
+    "Điều 11 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cong_bo_danh_sach_co_quan_cung_cap_du_lieu",
+   "gloss": "tổng hợp, công bố danh sách cơ quan cung cấp dữ liệu, danh mục dữ liệu, bảng mã danh mục dùng chung",
+   "sources": [
+    "Điều 11 khoản 5"
+   ],
+   "status": "proposed"
+  }
+ ],
+ "atoms": [
+  {
+   "id": "trai_phap_luat",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "làm trái pháp luật",
+   "sources": [
+    "Điều 10 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_y",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "cố ý",
+   "sources": [
+    "Điều 10 khoản 3",
+    "Điều 10 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "du_lieu_sai_lech",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "dữ liệu cung cấp sai lệch",
+   "sources": [
+    "Điều 10 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chu_the",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "cơ quan Đảng, Nhà nước, Mặt trận, tổ chức chính trị - xã hội",
+     "source": "Điều 11 khoản 2"
+    },
+    {
+     "label": "tổ chức, cá nhân khác",
+     "source": "Điều 11 khoản 3"
+    }
+   ],
+   "gloss": "người thực hiện",
+   "sources": [
+    "Điều 11"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "du_lieu_da_co_trong_csdl_ket_noi",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "dữ liệu đã có trong các cơ sở dữ liệu được kết nối, chia sẻ",
+   "sources": [
+    "Điều 11 khoản 2 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "theo_quy_dinh_hoac_quyet_dinh_tham_quyen",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "theo quy định của pháp luật hoặc quyết định của cấp có thẩm quyền, dùng bảng mã danh mục dùng chung",
+   "sources": [
+    "Điều 11 khoản 2 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tu_ban_goc_ban_chinh_hoac_ban_sao_hop_phap",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "thu thập từ giấy tờ là bản gốc, bản chính, hoặc bản sao hợp pháp khi không còn bản gốc, bản chính",
+   "sources": [
+    "Điều 11 khoản 2 điểm đ"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "phuc_vu_hoat_dong_cua_minh_phu_hop_phap_luat",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "để phục vụ hoạt động của mình, phù hợp quy định của pháp luật",
+   "sources": [
+    "Điều 11 khoản 3 điểm a"
+   ],
+   "status": "proposed"
+  }
+ ]
+}

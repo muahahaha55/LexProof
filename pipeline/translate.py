@@ -22,6 +22,10 @@ import sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 SEGMENTED = {"44/2019/QH14": "data/segmented/44-2019-QH14.json", "91/2025/QH15": "data/segmented/91-2025-QH15.json",
              "105/2017/NĐ-CP": "data/segmented/105-2017-ND-CP.json"}
+# Ten laws added 2026-12-12 for a draft analysis of selected articles (eval/laws10/); same file stem as the doc id.
+LAWS10 = ("09/2012/QH13", "73/2021/QH14", "13/2022/QH15", "19/2023/QH15", "20/2023/QH15", "26/2023/QH15", "36/2024/QH15",
+          "53/2024/QH15", "55/2024/QH15", "60/2024/QH15")
+SEGMENTED.update({d: "data/segmented/%s.json" % d.replace("/", "-") for d in LAWS10})
 MODALITIES = {"prohibition": ".prohibition", "obligation": ".obligation", "permission": ".permission"}
 DOC_TYPES = {"law": ".law", "decree": ".decree", "circular": ".circular", "decision": ".decision"}
 
@@ -115,6 +119,7 @@ RULES = """1. Chỉ trả về MỘT khối JSON đúng lược đồ trên. Kh�
 # Glossary mode (ADR-0027 step 2): acts and atoms come from the per-document glossary; new terms are proposals.
 GLOSSARY = {"44/2019/QH14": "data/glossary/44-2019-QH14.json", "91/2025/QH15": "data/glossary/91-2025-QH15.json",
             "105/2017/NĐ-CP": "data/glossary/105-2017-ND-CP.json"}
+GLOSSARY.update({d: "data/glossary/%s.json" % d.replace("/", "-") for d in LAWS10})
 
 SCHEMA_G = """{
   "doc_id": "44/2019/QH14", "doc_type": "law", "effective": "YYYY-MM-DD", "article": @N@,

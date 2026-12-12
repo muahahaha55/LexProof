@@ -1,0 +1,140 @@
+{
+ "doc_id": "20/2023/QH15",
+ "note": "Bảng hạt giống do AI (Claude) soạn ngày 2026-12-12 từ chữ văn bản (bản Công báo), CHƯA DUYỆT. Chỉ phủ các điều chọn cho phân tích nháp eval/laws10 (Điều 6, 25, 36); các điều khác chưa có thuật ngữ. Level 1: đọc văn bản như khi ban hành, chưa rà văn bản sửa đổi. Số lượng, thời hạn chưa mã hóa.",
+ "acts": [
+  {
+   "id": "loi_dung_giao_dich_dien_tu_xam_pham",
+   "gloss": "lợi dụng giao dịch điện tử xâm phạm lợi ích quốc gia, trật tự, quyền và lợi ích hợp pháp",
+   "sources": [
+    "Điều 6 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "can_tro_qua_trinh_thong_diep_du_lieu",
+   "gloss": "cản trở, ngăn chặn quá trình tạo, gửi, nhận, lưu trữ thông điệp dữ liệu; phá hoại hệ thống thông tin",
+   "sources": [
+    "Điều 6 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thu_thap_su_dung_phat_tan_thong_diep_du_lieu",
+   "gloss": "thu thập, cung cấp, sử dụng, tiết lộ, hiển thị, phát tán, kinh doanh thông điệp dữ liệu",
+   "sources": [
+    "Điều 6 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "gia_mao_sua_xoa_thong_diep_du_lieu",
+   "gloss": "giả mạo, làm sai lệch, xóa, hủy, sao chép, di chuyển thông điệp dữ liệu",
+   "sources": [
+    "Điều 6 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tao_thong_diep_de_vi_pham",
+   "gloss": "tạo ra thông điệp dữ liệu nhằm thực hiện hành vi trái pháp luật",
+   "sources": [
+    "Điều 6 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "su_dung_tai_khoan_chung_thu_chu_ky_dien_tu",
+   "gloss": "gian lận, giả mạo, chiếm đoạt hoặc sử dụng tài khoản giao dịch điện tử, chứng thư, chữ ký điện tử",
+   "sources": [
+    "Điều 6 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "can_tro_lua_chon_giao_dich_dien_tu",
+   "gloss": "cản trở việc lựa chọn thực hiện giao dịch điện tử",
+   "sources": [
+    "Điều 6 khoản 7"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "kinh_doanh_dich_vu_chu_ky_chuyen_dung",
+   "gloss": "kinh doanh dịch vụ về chữ ký điện tử chuyên dùng",
+   "sources": [
+    "Điều 25 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dang_ky_chung_nhan_chu_ky_chuyen_dung",
+   "gloss": "đăng ký với Bộ Thông tin và Truyền thông để được cấp chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn",
+   "sources": [
+    "Điều 25 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thoa_thuan_su_dung_phuong_tien_dien_tu_trong_hop_dong",
+   "gloss": "thỏa thuận sử dụng thông điệp dữ liệu, phương tiện điện tử, yêu cầu kỹ thuật trong giao kết, thực hiện hợp đồng điện tử",
+   "sources": [
+    "Điều 36 khoản 1",
+    "Điều 36 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "giao_ket_thuc_hien_hop_dong_dien_tu",
+   "gloss": "giao kết và thực hiện hợp đồng điện tử",
+   "sources": [
+    "Điều 36 khoản 3"
+   ],
+   "status": "proposed"
+  }
+ ],
+ "atoms": [
+  {
+   "id": "trai_phap_luat",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "làm trái pháp luật",
+   "sources": [
+    "Điều 6 khoản 2",
+    "Điều 6 khoản 3",
+    "Điều 6 khoản 4",
+    "Điều 6 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "la_co_quan_to_chuc_tao_lap_chu_ky_chuyen_dung",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "chủ thể là cơ quan, tổ chức tạo lập chữ ký điện tử chuyên dùng",
+   "sources": [
+    "Điều 25 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dung_chu_ky_chuyen_dung_giao_dich_voi_ben_ngoai",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "dùng chữ ký điện tử chuyên dùng để giao dịch với tổ chức, cá nhân khác hoặc có nhu cầu công nhận bảo đảm an toàn",
+   "sources": [
+    "Điều 25 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tuan_thu_luat_va_phap_luat_hop_dong",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "việc giao kết, thực hiện tuân thủ Luật này và pháp luật về hợp đồng",
+   "sources": [
+    "Điều 36 khoản 3"
+   ],
+   "status": "proposed"
+  }
+ ]
+}

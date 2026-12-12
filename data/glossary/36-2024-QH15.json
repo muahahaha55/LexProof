@@ -1,0 +1,457 @@
+{
+ "doc_id": "36/2024/QH15",
+ "note": "Bảng hạt giống do AI (Claude) soạn ngày 2026-12-12 từ chữ văn bản (bản Công báo), CHƯA DUYỆT. Chỉ phủ các điều chọn cho phân tích nháp eval/laws10 (Điều 9, 30); các điều khác chưa có thuật ngữ. Level 1: đọc văn bản như khi ban hành, chưa rà văn bản sửa đổi. Số lượng, thời hạn chưa mã hóa.",
+ "acts": [
+  {
+   "id": "dieu_khien_phuong_tien",
+   "gloss": "điều khiển phương tiện (xe cơ giới, xe máy chuyên dùng, phương tiện khác) tham gia giao thông đường bộ",
+   "sources": [
+    "Điều 9 khoản 1",
+    "Điều 9 khoản 2",
+    "Điều 9 khoản 3",
+    "Điều 9 khoản 5",
+    "Điều 9 khoản 6",
+    "Điều 9 khoản 17"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "chong_doi_khong_chap_hanh_hieu_lenh",
+   "gloss": "xúc phạm, đe dọa, cản trở, chống đối hoặc không chấp hành hiệu lệnh, yêu cầu kiểm tra của người thi hành công vụ",
+   "sources": [
+    "Điều 9 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dua_xe_to_chuc_co_vu_dua_xe",
+   "gloss": "đua xe, tổ chức, xúi giục, giúp sức, cổ vũ đua xe; lạng lách, đánh võng, rú ga liên tục",
+   "sources": [
+    "Điều 9 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "giao_xe_cho_nguoi_khong_du_dieu_kien",
+   "gloss": "giao xe cơ giới, xe máy chuyên dùng cho người không đủ điều kiện điều khiển",
+   "sources": [
+    "Điều 9 khoản 7"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dua_xe_khong_dam_bao_an_toan_vao_giao_thong",
+   "gloss": "đưa xe, phương tiện không bảo đảm an toàn kỹ thuật, bảo vệ môi trường hoặc không đủ điều kiện tham gia giao thông",
+   "sources": [
+    "Điều 9 khoản 8"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nhap_khau_san_xuat_lap_rap_xe",
+   "gloss": "nhập khẩu, sản xuất, lắp ráp xe cơ giới, xe máy chuyên dùng",
+   "sources": [
+    "Điều 9 khoản 9"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cai_tao_xe",
+   "gloss": "cải tạo xe (kể cả cải tạo ô tô loại khác thành ô tô chở người); can thiệp đồng hồ quãng đường; sửa, đóng lại số khung, số động cơ",
+   "sources": [
+    "Điều 9 khoản 10",
+    "Điều 9 khoản 11"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "can_thiep_phan_mem_gian_lan_kiem_dinh",
+   "gloss": "can thiệp phần mềm điều khiển xe để gian lận kiểm định; thuê, mượn phụ tùng chỉ để kiểm định",
+   "sources": [
+    "Điều 9 khoản 12"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cho_hang_cho_nguoi",
+   "gloss": "chở hàng hóa, chở người trên xe",
+   "sources": [
+    "Điều 9 khoản 13"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "van_chuyen_hang_cam_hang_nguy_hiem",
+   "gloss": "vận chuyển hàng cấm lưu hành, hàng nguy hiểm, động vật hoang dã",
+   "sources": [
+    "Điều 9 khoản 14"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tranh_gianh_ep_buoc_hanh_khach",
+   "gloss": "đe dọa, tranh giành, lôi kéo, cưỡng ép hành khách; chuyển tải để trốn phát hiện quá tải",
+   "sources": [
+    "Điều 9 khoản 15"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lap_thiet_bi_am_thanh_anh_sang_gay_mat_trat_tu",
+   "gloss": "lắp đặt, sử dụng thiết bị âm thanh, ánh sáng trên xe gây mất trật tự, an toàn giao thông",
+   "sources": [
+    "Điều 9 khoản 16"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "san_xuat_mua_ban_sua_bien_so_xe",
+   "gloss": "sản xuất, sử dụng, mua, bán biển số xe; gắn sai, bẻ cong, che lấp, sửa biển số",
+   "sources": [
+    "Điều 9 khoản 17"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lam_gian_doan_thiet_bi_giam_sat_hanh_trinh",
+   "gloss": "làm gián đoạn hoặc sai lệch dữ liệu thiết bị giám sát hành trình, camera trên xe",
+   "sources": [
+    "Điều 9 khoản 18"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "pha_hoai_thiet_bi_dieu_khien_giao_thong",
+   "gloss": "hủy hoại, làm hư hỏng thiết bị điều khiển, giám sát giao thông",
+   "sources": [
+    "Điều 9 khoản 19"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dat_chuong_ngai_vat_xa_thai_tren_duong",
+   "gloss": "đặt chướng ngại vật, rải vật sắc nhọn, làm rơi vãi, xả thải gây mất an toàn trên đường bộ",
+   "sources": [
+    "Điều 9 khoản 20"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "can_tro_nem_vat_vao_nguoi_phuong_tien",
+   "gloss": "cản trở người, phương tiện; ném vật thể vào người, phương tiện đang tham gia giao thông",
+   "sources": [
+    "Điều 9 khoản 21"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "loi_dung_nhiem_vu_chuc_vu_vi_pham",
+   "gloss": "lợi dụng nhiệm vụ, chức vụ, quyền hạn, nghề nghiệp để vi phạm, nhũng nhiễu, can thiệp xử lý vi phạm",
+   "sources": [
+    "Điều 9 khoản 22",
+    "Điều 9 khoản 23"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "su_dung_quyen_xe_uu_tien",
+   "gloss": "sử dụng quyền của xe ưu tiên; lắp đặt, sử dụng thiết bị phát tín hiệu ưu tiên",
+   "sources": [
+    "Điều 9 khoản 24"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "khai_bao_gian_doi_tron_tranh_trach_nhiem",
+   "gloss": "không khai báo, khai báo gian dối, cung cấp thông tin không đúng sự thật để trốn trách nhiệm",
+   "sources": [
+    "Điều 9 khoản 25"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "bo_tron_khong_cuu_giup_khi_tai_nan",
+   "gloss": "bỏ trốn sau tai nạn; cố ý không cứu giúp người bị nạn; xâm phạm người bị nạn; lợi dụng tai nạn để gây rối",
+   "sources": [
+    "Điều 9 khoản 26"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dieu_khien_vat_the_bay_tren_duong",
+   "gloss": "điều khiển vật thể bay, tàu bay không người lái, phương tiện bay siêu nhẹ trong phạm vi khổ giới hạn đường bộ",
+   "sources": [
+    "Điều 9 khoản 27"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "vi_pham_quy_tac_giao_thong_khac",
+   "gloss": "hành vi khác vi phạm quy tắc giao thông đường bộ ở Chương II",
+   "sources": [
+    "Điều 9 khoản 28"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "di_bo_tren_duong",
+   "gloss": "người đi bộ đi trên đường bộ (đi trên vỉa hè, lề đường hoặc mép đường)",
+   "sources": [
+    "Điều 30 khoản 1 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "qua_duong",
+   "gloss": "đi qua đường",
+   "sources": [
+    "Điều 30 khoản 1 điểm b",
+    "Điều 30 khoản 2 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "vuot_dai_phan_cach_bam_phuong_tien",
+   "gloss": "vượt qua dải phân cách, đu, bám vào phương tiện đang di chuyển",
+   "sources": [
+    "Điều 30 khoản 1 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "mang_vac_vat_cong_kenh",
+   "gloss": "mang, vác vật cồng kềnh khi đi bộ",
+   "sources": [
+    "Điều 30 khoản 1 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "di_xe_lan_tren_duong",
+   "gloss": "người khuyết tật đi xe lăn trên đường bộ",
+   "sources": [
+    "Điều 30 khoản 2 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "giup_do_nguoi_yeu_the_qua_duong",
+   "gloss": "giúp đỡ trẻ em dưới 7 tuổi, phụ nữ mang thai, người già yếu, người khuyết tật, người mất năng lực hành vi dân sự khi đi qua đường",
+   "sources": [
+    "Điều 30 khoản 2 điểm đ"
+   ],
+   "status": "proposed"
+  }
+ ],
+ "atoms": [
+  {
+   "id": "co_giay_phep_lai_xe_phu_hop",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người điều khiển có giấy phép lái xe (hoặc chứng chỉ, bằng) phù hợp theo quy định",
+   "sources": [
+    "Điều 9 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_nong_do_con",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "trong máu hoặc hơi thở có nồng độ cồn",
+   "sources": [
+    "Điều 9 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_chat_ma_tuy_chat_kich_thich_cam",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "trong cơ thể có chất ma túy hoặc chất kích thích bị cấm",
+   "sources": [
+    "Điều 9 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lang_lach_danh_vong_ru_ga",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "lạng lách, đánh võng, rú ga liên tục",
+   "sources": [
+    "Điều 9 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cam_dien_thoai_khi_xe_dang_di_chuyen",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "dùng tay cầm và sử dụng điện thoại, thiết bị điện tử khi phương tiện đang di chuyển",
+   "sources": [
+    "Điều 9 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "bien_so_hop_le_dung_vi_tri",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "xe gắn biển số do cơ quan có thẩm quyền cấp, đúng vị trí, không bị che, sửa",
+   "sources": [
+    "Điều 9 khoản 17"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dam_bao_chat_luong_an_toan_ky_thuat",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "xe bảo đảm quy định về chất lượng, an toàn kỹ thuật và bảo vệ môi trường",
+   "sources": [
+    "Điều 9 khoản 8",
+    "Điều 9 khoản 9"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "trai_phep",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "không được phép (trái phép, khi chưa được cấp phép)",
+   "sources": [
+    "Điều 9 khoản 5",
+    "Điều 9 khoản 11",
+    "Điều 9 khoản 13",
+    "Điều 9 khoản 14",
+    "Điều 9 khoản 17",
+    "Điều 9 khoản 20"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "phuc_vu_quoc_phong_an_ninh",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "cải tạo thành ô tô chở người phục vụ quốc phòng, an ninh",
+   "sources": [
+    "Điều 9 khoản 10"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "vuot_tai_qua_kich_thuoc_qua_so_nguoi",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "chở vượt khối lượng, tải trọng, kích thước cho phép hoặc quá số người; hàng không chằng buộc đúng quy định",
+   "sources": [
+    "Điều 9 khoản 13"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dang_thuc_hien_nhiem_vu_uu_tien",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "xe ưu tiên đang thực hiện nhiệm vụ theo quy định",
+   "sources": [
+    "Điều 9 khoản 24"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tau_bay_duoc_cap_phep_bay",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "tàu bay không người lái, phương tiện bay siêu nhẹ được cấp phép bay",
+   "sources": [
+    "Điều 9 khoản 27"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "di_tren_via_he_le_duong_danh_rieng",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "đi trên vỉa hè, lề đường, đường dành riêng cho người đi bộ (hoặc sát mép phải nếu không có)",
+   "sources": [
+    "Điều 30 khoản 1 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "noi_co_den_vach_cau_vuot_ham",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "nơi qua đường có đèn tín hiệu, vạch kẻ đường, cầu vượt hoặc hầm cho người đi bộ",
+   "sources": [
+    "Điều 30 khoản 1 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tuan_thu_tin_hieu_bao_hieu",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "tuân thủ tín hiệu chỉ dẫn, báo hiệu đường bộ",
+   "sources": [
+    "Điều 30 khoản 1 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "bao_dam_an_toan_khong_gay_tro_ngai",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "bảo đảm an toàn, không gây trở ngại cho người và phương tiện",
+   "sources": [
+    "Điều 30 khoản 1 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "loai_nguoi_di_duong",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "trẻ em dưới 07 tuổi",
+     "source": "Điều 30 khoản 2 điểm a"
+    },
+    {
+     "label": "người khuyết tật đi xe lăn",
+     "source": "Điều 30 khoản 2 điểm b"
+    },
+    {
+     "label": "người khiếm thị",
+     "source": "Điều 30 khoản 2 điểm c"
+    },
+    {
+     "label": "người mất năng lực hành vi dân sự",
+     "source": "Điều 30 khoản 2 điểm d"
+    },
+    {
+     "label": "người khác",
+     "note": "phần bù: không thuộc các nhãn trên"
+    }
+   ],
+   "gloss": "người tham gia giao thông thuộc nhóm nào",
+   "sources": [
+    "Điều 30 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_nguoi_dan_dat_hoac_cong_cu_bao_hieu",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có người lớn, người dẫn dắt hoặc công cụ báo hiệu đi cùng",
+   "sources": [
+    "Điều 30 khoản 2 điểm a",
+    "Điều 30 khoản 2 điểm c",
+    "Điều 30 khoản 2 điểm d"
+   ],
+   "status": "proposed"
+  }
+ ]
+}

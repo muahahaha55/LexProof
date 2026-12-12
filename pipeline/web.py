@@ -177,7 +177,8 @@ def segment_doc(slug):
     d = doc_dir(slug)
     path = os.path.join(d, "extracted.txt")
     sha, lines = SEG.read_lines(path)
-    doc = SEG.segment(lines, running=SEG.RUNNING_PAGE_GENERIC, closing_pat=SEG.CLOSING_GENERIC, chapterless=True, sections=True)
+    doc = SEG.segment(lines, running=SEG.RUNNING_PAGE_GENERIC, closing_pat=SEG.CLOSING_GENERIC, chapterless=True, sections=True,
+                      generic=True)
     seg = json.loads(SEG.to_json(doc, sha, len(lines), rel(path)))
     s2 = SEG.check_S2(doc, lines)
     s2.pop("running_page_pattern", None)

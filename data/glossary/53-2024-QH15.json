@@ -1,0 +1,146 @@
+{
+ "doc_id": "53/2024/QH15",
+ "note": "Bảng hạt giống do AI (Claude) soạn ngày 2026-12-12 từ chữ văn bản (bản Công báo), CHƯA DUYỆT. Chỉ phủ các điều chọn cho phân tích nháp eval/laws10 (Điều 3, 36); các điều khác chưa có thuật ngữ. Level 1: đọc văn bản như khi ban hành, chưa rà văn bản sửa đổi. Số lượng, thời hạn chưa mã hóa.",
+ "acts": [
+  {
+   "id": "mua_ban_nguoi",
+   "gloss": "mua bán người (Điều 2 khoản 1)",
+   "sources": [
+    "Điều 3 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "thoa_thuan_mua_ban_bao_thai",
+   "gloss": "thỏa thuận mua bán người từ khi còn là bào thai",
+   "sources": [
+    "Điều 3 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cuong_buc_moi_gioi_xui_giuc_mua_ban_nguoi",
+   "gloss": "cưỡng bức, môi giới, xúi giục người khác mua bán người",
+   "sources": [
+    "Điều 3 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "de_doa_tra_thu_nan_nhan_nhan_chung",
+   "gloss": "đe dọa, trả thù nạn nhân, người thân, người làm chứng, người tố giác, báo tin, ngăn chặn",
+   "sources": [
+    "Điều 3 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dung_tung_bao_che_khong_xu_ly_mua_ban_nguoi",
+   "gloss": "dung túng, bao che, tiếp tay, cản trở, can thiệp, không xử lý hoặc xử lý sai hành vi mua bán người",
+   "sources": [
+    "Điều 3 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "loi_dung_phong_chong_mua_ban_nguoi_truc_loi",
+   "gloss": "lợi dụng hoạt động phòng, chống mua bán người để trục lợi, làm trái pháp luật",
+   "sources": [
+    "Điều 3 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "can_tro_giai_cuu_ho_tro_nan_nhan",
+   "gloss": "cản trở giải cứu, tiếp nhận, xác minh, bảo vệ, hỗ trợ nạn nhân",
+   "sources": [
+    "Điều 3 khoản 7"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "can_tro_phat_hien_to_giac_xu_ly",
+   "gloss": "cản trở việc phát hiện, tố giác, báo tin, tố cáo, xử lý",
+   "sources": [
+    "Điều 3 khoản 8"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "ky_thi_phan_biet_doi_xu_nan_nhan",
+   "gloss": "xúc phạm, kỳ thị, phân biệt đối xử với nạn nhân, người đang được xác định là nạn nhân",
+   "sources": [
+    "Điều 3 khoản 9"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tiet_lo_thong_tin_nan_nhan",
+   "gloss": "tiết lộ thông tin về nạn nhân, người đang được xác định là nạn nhân, người dưới 18 tuổi đi cùng (nơi cư trú, làm việc, đời sống riêng tư, bí mật cá nhân, gia đình)",
+   "sources": [
+    "Điều 3 khoản 10",
+    "Điều 36 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "gia_mao_la_nan_nhan",
+   "gloss": "giả mạo là nạn nhân",
+   "sources": [
+    "Điều 3 khoản 11"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "xet_xu_kin_vu_an_mua_ban_nguoi",
+   "gloss": "tòa án xét xử kín vụ án mua bán người",
+   "sources": [
+    "Điều 36 khoản 2"
+   ],
+   "status": "proposed"
+  }
+ ],
+ "atoms": [
+  {
+   "id": "co_dong_y_cua_nan_nhan_hoac_dai_dien",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "có sự đồng ý của nạn nhân (người đang được xác định là nạn nhân) hoặc người đại diện hợp pháp",
+   "sources": [
+    "Điều 3 khoản 10"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "phap_luat_co_quy_dinh_khac",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "pháp luật có quy định khác",
+   "sources": [
+    "Điều 3 khoản 10",
+    "Điều 36 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nan_nhan_hoac_dai_dien_yeu_cau",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "nạn nhân hoặc người đại diện hợp pháp yêu cầu",
+   "sources": [
+    "Điều 36 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "toa_an_xem_xet_quyet_dinh",
+   "kind": "parameter",
+   "domain": "bool",
+   "gloss": "tòa án «xem xét, quyết định» xét xử kín (khái niệm mở: quyết định từng vụ)",
+   "sources": [
+    "Điều 36 khoản 2"
+   ],
+   "status": "proposed"
+  }
+ ]
+}

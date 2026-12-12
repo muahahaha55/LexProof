@@ -1,0 +1,7321 @@
+{
+ "tool": "segment.py 1.0",
+ "input": {
+  "path": "data/extracted/73-2021-QH14.txt",
+  "sha256": "ba9b82af141127b40edbe54ee99f254770c3c2cf7824193eb44fb6953e292658",
+  "lines": 1175
+ },
+ "line_class_runs": [
+  [
+   "preamble",
+   1,
+   4
+  ],
+  [
+   "blank",
+   5,
+   5
+  ],
+  [
+   "running_page",
+   6,
+   6
+  ],
+  [
+   "blank",
+   7,
+   7
+  ],
+  [
+   "preamble",
+   8,
+   9
+  ],
+  [
+   "blank",
+   10,
+   10
+  ],
+  [
+   "preamble",
+   11,
+   12
+  ],
+  [
+   "blank",
+   13,
+   13
+  ],
+  [
+   "preamble",
+   14,
+   15
+  ],
+  [
+   "blank",
+   16,
+   16
+  ],
+  [
+   "chapter_heading",
+   17,
+   18
+  ],
+  [
+   "blank",
+   19,
+   19
+  ],
+  [
+   "article_heading",
+   20,
+   20
+  ],
+  [
+   "body",
+   21,
+   24
+  ],
+  [
+   "article_heading",
+   25,
+   25
+  ],
+  [
+   "body",
+   26,
+   38
+  ],
+  [
+   "running_page",
+   39,
+   39
+  ],
+  [
+   "blank",
+   40,
+   40
+  ],
+  [
+   "body",
+   41,
+   42
+  ],
+  [
+   "blank",
+   43,
+   43
+  ],
+  [
+   "body",
+   44,
+   46
+  ],
+  [
+   "blank",
+   47,
+   47
+  ],
+  [
+   "body",
+   48,
+   50
+  ],
+  [
+   "blank",
+   51,
+   51
+  ],
+  [
+   "body",
+   52,
+   54
+  ],
+  [
+   "blank",
+   55,
+   55
+  ],
+  [
+   "body",
+   56,
+   58
+  ],
+  [
+   "blank",
+   59,
+   59
+  ],
+  [
+   "body",
+   60,
+   61
+  ],
+  [
+   "blank",
+   62,
+   62
+  ],
+  [
+   "body",
+   63,
+   66
+  ],
+  [
+   "blank",
+   67,
+   67
+  ],
+  [
+   "body",
+   68,
+   70
+  ],
+  [
+   "blank",
+   71,
+   71
+  ],
+  [
+   "article_heading",
+   72,
+   72
+  ],
+  [
+   "blank",
+   73,
+   73
+  ],
+  [
+   "body",
+   74,
+   75
+  ],
+  [
+   "blank",
+   76,
+   76
+  ],
+  [
+   "body",
+   77,
+   79
+  ],
+  [
+   "blank",
+   80,
+   80
+  ],
+  [
+   "body",
+   81,
+   83
+  ],
+  [
+   "running_page",
+   84,
+   84
+  ],
+  [
+   "blank",
+   85,
+   85
+  ],
+  [
+   "body",
+   86,
+   89
+  ],
+  [
+   "blank",
+   90,
+   90
+  ],
+  [
+   "body",
+   91,
+   92
+  ],
+  [
+   "blank",
+   93,
+   93
+  ],
+  [
+   "body",
+   94,
+   98
+  ],
+  [
+   "blank",
+   99,
+   99
+  ],
+  [
+   "body",
+   100,
+   101
+  ],
+  [
+   "blank",
+   102,
+   102
+  ],
+  [
+   "body",
+   103,
+   105
+  ],
+  [
+   "blank",
+   106,
+   106
+  ],
+  [
+   "body",
+   107,
+   108
+  ],
+  [
+   "blank",
+   109,
+   109
+  ],
+  [
+   "body",
+   110,
+   111
+  ],
+  [
+   "blank",
+   112,
+   112
+  ],
+  [
+   "article_heading",
+   113,
+   113
+  ],
+  [
+   "body",
+   114,
+   118
+  ],
+  [
+   "article_heading",
+   119,
+   119
+  ],
+  [
+   "body",
+   120,
+   123
+  ],
+  [
+   "running_page",
+   124,
+   124
+  ],
+  [
+   "blank",
+   125,
+   125
+  ],
+  [
+   "body",
+   126,
+   128
+  ],
+  [
+   "blank",
+   129,
+   129
+  ],
+  [
+   "body",
+   130,
+   132
+  ],
+  [
+   "blank",
+   133,
+   133
+  ],
+  [
+   "body",
+   134,
+   136
+  ],
+  [
+   "blank",
+   137,
+   137
+  ],
+  [
+   "body",
+   138,
+   140
+  ],
+  [
+   "blank",
+   141,
+   141
+  ],
+  [
+   "body",
+   142,
+   143
+  ],
+  [
+   "blank",
+   144,
+   144
+  ],
+  [
+   "body",
+   145,
+   147
+  ],
+  [
+   "blank",
+   148,
+   148
+  ],
+  [
+   "body",
+   149,
+   150
+  ],
+  [
+   "blank",
+   151,
+   151
+  ],
+  [
+   "body",
+   152,
+   153
+  ],
+  [
+   "blank",
+   154,
+   154
+  ],
+  [
+   "body",
+   155,
+   156
+  ],
+  [
+   "blank",
+   157,
+   157
+  ],
+  [
+   "body",
+   158,
+   159
+  ],
+  [
+   "blank",
+   160,
+   160
+  ],
+  [
+   "body",
+   161,
+   161
+  ],
+  [
+   "blank",
+   162,
+   162
+  ],
+  [
+   "chapter_heading",
+   163,
+   164
+  ],
+  [
+   "blank",
+   165,
+   165
+  ],
+  [
+   "article_heading",
+   166,
+   166
+  ],
+  [
+   "running_page",
+   167,
+   167
+  ],
+  [
+   "blank",
+   168,
+   168
+  ],
+  [
+   "body",
+   169,
+   171
+  ],
+  [
+   "blank",
+   172,
+   172
+  ],
+  [
+   "body",
+   173,
+   174
+  ],
+  [
+   "blank",
+   175,
+   175
+  ],
+  [
+   "body",
+   176,
+   180
+  ],
+  [
+   "blank",
+   181,
+   181
+  ],
+  [
+   "body",
+   182,
+   184
+  ],
+  [
+   "blank",
+   185,
+   185
+  ],
+  [
+   "article_heading",
+   186,
+   186
+  ],
+  [
+   "blank",
+   187,
+   187
+  ],
+  [
+   "body",
+   188,
+   192
+  ],
+  [
+   "blank",
+   193,
+   193
+  ],
+  [
+   "body",
+   194,
+   196
+  ],
+  [
+   "blank",
+   197,
+   197
+  ],
+  [
+   "article_heading",
+   198,
+   198
+  ],
+  [
+   "blank",
+   199,
+   199
+  ],
+  [
+   "body",
+   200,
+   203
+  ],
+  [
+   "blank",
+   204,
+   204
+  ],
+  [
+   "body",
+   205,
+   206
+  ],
+  [
+   "blank",
+   207,
+   207
+  ],
+  [
+   "body",
+   208,
+   210
+  ],
+  [
+   "running_page",
+   211,
+   211
+  ],
+  [
+   "blank",
+   212,
+   212
+  ],
+  [
+   "article_heading",
+   213,
+   213
+  ],
+  [
+   "body",
+   214,
+   215
+  ],
+  [
+   "article_heading",
+   216,
+   217
+  ],
+  [
+   "body",
+   218,
+   227
+  ],
+  [
+   "article_heading",
+   228,
+   228
+  ],
+  [
+   "body",
+   229,
+   242
+  ],
+  [
+   "running_page",
+   243,
+   243
+  ],
+  [
+   "blank",
+   244,
+   244
+  ],
+  [
+   "body",
+   245,
+   249
+  ],
+  [
+   "blank",
+   250,
+   250
+  ],
+  [
+   "body",
+   251,
+   252
+  ],
+  [
+   "blank",
+   253,
+   253
+  ],
+  [
+   "chapter_heading",
+   254,
+   255
+  ],
+  [
+   "blank",
+   256,
+   256
+  ],
+  [
+   "chapter_heading",
+   257,
+   257
+  ],
+  [
+   "blank",
+   258,
+   258
+  ],
+  [
+   "article_heading",
+   259,
+   259
+  ],
+  [
+   "blank",
+   260,
+   260
+  ],
+  [
+   "body",
+   261,
+   262
+  ],
+  [
+   "blank",
+   263,
+   263
+  ],
+  [
+   "body",
+   264,
+   268
+  ],
+  [
+   "blank",
+   269,
+   269
+  ],
+  [
+   "body",
+   270,
+   273
+  ],
+  [
+   "blank",
+   274,
+   274
+  ],
+  [
+   "body",
+   275,
+   278
+  ],
+  [
+   "blank",
+   279,
+   279
+  ],
+  [
+   "body",
+   280,
+   282
+  ],
+  [
+   "running_page",
+   283,
+   283
+  ],
+  [
+   "blank",
+   284,
+   284
+  ],
+  [
+   "article_heading",
+   285,
+   286
+  ],
+  [
+   "blank",
+   287,
+   287
+  ],
+  [
+   "body",
+   288,
+   290
+  ],
+  [
+   "blank",
+   291,
+   291
+  ],
+  [
+   "body",
+   292,
+   293
+  ],
+  [
+   "blank",
+   294,
+   294
+  ],
+  [
+   "article_heading",
+   295,
+   295
+  ],
+  [
+   "blank",
+   296,
+   296
+  ],
+  [
+   "body",
+   297,
+   302
+  ],
+  [
+   "blank",
+   303,
+   303
+  ],
+  [
+   "body",
+   304,
+   304
+  ],
+  [
+   "blank",
+   305,
+   305
+  ],
+  [
+   "article_heading",
+   306,
+   308
+  ],
+  [
+   "blank",
+   309,
+   309
+  ],
+  [
+   "body",
+   310,
+   313
+  ],
+  [
+   "blank",
+   314,
+   314
+  ],
+  [
+   "article_heading",
+   315,
+   316
+  ],
+  [
+   "blank",
+   317,
+   317
+  ],
+  [
+   "body",
+   318,
+   319
+  ],
+  [
+   "blank",
+   320,
+   320
+  ],
+  [
+   "article_heading",
+   321,
+   324
+  ],
+  [
+   "blank",
+   325,
+   325
+  ],
+  [
+   "body",
+   326,
+   326
+  ],
+  [
+   "running_page",
+   327,
+   327
+  ],
+  [
+   "blank",
+   328,
+   328
+  ],
+  [
+   "body",
+   329,
+   330
+  ],
+  [
+   "blank",
+   331,
+   331
+  ],
+  [
+   "body",
+   332,
+   334
+  ],
+  [
+   "blank",
+   335,
+   335
+  ],
+  [
+   "body",
+   336,
+   341
+  ],
+  [
+   "blank",
+   342,
+   342
+  ],
+  [
+   "body",
+   343,
+   343
+  ],
+  [
+   "blank",
+   344,
+   344
+  ],
+  [
+   "article_heading",
+   345,
+   345
+  ],
+  [
+   "blank",
+   346,
+   346
+  ],
+  [
+   "body",
+   347,
+   348
+  ],
+  [
+   "blank",
+   349,
+   349
+  ],
+  [
+   "article_heading",
+   350,
+   351
+  ],
+  [
+   "blank",
+   352,
+   352
+  ],
+  [
+   "body",
+   353,
+   358
+  ],
+  [
+   "blank",
+   359,
+   359
+  ],
+  [
+   "article_heading",
+   360,
+   362
+  ],
+  [
+   "blank",
+   363,
+   363
+  ],
+  [
+   "body",
+   364,
+   367
+  ],
+  [
+   "running_page",
+   368,
+   368
+  ],
+  [
+   "blank",
+   369,
+   369
+  ],
+  [
+   "body",
+   370,
+   374
+  ],
+  [
+   "blank",
+   375,
+   375
+  ],
+  [
+   "body",
+   376,
+   379
+  ],
+  [
+   "blank",
+   380,
+   380
+  ],
+  [
+   "article_heading",
+   381,
+   384
+  ],
+  [
+   "blank",
+   385,
+   385
+  ],
+  [
+   "body",
+   386,
+   390
+  ],
+  [
+   "blank",
+   391,
+   391
+  ],
+  [
+   "chapter_heading",
+   392,
+   393
+  ],
+  [
+   "blank",
+   394,
+   394
+  ],
+  [
+   "article_heading",
+   395,
+   395
+  ],
+  [
+   "body",
+   396,
+   403
+  ],
+  [
+   "running_page",
+   404,
+   404
+  ],
+  [
+   "blank",
+   405,
+   405
+  ],
+  [
+   "body",
+   406,
+   407
+  ],
+  [
+   "blank",
+   408,
+   408
+  ],
+  [
+   "body",
+   409,
+   413
+  ],
+  [
+   "blank",
+   414,
+   414
+  ],
+  [
+   "body",
+   415,
+   417
+  ],
+  [
+   "blank",
+   418,
+   418
+  ],
+  [
+   "body",
+   419,
+   420
+  ],
+  [
+   "blank",
+   421,
+   421
+  ],
+  [
+   "article_heading",
+   422,
+   422
+  ],
+  [
+   "body",
+   423,
+   439
+  ],
+  [
+   "running_page",
+   440,
+   440
+  ],
+  [
+   "blank",
+   441,
+   441
+  ],
+  [
+   "body",
+   442,
+   443
+  ],
+  [
+   "blank",
+   444,
+   444
+  ],
+  [
+   "body",
+   445,
+   453
+  ],
+  [
+   "article_heading",
+   454,
+   454
+  ],
+  [
+   "body",
+   455,
+   457
+  ],
+  [
+   "article_heading",
+   458,
+   459
+  ],
+  [
+   "body",
+   460,
+   472
+  ],
+  [
+   "running_page",
+   473,
+   473
+  ],
+  [
+   "blank",
+   474,
+   474
+  ],
+  [
+   "body",
+   475,
+   476
+  ],
+  [
+   "blank",
+   477,
+   477
+  ],
+  [
+   "article_heading",
+   478,
+   478
+  ],
+  [
+   "body",
+   479,
+   491
+  ],
+  [
+   "blank",
+   492,
+   492
+  ],
+  [
+   "chapter_heading",
+   493,
+   494
+  ],
+  [
+   "blank",
+   495,
+   495
+  ],
+  [
+   "article_heading",
+   496,
+   496
+  ],
+  [
+   "blank",
+   497,
+   497
+  ],
+  [
+   "body",
+   498,
+   499
+  ],
+  [
+   "blank",
+   500,
+   500
+  ],
+  [
+   "body",
+   501,
+   502
+  ],
+  [
+   "blank",
+   503,
+   503
+  ],
+  [
+   "body",
+   504,
+   504
+  ],
+  [
+   "blank",
+   505,
+   505
+  ],
+  [
+   "body",
+   506,
+   510
+  ],
+  [
+   "running_page",
+   511,
+   511
+  ],
+  [
+   "blank",
+   512,
+   512
+  ],
+  [
+   "body",
+   513,
+   514
+  ],
+  [
+   "blank",
+   515,
+   515
+  ],
+  [
+   "body",
+   516,
+   516
+  ],
+  [
+   "blank",
+   517,
+   517
+  ],
+  [
+   "body",
+   518,
+   520
+  ],
+  [
+   "blank",
+   521,
+   521
+  ],
+  [
+   "body",
+   522,
+   526
+  ],
+  [
+   "blank",
+   527,
+   527
+  ],
+  [
+   "body",
+   528,
+   530
+  ],
+  [
+   "blank",
+   531,
+   531
+  ],
+  [
+   "body",
+   532,
+   533
+  ],
+  [
+   "blank",
+   534,
+   534
+  ],
+  [
+   "body",
+   535,
+   536
+  ],
+  [
+   "blank",
+   537,
+   537
+  ],
+  [
+   "body",
+   538,
+   540
+  ],
+  [
+   "blank",
+   541,
+   541
+  ],
+  [
+   "body",
+   542,
+   548
+  ],
+  [
+   "blank",
+   549,
+   549
+  ],
+  [
+   "body",
+   550,
+   551
+  ],
+  [
+   "running_page",
+   552,
+   552
+  ],
+  [
+   "blank",
+   553,
+   553
+  ],
+  [
+   "body",
+   554,
+   555
+  ],
+  [
+   "blank",
+   556,
+   556
+  ],
+  [
+   "body",
+   557,
+   558
+  ],
+  [
+   "blank",
+   559,
+   559
+  ],
+  [
+   "article_heading",
+   560,
+   560
+  ],
+  [
+   "body",
+   561,
+   566
+  ],
+  [
+   "article_heading",
+   567,
+   567
+  ],
+  [
+   "body",
+   568,
+   578
+  ],
+  [
+   "article_heading",
+   579,
+   579
+  ],
+  [
+   "body",
+   580,
+   585
+  ],
+  [
+   "running_page",
+   586,
+   586
+  ],
+  [
+   "blank",
+   587,
+   587
+  ],
+  [
+   "body",
+   588,
+   590
+  ],
+  [
+   "blank",
+   591,
+   591
+  ],
+  [
+   "body",
+   592,
+   593
+  ],
+  [
+   "blank",
+   594,
+   594
+  ],
+  [
+   "body",
+   595,
+   596
+  ],
+  [
+   "blank",
+   597,
+   597
+  ],
+  [
+   "body",
+   598,
+   620
+  ],
+  [
+   "running_page",
+   621,
+   621
+  ],
+  [
+   "blank",
+   622,
+   622
+  ],
+  [
+   "body",
+   623,
+   624
+  ],
+  [
+   "blank",
+   625,
+   625
+  ],
+  [
+   "body",
+   626,
+   629
+  ],
+  [
+   "blank",
+   630,
+   630
+  ],
+  [
+   "body",
+   631,
+   633
+  ],
+  [
+   "blank",
+   634,
+   634
+  ],
+  [
+   "body",
+   635,
+   635
+  ],
+  [
+   "article_heading",
+   636,
+   636
+  ],
+  [
+   "body",
+   637,
+   651
+  ],
+  [
+   "article_heading",
+   652,
+   653
+  ],
+  [
+   "body",
+   654,
+   656
+  ],
+  [
+   "running_page",
+   657,
+   657
+  ],
+  [
+   "blank",
+   658,
+   658
+  ],
+  [
+   "body",
+   659,
+   660
+  ],
+  [
+   "blank",
+   661,
+   661
+  ],
+  [
+   "body",
+   662,
+   663
+  ],
+  [
+   "blank",
+   664,
+   664
+  ],
+  [
+   "body",
+   665,
+   668
+  ],
+  [
+   "blank",
+   669,
+   669
+  ],
+  [
+   "body",
+   670,
+   670
+  ],
+  [
+   "article_heading",
+   671,
+   671
+  ],
+  [
+   "body",
+   672,
+   673
+  ],
+  [
+   "blank",
+   674,
+   674
+  ],
+  [
+   "body",
+   675,
+   676
+  ],
+  [
+   "blank",
+   677,
+   677
+  ],
+  [
+   "body",
+   678,
+   679
+  ],
+  [
+   "blank",
+   680,
+   680
+  ],
+  [
+   "body",
+   681,
+   684
+  ],
+  [
+   "blank",
+   685,
+   685
+  ],
+  [
+   "body",
+   686,
+   687
+  ],
+  [
+   "blank",
+   688,
+   688
+  ],
+  [
+   "body",
+   689,
+   690
+  ],
+  [
+   "blank",
+   691,
+   691
+  ],
+  [
+   "body",
+   692,
+   693
+  ],
+  [
+   "blank",
+   694,
+   694
+  ],
+  [
+   "body",
+   695,
+   696
+  ],
+  [
+   "blank",
+   697,
+   697
+  ],
+  [
+   "body",
+   698,
+   700
+  ],
+  [
+   "running_page",
+   701,
+   701
+  ],
+  [
+   "blank",
+   702,
+   702
+  ],
+  [
+   "body",
+   703,
+   705
+  ],
+  [
+   "blank",
+   706,
+   706
+  ],
+  [
+   "article_heading",
+   707,
+   708
+  ],
+  [
+   "blank",
+   709,
+   709
+  ],
+  [
+   "body",
+   710,
+   711
+  ],
+  [
+   "blank",
+   712,
+   712
+  ],
+  [
+   "body",
+   713,
+   715
+  ],
+  [
+   "blank",
+   716,
+   716
+  ],
+  [
+   "body",
+   717,
+   722
+  ],
+  [
+   "blank",
+   723,
+   723
+  ],
+  [
+   "body",
+   724,
+   727
+  ],
+  [
+   "blank",
+   728,
+   728
+  ],
+  [
+   "body",
+   729,
+   730
+  ],
+  [
+   "blank",
+   731,
+   731
+  ],
+  [
+   "body",
+   732,
+   738
+  ],
+  [
+   "blank",
+   739,
+   739
+  ],
+  [
+   "body",
+   740,
+   741
+  ],
+  [
+   "running_page",
+   742,
+   742
+  ],
+  [
+   "blank",
+   743,
+   743
+  ],
+  [
+   "body",
+   744,
+   754
+  ],
+  [
+   "blank",
+   755,
+   755
+  ],
+  [
+   "body",
+   756,
+   757
+  ],
+  [
+   "blank",
+   758,
+   758
+  ],
+  [
+   "body",
+   759,
+   760
+  ],
+  [
+   "blank",
+   761,
+   761
+  ],
+  [
+   "body",
+   762,
+   763
+  ],
+  [
+   "blank",
+   764,
+   764
+  ],
+  [
+   "body",
+   765,
+   766
+  ],
+  [
+   "blank",
+   767,
+   767
+  ],
+  [
+   "body",
+   768,
+   770
+  ],
+  [
+   "blank",
+   771,
+   771
+  ],
+  [
+   "body",
+   772,
+   774
+  ],
+  [
+   "blank",
+   775,
+   775
+  ],
+  [
+   "article_heading",
+   776,
+   776
+  ],
+  [
+   "blank",
+   777,
+   777
+  ],
+  [
+   "body",
+   778,
+   779
+  ],
+  [
+   "blank",
+   780,
+   780
+  ],
+  [
+   "body",
+   781,
+   781
+  ],
+  [
+   "blank",
+   782,
+   782
+  ],
+  [
+   "body",
+   783,
+   785
+  ],
+  [
+   "running_page",
+   786,
+   786
+  ],
+  [
+   "blank",
+   787,
+   787
+  ],
+  [
+   "body",
+   788,
+   817
+  ],
+  [
+   "running_page",
+   818,
+   818
+  ],
+  [
+   "blank",
+   819,
+   819
+  ],
+  [
+   "body",
+   820,
+   822
+  ],
+  [
+   "blank",
+   823,
+   823
+  ],
+  [
+   "body",
+   824,
+   826
+  ],
+  [
+   "blank",
+   827,
+   827
+  ],
+  [
+   "body",
+   828,
+   835
+  ],
+  [
+   "article_heading",
+   836,
+   836
+  ],
+  [
+   "body",
+   837,
+   850
+  ],
+  [
+   "running_page",
+   851,
+   851
+  ],
+  [
+   "blank",
+   852,
+   852
+  ],
+  [
+   "body",
+   853,
+   855
+  ],
+  [
+   "blank",
+   856,
+   856
+  ],
+  [
+   "body",
+   857,
+   857
+  ],
+  [
+   "blank",
+   858,
+   858
+  ],
+  [
+   "body",
+   859,
+   863
+  ],
+  [
+   "blank",
+   864,
+   864
+  ],
+  [
+   "body",
+   865,
+   868
+  ],
+  [
+   "blank",
+   869,
+   869
+  ],
+  [
+   "article_heading",
+   870,
+   872
+  ],
+  [
+   "blank",
+   873,
+   873
+  ],
+  [
+   "body",
+   874,
+   877
+  ],
+  [
+   "blank",
+   878,
+   878
+  ],
+  [
+   "body",
+   879,
+   883
+  ],
+  [
+   "blank",
+   884,
+   884
+  ],
+  [
+   "article_heading",
+   885,
+   886
+  ],
+  [
+   "blank",
+   887,
+   887
+  ],
+  [
+   "body",
+   888,
+   890
+  ],
+  [
+   "running_page",
+   891,
+   891
+  ],
+  [
+   "blank",
+   892,
+   892
+  ],
+  [
+   "body",
+   893,
+   895
+  ],
+  [
+   "blank",
+   896,
+   896
+  ],
+  [
+   "article_heading",
+   897,
+   899
+  ],
+  [
+   "blank",
+   900,
+   900
+  ],
+  [
+   "body",
+   901,
+   905
+  ],
+  [
+   "blank",
+   906,
+   906
+  ],
+  [
+   "article_heading",
+   907,
+   907
+  ],
+  [
+   "body",
+   908,
+   923
+  ],
+  [
+   "running_page",
+   924,
+   924
+  ],
+  [
+   "blank",
+   925,
+   925
+  ],
+  [
+   "body",
+   926,
+   927
+  ],
+  [
+   "blank",
+   928,
+   928
+  ],
+  [
+   "body",
+   929,
+   930
+  ],
+  [
+   "blank",
+   931,
+   931
+  ],
+  [
+   "article_heading",
+   932,
+   933
+  ],
+  [
+   "blank",
+   934,
+   934
+  ],
+  [
+   "body",
+   935,
+   937
+  ],
+  [
+   "blank",
+   938,
+   938
+  ],
+  [
+   "body",
+   939,
+   940
+  ],
+  [
+   "blank",
+   941,
+   941
+  ],
+  [
+   "body",
+   942,
+   943
+  ],
+  [
+   "article_heading",
+   944,
+   944
+  ],
+  [
+   "body",
+   945,
+   956
+  ],
+  [
+   "article_heading",
+   957,
+   958
+  ],
+  [
+   "body",
+   959,
+   960
+  ],
+  [
+   "running_page",
+   961,
+   961
+  ],
+  [
+   "blank",
+   962,
+   962
+  ],
+  [
+   "body",
+   963,
+   966
+  ],
+  [
+   "blank",
+   967,
+   967
+  ],
+  [
+   "body",
+   968,
+   970
+  ],
+  [
+   "blank",
+   971,
+   971
+  ],
+  [
+   "body",
+   972,
+   973
+  ],
+  [
+   "blank",
+   974,
+   974
+  ],
+  [
+   "body",
+   975,
+   976
+  ],
+  [
+   "blank",
+   977,
+   977
+  ],
+  [
+   "body",
+   978,
+   979
+  ],
+  [
+   "blank",
+   980,
+   980
+  ],
+  [
+   "body",
+   981,
+   982
+  ],
+  [
+   "blank",
+   983,
+   983
+  ],
+  [
+   "chapter_heading",
+   984,
+   985
+  ],
+  [
+   "blank",
+   986,
+   986
+  ],
+  [
+   "article_heading",
+   987,
+   987
+  ],
+  [
+   "body",
+   988,
+   998
+  ],
+  [
+   "running_page",
+   999,
+   999
+  ],
+  [
+   "blank",
+   1000,
+   1000
+  ],
+  [
+   "body",
+   1001,
+   1004
+  ],
+  [
+   "article_heading",
+   1005,
+   1005
+  ],
+  [
+   "body",
+   1006,
+   1013
+  ],
+  [
+   "article_heading",
+   1014,
+   1014
+  ],
+  [
+   "body",
+   1015,
+   1029
+  ],
+  [
+   "running_page",
+   1030,
+   1030
+  ],
+  [
+   "blank",
+   1031,
+   1031
+  ],
+  [
+   "article_heading",
+   1032,
+   1032
+  ],
+  [
+   "body",
+   1033,
+   1046
+  ],
+  [
+   "article_heading",
+   1047,
+   1047
+  ],
+  [
+   "body",
+   1048,
+   1061
+  ],
+  [
+   "running_page",
+   1062,
+   1062
+  ],
+  [
+   "blank",
+   1063,
+   1063
+  ],
+  [
+   "article_heading",
+   1064,
+   1064
+  ],
+  [
+   "body",
+   1065,
+   1071
+  ],
+  [
+   "article_heading",
+   1072,
+   1072
+  ],
+  [
+   "body",
+   1073,
+   1074
+  ],
+  [
+   "blank",
+   1075,
+   1075
+  ],
+  [
+   "chapter_heading",
+   1076,
+   1077
+  ],
+  [
+   "blank",
+   1078,
+   1078
+  ],
+  [
+   "article_heading",
+   1079,
+   1079
+  ],
+  [
+   "blank",
+   1080,
+   1080
+  ],
+  [
+   "body",
+   1081,
+   1085
+  ],
+  [
+   "blank",
+   1086,
+   1086
+  ],
+  [
+   "body",
+   1087,
+   1091
+  ],
+  [
+   "blank",
+   1092,
+   1092
+  ],
+  [
+   "article_heading",
+   1093,
+   1093
+  ],
+  [
+   "blank",
+   1094,
+   1094
+  ],
+  [
+   "body",
+   1095,
+   1097
+  ],
+  [
+   "running_page",
+   1098,
+   1098
+  ],
+  [
+   "blank",
+   1099,
+   1099
+  ],
+  [
+   "body",
+   1100,
+   1102
+  ],
+  [
+   "blank",
+   1103,
+   1103
+  ],
+  [
+   "article_heading",
+   1104,
+   1104
+  ],
+  [
+   "blank",
+   1105,
+   1105
+  ],
+  [
+   "body",
+   1106,
+   1110
+  ],
+  [
+   "blank",
+   1111,
+   1111
+  ],
+  [
+   "chapter_heading",
+   1112,
+   1113
+  ],
+  [
+   "blank",
+   1114,
+   1114
+  ],
+  [
+   "article_heading",
+   1115,
+   1115
+  ],
+  [
+   "blank",
+   1116,
+   1116
+  ],
+  [
+   "body",
+   1117,
+   1117
+  ],
+  [
+   "blank",
+   1118,
+   1118
+  ],
+  [
+   "body",
+   1119,
+   1121
+  ],
+  [
+   "blank",
+   1122,
+   1122
+  ],
+  [
+   "article_heading",
+   1123,
+   1123
+  ],
+  [
+   "blank",
+   1124,
+   1124
+  ],
+  [
+   "body",
+   1125,
+   1125
+  ],
+  [
+   "blank",
+   1126,
+   1126
+  ],
+  [
+   "body",
+   1127,
+   1131
+  ],
+  [
+   "blank",
+   1132,
+   1132
+  ],
+  [
+   "body",
+   1133,
+   1139
+  ],
+  [
+   "running_page",
+   1140,
+   1140
+  ],
+  [
+   "blank",
+   1141,
+   1141
+  ],
+  [
+   "body",
+   1142,
+   1147
+  ],
+  [
+   "blank",
+   1148,
+   1148
+  ],
+  [
+   "body",
+   1149,
+   1153
+  ],
+  [
+   "blank",
+   1154,
+   1154
+  ],
+  [
+   "body",
+   1155,
+   1156
+  ],
+  [
+   "blank",
+   1157,
+   1157
+  ],
+  [
+   "body",
+   1158,
+   1162
+  ],
+  [
+   "blank",
+   1163,
+   1163
+  ],
+  [
+   "body",
+   1164,
+   1167
+  ],
+  [
+   "blank",
+   1168,
+   1168
+  ],
+  [
+   "signature",
+   1169,
+   1170
+  ],
+  [
+   "blank",
+   1171,
+   1171
+  ],
+  [
+   "signature",
+   1172,
+   1172
+  ],
+  [
+   "blank",
+   1173,
+   1173
+  ],
+  [
+   "signature",
+   1174,
+   1174
+  ],
+  [
+   "blank",
+   1175,
+   1175
+  ]
+ ],
+ "stray_paragraphs": 6,
+ "chapters": [
+  {
+   "id": "I",
+   "number": 1,
+   "heading_lines": [
+    17,
+    18
+   ],
+   "title": "NHỮNG QUY ĐỊNH CHUNG",
+   "articles": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "II",
+   "number": 2,
+   "heading_lines": [
+    163,
+    164
+   ],
+   "title": "TRÁCH NHIỆM PHÒNG, CHỐNG MA TÚY",
+   "articles": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "III",
+   "number": 3,
+   "heading_lines": [
+    254,
+    255,
+    257
+   ],
+   "title": "KIỂM SOÁT CÁC HOẠT ĐỘNG HỢP PHÁP LIÊN QUAN ĐẾN MA TÚY",
+   "articles": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "IV",
+   "number": 4,
+   "heading_lines": [
+    392,
+    393
+   ],
+   "title": "QUẢN LÝ NGƯỜI SỬ DỤNG TRÁI PHÉP CHẤT MA TÚY",
+   "articles": [
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "id": "V",
+   "number": 5,
+   "heading_lines": [
+    493,
+    494
+   ],
+   "title": "CAI NGHIỆN MA TÚY",
+   "articles": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "id": "VI",
+   "number": 6,
+   "heading_lines": [
+    984,
+    985
+   ],
+   "title": "QUẢN LÝ NHÀ NƯỚC VỀ PHÒNG, CHỐNG MA TÚY",
+   "articles": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+   ]
+  },
+  {
+   "id": "VII",
+   "number": 7,
+   "heading_lines": [
+    1076,
+    1077
+   ],
+   "title": "HỢP TÁC QUỐC TẾ VỀ PHÒNG, CHỐNG MA TÚY",
+   "articles": [
+    51,
+    52,
+    53
+   ]
+  },
+  {
+   "id": "VIII",
+   "number": 8,
+   "heading_lines": [
+    1112,
+    1113
+   ],
+   "title": "ĐIỀU KHOẢN THI HÀNH",
+   "articles": [
+    54,
+    55
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "number": 1,
+   "id": "Điều 1",
+   "chapter": "I",
+   "title": "Phạm vi điều chỉnh",
+   "heading_lines": [
+    20
+   ],
+   "lead_in": {
+    "body_lines": [
+     21,
+     22,
+     23,
+     24
+    ],
+    "start": 21,
+    "end": 24,
+    "text": "    Luật này quy định về phòng, chống ma túy; quản lý người sử dụng trái phép\nchất ma túy; cai nghiện ma túy; trách nhiệm của cá nhân, gia đình, cơ quan, tổ\nchức trong phòng, chống ma túy; quản lý nhà nước và hợp tác quốc tế về phòng,\nchống ma túy."
+   },
+   "clauses": []
+  },
+  {
+   "number": 2,
+   "id": "Điều 2",
+   "chapter": "I",
+   "title": "Giải thích từ ngữ",
+   "heading_lines": [
+    25
+   ],
+   "lead_in": {
+    "body_lines": [
+     26
+    ],
+    "start": 26,
+    "end": 26,
+    "text": "    Trong Luật này, các từ ngữ dưới đây được hiểu như sau:"
+   },
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 2 khoản 1",
+     "body_lines": [
+      27,
+      28
+     ],
+     "points": [],
+     "start": 27,
+     "end": 28,
+     "text": "    1. Chất ma túy là chất gây nghiện, chất hướng thần được quy định trong danh\nmục chất ma túy do Chính phủ ban hành."
+    },
+    {
+     "number": 2,
+     "id": "Điều 2 khoản 2",
+     "body_lines": [
+      29,
+      30
+     ],
+     "points": [],
+     "start": 29,
+     "end": 30,
+     "text": "    2. Chất gây nghiện là chất kích thích hoặc ức chế thần kinh, dễ gây tình trạng\nnghiện đối với người sử dụng."
+    },
+    {
+     "number": 3,
+     "id": "Điều 2 khoản 3",
+     "body_lines": [
+      31,
+      32
+     ],
+     "points": [],
+     "start": 31,
+     "end": 32,
+     "text": "    3. Chất hướng thần là chất kích thích hoặc ức chế thần kinh hoặc gây ảo giác,\nnếu sử dụng nhiều lần có thể dẫn tới tình trạng nghiện đối với người sử dụng."
+    },
+    {
+     "number": 4,
+     "id": "Điều 2 khoản 4",
+     "body_lines": [
+      33,
+      34
+     ],
+     "points": [],
+     "start": 33,
+     "end": 34,
+     "text": "    4. Tiền chất là hóa chất không thể thiếu được trong quá trình điều chế, sản xuất\nchất ma túy được quy định trong danh mục tiền chất do Chính phủ ban hành."
+    },
+    {
+     "number": 5,
+     "id": "Điều 2 khoản 5",
+     "body_lines": [
+      35,
+      36
+     ],
+     "points": [],
+     "start": 35,
+     "end": 36,
+     "text": "    5. Thuốc thú y có chứa chất ma túy, tiền chất là thuốc thú y có chứa các chất\nđược quy định tại các khoản 2, 3 và 4 của Điều này."
+    },
+    {
+     "number": 6,
+     "id": "Điều 2 khoản 6",
+     "body_lines": [
+      37,
+      38
+     ],
+     "points": [],
+     "start": 37,
+     "end": 38,
+     "text": "    6. Cây có chứa chất ma túy là cây thuốc phiện, cây côca, cây cần sa và các loại\ncây khác có chứa chất ma túy do Chính phủ quy định."
+    },
+    {
+     "number": 7,
+     "id": "Điều 2 khoản 7",
+     "body_lines": [
+      41,
+      42
+     ],
+     "points": [],
+     "start": 41,
+     "end": 42,
+     "text": "    7. Phòng, chống ma túy là phòng ngừa, ngăn chặn, đấu tranh chống tội phạm\nvà tệ nạn ma túy; kiểm soát các hoạt động hợp pháp liên quan đến ma túy."
+    },
+    {
+     "number": 8,
+     "id": "Điều 2 khoản 8",
+     "body_lines": [
+      44,
+      45,
+      46
+     ],
+     "points": [],
+     "start": 44,
+     "end": 46,
+     "text": "    8. Tệ nạn ma túy là việc sử dụng trái phép chất ma túy, nghiện ma túy và các\nhành vi vi phạm pháp luật về ma túy mà chưa đến mức hoặc không bị truy cứu\ntrách nhiệm hình sự."
+    },
+    {
+     "number": 9,
+     "id": "Điều 2 khoản 9",
+     "body_lines": [
+      48,
+      49,
+      50
+     ],
+     "points": [],
+     "start": 48,
+     "end": 50,
+     "text": "    9. Kiểm soát các hoạt động hợp pháp liên quan đến ma túy là việc cho phép,\ntheo dõi, kiểm tra, giám sát các hoạt động hợp pháp liên quan đến ma túy và phòng\nngừa, ngăn chặn việc lợi dụng các hoạt động đó vào mục đích khác."
+    },
+    {
+     "number": 10,
+     "id": "Điều 2 khoản 10",
+     "body_lines": [
+      52,
+      53,
+      54
+     ],
+     "points": [],
+     "start": 52,
+     "end": 54,
+     "text": "    10. Người sử dụng trái phép chất ma túy là người có hành vi sử dụng chất ma\ntúy mà không được sự cho phép của người hoặc cơ quan chuyên môn có thẩm\nquyền và xét nghiệm chất ma túy trong cơ thể có kết quả dương tính."
+    },
+    {
+     "number": 11,
+     "id": "Điều 2 khoản 11",
+     "body_lines": [
+      56,
+      57,
+      58
+     ],
+     "points": [],
+     "start": 56,
+     "end": 58,
+     "text": "    11. Xét nghiệm chất ma túy trong cơ thể là việc thực hiện các kỹ thuật chuyên\nmôn nhằm xác định chất ma túy trong cơ thể thông qua mẫu nước tiểu, mẫu máu\nhoặc các mẫu vật khác của cơ thể người."
+    },
+    {
+     "number": 12,
+     "id": "Điều 2 khoản 12",
+     "body_lines": [
+      60,
+      61
+     ],
+     "points": [],
+     "start": 60,
+     "end": 61,
+     "text": "    12. Người nghiện ma túy là người sử dụng chất ma túy, thuốc gây nghiện,\nthuốc hướng thần và bị lệ thuộc vào các chất này."
+    },
+    {
+     "number": 13,
+     "id": "Điều 2 khoản 13",
+     "body_lines": [
+      63,
+      64,
+      65,
+      66
+     ],
+     "points": [],
+     "start": 63,
+     "end": 66,
+     "text": "    13. Cai nghiện ma túy là quá trình thực hiện các hoạt động hỗ trợ về y tế, tâm\nlý, xã hội, giúp người nghiện ma túy dừng sử dụng chất ma túy, thuốc gây nghiện,\nthuốc hướng thần, phục hồi thể chất, tinh thần, nâng cao nhận thức, thay đổi hành\nvi để chấm dứt việc sử dụng trái phép các chất này."
+    },
+    {
+     "number": 14,
+     "id": "Điều 2 khoản 14",
+     "body_lines": [
+      68,
+      69,
+      70
+     ],
+     "points": [],
+     "start": 68,
+     "end": 70,
+     "text": "    14. Cơ sở cai nghiện ma túy là cơ sở được thành lập để thực hiện đầy đủ quy\ntrình cai nghiện theo quy định của Luật này, bao gồm cơ sở cai nghiện ma túy\ncông lập và cơ sở cai nghiện ma túy tự nguyện."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "Điều 3",
+   "chapter": "I",
+   "title": "Chính sách của Nhà nước về phòng, chống ma túy",
+   "heading_lines": [
+    72
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 3 khoản 1",
+     "body_lines": [
+      74,
+      75
+     ],
+     "points": [],
+     "start": 74,
+     "end": 75,
+     "text": "    1. Thực hiện đồng bộ các biện pháp phòng, chống ma túy; kết hợp với phòng,\nchống HIV/AIDS và các tệ nạn xã hội khác."
+    },
+    {
+     "number": 2,
+     "id": "Điều 3 khoản 2",
+     "body_lines": [
+      77,
+      78,
+      79
+     ],
+     "points": [],
+     "start": 77,
+     "end": 79,
+     "text": "    2. Tăng cường hoạt động tuyên truyền, giáo dục về công tác phòng, chống ma\ntúy; khuyến khích tổ chức, cá nhân tham gia tuyên truyền, giáo dục phòng, chống\nma túy."
+    },
+    {
+     "number": 3,
+     "id": "Điều 3 khoản 3",
+     "body_lines": [
+      81,
+      82,
+      83
+     ],
+     "points": [],
+     "start": 81,
+     "end": 83,
+     "text": "    3. Ưu tiên nguồn lực phòng, chống ma túy cho vùng đồng bào dân tộc thiểu số\nvà miền núi, vùng sâu, vùng xa, hải đảo, khu vực biên giới và địa bàn phức tạp về\nma túy."
+    },
+    {
+     "number": 4,
+     "id": "Điều 3 khoản 4",
+     "body_lines": [
+      86,
+      87,
+      88,
+      89
+     ],
+     "points": [],
+     "start": 86,
+     "end": 89,
+     "text": "    4. Cán bộ, chiến sĩ thuộc cơ quan chuyên trách phòng, chống tội phạm về ma\ntúy, người làm công tác cai nghiện ma túy trong các cơ sở cai nghiện ma túy công\nlập được hưởng chế độ, chính sách ưu đãi phù hợp với tính chất nhiệm vụ, địa bàn\nhoạt động theo quy định của Chính phủ."
+    },
+    {
+     "number": 5,
+     "id": "Điều 3 khoản 5",
+     "body_lines": [
+      91,
+      92
+     ],
+     "points": [],
+     "start": 91,
+     "end": 92,
+     "text": "    5. Bảo vệ, hỗ trợ cá nhân, gia đình, cơ quan, tổ chức tham gia phòng, chống\nma túy."
+    },
+    {
+     "number": 6,
+     "id": "Điều 3 khoản 6",
+     "body_lines": [
+      94,
+      95,
+      96,
+      97,
+      98
+     ],
+     "points": [],
+     "start": 94,
+     "end": 98,
+     "text": "    6. Quản lý chặt chẽ người sử dụng trái phép chất ma túy, người nghiện ma túy;\nkhuyến khích người nghiện ma túy tự nguyện cai nghiện ma túy, điều trị nghiện\ncác chất dạng thuốc phiện bằng thuốc thay thế; khuyến khích cá nhân, gia đình, cơ\nquan, tổ chức tham gia, hỗ trợ hoạt động cai nghiện ma túy, quản lý sau cai nghiện\nma túy."
+    },
+    {
+     "number": 7,
+     "id": "Điều 3 khoản 7",
+     "body_lines": [
+      100,
+      101
+     ],
+     "points": [],
+     "start": 100,
+     "end": 101,
+     "text": "    7. Bảo đảm kinh phí cai nghiện ma túy bắt buộc; hỗ trợ kinh phí cai nghiện ma\ntúy tự nguyện, kinh phí quản lý sau cai nghiện ma túy."
+    },
+    {
+     "number": 8,
+     "id": "Điều 3 khoản 8",
+     "body_lines": [
+      103,
+      104,
+      105
+     ],
+     "points": [],
+     "start": 103,
+     "end": 105,
+     "text": "    8. Tổ chức, cá nhân trong nước và ngoài nước đầu tư vào hoạt động cai nghiện\nma túy, hỗ trợ quản lý sau cai nghiện ma túy, phòng, chống tái nghiện ma túy được\nmiễn, giảm tiền thuê đất, thuế thu nhập doanh nghiệp theo quy định của pháp luật."
+    },
+    {
+     "number": 9,
+     "id": "Điều 3 khoản 9",
+     "body_lines": [
+      107,
+      108
+     ],
+     "points": [],
+     "start": 107,
+     "end": 108,
+     "text": "    9. Khuyến khích nghiên cứu khoa học, phát triển công nghệ và ứng dụng công\nnghệ cao trong phòng, chống ma túy."
+    },
+    {
+     "number": 10,
+     "id": "Điều 3 khoản 10",
+     "body_lines": [
+      110,
+      111
+     ],
+     "points": [],
+     "start": 110,
+     "end": 111,
+     "text": "    10. Khen thưởng cá nhân, tổ chức, cơ quan có thành tích trong phòng, chống\nma túy."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "Điều 4",
+   "chapter": "I",
+   "title": "Nguồn tài chính cho phòng, chống ma túy",
+   "heading_lines": [
+    113
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 4 khoản 1",
+     "body_lines": [
+      114
+     ],
+     "points": [],
+     "start": 114,
+     "end": 114,
+     "text": "    1. Ngân sách nhà nước."
+    },
+    {
+     "number": 2,
+     "id": "Điều 4 khoản 2",
+     "body_lines": [
+      115,
+      116
+     ],
+     "points": [],
+     "start": 115,
+     "end": 116,
+     "text": "    2. Nguồn tài trợ, viện trợ, đầu tư, tặng cho của tổ chức, cá nhân trong nước và\nngoài nước."
+    },
+    {
+     "number": 3,
+     "id": "Điều 4 khoản 3",
+     "body_lines": [
+      117
+     ],
+     "points": [],
+     "start": 117,
+     "end": 117,
+     "text": "    3. Chi trả của gia đình, người nghiện ma túy."
+    },
+    {
+     "number": 4,
+     "id": "Điều 4 khoản 4",
+     "body_lines": [
+      118
+     ],
+     "points": [],
+     "start": 118,
+     "end": 118,
+     "text": "    4. Các nguồn tài chính hợp pháp khác."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "Điều 5",
+   "chapter": "I",
+   "title": "Các hành vi bị nghiêm cấm",
+   "heading_lines": [
+    119
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 5 khoản 1",
+     "body_lines": [
+      120
+     ],
+     "points": [],
+     "start": 120,
+     "end": 120,
+     "text": "    1. Trồng cây có chứa chất ma túy, hướng dẫn trồng cây có chứa chất ma túy."
+    },
+    {
+     "number": 2,
+     "id": "Điều 5 khoản 2",
+     "body_lines": [
+      121,
+      122,
+      123,
+      126,
+      127,
+      128
+     ],
+     "points": [],
+     "start": 121,
+     "end": 128,
+     "text": "    2. Nghiên cứu, giám định, kiểm nghiệm, kiểm định, sản xuất, tàng trữ, vận\nchuyển, bảo quản, tồn trữ, mua bán, phân phối, xử lý, trao đổi, xuất khẩu, nhập\nkhẩu, tạm nhập, tái xuất, tạm xuất, tái nhập, quá cảnh trái phép chất ma túy, tiền\nchất, thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất, nguyên liệu làm thuốc là\ndược chất gây nghiện, dược chất hướng thần, tiền chất dùng làm thuốc, thuốc thú y\ncó chứa chất ma túy, tiền chất."
+    },
+    {
+     "number": 3,
+     "id": "Điều 5 khoản 3",
+     "body_lines": [
+      130,
+      131,
+      132
+     ],
+     "points": [],
+     "start": 130,
+     "end": 132,
+     "text": "    3. Chiếm đoạt chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần,\nthuốc tiền chất, nguyên liệu làm thuốc là dược chất gây nghiện, dược chất hướng\nthần, tiền chất dùng làm thuốc, thuốc thú y có chứa chất ma túy, tiền chất."
+    },
+    {
+     "number": 4,
+     "id": "Điều 5 khoản 4",
+     "body_lines": [
+      134,
+      135,
+      136
+     ],
+     "points": [],
+     "start": 134,
+     "end": 136,
+     "text": "    4. Giao nhận, quản lý, kiểm soát, lưu giữ, cấp phát, bảo quản chất ma túy, tiền\nchất trái quy định của pháp luật; cho phép người sử dụng chất ma túy, thuốc gây\nnghiện hoặc thuốc hướng thần trái quy định của pháp luật."
+    },
+    {
+     "number": 5,
+     "id": "Điều 5 khoản 5",
+     "body_lines": [
+      138,
+      139,
+      140
+     ],
+     "points": [],
+     "start": 138,
+     "end": 140,
+     "text": "    5. Sử dụng, tổ chức sử dụng trái phép chất ma túy; cưỡng bức, lôi kéo người\nkhác sử dụng trái phép chất ma túy; chứa chấp, hỗ trợ việc sử dụng trái phép chất\nma túy."
+    },
+    {
+     "number": 6,
+     "id": "Điều 5 khoản 6",
+     "body_lines": [
+      142,
+      143
+     ],
+     "points": [],
+     "start": 142,
+     "end": 143,
+     "text": "    6. Sản xuất, tàng trữ, vận chuyển, mua bán phương tiện, dụng cụ dùng vào việc\nsản xuất hoặc sử dụng trái phép chất ma túy."
+    },
+    {
+     "number": 7,
+     "id": "Điều 5 khoản 7",
+     "body_lines": [
+      145,
+      146,
+      147
+     ],
+     "points": [],
+     "start": 145,
+     "end": 147,
+     "text": "    7. Chống lại hoặc cản trở việc xét nghiệm chất ma túy trong cơ thể, xác định\ntình trạng nghiện ma túy, quản lý người sử dụng trái phép chất ma túy, cai nghiện\nma túy, quản lý sau cai nghiện ma túy."
+    },
+    {
+     "number": 8,
+     "id": "Điều 5 khoản 8",
+     "body_lines": [
+      149,
+      150
+     ],
+     "points": [],
+     "start": 149,
+     "end": 150,
+     "text": "    8. Trả thù hoặc cản trở người thực thi nhiệm vụ phòng, chống ma túy, người\ntham gia phòng, chống ma túy."
+    },
+    {
+     "number": 9,
+     "id": "Điều 5 khoản 9",
+     "body_lines": [
+      152,
+      153
+     ],
+     "points": [],
+     "start": 152,
+     "end": 153,
+     "text": "    9. Lợi dụng chức vụ, quyền hạn, nghề nghiệp để vi phạm pháp luật về phòng,\nchống ma túy."
+    },
+    {
+     "number": 10,
+     "id": "Điều 5 khoản 10",
+     "body_lines": [
+      155,
+      156
+     ],
+     "points": [],
+     "start": 155,
+     "end": 156,
+     "text": "    10. Hướng dẫn sản xuất, hướng dẫn sử dụng trái phép chất ma túy; quảng cáo,\ntiếp thị chất ma túy."
+    },
+    {
+     "number": 11,
+     "id": "Điều 5 khoản 11",
+     "body_lines": [
+      158,
+      159
+     ],
+     "points": [],
+     "start": 158,
+     "end": 159,
+     "text": "    11. Kỳ thị người sử dụng trái phép chất ma túy, người cai nghiện ma túy,\nngười sau cai nghiện ma túy."
+    },
+    {
+     "number": 12,
+     "id": "Điều 5 khoản 12",
+     "body_lines": [
+      161
+     ],
+     "points": [],
+     "start": 161,
+     "end": 161,
+     "text": "    12. Các hành vi bị nghiêm cấm khác do luật định liên quan đến ma túy."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "id": "Điều 6",
+   "chapter": "II",
+   "title": "Trách nhiệm của cá nhân, gia đình",
+   "heading_lines": [
+    166
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 6 khoản 1",
+     "body_lines": [
+      169,
+      170,
+      171
+     ],
+     "points": [],
+     "start": 169,
+     "end": 171,
+     "text": "    1. Tuyên truyền, giáo dục thành viên trong gia đình, người thân về tác hại của\nma túy và thực hiện quy định của pháp luật về phòng, chống ma túy; quản lý, ngăn\nchặn thành viên trong gia đình vi phạm pháp luật về phòng, chống ma túy."
+    },
+    {
+     "number": 2,
+     "id": "Điều 6 khoản 2",
+     "body_lines": [
+      173,
+      174
+     ],
+     "points": [],
+     "start": 173,
+     "end": 174,
+     "text": "    2. Thực hiện đúng chỉ định của người có thẩm quyền về sử dụng thuốc gây\nnghiện, thuốc hướng thần, thuốc tiền chất, thuốc thú y có chứa chất ma túy, tiền chất."
+    },
+    {
+     "number": 3,
+     "id": "Điều 6 khoản 3",
+     "body_lines": [
+      176,
+      177,
+      178,
+      179,
+      180
+     ],
+     "points": [],
+     "start": 176,
+     "end": 180,
+     "text": "    3. Hợp tác với cơ quan chức năng trong đấu tranh với tội phạm và tệ nạn ma\ntúy; tham gia hỗ trợ hoạt động cai nghiện ma túy tự nguyện tại gia đình, cộng\nđồng, cai nghiện ma túy tại cơ sở cai nghiện ma túy và điều trị nghiện các chất\ndạng thuốc phiện bằng thuốc thay thế; theo dõi, giúp đỡ người sau cai nghiện ma\ntúy hòa nhập cộng đồng; phòng, chống tái nghiện ma túy."
+    },
+    {
+     "number": 4,
+     "id": "Điều 6 khoản 4",
+     "body_lines": [
+      182,
+      183,
+      184
+     ],
+     "points": [],
+     "start": 182,
+     "end": 184,
+     "text": "    4. Cung cấp kịp thời thông tin về tội phạm, tệ nạn ma túy và việc trồng cây có\nchứa chất ma túy cho cơ quan công an hoặc cơ quan nhà nước có thẩm quyền;\ntham gia xóa bỏ cây có chứa chất ma túy do chính quyền địa phương tổ chức."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "id": "Điều 7",
+   "chapter": "II",
+   "title": "Trách nhiệm của cơ quan nhà nước",
+   "heading_lines": [
+    186
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 7 khoản 1",
+     "body_lines": [
+      188,
+      189,
+      190,
+      191,
+      192
+     ],
+     "points": [],
+     "start": 188,
+     "end": 192,
+     "text": "    1. Tổ chức phòng, chống ma túy trong cơ quan, đơn vị; phòng ngừa, ngăn chặn\ncán bộ, công chức, viên chức, người lao động thuộc quyền quản lý và cán bộ, chiến\nsĩ thuộc lực lượng vũ trang nhân dân vi phạm pháp luật về phòng, chống ma túy;\ntuyên truyền, vận động Nhân dân phát hiện, tố giác, đấu tranh với tội phạm và tệ\nnạn ma túy."
+    },
+    {
+     "number": 2,
+     "id": "Điều 7 khoản 2",
+     "body_lines": [
+      194,
+      195,
+      196
+     ],
+     "points": [],
+     "start": 194,
+     "end": 196,
+     "text": "    2. Tổ chức thực hiện chủ trương, chính sách của Nhà nước về quy hoạch, phát\ntriển kinh tế - xã hội để thay thế việc trồng cây có chứa chất ma túy tại các vùng\nxóa bỏ cây có chứa chất ma túy."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "id": "Điều 8",
+   "chapter": "II",
+   "title": "Trách nhiệm của cơ sở giáo dục",
+   "heading_lines": [
+    198
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 8 khoản 1",
+     "body_lines": [
+      200,
+      201,
+      202,
+      203
+     ],
+     "points": [],
+     "start": 200,
+     "end": 203,
+     "text": "    1. Tổ chức thực hiện chương trình giáo dục về phòng, chống ma túy; phổ biến,\ngiáo dục pháp luật về phòng, chống ma túy cho học sinh, sinh viên, học viên; quản\nlý chặt chẽ, ngăn chặn học sinh, sinh viên, học viên vi phạm pháp luật về phòng,\nchống ma túy."
+    },
+    {
+     "number": 2,
+     "id": "Điều 8 khoản 2",
+     "body_lines": [
+      205,
+      206
+     ],
+     "points": [],
+     "start": 205,
+     "end": 206,
+     "text": "    2. Phối hợp với gia đình, cơ quan, tổ chức và chính quyền địa phương để quản\nlý, giáo dục học sinh, sinh viên, học viên về phòng, chống ma túy."
+    },
+    {
+     "number": 3,
+     "id": "Điều 8 khoản 3",
+     "body_lines": [
+      208,
+      209,
+      210
+     ],
+     "points": [],
+     "start": 208,
+     "end": 210,
+     "text": "    3. Phối hợp với cơ quan, tổ chức, cá nhân có thẩm quyền tổ chức xét nghiệm\nchất ma túy trong cơ thể khi cần thiết để phát hiện học sinh, sinh viên, học viên sử\ndụng trái phép chất ma túy."
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "id": "Điều 9",
+   "chapter": "II",
+   "title": "Trách nhiệm của cơ quan báo chí",
+   "heading_lines": [
+    213
+   ],
+   "lead_in": {
+    "body_lines": [
+     214,
+     215
+    ],
+    "start": 214,
+    "end": 215,
+    "text": "    Cơ quan báo chí có trách nhiệm phối hợp với cơ quan, tổ chức có liên quan\ntuyên truyền chủ trương, chính sách, pháp luật về phòng, chống ma túy."
+   },
+   "clauses": []
+  },
+  {
+   "number": 10,
+   "id": "Điều 10",
+   "chapter": "II",
+   "title": "Trách nhiệm của Mặt trận Tổ quốc Việt Nam, các tổ chức thành viên của Mặt trận và tổ chức khác",
+   "heading_lines": [
+    216,
+    217
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 10 khoản 1",
+     "body_lines": [
+      218,
+      219,
+      220
+     ],
+     "points": [],
+     "start": 218,
+     "end": 220,
+     "text": "    1. Tổ chức và phối hợp với cơ quan có thẩm quyền tuyên truyền, phổ biến kiến\nthức, pháp luật về phòng, chống ma túy trong Nhân dân; vận động Nhân dân tham\ngia phòng, chống ma túy và thực hiện các phong trào phòng, chống ma túy."
+    },
+    {
+     "number": 2,
+     "id": "Điều 10 khoản 2",
+     "body_lines": [
+      221,
+      222
+     ],
+     "points": [],
+     "start": 221,
+     "end": 222,
+     "text": "    2. Phòng ngừa, ngăn chặn người của tổ chức mình và mọi công dân vi phạm\npháp luật về phòng, chống ma túy."
+    },
+    {
+     "number": 3,
+     "id": "Điều 10 khoản 3",
+     "body_lines": [
+      223,
+      224,
+      225,
+      226,
+      227
+     ],
+     "points": [],
+     "start": 223,
+     "end": 227,
+     "text": "    3. Phối hợp với chính quyền địa phương các cấp, cơ quan có thẩm quyền vận\nđộng người nghiện ma túy thực hiện biện pháp cai nghiện ma túy, điều trị nghiện\ncác chất dạng thuốc phiện bằng thuốc thay thế; tham gia cảm hóa, giáo dục, dạy\nnghề, tìm việc làm và giúp đỡ người sau cai nghiện ma túy hòa nhập cộng đồng;\nphòng, chống tái nghiện ma túy."
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "id": "Điều 11",
+   "chapter": "II",
+   "title": "Cơ quan chuyên trách phòng, chống tội phạm về ma túy",
+   "heading_lines": [
+    228
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 11 khoản 1",
+     "body_lines": [
+      229
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        230,
+        231
+       ],
+       "id": "Điều 11 khoản 1 điểm a",
+       "start": 230,
+       "end": 231,
+       "text": "    a) Cơ quan chuyên trách phòng, chống tội phạm về ma túy thuộc Công an\nnhân dân;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        232,
+        233
+       ],
+       "id": "Điều 11 khoản 1 điểm b",
+       "start": 232,
+       "end": 233,
+       "text": "    b) Cơ quan chuyên trách phòng, chống tội phạm về ma túy thuộc Bộ đội Biên\nphòng, Cảnh sát biển Việt Nam và Hải quan."
+      }
+     ],
+     "start": 229,
+     "end": 229,
+     "text": "    1. Cơ quan chuyên trách phòng, chống tội phạm về ma túy bao gồm:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 11 khoản 2",
+     "body_lines": [
+      234,
+      235,
+      236,
+      237
+     ],
+     "points": [],
+     "start": 234,
+     "end": 237,
+     "text": "    2. Cơ quan chuyên trách phòng, chống tội phạm về ma túy thuộc Công an nhân\ndân, trong phạm vi nhiệm vụ, quyền hạn của mình, chủ trì, phối hợp với cơ quan,\ntổ chức có liên quan thực hiện các hoạt động phòng ngừa, ngăn chặn và đấu tranh\nchống tội phạm về ma túy."
+    },
+    {
+     "number": 3,
+     "id": "Điều 11 khoản 3",
+     "body_lines": [
+      238,
+      239,
+      240,
+      241,
+      242
+     ],
+     "points": [],
+     "start": 238,
+     "end": 242,
+     "text": "    3. Cơ quan chuyên trách phòng, chống tội phạm về ma túy thuộc Bộ đội Biên\nphòng, Cảnh sát biển Việt Nam, Hải quan, trong phạm vi nhiệm vụ, quyền hạn của\nmình, chủ trì, phối hợp với cơ quan công an, cơ quan, tổ chức khác có liên quan\nthực hiện các hoạt động phòng ngừa, ngăn chặn và đấu tranh chống tội phạm về\nma túy tại khu vực hoặc địa bàn quản lý, kiểm soát."
+    },
+    {
+     "number": 4,
+     "id": "Điều 11 khoản 4",
+     "body_lines": [
+      245,
+      246,
+      247,
+      248,
+      249
+     ],
+     "points": [],
+     "start": 245,
+     "end": 249,
+     "text": "    4. Trên cùng một địa bàn khi phát hiện hành vi vi phạm pháp luật liên quan\nđến nhiệm vụ, quyền hạn của nhiều cơ quan thì cơ quan phát hiện trước có trách\nnhiệm xử lý theo thẩm quyền do pháp luật quy định; trường hợp vụ việc không\nthuộc thẩm quyền của mình thì chuyển giao hồ sơ, người, tang vật vi phạm pháp\nluật cho cơ quan có thẩm quyền chủ trì giải quyết."
+    },
+    {
+     "number": 5,
+     "id": "Điều 11 khoản 5",
+     "body_lines": [
+      251,
+      252
+     ],
+     "points": [],
+     "start": 251,
+     "end": 252,
+     "text": "    5. Chính phủ quy định việc phối hợp của các cơ quan chuyên trách phòng,\nchống tội phạm về ma túy."
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "id": "Điều 12",
+   "chapter": "III",
+   "title": "Các hoạt động hợp pháp liên quan đến ma túy",
+   "heading_lines": [
+    259
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 12 khoản 1",
+     "body_lines": [
+      261,
+      262
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        264,
+        265,
+        266,
+        267,
+        268
+       ],
+       "id": "Điều 12 khoản 1 điểm a",
+       "start": 264,
+       "end": 268,
+       "text": "    a) Nghiên cứu, giám định, kiểm nghiệm, kiểm định, sản xuất chất ma túy\n(không bao gồm trồng cây có chứa chất ma túy), tiền chất, thuốc gây nghiện,\nthuốc hướng thần, thuốc tiền chất, nguyên liệu làm thuốc là dược chất gây\nnghiện, dược chất hướng thần, tiền chất dùng làm thuốc và thuốc thú y có chứa\nchất ma túy, tiền chất;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        270,
+        271,
+        272,
+        273
+       ],
+       "id": "Điều 12 khoản 1 điểm b",
+       "start": 270,
+       "end": 273,
+       "text": "    b) Vận chuyển, bảo quản, tồn trữ, mua bán, phân phối, sử dụng, xử lý, trao đổi\nchất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất, nguyên\nliệu làm thuốc là dược chất gây nghiện, dược chất hướng thần, tiền chất dùng làm\nthuốc và thuốc thú y có chứa chất ma túy, tiền chất;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        275,
+        276,
+        277,
+        278
+       ],
+       "id": "Điều 12 khoản 1 điểm c",
+       "start": 275,
+       "end": 278,
+       "text": "    c) Nhập khẩu, xuất khẩu, tạm nhập, tái xuất, tạm xuất, tái nhập, quá cảnh chất\nma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất, nguyên liệu\nlàm thuốc là dược chất gây nghiện, dược chất hướng thần, tiền chất dùng làm\nthuốc và thuốc thú y có chứa chất ma túy, tiền chất."
+      }
+     ],
+     "start": 261,
+     "end": 262,
+     "text": "    1. Hoạt động hợp pháp liên quan đến ma túy là hoạt động được cơ quan quản\nlý nhà nước có thẩm quyền cho phép, bao gồm:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 12 khoản 2",
+     "body_lines": [
+      280,
+      281,
+      282
+     ],
+     "points": [],
+     "start": 280,
+     "end": 282,
+     "text": "    2. Hoạt động hợp pháp liên quan đến ma túy quy định tại khoản 1 Điều này\nđược kiểm soát chặt chẽ theo quy định của Luật này và quy định khác của pháp\nluật có liên quan."
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "id": "Điều 13",
+   "chapter": "III",
+   "title": "Kiểm soát hoạt động nghiên cứu, giám định, sản xuất chất ma túy, tiền chất",
+   "heading_lines": [
+    285,
+    286
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 13 khoản 1",
+     "body_lines": [
+      288,
+      289,
+      290
+     ],
+     "points": [],
+     "start": 288,
+     "end": 290,
+     "text": "    1. Hoạt động nghiên cứu, giám định, sản xuất chất ma túy (không bao gồm\ntrồng cây có chứa chất ma túy), tiền chất phải được cơ quan nhà nước có thẩm\nquyền theo dõi, kiểm tra, giám sát."
+    },
+    {
+     "number": 2,
+     "id": "Điều 13 khoản 2",
+     "body_lines": [
+      292,
+      293
+     ],
+     "points": [],
+     "start": 292,
+     "end": 293,
+     "text": "    2. Chính phủ quy định cơ quan có thẩm quyền cho phép, trình tự, thủ tục cho\nphép, việc theo dõi, kiểm tra, giám sát quy định tại khoản 1 Điều này."
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "id": "Điều 14",
+   "chapter": "III",
+   "title": "Kiểm soát hoạt động vận chuyển chất ma túy, tiền chất",
+   "heading_lines": [
+    295
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 14 khoản 1",
+     "body_lines": [
+      297,
+      298,
+      299,
+      300,
+      301,
+      302
+     ],
+     "points": [],
+     "start": 297,
+     "end": 302,
+     "text": "    1. Cơ quan, tổ chức, cá nhân đã được cơ quan nhà nước có thẩm quyền cho\nphép thì được vận chuyển chất ma túy, tiền chất; khi thực hiện việc vận chuyển\nphải đóng gói, niêm phong theo quy định của cơ quan có thẩm quyền; chịu trách\nnhiệm về số lượng, chất lượng, có biện pháp bảo vệ an toàn, không để bị thất thoát\ntrong quá trình vận chuyển và chịu sự theo dõi, kiểm tra, giám sát của cơ quan nhà\nnước có thẩm quyền."
+    },
+    {
+     "number": 2,
+     "id": "Điều 14 khoản 2",
+     "body_lines": [
+      304
+     ],
+     "points": [],
+     "start": 304,
+     "end": 304,
+     "text": "    2. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "id": "Điều 15",
+   "chapter": "III",
+   "title": "Kiểm soát hoạt động liên quan đến thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất, nguyên liệu làm thuốc là dược chất gây nghiện, dược chất hướng thần, tiền chất dùng làm thuốc",
+   "heading_lines": [
+    306,
+    307,
+    308
+   ],
+   "lead_in": {
+    "body_lines": [
+     310,
+     311,
+     312,
+     313
+    ],
+    "start": 310,
+    "end": 313,
+    "text": "    Việc kiểm soát hoạt động liên quan đến thuốc gây nghiện, thuốc hướng thần,\nthuốc tiền chất, nguyên liệu làm thuốc là dược chất gây nghiện, dược chất hướng\nthần, tiền chất dùng làm thuốc thực hiện theo quy định của pháp luật về dược, trừ\nhoạt động quy định tại điểm b khoản 1 và khoản 2 Điều 17 của Luật này."
+   },
+   "clauses": []
+  },
+  {
+   "number": 16,
+   "id": "Điều 16",
+   "chapter": "III",
+   "title": "Kiểm soát hoạt động liên quan đến thuốc thú y có chứa chất ma túy, tiền chất",
+   "heading_lines": [
+    315,
+    316
+   ],
+   "lead_in": {
+    "body_lines": [
+     318,
+     319
+    ],
+    "start": 318,
+    "end": 319,
+    "text": "    Việc kiểm soát hoạt động liên quan đến thuốc thú y có chứa chất ma túy, tiền\nchất thực hiện theo quy định của Chính phủ."
+   },
+   "clauses": []
+  },
+  {
+   "number": 17,
+   "id": "Điều 17",
+   "chapter": "III",
+   "title": "Kiểm soát hoạt động nhập khẩu, xuất khẩu, tạm nhập, tái xuất, tạm xuất, tái nhập, quá cảnh chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất, nguyên liệu làm thuốc là dược chất gây nghiện, dược chất hướng thần, tiền chất dùng làm thuốc",
+   "heading_lines": [
+    321,
+    322,
+    323,
+    324
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 17 khoản 1",
+     "body_lines": [
+      326
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        329,
+        330
+       ],
+       "id": "Điều 17 khoản 1 điểm a",
+       "start": 329,
+       "end": 330,
+       "text": "    a) Nhập khẩu, xuất khẩu, tạm nhập, tái xuất, tạm xuất, tái nhập chất ma túy,\ntiền chất;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        332,
+        333,
+        334
+       ],
+       "id": "Điều 17 khoản 1 điểm b",
+       "start": 332,
+       "end": 334,
+       "text": "    b) Tạm nhập, tái xuất, tạm xuất, tái nhập thuốc gây nghiện, thuốc hướng thần,\nthuốc tiền chất, nguyên liệu làm thuốc là dược chất gây nghiện, dược chất hướng\nthần, tiền chất dùng làm thuốc."
+      }
+     ],
+     "start": 326,
+     "end": 326,
+     "text": "    1. Các hoạt động sau đây phải được cơ quan có thẩm quyền cho phép:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 17 khoản 2",
+     "body_lines": [
+      336,
+      337,
+      338,
+      339,
+      340,
+      341
+     ],
+     "points": [],
+     "start": 336,
+     "end": 341,
+     "text": "    2. Hoạt động quá cảnh lãnh thổ Việt Nam chất ma túy, tiền chất, thuốc gây\nnghiện, thuốc hướng thần, thuốc tiền chất, nguyên liệu làm thuốc là dược chất gây\nnghiện, dược chất hướng thần, tiền chất dùng làm thuốc phải theo đúng hành trình\nđã ghi trong giấy phép quá cảnh. Cơ quan, tổ chức thực hiện việc quá cảnh phải\nlàm thủ tục, chịu sự kiểm soát của cơ quan Hải quan và cơ quan có thẩm quyền của\nViệt Nam."
+    },
+    {
+     "number": 3,
+     "id": "Điều 17 khoản 3",
+     "body_lines": [
+      343
+     ],
+     "points": [],
+     "start": 343,
+     "end": 343,
+     "text": "    3. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "id": "Điều 18",
+   "chapter": "III",
+   "title": "Lập hồ sơ các hoạt động hợp pháp liên quan đến ma túy",
+   "heading_lines": [
+    345
+   ],
+   "lead_in": {
+    "body_lines": [
+     347,
+     348
+    ],
+    "start": 347,
+    "end": 348,
+    "text": "    Cơ quan, tổ chức, cá nhân khi tiến hành hoạt động quy định tại khoản 1 Điều 12\ncủa Luật này có trách nhiệm lập hồ sơ và báo cáo theo quy định của Chính phủ."
+   },
+   "clauses": []
+  },
+  {
+   "number": 19,
+   "id": "Điều 19",
+   "chapter": "III",
+   "title": "Kiểm soát hoạt động hợp pháp liên quan đến ma túy vì mục đích quốc phòng, an ninh",
+   "heading_lines": [
+    350,
+    351
+   ],
+   "lead_in": {
+    "body_lines": [
+     353,
+     354,
+     355,
+     356,
+     357,
+     358
+    ],
+    "start": 353,
+    "end": 358,
+    "text": "    Hoạt động nghiên cứu, giám định, sản xuất, vận chuyển, tồn trữ, bảo quản, sử\ndụng, nhập khẩu, xuất khẩu, tạm nhập, tái xuất, tạm xuất, tái nhập, quá cảnh chất\nma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất, nguyên liệu\nlàm thuốc là dược chất gây nghiện, dược chất hướng thần, tiền chất dùng làm\nthuốc, thuốc thú y có chứa chất ma túy, tiền chất vì mục đích quốc phòng, an ninh\nthực hiện theo quy định của Chính phủ."
+   },
+   "clauses": []
+  },
+  {
+   "number": 20,
+   "id": "Điều 20",
+   "chapter": "III",
+   "title": "Kiểm soát thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất vì mục đích sơ cứu, cấp cứu trong cuộc hành trình, du lịch quốc tế, điều trị bệnh cho bản thân người nhập cảnh, xuất cảnh, quá cảnh",
+   "heading_lines": [
+    360,
+    361,
+    362
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 20 khoản 1",
+     "body_lines": [
+      364,
+      365,
+      366,
+      367,
+      370,
+      371,
+      372,
+      373,
+      374
+     ],
+     "points": [],
+     "start": 364,
+     "end": 374,
+     "text": "    1. Việc mang theo thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất dự\nphòng cho việc sơ cứu, cấp cứu trên tàu thủy, tàu bay, tàu hỏa, ô tô hoặc các\nphương tiện vận tải khác trong cuộc hành trình, du lịch quốc tế không bị coi là\nmang hàng xuất khẩu, nhập khẩu, quá cảnh lãnh thổ Việt Nam.\n    Người chỉ huy, người điều khiển phương tiện vận tải có trách nhiệm khai báo\nvới cơ quan Hải quan của Việt Nam, giải trình về số lượng thuốc đã sử dụng, áp\ndụng các biện pháp an toàn thích hợp để ngăn chặn việc sử dụng không đúng mục\nđích hoặc vận chuyển trái phép các thuốc đó và chịu sự kiểm soát của cơ quan có\nthẩm quyền của Việt Nam."
+    },
+    {
+     "number": 2,
+     "id": "Điều 20 khoản 2",
+     "body_lines": [
+      376,
+      377,
+      378,
+      379
+     ],
+     "points": [],
+     "start": 376,
+     "end": 379,
+     "text": "    2. Việc mang theo thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất để điều\ntrị bệnh cho bản thân người nhập cảnh, xuất cảnh hoặc quá cảnh lãnh thổ Việt Nam\nthực hiện theo quy định của Chính phủ và chịu sự kiểm soát của cơ quan có thẩm\nquyền của Việt Nam."
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "id": "Điều 21",
+   "chapter": "III",
+   "title": "Xử lý chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất, nguyên liệu làm thuốc là dược chất gây nghiện, dược chất hướng thần, tiền chất dùng làm thuốc, thuốc thú y có chứa chất ma túy, tiền chất thu giữ trong vụ việc vi phạm pháp luật",
+   "heading_lines": [
+    381,
+    382,
+    383,
+    384
+   ],
+   "lead_in": {
+    "body_lines": [
+     386,
+     387,
+     388,
+     389,
+     390
+    ],
+    "start": 386,
+    "end": 390,
+    "text": "    Chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất,\nnguyên liệu làm thuốc là dược chất gây nghiện, dược chất hướng thần, tiền chất\ndùng làm thuốc, thuốc thú y có chứa chất ma túy, tiền chất bị thu giữ trong các vụ\nán hình sự, vụ việc vi phạm hành chính được xử lý theo quy định của pháp luật về\ntố tụng hình sự, pháp luật về xử lý vi phạm hành chính."
+   },
+   "clauses": []
+  },
+  {
+   "number": 22,
+   "id": "Điều 22",
+   "chapter": "IV",
+   "title": "Xét nghiệm chất ma túy trong cơ thể",
+   "heading_lines": [
+    395
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 22 khoản 1",
+     "body_lines": [
+      396,
+      397
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        398
+       ],
+       "id": "Điều 22 khoản 1 điểm a",
+       "start": 398,
+       "end": 398,
+       "text": "    a) Người bị phát hiện sử dụng trái phép chất ma túy;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        399,
+        400
+       ],
+       "id": "Điều 22 khoản 1 điểm b",
+       "start": 399,
+       "end": 400,
+       "text": "    b) Người mà cơ quan, người có thẩm quyền có căn cứ cho rằng có hành vi sử\ndụng trái phép chất ma túy;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        401
+       ],
+       "id": "Điều 22 khoản 1 điểm c",
+       "start": 401,
+       "end": 401,
+       "text": "    c) Người sử dụng trái phép chất ma túy đang trong thời hạn quản lý;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        402,
+        403,
+        406,
+        407
+       ],
+       "id": "Điều 22 khoản 1 điểm d",
+       "start": 402,
+       "end": 407,
+       "text": "    d) Người đang trong thời gian bị áp dụng biện pháp xử lý hành chính giáo dục\ntại xã, phường, thị trấn do có hành vi sử dụng trái phép chất ma túy; đang cai\nnghiện ma túy; đang điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế;\nđang trong thời hạn quản lý sau cai nghiện ma túy."
+      }
+     ],
+     "start": 396,
+     "end": 397,
+     "text": "    1. Xét nghiệm chất ma túy trong cơ thể được thực hiện đối với người thuộc\ntrường hợp sau đây:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 22 khoản 2",
+     "body_lines": [
+      409,
+      410,
+      411,
+      412,
+      413,
+      415,
+      416,
+      417
+     ],
+     "points": [],
+     "start": 409,
+     "end": 417,
+     "text": "    2. Người đứng đầu cơ sở cai nghiện ma túy, cơ sở điều trị nghiện các chất dạng\nthuốc phiện bằng thuốc thay thế; người có thẩm quyền xử phạt vi phạm hành chính\nđối với hành vi sử dụng trái phép chất ma túy tiến hành xét nghiệm chất ma túy\ntheo thẩm quyền hoặc đề nghị cơ quan, người có chuyên môn xét nghiệm chất ma\ntúy trong cơ thể đối với các trường hợp quy định tại khoản 1 Điều này.\n    Trường hợp có kết quả xét nghiệm dương tính thì gửi ngay kết quả đến Chủ\ntịch Ủy ban nhân dân cấp xã nơi người có kết quả xét nghiệm dương tính cư trú,\ntrừ trường hợp người đó đang cai nghiện ma túy bắt buộc."
+    },
+    {
+     "number": 3,
+     "id": "Điều 22 khoản 3",
+     "body_lines": [
+      419,
+      420
+     ],
+     "points": [],
+     "start": 419,
+     "end": 420,
+     "text": "    3. Nhà nước bảo đảm kinh phí xét nghiệm chất ma túy trong cơ thể đối với các\ntrường hợp quy định tại khoản 1 Điều này."
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "id": "Điều 23",
+   "chapter": "IV",
+   "title": "Quản lý người sử dụng trái phép chất ma túy",
+   "heading_lines": [
+    422
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 23 khoản 1",
+     "body_lines": [
+      423,
+      424,
+      425,
+      426,
+      427
+     ],
+     "points": [],
+     "start": 423,
+     "end": 427,
+     "text": "    1. Quản lý người sử dụng trái phép chất ma túy là biện pháp phòng ngừa nhằm\ngiúp người sử dụng trái phép chất ma túy không tiếp tục sử dụng trái phép chất ma\ntúy, phòng ngừa các hành vi vi phạm pháp luật của họ.\n    Quản lý người sử dụng trái phép chất ma túy không phải là biện pháp xử lý\nhành chính."
+    },
+    {
+     "number": 2,
+     "id": "Điều 23 khoản 2",
+     "body_lines": [
+      428,
+      429
+     ],
+     "points": [],
+     "start": 428,
+     "end": 429,
+     "text": "    2. Thời hạn quản lý người sử dụng trái phép chất ma túy là 01 năm kể từ ngày\nChủ tịch Ủy ban nhân dân cấp xã ra quyết định quản lý."
+    },
+    {
+     "number": 3,
+     "id": "Điều 23 khoản 3",
+     "body_lines": [
+      430
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        431,
+        432
+       ],
+       "id": "Điều 23 khoản 3 điểm a",
+       "start": 431,
+       "end": 432,
+       "text": "    a) Tư vấn, động viên, giáo dục, giúp đỡ người sử dụng trái phép chất ma túy để\nhọ không tiếp tục sử dụng trái phép chất ma túy;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        433
+       ],
+       "id": "Điều 23 khoản 3 điểm b",
+       "start": 433,
+       "end": 433,
+       "text": "    b) Xét nghiệm chất ma túy trong cơ thể;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        434,
+        435
+       ],
+       "id": "Điều 23 khoản 3 điểm c",
+       "start": 434,
+       "end": 435,
+       "text": "    c) Ngăn chặn người sử dụng trái phép chất ma túy có hành vi gây mất trật tự,\nan toàn xã hội."
+      }
+     ],
+     "start": 430,
+     "end": 430,
+     "text": "    3. Nội dung quản lý người sử dụng trái phép chất ma túy bao gồm:"
+    },
+    {
+     "number": 4,
+     "id": "Điều 23 khoản 4",
+     "body_lines": [
+      436,
+      437,
+      438,
+      439
+     ],
+     "points": [],
+     "start": 436,
+     "end": 439,
+     "text": "    4. Trong thời hạn 03 ngày làm việc kể từ ngày nhận được kết quả xét nghiệm\ndương tính của người cư trú tại địa phương, Chủ tịch Ủy ban nhân dân cấp xã có\ntrách nhiệm ra quyết định và tổ chức quản lý người sử dụng trái phép chất ma túy\ncư trú tại địa phương."
+    },
+    {
+     "number": 5,
+     "id": "Điều 23 khoản 5",
+     "body_lines": [
+      442,
+      443
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        445
+       ],
+       "id": "Điều 23 khoản 5 điểm a",
+       "start": 445,
+       "end": 445,
+       "text": "    a) Người sử dụng trái phép chất ma túy được xác định là người nghiện ma túy;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        446,
+        447
+       ],
+       "id": "Điều 23 khoản 5 điểm b",
+       "start": 446,
+       "end": 447,
+       "text": "    b) Người sử dụng trái phép chất ma túy bị áp dụng biện pháp xử lý hành chính\ngiáo dục tại xã, phường, thị trấn do có hành vi sử dụng trái phép chất ma túy;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        448,
+        449
+       ],
+       "id": "Điều 23 khoản 5 điểm c",
+       "start": 448,
+       "end": 449,
+       "text": "    c) Người sử dụng trái phép chất ma túy bị áp dụng biện pháp xử lý hành chính\nđưa vào cơ sở giáo dục bắt buộc, đưa vào trường giáo dưỡng;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        450
+       ],
+       "id": "Điều 23 khoản 5 điểm d",
+       "start": 450,
+       "end": 450,
+       "text": "    d) Người sử dụng trái phép chất ma túy phải thi hành án phạt tù;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        451,
+        452
+       ],
+       "id": "Điều 23 khoản 5 điểm đ",
+       "start": 451,
+       "end": 452,
+       "text": "    đ) Người sử dụng trái phép chất ma túy trong danh sách quản lý chết, bị Tòa\nán tuyên bố là mất tích."
+      }
+     ],
+     "start": 442,
+     "end": 443,
+     "text": "    5. Trong thời hạn quản lý, Chủ tịch Ủy ban nhân dân cấp xã ra quyết định\ndừng quản lý người sử dụng trái phép chất ma túy trong các trường hợp sau đây:"
+    },
+    {
+     "number": 6,
+     "id": "Điều 23 khoản 6",
+     "body_lines": [
+      453
+     ],
+     "points": [],
+     "start": 453,
+     "end": 453,
+     "text": "    6. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "id": "Điều 24",
+   "chapter": "IV",
+   "title": "Trách nhiệm của người sử dụng trái phép chất ma túy",
+   "heading_lines": [
+    454
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 24 khoản 1",
+     "body_lines": [
+      455,
+      456
+     ],
+     "points": [],
+     "start": 455,
+     "end": 456,
+     "text": "    1. Cung cấp đầy đủ, chính xác thông tin về hành vi sử dụng trái phép chất ma\ntúy của mình cho công an cấp xã nơi cư trú."
+    },
+    {
+     "number": 2,
+     "id": "Điều 24 khoản 2",
+     "body_lines": [
+      457
+     ],
+     "points": [],
+     "start": 457,
+     "end": 457,
+     "text": "    2. Chấp hành việc quản lý của Ủy ban nhân dân cấp xã."
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "id": "Điều 25",
+   "chapter": "IV",
+   "title": "Trách nhiệm của gia đình, cơ quan, tổ chức, cộng đồng trong quản lý người sử dụng trái phép chất ma túy",
+   "heading_lines": [
+    458,
+    459
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 25 khoản 1",
+     "body_lines": [
+      460
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        461,
+        462
+       ],
+       "id": "Điều 25 khoản 1 điểm a",
+       "start": 461,
+       "end": 462,
+       "text": "    a) Quản lý, giáo dục người sử dụng trái phép chất ma túy; ngăn chặn hành vi\nsử dụng trái phép chất ma túy;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        463,
+        464
+       ],
+       "id": "Điều 25 khoản 1 điểm b",
+       "start": 463,
+       "end": 464,
+       "text": "    b) Cung cấp thông tin về hành vi sử dụng trái phép chất ma túy của người sử\ndụng trái phép chất ma túy cho công an cấp xã nơi người đó cư trú;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        465,
+        466
+       ],
+       "id": "Điều 25 khoản 1 điểm c",
+       "start": 465,
+       "end": 466,
+       "text": "    c) Ngăn chặn người sử dụng trái phép chất ma túy có hành vi gây mất trật tự,\nan toàn xã hội;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        467,
+        468
+       ],
+       "id": "Điều 25 khoản 1 điểm d",
+       "start": 467,
+       "end": 468,
+       "text": "    d) Phối hợp với cơ quan có thẩm quyền đưa người sử dụng trái phép chất ma\ntúy đi xét nghiệm chất ma túy trong cơ thể."
+      }
+     ],
+     "start": 460,
+     "end": 460,
+     "text": "    1. Gia đình người sử dụng trái phép chất ma túy có trách nhiệm sau đây:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 25 khoản 2",
+     "body_lines": [
+      469,
+      470
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        471,
+        472
+       ],
+       "id": "Điều 25 khoản 2 điểm a",
+       "start": 471,
+       "end": 472,
+       "text": "    a) Động viên, giúp đỡ, giáo dục người sử dụng trái phép chất ma túy; ngăn\nchặn hành vi sử dụng trái phép chất ma túy;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        475,
+        476
+       ],
+       "id": "Điều 25 khoản 2 điểm b",
+       "start": 475,
+       "end": 476,
+       "text": "    b) Phối hợp với gia đình, cơ quan có thẩm quyền đưa người sử dụng trái phép\nchất ma túy đi xét nghiệm chất ma túy trong cơ thể."
+      }
+     ],
+     "start": 469,
+     "end": 470,
+     "text": "    2. Cơ quan, tổ chức nơi người sử dụng trái phép chất ma túy làm việc, cộng\nđồng nơi người sử dụng trái phép chất ma túy sinh sống có trách nhiệm sau đây:"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "id": "Điều 26",
+   "chapter": "IV",
+   "title": "Lập danh sách người sử dụng trái phép chất ma túy",
+   "heading_lines": [
+    478
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 26 khoản 1",
+     "body_lines": [
+      479,
+      480
+     ],
+     "points": [],
+     "start": 479,
+     "end": 480,
+     "text": "    1. Công an cấp xã giúp Ủy ban nhân dân cùng cấp lập danh sách người sử\ndụng trái phép chất ma túy cư trú tại địa phương."
+    },
+    {
+     "number": 2,
+     "id": "Điều 26 khoản 2",
+     "body_lines": [
+      481,
+      482,
+      483,
+      484
+     ],
+     "points": [],
+     "start": 481,
+     "end": 484,
+     "text": "    2. Khi người sử dụng trái phép chất ma túy thay đổi nơi cư trú thì công an cấp\nxã nơi chuyển đi có trách nhiệm thông báo cho công an cấp xã nơi chuyển đến\ntrong thời hạn 05 ngày làm việc kể từ ngày người đó chuyển khỏi địa phương để\nđưa vào danh sách và tiếp tục quản lý."
+    },
+    {
+     "number": 3,
+     "id": "Điều 26 khoản 3",
+     "body_lines": [
+      485,
+      486
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        487,
+        488
+       ],
+       "id": "Điều 26 khoản 3 điểm a",
+       "start": 487,
+       "end": 488,
+       "text": "    a) Người sử dụng trái phép chất ma túy không có hành vi sử dụng trái phép\nchất ma túy trong thời gian quản lý quy định tại khoản 2 Điều 23 của Luật này;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        489,
+        490
+       ],
+       "id": "Điều 26 khoản 3 điểm b",
+       "start": 489,
+       "end": 490,
+       "text": "    b) Người sử dụng trái phép chất ma túy thuộc trường hợp dừng quản lý quy\nđịnh tại khoản 5 Điều 23 của Luật này;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        491
+       ],
+       "id": "Điều 26 khoản 3 điểm c",
+       "start": 491,
+       "end": 491,
+       "text": "    c) Người sử dụng trái phép chất ma túy chuyển đến cư trú ở địa phương khác."
+      }
+     ],
+     "start": 485,
+     "end": 486,
+     "text": "    3. Công an cấp xã giúp Ủy ban nhân dân cùng cấp đưa ra khỏi danh sách người\nsử dụng trái phép chất ma túy trong các trường hợp sau đây:"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "id": "Điều 27",
+   "chapter": "V",
+   "title": "Xác định tình trạng nghiện ma túy",
+   "heading_lines": [
+    496
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 27 khoản 1",
+     "body_lines": [
+      498,
+      499
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        501,
+        502
+       ],
+       "id": "Điều 27 khoản 1 điểm a",
+       "start": 501,
+       "end": 502,
+       "text": "    a) Người sử dụng trái phép chất ma túy đang trong thời gian quản lý bị phát\nhiện sử dụng trái phép chất ma túy;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        504
+       ],
+       "id": "Điều 27 khoản 1 điểm b",
+       "start": 504,
+       "end": 504,
+       "text": "    b) Người sử dụng trái phép chất ma túy không có nơi cư trú ổn định;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        506,
+        507,
+        508,
+        509,
+        510
+       ],
+       "id": "Điều 27 khoản 1 điểm c",
+       "start": 506,
+       "end": 510,
+       "text": "    c) Người đang trong thời gian bị áp dụng biện pháp xử lý hành chính giáo dục\ntại xã, phường, thị trấn do có hành vi sử dụng trái phép chất ma túy hoặc trong thời\nhạn 01 năm kể từ ngày chấp hành xong biện pháp xử lý hành chính giáo dục tại xã,\nphường, thị trấn do có hành vi sử dụng trái phép chất ma túy mà bị phát hiện sử\ndụng trái phép chất ma túy;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        513,
+        514
+       ],
+       "id": "Điều 27 khoản 1 điểm d",
+       "start": 513,
+       "end": 514,
+       "text": "    d) Người đang trong thời gian quản lý sau cai nghiện ma túy bị phát hiện sử\ndụng trái phép chất ma túy;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        516
+       ],
+       "id": "Điều 27 khoản 1 điểm đ",
+       "start": 516,
+       "end": 516,
+       "text": "    đ) Người tự nguyện xác định tình trạng nghiện ma túy."
+      }
+     ],
+     "start": 498,
+     "end": 499,
+     "text": "    1. Xác định tình trạng nghiện ma túy được thực hiện đối với người thuộc\ntrường hợp sau đây:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 27 khoản 2",
+     "body_lines": [
+      518,
+      519,
+      520
+     ],
+     "points": [],
+     "start": 518,
+     "end": 520,
+     "text": "    2. Công an cấp xã nơi phát hiện người thuộc trường hợp quy định tại các\nđiểm a, b, c và d khoản 1 Điều này lập hồ sơ đề nghị cơ sở y tế có thẩm quyền xác\nđịnh tình trạng nghiện ma túy."
+    },
+    {
+     "number": 3,
+     "id": "Điều 27 khoản 3",
+     "body_lines": [
+      522,
+      523,
+      524,
+      525,
+      526
+     ],
+     "points": [],
+     "start": 522,
+     "end": 526,
+     "text": "    3. Trường hợp công an cấp huyện, công an cấp tỉnh trực tiếp phát hiện hoặc\ntrong quá trình điều tra, thụ lý các vụ việc vi phạm pháp luật mà phát hiện\ntrường hợp quy định tại các điểm a, b, c và d khoản 1 Điều này thì cơ quan công\nan đang thụ lý lập hồ sơ đề nghị cơ sở y tế có thẩm quyền xác định tình trạng\nnghiện ma túy."
+    },
+    {
+     "number": 4,
+     "id": "Điều 27 khoản 4",
+     "body_lines": [
+      528,
+      529,
+      530
+     ],
+     "points": [],
+     "start": 528,
+     "end": 530,
+     "text": "    4. Khi có kết quả xác định tình trạng nghiện ma túy, cơ sở y tế có trách nhiệm\ngửi ngay kết quả đến cơ quan đề nghị, người được xác định tình trạng nghiện\nma túy."
+    },
+    {
+     "number": 5,
+     "id": "Điều 27 khoản 5",
+     "body_lines": [
+      532,
+      533
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        535,
+        536
+       ],
+       "id": "Điều 27 khoản 5 điểm a",
+       "start": 535,
+       "end": 536,
+       "text": "    a) Được bảo đảm danh dự, nhân phẩm; hỗ trợ đi lại, ăn ở, điều trị hội chứng\ncai và các bệnh kèm theo trong thời gian xác định tình trạng nghiện ma túy;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        538,
+        539,
+        540
+       ],
+       "id": "Điều 27 khoản 5 điểm b",
+       "start": 538,
+       "end": 540,
+       "text": "    b) Chấp hành nội quy, quy chế của cơ sở xác định tình trạng nghiện ma túy;\nkhai báo trung thực với nhân viên y tế về tiền sử sử dụng ma túy, các biểu hiện của\nviệc sử dụng ma túy;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        542,
+        543,
+        544,
+        545,
+        546,
+        547,
+        548
+       ],
+       "id": "Điều 27 khoản 5 điểm c",
+       "start": 542,
+       "end": 548,
+       "text": "    c) Người từ đủ 18 tuổi trở lên hoặc cha, mẹ, người giám hộ hoặc người đại\ndiện hợp pháp của người từ đủ 12 tuổi đến dưới 18 tuổi quy định tại các điểm a, b, c\nvà đ khoản 1 Điều này khi nhận được kết quả xác định là nghiện ma túy có trách\nnhiệm đăng ký cai nghiện ma túy tự nguyện theo quy định tại Điều 28 của Luật\nnày hoặc đăng ký điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế\ntrong trường hợp nghiện các chất dạng thuốc phiện với Ủy ban nhân dân cấp xã\nnơi cư trú."
+      }
+     ],
+     "start": 532,
+     "end": 533,
+     "text": "    5. Người được đề nghị xác định tình trạng nghiện ma túy có quyền và trách\nnhiệm sau đây:"
+    },
+    {
+     "number": 6,
+     "id": "Điều 27 khoản 6",
+     "body_lines": [
+      550,
+      551
+     ],
+     "points": [],
+     "start": 550,
+     "end": 551,
+     "text": "    6. Chính phủ quy định cơ sở y tế đủ điều kiện xác định tình trạng nghiện ma\ntúy; hồ sơ, trình tự, thủ tục xác định tình trạng nghiện ma túy."
+    },
+    {
+     "number": 7,
+     "id": "Điều 27 khoản 7",
+     "body_lines": [
+      554,
+      555
+     ],
+     "points": [],
+     "start": 554,
+     "end": 555,
+     "text": "    7. Bộ trưởng Bộ Y tế quy định tiêu chuẩn chẩn đoán và quy trình chuyên môn\nđể xác định tình trạng nghiện ma túy."
+    },
+    {
+     "number": 8,
+     "id": "Điều 27 khoản 8",
+     "body_lines": [
+      557,
+      558
+     ],
+     "points": [],
+     "start": 557,
+     "end": 558,
+     "text": "    8. Nhà nước bảo đảm kinh phí xác định tình trạng nghiện ma túy đối với\ntrường hợp quy định tại các điểm a, b, c và d khoản 1 Điều này."
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "id": "Điều 28",
+   "chapter": "V",
+   "title": "Các biện pháp cai nghiện ma túy",
+   "heading_lines": [
+    560
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 28 khoản 1",
+     "body_lines": [
+      561
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        562
+       ],
+       "id": "Điều 28 khoản 1 điểm a",
+       "start": 562,
+       "end": 562,
+       "text": "    a) Cai nghiện ma túy tự nguyện;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        563
+       ],
+       "id": "Điều 28 khoản 1 điểm b",
+       "start": 563,
+       "end": 563,
+       "text": "    b) Cai nghiện ma túy bắt buộc."
+      }
+     ],
+     "start": 561,
+     "end": 561,
+     "text": "    1. Biện pháp cai nghiện ma túy bao gồm:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 28 khoản 2",
+     "body_lines": [
+      564,
+      565,
+      566
+     ],
+     "points": [],
+     "start": 564,
+     "end": 566,
+     "text": "    2. Biện pháp cai nghiện ma túy tự nguyện được thực hiện tại gia đình, cộng\nđồng hoặc tại cơ sở cai nghiện ma túy; biện pháp cai nghiện ma túy bắt buộc được\nthực hiện tại cơ sở cai nghiện ma túy công lập."
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "id": "Điều 29",
+   "chapter": "V",
+   "title": "Quy trình cai nghiện ma túy",
+   "heading_lines": [
+    567
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 29 khoản 1",
+     "body_lines": [
+      568
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        569
+       ],
+       "id": "Điều 29 khoản 1 điểm a",
+       "start": 569,
+       "end": 569,
+       "text": "    a) Tiếp nhận, phân loại;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        570,
+        571
+       ],
+       "id": "Điều 29 khoản 1 điểm b",
+       "start": 570,
+       "end": 571,
+       "text": "    b) Điều trị cắt cơn, giải độc, điều trị các rối loạn tâm thần, điều trị các bệnh\nlý khác;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        572
+       ],
+       "id": "Điều 29 khoản 1 điểm c",
+       "start": 572,
+       "end": 572,
+       "text": "    c) Giáo dục, tư vấn, phục hồi hành vi, nhân cách;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        573
+       ],
+       "id": "Điều 29 khoản 1 điểm d",
+       "start": 573,
+       "end": 573,
+       "text": "    d) Lao động trị liệu, học nghề;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        574
+       ],
+       "id": "Điều 29 khoản 1 điểm đ",
+       "start": 574,
+       "end": 574,
+       "text": "    đ) Chuẩn bị tái hòa nhập cộng đồng."
+      }
+     ],
+     "start": 568,
+     "end": 568,
+     "text": "    1. Quy trình cai nghiện ma túy bao gồm các giai đoạn sau đây:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 29 khoản 2",
+     "body_lines": [
+      575,
+      576,
+      577
+     ],
+     "points": [],
+     "start": 575,
+     "end": 577,
+     "text": "    2. Việc cai nghiện ma túy bắt buộc phải bảo đảm đầy đủ các giai đoạn quy\nđịnh tại khoản 1 Điều này; việc cai nghiện ma túy tự nguyện phải bảo đảm hoàn\nthành đủ 03 giai đoạn quy định tại các điểm a, b và c khoản 1 Điều này."
+    },
+    {
+     "number": 3,
+     "id": "Điều 29 khoản 3",
+     "body_lines": [
+      578
+     ],
+     "points": [],
+     "start": 578,
+     "end": 578,
+     "text": "    3. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "id": "Điều 30",
+   "chapter": "V",
+   "title": "Cai nghiện ma túy tự nguyện tại gia đình, cộng đồng",
+   "heading_lines": [
+    579
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 30 khoản 1",
+     "body_lines": [
+      580,
+      581,
+      582,
+      583
+     ],
+     "points": [],
+     "start": 580,
+     "end": 583,
+     "text": "    1. Cai nghiện ma túy tự nguyện tại gia đình, cộng đồng là việc người nghiện\nma túy thực hiện cai nghiện tự nguyện tại gia đình, cộng đồng với sự hỗ trợ chuyên\nmôn của tổ chức, cá nhân cung cấp dịch vụ cai nghiện ma túy, sự phối hợp, trợ\ngiúp của gia đình, cộng đồng và chịu sự quản lý của Ủy ban nhân dân cấp xã."
+    },
+    {
+     "number": 2,
+     "id": "Điều 30 khoản 2",
+     "body_lines": [
+      584,
+      585
+     ],
+     "points": [],
+     "start": 584,
+     "end": 585,
+     "text": "    2. Thời hạn cai nghiện ma túy tự nguyện tại gia đình, cộng đồng là từ đủ 06\ntháng đến 12 tháng."
+    },
+    {
+     "number": 3,
+     "id": "Điều 30 khoản 3",
+     "body_lines": [
+      588,
+      589,
+      590
+     ],
+     "points": [],
+     "start": 588,
+     "end": 590,
+     "text": "    3. Người cai nghiện ma túy tự nguyện tại gia đình, cộng đồng khi hoàn thành ít\nnhất 03 giai đoạn quy định tại các điểm a, b và c khoản 1 Điều 29 của Luật này\nđược hỗ trợ kinh phí."
+    },
+    {
+     "number": 4,
+     "id": "Điều 30 khoản 4",
+     "body_lines": [
+      592,
+      593
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        595,
+        596
+       ],
+       "id": "Điều 30 khoản 4 điểm a",
+       "start": 595,
+       "end": 596,
+       "text": "    a) Thực hiện đúng, đầy đủ các quy định về cai nghiện ma túy tự nguyện và\ntuân thủ hướng dẫn của cơ quan chuyên môn;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        598
+       ],
+       "id": "Điều 30 khoản 4 điểm b",
+       "start": 598,
+       "end": 598,
+       "text": "    b) Nộp chi phí liên quan đến cai nghiện ma túy theo quy định."
+      }
+     ],
+     "start": 592,
+     "end": 593,
+     "text": "    4. Người cai nghiện ma túy tự nguyện tại gia đình, cộng đồng có trách nhiệm\nsau đây:"
+    },
+    {
+     "number": 5,
+     "id": "Điều 30 khoản 5",
+     "body_lines": [
+      599
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        600
+       ],
+       "id": "Điều 30 khoản 5 điểm a",
+       "start": 600,
+       "end": 600,
+       "text": "    a) Tiếp nhận đăng ký cai nghiện ma túy tự nguyện tại gia đình, cộng đồng;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        601
+       ],
+       "id": "Điều 30 khoản 5 điểm b",
+       "start": 601,
+       "end": 601,
+       "text": "    b) Hướng dẫn, quản lý người cai nghiện ma túy tự nguyện tại gia đình, cộng đồng;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        602,
+        603
+       ],
+       "id": "Điều 30 khoản 5 điểm c",
+       "start": 602,
+       "end": 603,
+       "text": "    c) Cấp giấy xác nhận hoàn thành cai nghiện ma túy tự nguyện tại gia đình,\ncộng đồng."
+      }
+     ],
+     "start": 599,
+     "end": 599,
+     "text": "    5. Chủ tịch Ủy ban nhân dân cấp xã có trách nhiệm sau đây:"
+    },
+    {
+     "number": 6,
+     "id": "Điều 30 khoản 6",
+     "body_lines": [
+      604
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        605,
+        606
+       ],
+       "id": "Điều 30 khoản 6 điểm a",
+       "start": 605,
+       "end": 606,
+       "text": "    a) Giao nhiệm vụ cho các đơn vị sự nghiệp công lập thuộc thẩm quyền trên địa\nbàn cung cấp dịch vụ cai nghiện ma túy tự nguyện tại gia đình, cộng đồng;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        607,
+        608
+       ],
+       "id": "Điều 30 khoản 6 điểm b",
+       "start": 607,
+       "end": 608,
+       "text": "    b) Tiếp nhận đăng ký và công bố danh sách tổ chức, cá nhân đủ điều kiện cung\ncấp dịch vụ cai nghiện ma túy tự nguyện tại gia đình, cộng đồng;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        609,
+        610
+       ],
+       "id": "Điều 30 khoản 6 điểm c",
+       "start": 609,
+       "end": 610,
+       "text": "    c) Thông báo cho Ủy ban nhân dân cấp xã danh sách tổ chức, cá nhân cung cấp\ndịch vụ cai nghiện ma túy tự nguyện tại gia đình, cộng đồng;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        611,
+        612
+       ],
+       "id": "Điều 30 khoản 6 điểm d",
+       "start": 611,
+       "end": 612,
+       "text": "    d) Bố trí kinh phí hỗ trợ công tác cai nghiện ma túy tự nguyện tại gia đình,\ncộng đồng;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        613,
+        614
+       ],
+       "id": "Điều 30 khoản 6 điểm đ",
+       "start": 613,
+       "end": 614,
+       "text": "    đ) Chỉ đạo, hướng dẫn, kiểm tra công tác cai nghiện ma túy tự nguyện tại gia\nđình, cộng đồng."
+      }
+     ],
+     "start": 604,
+     "end": 604,
+     "text": "    6. Chủ tịch Ủy ban nhân dân cấp huyện có trách nhiệm sau đây:"
+    },
+    {
+     "number": 7,
+     "id": "Điều 30 khoản 7",
+     "body_lines": [
+      615,
+      616,
+      617,
+      618
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        619,
+        620
+       ],
+       "id": "Điều 30 khoản 7 điểm a",
+       "start": 619,
+       "end": 620,
+       "text": "    a) Tiếp nhận và tổ chức thực hiện cung cấp dịch vụ cai nghiện ma túy tự\nnguyện tại gia đình, cộng đồng;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        623,
+        624
+       ],
+       "id": "Điều 30 khoản 7 điểm b",
+       "start": 623,
+       "end": 624,
+       "text": "    b) Thực hiện đúng quy trình chuyên môn nghiệp vụ theo quy định của cơ quan\ncó thẩm quyền;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        626,
+        627,
+        628,
+        629
+       ],
+       "id": "Điều 30 khoản 7 điểm c",
+       "start": 626,
+       "end": 629,
+       "text": "    c) Trong thời hạn 05 ngày làm việc kể từ ngày người cai nghiện ma túy sử\ndụng dịch vụ hoặc tự ý chấm dứt việc sử dụng dịch vụ hoặc hoàn thành dịch vụ\nphải thông báo cho Ủy ban nhân dân cấp xã nơi người đó đăng ký cai nghiện ma\ntúy tự nguyện tại gia đình, cộng đồng."
+      }
+     ],
+     "start": 615,
+     "end": 618,
+     "text": "    7. Cơ sở cai nghiện ma túy, tổ chức, cá nhân đủ điều kiện cung cấp một hoặc\nnhiều hoạt động cai nghiện theo quy trình cai nghiện ma túy quy định tại khoản 1\nĐiều 29 của Luật này được cung cấp dịch vụ cai nghiện ma túy tự nguyện tại gia\nđình, cộng đồng và có trách nhiệm sau đây:"
+    },
+    {
+     "number": 8,
+     "id": "Điều 30 khoản 8",
+     "body_lines": [
+      631,
+      632,
+      633
+     ],
+     "points": [],
+     "start": 631,
+     "end": 633,
+     "text": "    8. Tổ chức, cá nhân có đủ điều kiện thì được đăng ký cung cấp dịch vụ cai\nnghiện ma túy tự nguyện tại gia đình, cộng đồng với Chủ tịch Ủy ban nhân dân\ncấp huyện."
+    },
+    {
+     "number": 9,
+     "id": "Điều 30 khoản 9",
+     "body_lines": [
+      635
+     ],
+     "points": [],
+     "start": 635,
+     "end": 635,
+     "text": "    9. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 31,
+   "id": "Điều 31",
+   "chapter": "V",
+   "title": "Cai nghiện ma túy tự nguyện tại cơ sở cai nghiện ma túy",
+   "heading_lines": [
+    636
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 31 khoản 1",
+     "body_lines": [
+      637,
+      638
+     ],
+     "points": [],
+     "start": 637,
+     "end": 638,
+     "text": "    1. Thời hạn cai nghiện ma túy tự nguyện tại cơ sở cai nghiện ma túy là từ\nđủ 06 tháng đến 12 tháng."
+    },
+    {
+     "number": 2,
+     "id": "Điều 31 khoản 2",
+     "body_lines": [
+      639,
+      640,
+      641
+     ],
+     "points": [],
+     "start": 639,
+     "end": 641,
+     "text": "    2. Người cai nghiện ma túy tự nguyện tại cơ sở cai nghiện ma túy khi hoàn\nthành ít nhất 03 giai đoạn quy định tại các điểm a, b và c khoản 1 Điều 29 của Luật\nnày được hỗ trợ kinh phí."
+    },
+    {
+     "number": 3,
+     "id": "Điều 31 khoản 3",
+     "body_lines": [
+      642,
+      643
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        644,
+        645
+       ],
+       "id": "Điều 31 khoản 3 điểm a",
+       "start": 644,
+       "end": 645,
+       "text": "    a) Thực hiện đúng, đầy đủ các quy định về cai nghiện ma túy tự nguyện và\ntuân thủ hướng dẫn của cơ quan chuyên môn;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        646,
+        647,
+        648
+       ],
+       "id": "Điều 31 khoản 3 điểm b",
+       "start": 646,
+       "end": 648,
+       "text": "    b) Nộp chi phí liên quan đến cai nghiện ma túy theo quy định.\n    Trường hợp người cai nghiện ma túy tự nguyện tại cơ sở cai nghiện ma túy\ncông lập mà có hoàn cảnh khó khăn được xét giảm hoặc miễn chi phí phải nộp."
+      }
+     ],
+     "start": 642,
+     "end": 643,
+     "text": "    3. Người cai nghiện ma túy tự nguyện tại cơ sở cai nghiện ma túy có trách\nnhiệm sau đây:"
+    },
+    {
+     "number": 4,
+     "id": "Điều 31 khoản 4",
+     "body_lines": [
+      649,
+      650
+     ],
+     "points": [],
+     "start": 649,
+     "end": 650,
+     "text": "    4. Cơ sở cai nghiện ma túy có trách nhiệm cấp giấy xác nhận hoàn thành cai\nnghiện ma túy tự nguyện cho người cai nghiện ma túy."
+    },
+    {
+     "number": 5,
+     "id": "Điều 31 khoản 5",
+     "body_lines": [
+      651
+     ],
+     "points": [],
+     "start": 651,
+     "end": 651,
+     "text": "    5. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "id": "Điều 32",
+   "chapter": "V",
+   "title": "Đối tượng bị áp dụng biện pháp xử lý hành chính đưa vào cơ sở cai nghiện bắt buộc",
+   "heading_lines": [
+    652,
+    653
+   ],
+   "lead_in": {
+    "body_lines": [
+     654,
+     655,
+     656
+    ],
+    "start": 654,
+    "end": 656,
+    "text": "    Người nghiện ma túy từ đủ 18 tuổi trở lên bị áp dụng biện pháp xử lý hành\nchính đưa vào cơ sở cai nghiện bắt buộc theo quy định của Luật Xử lý vi phạm\nhành chính khi thuộc một trong các trường hợp sau đây:"
+   },
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 32 khoản 1",
+     "body_lines": [
+      659,
+      660
+     ],
+     "points": [],
+     "start": 659,
+     "end": 660,
+     "text": "    1. Không đăng ký, không thực hiện hoặc tự ý chấm dứt cai nghiện ma túy\ntự nguyện;"
+    },
+    {
+     "number": 2,
+     "id": "Điều 32 khoản 2",
+     "body_lines": [
+      662,
+      663
+     ],
+     "points": [],
+     "start": 662,
+     "end": 663,
+     "text": "    2. Trong thời gian cai nghiện ma túy tự nguyện bị phát hiện sử dụng trái phép\nchất ma túy;"
+    },
+    {
+     "number": 3,
+     "id": "Điều 32 khoản 3",
+     "body_lines": [
+      665,
+      666,
+      667,
+      668
+     ],
+     "points": [],
+     "start": 665,
+     "end": 668,
+     "text": "    3. Người nghiện ma túy các chất dạng thuốc phiện không đăng ký, không thực\nhiện hoặc tự ý chấm dứt điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay\nthế hoặc bị chấm dứt điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế\ndo vi phạm quy định về điều trị nghiện;"
+    },
+    {
+     "number": 4,
+     "id": "Điều 32 khoản 4",
+     "body_lines": [
+      670
+     ],
+     "points": [],
+     "start": 670,
+     "end": 670,
+     "text": "    4. Trong thời gian quản lý sau cai nghiện ma túy mà tái nghiện."
+    }
+   ]
+  },
+  {
+   "number": 33,
+   "id": "Điều 33",
+   "chapter": "V",
+   "title": "Cai nghiện ma túy cho người từ đủ 12 tuổi đến dưới 18 tuổi",
+   "heading_lines": [
+    671
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 33 khoản 1",
+     "body_lines": [
+      672,
+      673
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        675,
+        676
+       ],
+       "id": "Điều 33 khoản 1 điểm a",
+       "start": 675,
+       "end": 676,
+       "text": "    a) Không đăng ký, không thực hiện hoặc tự ý chấm dứt cai nghiện ma túy\ntự nguyện;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        678,
+        679
+       ],
+       "id": "Điều 33 khoản 1 điểm b",
+       "start": 678,
+       "end": 679,
+       "text": "    b) Trong thời gian cai nghiện ma túy tự nguyện bị phát hiện sử dụng trái phép\nchất ma túy;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        681,
+        682,
+        683,
+        684
+       ],
+       "id": "Điều 33 khoản 1 điểm c",
+       "start": 681,
+       "end": 684,
+       "text": "    c) Người nghiện ma túy các chất dạng thuốc phiện không đăng ký, không thực\nhiện hoặc tự ý chấm dứt điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay\nthế hoặc bị chấm dứt điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế\ndo vi phạm quy định về điều trị nghiện."
+      }
+     ],
+     "start": 672,
+     "end": 673,
+     "text": "    1. Người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi bị đưa vào cơ sở cai\nnghiện bắt buộc khi thuộc một trong các trường hợp sau đây:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 33 khoản 2",
+     "body_lines": [
+      686,
+      687
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        689,
+        690
+       ],
+       "id": "Điều 33 khoản 2 điểm a",
+       "start": 689,
+       "end": 690,
+       "text": "    a) Tuân thủ các quy định về cai nghiện ma túy bắt buộc, nội quy, quy chế và\nchịu sự quản lý, giáo dục, điều trị của cơ sở cai nghiện bắt buộc;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        692,
+        693
+       ],
+       "id": "Điều 33 khoản 2 điểm b",
+       "start": 692,
+       "end": 693,
+       "text": "    b) Tham gia các hoạt động điều trị, chữa bệnh, giáo dục, tư vấn, học văn hóa,\nhọc nghề, lao động trị liệu và các hoạt động phục hồi hành vi, nhân cách."
+      }
+     ],
+     "start": 686,
+     "end": 687,
+     "text": "    2. Người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi bị đưa vào cơ sở cai\nnghiện bắt buộc có trách nhiệm sau đây:"
+    },
+    {
+     "number": 3,
+     "id": "Điều 33 khoản 3",
+     "body_lines": [
+      695,
+      696
+     ],
+     "points": [],
+     "start": 695,
+     "end": 696,
+     "text": "    3. Thời hạn cai nghiện ma túy bắt buộc đối với người nghiện ma túy từ đủ 12 tuổi\nđến dưới 18 tuổi là từ đủ 06 tháng đến 12 tháng."
+    },
+    {
+     "number": 4,
+     "id": "Điều 33 khoản 4",
+     "body_lines": [
+      698,
+      699,
+      700
+     ],
+     "points": [],
+     "start": 698,
+     "end": 700,
+     "text": "    4. Việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai\nnghiện bắt buộc do Tòa án nhân dân cấp huyện quyết định và không phải là biện\npháp xử lý hành chính."
+    },
+    {
+     "number": 5,
+     "id": "Điều 33 khoản 5",
+     "body_lines": [
+      703,
+      704,
+      705
+     ],
+     "points": [],
+     "start": 703,
+     "end": 705,
+     "text": "    5. Ủy ban Thường vụ Quốc hội quy định trình tự, thủ tục Tòa án nhân dân xem\nxét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ\nsở cai nghiện bắt buộc."
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "id": "Điều 34",
+   "chapter": "V",
+   "title": "Lập hồ sơ đề nghị đưa vào cơ sở cai nghiện bắt buộc đối với người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi",
+   "heading_lines": [
+    707,
+    708
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 34 khoản 1",
+     "body_lines": [
+      710,
+      711
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        713,
+        714,
+        715
+       ],
+       "id": "Điều 34 khoản 1 điểm a",
+       "start": 713,
+       "end": 715,
+       "text": "    a) Chủ tịch Ủy ban nhân dân cấp xã nơi người đó cư trú hoặc có hành vi vi\nphạm trong trường hợp không xác định được nơi cư trú lập hồ sơ đề nghị đưa vào\ncơ sở cai nghiện bắt buộc;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        717,
+        718,
+        719,
+        720,
+        721,
+        722
+       ],
+       "id": "Điều 34 khoản 1 điểm b",
+       "start": 717,
+       "end": 722,
+       "text": "    b) Trường hợp người nghiện ma túy do công an cấp huyện hoặc công an cấp\ntỉnh phát hiện hoặc trong quá trình điều tra, thụ lý các vụ việc vi phạm pháp luật\nmà đối tượng là người từ đủ 12 tuổi đến dưới 18 tuổi thuộc diện đưa vào cơ sở\ncai nghiện bắt buộc thì cơ quan công an đang thụ lý vụ việc tiến hành xác minh,\nthu thập tài liệu và lập hồ sơ đề nghị đưa vào cơ sở cai nghiện bắt buộc đối với\nngười đó;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        724,
+        725,
+        726,
+        727
+       ],
+       "id": "Điều 34 khoản 1 điểm c",
+       "start": 724,
+       "end": 727,
+       "text": "    c) Hồ sơ đề nghị bao gồm biên bản vi phạm, bản tóm tắt lý lịch, tài liệu chứng\nminh tình trạng nghiện ma túy hiện tại của người đó, bản tường trình của người\nnghiện ma túy hoặc của người đại diện hợp pháp của họ, ý kiến của cha, mẹ, người\ngiám hộ hoặc người đại diện hợp pháp;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        729,
+        730
+       ],
+       "id": "Điều 34 khoản 1 điểm d",
+       "start": 729,
+       "end": 730,
+       "text": "    d) Công an cấp xã có trách nhiệm giúp Chủ tịch Ủy ban nhân dân cùng cấp thu\nthập các tài liệu và lập hồ sơ đề nghị quy định tại điểm a khoản 1 Điều này."
+      }
+     ],
+     "start": 710,
+     "end": 711,
+     "text": "    1. Việc lập hồ sơ đề nghị đưa vào cơ sở cai nghiện bắt buộc đối với người\nnghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi được thực hiện như sau:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 34 khoản 2",
+     "body_lines": [
+      732,
+      733,
+      734,
+      735,
+      736,
+      737,
+      738
+     ],
+     "points": [],
+     "start": 732,
+     "end": 738,
+     "text": "    2. Cơ quan, người lập hồ sơ đề nghị quy định tại khoản 1 Điều này phải chịu\ntrách nhiệm về tính pháp lý của hồ sơ đề nghị. Sau khi hoàn thành việc lập hồ sơ\nđề nghị, cơ quan, người lập hồ sơ phải thông báo bằng văn bản cho người bị đề\nnghị áp dụng biện pháp đưa vào cơ sở cai nghiện bắt buộc, cha, mẹ, người giám hộ\nhoặc người đại diện hợp pháp của họ về việc lập hồ sơ. Những người này có quyền\nđọc hồ sơ và ghi ý kiến về việc lập hồ sơ trong thời hạn 03 ngày làm việc kể từ\nngày nhận được thông báo."
+    },
+    {
+     "number": 3,
+     "id": "Điều 34 khoản 3",
+     "body_lines": [
+      740,
+      741,
+      744,
+      745,
+      746,
+      747,
+      748,
+      749,
+      750,
+      751,
+      752,
+      753,
+      754
+     ],
+     "points": [],
+     "start": 740,
+     "end": 754,
+     "text": "    3. Trong thời hạn 01 ngày làm việc kể từ ngày hết thời hạn đọc hồ sơ, cơ quan,\nngười đã lập hồ sơ gửi hồ sơ cho Trưởng phòng Phòng Lao động - Thương binh và\nXã hội cấp huyện nơi người bị đề nghị cư trú hoặc có hành vi vi phạm trong trường\nhợp không xác định được nơi cư trú. Trong thời hạn 02 ngày làm việc kể từ ngày\nnhận được hồ sơ, Trưởng phòng Phòng Lao động - Thương binh và Xã hội cấp\nhuyện quyết định chuyển hồ sơ đề nghị Tòa án nhân dân cấp huyện quyết định đưa\nvào cơ sở cai nghiện bắt buộc. Trường hợp hồ sơ chưa đầy đủ thì Trưởng phòng\nPhòng Lao động - Thương binh và Xã hội cấp huyện chuyển lại cơ quan, người đã\nlập hồ sơ để bổ sung hồ sơ, thời hạn bổ sung là 02 ngày làm việc kể từ ngày nhận\nlại hồ sơ. Trong thời hạn 02 ngày làm việc kể từ ngày nhận được hồ sơ bổ sung,\nTrưởng phòng Phòng Lao động - Thương binh và Xã hội cấp huyện quyết định\nviệc chuyển hồ sơ đề nghị Tòa án nhân dân cấp huyện quyết định đưa vào cơ sở\ncai nghiện bắt buộc."
+    },
+    {
+     "number": 4,
+     "id": "Điều 34 khoản 4",
+     "body_lines": [
+      756,
+      757
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        759,
+        760
+       ],
+       "id": "Điều 34 khoản 4 điểm a",
+       "start": 759,
+       "end": 760,
+       "text": "    a) Hồ sơ đề nghị đưa vào cơ sở cai nghiện bắt buộc quy định tại điểm c khoản 1\nĐiều này;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        762,
+        763,
+        765,
+        766
+       ],
+       "id": "Điều 34 khoản 4 điểm b",
+       "start": 762,
+       "end": 766,
+       "text": "    b) Văn bản của Trưởng phòng Phòng Lao động - Thương binh và Xã hội cấp\nhuyện về việc đề nghị xem xét đưa vào cơ sở cai nghiện bắt buộc.\n    Trong nội dung văn bản của Trưởng phòng Phòng Lao động - Thương binh và\nXã hội phải nêu ý kiến về bảo vệ quyền trẻ em."
+      }
+     ],
+     "start": 756,
+     "end": 757,
+     "text": "    4. Hồ sơ đề nghị Tòa án nhân dân cấp huyện xem xét, quyết định đưa vào cơ\nsở cai nghiện bắt buộc bao gồm:"
+    },
+    {
+     "number": 5,
+     "id": "Điều 34 khoản 5",
+     "body_lines": [
+      768,
+      769,
+      770
+     ],
+     "points": [],
+     "start": 768,
+     "end": 770,
+     "text": "    5. Hồ sơ đề nghị đưa vào cơ sở cai nghiện bắt buộc đối với người nghiện ma\ntúy từ đủ 12 tuổi đến dưới 18 tuổi phải được đánh bút lục và được lưu trữ theo quy\nđịnh của pháp luật về lưu trữ."
+    },
+    {
+     "number": 6,
+     "id": "Điều 34 khoản 6",
+     "body_lines": [
+      772,
+      773,
+      774
+     ],
+     "points": [],
+     "start": 772,
+     "end": 774,
+     "text": "    6. Chính phủ quy định chi tiết việc lập hồ sơ đề nghị đưa người nghiện ma túy\ntừ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai nghiện bắt buộc; chế độ cai nghiện ma\ntúy áp dụng đối với người từ đủ 12 tuổi đến dưới 18 tuổi."
+    }
+   ]
+  },
+  {
+   "number": 35,
+   "id": "Điều 35",
+   "chapter": "V",
+   "title": "Cơ sở cai nghiện ma túy công lập",
+   "heading_lines": [
+    776
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 35 khoản 1",
+     "body_lines": [
+      778,
+      779
+     ],
+     "points": [],
+     "start": 778,
+     "end": 779,
+     "text": "    1. Cơ sở cai nghiện ma túy công lập do Chủ tịch Ủy ban nhân dân cấp tỉnh\nquyết định thành lập."
+    },
+    {
+     "number": 2,
+     "id": "Điều 35 khoản 2",
+     "body_lines": [
+      781
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        783,
+        784,
+        785
+       ],
+       "id": "Điều 35 khoản 2 điểm a",
+       "start": 783,
+       "end": 785,
+       "text": "    a) Khu lưu trú tạm thời đối với người được đề nghị xác định tình trạng nghiện\nma túy và người trong thời gian lập hồ sơ đề nghị áp dụng biện pháp xử lý hành\nchính đưa vào cơ sở cai nghiện bắt buộc;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        788
+       ],
+       "id": "Điều 35 khoản 2 điểm b",
+       "start": 788,
+       "end": 788,
+       "text": "    b) Khu cai nghiện ma túy bắt buộc;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        789
+       ],
+       "id": "Điều 35 khoản 2 điểm c",
+       "start": 789,
+       "end": 789,
+       "text": "    c) Khu cai nghiện ma túy tự nguyện;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        790
+       ],
+       "id": "Điều 35 khoản 2 điểm d",
+       "start": 790,
+       "end": 790,
+       "text": "    d) Khu cai nghiện cho người từ đủ 12 tuổi đến dưới 18 tuổi;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        791,
+        792
+       ],
+       "id": "Điều 35 khoản 2 điểm đ",
+       "start": 791,
+       "end": 792,
+       "text": "    đ) Khu cai nghiện cho người mắc bệnh truyền nhiễm nhóm A, nhóm B theo\nquy định của Luật Phòng, chống bệnh truyền nhiễm;"
+      },
+      {
+       "letter": "e",
+       "body_lines": [
+        793,
+        794
+       ],
+       "id": "Điều 35 khoản 2 điểm e",
+       "start": 793,
+       "end": 794,
+       "text": "    e) Khu cai nghiện cho người có hành vi gây rối trật tự, vi phạm nội quy, quy\nchế của cơ sở cai nghiện ma túy."
+      }
+     ],
+     "start": 781,
+     "end": 781,
+     "text": "    2. Cơ sở cai nghiện ma túy công lập phải bố trí các khu sau đây:"
+    },
+    {
+     "number": 3,
+     "id": "Điều 35 khoản 3",
+     "body_lines": [
+      795,
+      796,
+      797,
+      798
+     ],
+     "points": [],
+     "start": 795,
+     "end": 798,
+     "text": "     3. Trong các khu quy định tại khoản 2 Điều này phải bố trí khu riêng cho nam\ngiới và khu riêng cho nữ giới. Người có sự khác nhau giữa thực thể và giới tính ghi\ntrong hồ sơ, lý lịch được quản lý tại phòng riêng trong khu vực theo giới tính biểu\nhiện trên thực thể học viên."
+    },
+    {
+     "number": 4,
+     "id": "Điều 35 khoản 4",
+     "body_lines": [
+      799
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        800,
+        801
+       ],
+       "id": "Điều 35 khoản 4 điểm a",
+       "start": 800,
+       "end": 801,
+       "text": "    a) Tiếp nhận và tổ chức thực hiện cai nghiện ma túy cho người nghiện ma túy\nbị đưa vào cơ sở cai nghiện bắt buộc và người nghiện ma túy tự nguyện cai nghiện;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        802
+       ],
+       "id": "Điều 35 khoản 4 điểm b",
+       "start": 802,
+       "end": 802,
+       "text": "    b) Thực hiện việc xác định tình trạng nghiện ma túy;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        803,
+        804,
+        805
+       ],
+       "id": "Điều 35 khoản 4 điểm c",
+       "start": 803,
+       "end": 805,
+       "text": "    c) Tiếp nhận, quản lý, giáo dục, tư vấn, điều trị hội chứng cai, điều trị rối loạn\ntâm thần và các bệnh khác đối với người đang trong thời gian lập hồ sơ đề nghị\nđưa vào cơ sở cai nghiện bắt buộc."
+      }
+     ],
+     "start": 799,
+     "end": 799,
+     "text": "    4. Hoạt động của cơ sở cai nghiện ma túy công lập bao gồm:"
+    },
+    {
+     "number": 5,
+     "id": "Điều 35 khoản 5",
+     "body_lines": [
+      806
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        807,
+        808
+       ],
+       "id": "Điều 35 khoản 5 điểm a",
+       "start": 807,
+       "end": 808,
+       "text": "    a) Tiếp nhận người nghiện ma túy vào cai nghiện ma túy tự nguyện phù hợp\nvới khả năng tiếp nhận của cơ sở cai nghiện;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        809,
+        810
+       ],
+       "id": "Điều 35 khoản 5 điểm b",
+       "start": 809,
+       "end": 810,
+       "text": "    b) Người đứng đầu cơ sở cai nghiện ma túy công lập được quyết định áp dụng\ncác biện pháp phù hợp để quản lý, giáo dục, chữa trị cho người cai nghiện ma túy."
+      }
+     ],
+     "start": 806,
+     "end": 806,
+     "text": "    5. Cơ sở cai nghiện ma túy công lập có quyền sau đây:"
+    },
+    {
+     "number": 6,
+     "id": "Điều 35 khoản 6",
+     "body_lines": [
+      811
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        812,
+        813,
+        814
+       ],
+       "id": "Điều 35 khoản 6 điểm a",
+       "start": 812,
+       "end": 814,
+       "text": "    a) Tuân thủ các quy định về xác định tình trạng nghiện ma túy, quy trình cai\nnghiện ma túy, quản lý người đang trong thời gian lập hồ sơ đề nghị đưa vào cơ sở\ncai nghiện bắt buộc;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        815,
+        816,
+        817
+       ],
+       "id": "Điều 35 khoản 6 điểm b",
+       "start": 815,
+       "end": 817,
+       "text": "    b) Tôn trọng tính mạng, sức khỏe, danh dự, nhân phẩm, tài sản của người cai\nnghiện ma túy, người được đề nghị xác định tình trạng nghiện ma túy và người\nđang trong thời gian lập hồ sơ đề nghị đưa vào cơ sở cai nghiện bắt buộc;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        820,
+        821,
+        822
+       ],
+       "id": "Điều 35 khoản 6 điểm c",
+       "start": 820,
+       "end": 822,
+       "text": "    c) Bảo đảm quyền của người nghiện ma túy trong thời gian cai nghiện và cấp\ngiấy xác nhận hoàn thành cai nghiện ma túy bắt buộc cho người từ đủ 12 tuổi đến\ndưới 18 tuổi;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        824,
+        825,
+        826
+       ],
+       "id": "Điều 35 khoản 6 điểm d",
+       "start": 824,
+       "end": 826,
+       "text": "    d) Người đứng đầu cơ sở cai nghiện ma túy công lập có trách nhiệm bảo đảm\nđiều kiện hoạt động của cơ sở cai nghiện ma túy; niêm yết công khai chi phí cai\nnghiện ma túy tại cơ sở theo quy định của pháp luật;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        828
+       ],
+       "id": "Điều 35 khoản 6 điểm đ",
+       "start": 828,
+       "end": 828,
+       "text": "    đ) Phòng, chống thẩm lậu ma túy vào cơ sở;"
+      },
+      {
+       "letter": "e",
+       "body_lines": [
+        829,
+        830,
+        831,
+        832
+       ],
+       "id": "Điều 35 khoản 6 điểm e",
+       "start": 829,
+       "end": 832,
+       "text": "    e) Trong thời hạn 05 ngày làm việc kể từ ngày người cai nghiện ma túy tự\nnguyện được tiếp nhận hoặc tự ý chấm dứt việc sử dụng dịch vụ hoặc hoàn thành\nquy trình cai nghiện ma túy phải thông báo cho Ủy ban nhân dân cấp xã nơi người\nđó đăng ký cai nghiện ma túy tự nguyện."
+      }
+     ],
+     "start": 811,
+     "end": 811,
+     "text": "    6. Cơ sở cai nghiện ma túy công lập có trách nhiệm sau đây:"
+    },
+    {
+     "number": 7,
+     "id": "Điều 35 khoản 7",
+     "body_lines": [
+      833,
+      834,
+      835
+     ],
+     "points": [],
+     "start": 833,
+     "end": 835,
+     "text": "    7. Chính phủ quy định điều kiện về cơ sở vật chất, trang thiết bị, nhân sự của\ncơ sở cai nghiện ma túy công lập và chế độ quản lý tại cơ sở cai nghiện ma túy\ncông lập."
+    }
+   ]
+  },
+  {
+   "number": 36,
+   "id": "Điều 36",
+   "chapter": "V",
+   "title": "Cơ sở cai nghiện ma túy tự nguyện",
+   "heading_lines": [
+    836
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 36 khoản 1",
+     "body_lines": [
+      837,
+      838,
+      839
+     ],
+     "points": [],
+     "start": 837,
+     "end": 839,
+     "text": "    1. Cơ sở cai nghiện ma túy tự nguyện do cá nhân, tổ chức kinh doanh dịch vụ\ncai nghiện ma túy thành lập. Chính phủ quy định điều kiện và thẩm quyền, trình tự,\nthủ tục cấp, thu hồi giấy phép hoạt động của cơ sở cai nghiện ma túy tự nguyện."
+    },
+    {
+     "number": 2,
+     "id": "Điều 36 khoản 2",
+     "body_lines": [
+      840
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        841,
+        842
+       ],
+       "id": "Điều 36 khoản 2 điểm a",
+       "start": 841,
+       "end": 842,
+       "text": "    a) Tiếp nhận người nghiện ma túy vào cai nghiện ma túy tự nguyện phù hợp\nvới khả năng tiếp nhận của cơ sở cai nghiện;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        843
+       ],
+       "id": "Điều 36 khoản 2 điểm b",
+       "start": 843,
+       "end": 843,
+       "text": "    b) Được thu các khoản chi phí liên quan đến cai nghiện ma túy;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        844
+       ],
+       "id": "Điều 36 khoản 2 điểm c",
+       "start": 844,
+       "end": 844,
+       "text": "    c) Được hưởng chế độ ưu đãi theo quy định của pháp luật."
+      }
+     ],
+     "start": 840,
+     "end": 840,
+     "text": "    2. Cơ sở cai nghiện ma túy tự nguyện có quyền sau đây:"
+    },
+    {
+     "number": 3,
+     "id": "Điều 36 khoản 3",
+     "body_lines": [
+      845
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        846
+       ],
+       "id": "Điều 36 khoản 3 điểm a",
+       "start": 846,
+       "end": 846,
+       "text": "    a) Tuân thủ quy trình cai nghiện ma túy;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        847,
+        848
+       ],
+       "id": "Điều 36 khoản 3 điểm b",
+       "start": 847,
+       "end": 848,
+       "text": "    b) Tôn trọng tính mạng, sức khỏe, danh dự, nhân phẩm, tài sản của người cai\nnghiện ma túy;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        849,
+        850
+       ],
+       "id": "Điều 36 khoản 3 điểm c",
+       "start": 849,
+       "end": 850,
+       "text": "    c) Bảo đảm quyền của người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi\ntrong thời gian cai nghiện ma túy;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        853,
+        854,
+        855
+       ],
+       "id": "Điều 36 khoản 3 điểm d",
+       "start": 853,
+       "end": 855,
+       "text": "    d) Người đứng đầu cơ sở cai nghiện ma túy có trách nhiệm bảo đảm điều kiện\nhoạt động của cơ sở cai nghiện ma túy; niêm yết công khai chi phí liên quan đến\ncai nghiện ma túy tại cơ sở theo quy định của pháp luật;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        857
+       ],
+       "id": "Điều 36 khoản 3 điểm đ",
+       "start": 857,
+       "end": 857,
+       "text": "    đ) Phòng, chống thẩm lậu ma túy vào cơ sở;"
+      },
+      {
+       "letter": "e",
+       "body_lines": [
+        859,
+        860,
+        861,
+        862,
+        863
+       ],
+       "id": "Điều 36 khoản 3 điểm e",
+       "start": 859,
+       "end": 863,
+       "text": "    e) Bố trí các khu hoặc phòng riêng khi tiếp nhận các đối tượng là người từ\nđủ 12 tuổi đến dưới 18 tuổi, người mắc bệnh truyền nhiễm nhóm A, nhóm B theo\nquy định của Luật Phòng, chống bệnh truyền nhiễm, nữ giới; người có sự khác\nnhau giữa thực thể và giới tính ghi trong hồ sơ, lý lịch được quản lý tại phòng\nriêng trong khu vực theo giới tính biểu hiện trên thực thể học viên;"
+      },
+      {
+       "letter": "g",
+       "body_lines": [
+        865,
+        866,
+        867,
+        868
+       ],
+       "id": "Điều 36 khoản 3 điểm g",
+       "start": 865,
+       "end": 868,
+       "text": "    g) Trong thời hạn 05 ngày làm việc kể từ ngày người cai nghiện ma túy được\ntiếp nhận hoặc tự ý chấm dứt việc sử dụng dịch vụ hoặc hoàn thành quy trình cai\nnghiện ma túy phải thông báo cho Ủy ban nhân dân cấp xã nơi người đó đăng ký\ncai nghiện ma túy tự nguyện."
+      }
+     ],
+     "start": 845,
+     "end": 845,
+     "text": "    3. Cơ sở cai nghiện ma túy tự nguyện có trách nhiệm sau đây:"
+    }
+   ]
+  },
+  {
+   "number": 37,
+   "id": "Điều 37",
+   "chapter": "V",
+   "title": "Áp dụng biện pháp cai nghiện ma túy cho người Việt Nam bị nước ngoài trục xuất về nước do có hành vi sử dụng trái phép chất ma túy, nghiện ma túy; người nước ngoài nghiện ma túy sinh sống tại Việt Nam",
+   "heading_lines": [
+    870,
+    871,
+    872
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 37 khoản 1",
+     "body_lines": [
+      874,
+      875,
+      876,
+      877
+     ],
+     "points": [],
+     "start": 874,
+     "end": 877,
+     "text": "    1. Người Việt Nam bị nước ngoài trục xuất về Việt Nam do có hành vi sử dụng\ntrái phép chất ma túy, nghiện ma túy khi về nước phải tiến hành xác định tình trạng\nnghiện ma túy. Trường hợp được xác định là nghiện ma túy thì người đó phải thực\nhiện các biện pháp cai nghiện ma túy theo quy định của Luật này."
+    },
+    {
+     "number": 2,
+     "id": "Điều 37 khoản 2",
+     "body_lines": [
+      879,
+      880,
+      881,
+      882,
+      883
+     ],
+     "points": [],
+     "start": 879,
+     "end": 883,
+     "text": "    2. Người nước ngoài nghiện ma túy sinh sống tại Việt Nam có trách nhiệm\nđăng ký thực hiện cai nghiện ma túy tự nguyện tại cơ sở cai nghiện ma túy theo\nquy định của Luật này và phải chi trả toàn bộ các khoản chi phí liên quan đến cai\nnghiện. Trường hợp không thực hiện cai nghiện ma túy tự nguyện thì người đó bị\nxử lý theo quy định của pháp luật."
+    }
+   ]
+  },
+  {
+   "number": 38,
+   "id": "Điều 38",
+   "chapter": "V",
+   "title": "Cai nghiện ma túy cho người bị tạm giam, phạm nhân, trại viên cơ sở giáo dục bắt buộc, học sinh trường giáo dưỡng",
+   "heading_lines": [
+    885,
+    886
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 38 khoản 1",
+     "body_lines": [
+      888,
+      889,
+      890
+     ],
+     "points": [],
+     "start": 888,
+     "end": 890,
+     "text": "    1. Nhà nước áp dụng biện pháp cai nghiện thích hợp đối với người nghiện ma\ntúy là người bị tạm giam, phạm nhân, trại viên cơ sở giáo dục bắt buộc, học sinh\ntrường giáo dưỡng."
+    },
+    {
+     "number": 2,
+     "id": "Điều 38 khoản 2",
+     "body_lines": [
+      893,
+      894,
+      895
+     ],
+     "points": [],
+     "start": 893,
+     "end": 895,
+     "text": "    2. Giám thị trại giam, giám thị trại tạm giam, trưởng nhà tạm giữ, giám đốc cơ\nsở giáo dục bắt buộc, hiệu trưởng trường giáo dưỡng phối hợp chặt chẽ với cơ sở y\ntế tại địa phương để thực hiện quy định tại khoản 1 Điều này."
+    }
+   ]
+  },
+  {
+   "number": 39,
+   "id": "Điều 39",
+   "chapter": "V",
+   "title": "Miễn chấp hành thời gian còn lại trong quyết định đưa vào cơ sở cai nghiện bắt buộc đối với người từ đủ 14 tuổi đến dưới 18 tuổi đang cai nghiện ma túy bắt buộc",
+   "heading_lines": [
+    897,
+    898,
+    899
+   ],
+   "lead_in": {
+    "body_lines": [
+     901,
+     902,
+     903,
+     904,
+     905
+    ],
+    "start": 901,
+    "end": 905,
+    "text": "    Người từ đủ 14 tuổi đến dưới 18 tuổi đang cai nghiện ma túy bắt buộc mà bị\nphát hiện thực hiện hành vi phạm tội trước hoặc trong thời gian chấp hành quyết\nđịnh cai nghiện ma túy bắt buộc và bị Tòa án xử phạt tù nhưng không được hưởng\nán treo thì được miễn chấp hành thời gian còn lại trong quyết định đưa vào cơ sở\ncai nghiện bắt buộc."
+   },
+   "clauses": []
+  },
+  {
+   "number": 40,
+   "id": "Điều 40",
+   "chapter": "V",
+   "title": "Quản lý sau cai nghiện ma túy tại nơi cư trú",
+   "heading_lines": [
+    907
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 40 khoản 1",
+     "body_lines": [
+      908,
+      909,
+      910,
+      911,
+      912
+     ],
+     "points": [],
+     "start": 908,
+     "end": 912,
+     "text": "    1. Người đã hoàn thành cai nghiện ma túy tự nguyện, người đã hoàn thành\nđiều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế, người từ đủ 12 tuổi\nđến dưới 18 tuổi đã chấp hành xong quyết định đưa vào cơ sở cai nghiện bắt buộc\nchịu sự quản lý sau cai nghiện ma túy trong thời hạn 01 năm kể từ ngày hoàn thành\nviệc cai nghiện hoặc chấp hành xong quyết định."
+    },
+    {
+     "number": 2,
+     "id": "Điều 40 khoản 2",
+     "body_lines": [
+      913,
+      914,
+      915
+     ],
+     "points": [],
+     "start": 913,
+     "end": 915,
+     "text": "    2. Người đã chấp hành xong quyết định áp dụng biện pháp xử lý hành chính\nđưa vào cơ sở cai nghiện bắt buộc chịu sự quản lý sau cai nghiện ma túy trong thời\nhạn 02 năm kể từ ngày chấp hành xong quyết định."
+    },
+    {
+     "number": 3,
+     "id": "Điều 40 khoản 3",
+     "body_lines": [
+      916
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        917
+       ],
+       "id": "Điều 40 khoản 3 điểm a",
+       "start": 917,
+       "end": 917,
+       "text": "    a) Lập danh sách người bị quản lý sau cai nghiện ma túy;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        918
+       ],
+       "id": "Điều 40 khoản 3 điểm b",
+       "start": 918,
+       "end": 918,
+       "text": "    b) Tư vấn, giúp đỡ, phòng, chống tái nghiện ma túy;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        919
+       ],
+       "id": "Điều 40 khoản 3 điểm c",
+       "start": 919,
+       "end": 919,
+       "text": "    c) Theo dõi, phát hiện, ngăn chặn hành vi sử dụng trái phép chất ma túy."
+      }
+     ],
+     "start": 916,
+     "end": 916,
+     "text": "    3. Nội dung quản lý sau cai nghiện ma túy bao gồm:"
+    },
+    {
+     "number": 4,
+     "id": "Điều 40 khoản 4",
+     "body_lines": [
+      920
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        921
+       ],
+       "id": "Điều 40 khoản 4 điểm a",
+       "start": 921,
+       "end": 921,
+       "text": "    a) Hỗ trợ học văn hóa đối với người từ đủ 12 tuổi đến dưới 18 tuổi;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        922,
+        923
+       ],
+       "id": "Điều 40 khoản 4 điểm b",
+       "start": 922,
+       "end": 923,
+       "text": "    b) Hỗ trợ học nghề, vay vốn, tìm việc làm và tham gia các hoạt động xã hội để\nhòa nhập cộng đồng."
+      }
+     ],
+     "start": 920,
+     "end": 920,
+     "text": "    4. Hỗ trợ xã hội trong thời gian quản lý sau cai nghiện ma túy bao gồm:"
+    },
+    {
+     "number": 5,
+     "id": "Điều 40 khoản 5",
+     "body_lines": [
+      926,
+      927
+     ],
+     "points": [],
+     "start": 926,
+     "end": 927,
+     "text": "     5. Chủ tịch Ủy ban nhân dân cấp xã ra quyết định và tổ chức quản lý, hỗ trợ\nxã hội sau cai nghiện ma túy."
+    },
+    {
+     "number": 6,
+     "id": "Điều 40 khoản 6",
+     "body_lines": [
+      929,
+      930
+     ],
+     "points": [],
+     "start": 929,
+     "end": 930,
+     "text": "    6. Chính phủ quy định hồ sơ, trình tự, thủ tục, chế độ quản lý và chính sách hỗ\ntrợ cho người bị quản lý sau cai nghiện ma túy."
+    }
+   ]
+  },
+  {
+   "number": 41,
+   "id": "Điều 41",
+   "chapter": "V",
+   "title": "Biện pháp can thiệp giảm tác hại đối với người sử dụng trái phép chất ma túy và người nghiện ma túy",
+   "heading_lines": [
+    932,
+    933
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 41 khoản 1",
+     "body_lines": [
+      935,
+      936,
+      937
+     ],
+     "points": [],
+     "start": 935,
+     "end": 937,
+     "text": "    1. Biện pháp can thiệp giảm tác hại đối với người sử dụng trái phép chất ma\ntúy và người nghiện ma túy là biện pháp làm giảm tác hại liên quan đến hành vi sử\ndụng trái phép chất ma túy gây ra cho bản thân, gia đình và cộng đồng."
+    },
+    {
+     "number": 2,
+     "id": "Điều 41 khoản 2",
+     "body_lines": [
+      939,
+      940
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        942
+       ],
+       "id": "Điều 41 khoản 2 điểm a",
+       "start": 942,
+       "end": 942,
+       "text": "    a) Điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        943
+       ],
+       "id": "Điều 41 khoản 2 điểm b",
+       "start": 943,
+       "end": 943,
+       "text": "    b) Các biện pháp khác theo quy định của Chính phủ."
+      }
+     ],
+     "start": 939,
+     "end": 940,
+     "text": "    2. Biện pháp can thiệp giảm tác hại đối với người sử dụng trái phép chất ma\ntúy và người nghiện ma túy bao gồm:"
+    }
+   ]
+  },
+  {
+   "number": 42,
+   "id": "Điều 42",
+   "chapter": "V",
+   "title": "Trách nhiệm của gia đình người nghiện ma túy, cộng đồng",
+   "heading_lines": [
+    944
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 42 khoản 1",
+     "body_lines": [
+      945
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        946,
+        947
+       ],
+       "id": "Điều 42 khoản 1 điểm a",
+       "start": 946,
+       "end": 947,
+       "text": "    a) Hỗ trợ người nghiện ma túy trong quá trình cai nghiện ma túy, sau cai\nnghiện ma túy và hòa nhập cộng đồng;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        948,
+        949,
+        950,
+        951
+       ],
+       "id": "Điều 42 khoản 1 điểm b",
+       "start": 948,
+       "end": 951,
+       "text": "    b) Phối hợp với cơ quan, người có thẩm quyền trong việc lập hồ sơ áp dụng\nbiện pháp cai nghiện ma túy bắt buộc; phối hợp với cơ quan, tổ chức, đơn vị có\nliên quan hỗ trợ người nghiện ma túy trong quá trình cai nghiện ma túy, quản lý\nsau cai nghiện ma túy và hòa nhập cộng đồng."
+      }
+     ],
+     "start": 945,
+     "end": 945,
+     "text": "    1. Gia đình người nghiện ma túy có trách nhiệm sau đây:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 42 khoản 2",
+     "body_lines": [
+      952
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        953
+       ],
+       "id": "Điều 42 khoản 2 điểm a",
+       "start": 953,
+       "end": 953,
+       "text": "    a) Động viên, giúp đỡ người nghiện ma túy;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        954,
+        955,
+        956
+       ],
+       "id": "Điều 42 khoản 2 điểm b",
+       "start": 954,
+       "end": 956,
+       "text": "    b) Phối hợp với cơ quan, tổ chức, đơn vị có liên quan hỗ trợ người nghiện ma\ntúy trong quá trình cai nghiện ma túy, quản lý sau cai nghiện ma túy và hòa nhập\ncộng đồng."
+      }
+     ],
+     "start": 952,
+     "end": 952,
+     "text": "    2. Cộng đồng nơi người nghiện ma túy cư trú có trách nhiệm sau đây:"
+    }
+   ]
+  },
+  {
+   "number": 43,
+   "id": "Điều 43",
+   "chapter": "V",
+   "title": "Lập danh sách người nghiện ma túy, người bị quản lý sau cai nghiện ma túy",
+   "heading_lines": [
+    957,
+    958
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 43 khoản 1",
+     "body_lines": [
+      959,
+      960
+     ],
+     "points": [],
+     "start": 959,
+     "end": 960,
+     "text": "    1. Công an cấp xã giúp Ủy ban nhân dân cùng cấp lập danh sách người nghiện\nma túy và người bị quản lý sau cai nghiện ma túy cư trú tại địa phương."
+    },
+    {
+     "number": 2,
+     "id": "Điều 43 khoản 2",
+     "body_lines": [
+      963,
+      964,
+      965,
+      966
+     ],
+     "points": [],
+     "start": 963,
+     "end": 966,
+     "text": "    2. Khi người nghiện ma túy, người bị quản lý sau cai nghiện ma túy thay đổi\nnơi cư trú thì công an cấp xã nơi chuyển đi có trách nhiệm thông báo cho công an\ncấp xã nơi chuyển đến trong thời hạn 05 ngày làm việc kể từ ngày người đó\nchuyển khỏi địa phương để đưa vào danh sách và phối hợp quản lý."
+    },
+    {
+     "number": 3,
+     "id": "Điều 43 khoản 3",
+     "body_lines": [
+      968,
+      969,
+      970
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        972,
+        973
+       ],
+       "id": "Điều 43 khoản 3 điểm a",
+       "start": 972,
+       "end": 973,
+       "text": "    a) Trong thời hạn quản lý sau cai nghiện ma túy quy định tại khoản 1 và khoản 2\nĐiều 40 của Luật này mà không phát hiện người đó sử dụng trái phép chất ma túy;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        975,
+        976
+       ],
+       "id": "Điều 43 khoản 3 điểm b",
+       "start": 975,
+       "end": 976,
+       "text": "    b) Người nghiện ma túy, người bị quản lý sau cai nghiện ma túy phải thi hành\nán phạt tù;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        978,
+        979
+       ],
+       "id": "Điều 43 khoản 3 điểm c",
+       "start": 978,
+       "end": 979,
+       "text": "    c) Người nghiện ma túy, người bị quản lý sau cai nghiện ma túy chuyển đến cư\ntrú ở địa phương khác;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        981,
+        982
+       ],
+       "id": "Điều 43 khoản 3 điểm d",
+       "start": 981,
+       "end": 982,
+       "text": "    d) Người nghiện ma túy, người bị quản lý sau cai nghiện ma túy chết, bị Tòa\nán tuyên bố mất tích."
+      }
+     ],
+     "start": 968,
+     "end": 970,
+     "text": "    3. Công an cấp xã giúp Ủy ban nhân dân cùng cấp đưa ra khỏi danh sách\nngười nghiện ma túy, người bị quản lý sau cai nghiện ma túy đối với các trường\nhợp sau đây:"
+    }
+   ]
+  },
+  {
+   "number": 44,
+   "id": "Điều 44",
+   "chapter": "VI",
+   "title": "Nội dung quản lý nhà nước về phòng, chống ma túy",
+   "heading_lines": [
+    987
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 44 khoản 1",
+     "body_lines": [
+      988,
+      989
+     ],
+     "points": [],
+     "start": 988,
+     "end": 989,
+     "text": "    1. Xây dựng và tổ chức thực hiện chiến lược, chủ trương, chính sách, kế hoạch\nvề phòng, chống ma túy."
+    },
+    {
+     "number": 2,
+     "id": "Điều 44 khoản 2",
+     "body_lines": [
+      990,
+      991
+     ],
+     "points": [],
+     "start": 990,
+     "end": 991,
+     "text": "    2. Ban hành và tổ chức thực hiện các văn bản quy phạm pháp luật về phòng,\nchống ma túy."
+    },
+    {
+     "number": 3,
+     "id": "Điều 44 khoản 3",
+     "body_lines": [
+      992
+     ],
+     "points": [],
+     "start": 992,
+     "end": 992,
+     "text": "    3. Tổ chức bộ máy, đào tạo, bồi dưỡng người làm công tác phòng, chống ma túy."
+    },
+    {
+     "number": 4,
+     "id": "Điều 44 khoản 4",
+     "body_lines": [
+      993
+     ],
+     "points": [],
+     "start": 993,
+     "end": 993,
+     "text": "    4. Kiểm soát các hoạt động hợp pháp liên quan đến ma túy."
+    },
+    {
+     "number": 5,
+     "id": "Điều 44 khoản 5",
+     "body_lines": [
+      994
+     ],
+     "points": [],
+     "start": 994,
+     "end": 994,
+     "text": "    5. Thực hiện công tác cai nghiện ma túy và quản lý sau cai nghiện ma túy."
+    },
+    {
+     "number": 6,
+     "id": "Điều 44 khoản 6",
+     "body_lines": [
+      995
+     ],
+     "points": [],
+     "start": 995,
+     "end": 995,
+     "text": "    6. Tổ chức đấu tranh phòng, chống ma túy."
+    },
+    {
+     "number": 7,
+     "id": "Điều 44 khoản 7",
+     "body_lines": [
+      996
+     ],
+     "points": [],
+     "start": 996,
+     "end": 996,
+     "text": "    7. Thực hiện thống kê nhà nước về phòng, chống ma túy."
+    },
+    {
+     "number": 8,
+     "id": "Điều 44 khoản 8",
+     "body_lines": [
+      997,
+      998
+     ],
+     "points": [],
+     "start": 997,
+     "end": 998,
+     "text": "    8. Tổ chức nghiên cứu, ứng dụng tiến bộ khoa học và công nghệ về phòng,\nchống ma túy."
+    },
+    {
+     "number": 9,
+     "id": "Điều 44 khoản 9",
+     "body_lines": [
+      1001
+     ],
+     "points": [],
+     "start": 1001,
+     "end": 1001,
+     "text": "    9. Tổ chức tuyên truyền, giáo dục về phòng, chống ma túy."
+    },
+    {
+     "number": 10,
+     "id": "Điều 44 khoản 10",
+     "body_lines": [
+      1002
+     ],
+     "points": [],
+     "start": 1002,
+     "end": 1002,
+     "text": "    10. Hợp tác quốc tế về phòng, chống ma túy."
+    },
+    {
+     "number": 11,
+     "id": "Điều 44 khoản 11",
+     "body_lines": [
+      1003,
+      1004
+     ],
+     "points": [],
+     "start": 1003,
+     "end": 1004,
+     "text": "    11. Khen thưởng, kiểm tra, thanh tra, giải quyết khiếu nại, tố cáo và xử lý vi\nphạm pháp luật về phòng, chống ma túy."
+    }
+   ]
+  },
+  {
+   "number": 45,
+   "id": "Điều 45",
+   "chapter": "VI",
+   "title": "Trách nhiệm quản lý nhà nước về phòng, chống ma túy",
+   "heading_lines": [
+    1005
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 45 khoản 1",
+     "body_lines": [
+      1006
+     ],
+     "points": [],
+     "start": 1006,
+     "end": 1006,
+     "text": "    1. Chính phủ thống nhất quản lý nhà nước về phòng, chống ma túy."
+    },
+    {
+     "number": 2,
+     "id": "Điều 45 khoản 2",
+     "body_lines": [
+      1007,
+      1008
+     ],
+     "points": [],
+     "start": 1007,
+     "end": 1008,
+     "text": "    2. Bộ Công an là cơ quan đầu mối giúp Chính phủ thực hiện quản lý nhà nước\nvề phòng, chống ma túy."
+    },
+    {
+     "number": 3,
+     "id": "Điều 45 khoản 3",
+     "body_lines": [
+      1009,
+      1010,
+      1011
+     ],
+     "points": [],
+     "start": 1009,
+     "end": 1011,
+     "text": "    3. Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, trong phạm vi nhiệm\nvụ, quyền hạn của mình, có trách nhiệm thực hiện và phối hợp với cơ quan, tổ\nchức có liên quan trong phòng, chống ma túy."
+    },
+    {
+     "number": 4,
+     "id": "Điều 45 khoản 4",
+     "body_lines": [
+      1012,
+      1013
+     ],
+     "points": [],
+     "start": 1012,
+     "end": 1013,
+     "text": "    4. Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình,\nthực hiện quản lý nhà nước về phòng, chống ma túy tại địa phương."
+    }
+   ]
+  },
+  {
+   "number": 46,
+   "id": "Điều 46",
+   "chapter": "VI",
+   "title": "Trách nhiệm của Bộ Công an",
+   "heading_lines": [
+    1014
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 46 khoản 1",
+     "body_lines": [
+      1015,
+      1016
+     ],
+     "points": [],
+     "start": 1015,
+     "end": 1016,
+     "text": "    1. Ban hành theo thẩm quyền hoặc trình cơ quan nhà nước có thẩm quyền ban\nhành văn bản quy phạm pháp luật về phòng, chống ma túy."
+    },
+    {
+     "number": 2,
+     "id": "Điều 46 khoản 2",
+     "body_lines": [
+      1017,
+      1018,
+      1019
+     ],
+     "points": [],
+     "start": 1017,
+     "end": 1019,
+     "text": "    2. Chủ trì, phối hợp với cơ quan, tổ chức có liên quan trong phòng, chống ma\ntúy; tổ chức tiếp nhận và xử lý thông tin tội phạm về ma túy; kiểm soát các hoạt\nđộng hợp pháp liên quan đến ma túy theo thẩm quyền."
+    },
+    {
+     "number": 3,
+     "id": "Điều 46 khoản 3",
+     "body_lines": [
+      1020
+     ],
+     "points": [],
+     "start": 1020,
+     "end": 1020,
+     "text": "    3. Tổ chức công tác giám định chất ma túy và tiền chất."
+    },
+    {
+     "number": 4,
+     "id": "Điều 46 khoản 4",
+     "body_lines": [
+      1021,
+      1022
+     ],
+     "points": [],
+     "start": 1021,
+     "end": 1022,
+     "text": "    4. Đào tạo, bồi dưỡng người làm công tác điều tra, đấu tranh phòng, chống tội\nphạm về ma túy."
+    },
+    {
+     "number": 5,
+     "id": "Điều 46 khoản 5",
+     "body_lines": [
+      1023,
+      1024
+     ],
+     "points": [],
+     "start": 1023,
+     "end": 1024,
+     "text": "    5. Hướng dẫn việc lập danh sách người sử dụng trái phép chất ma túy, người\nnghiện ma túy, người bị quản lý sau cai nghiện ma túy."
+    },
+    {
+     "number": 6,
+     "id": "Điều 46 khoản 6",
+     "body_lines": [
+      1025,
+      1026,
+      1027,
+      1028
+     ],
+     "points": [],
+     "start": 1025,
+     "end": 1028,
+     "text": "    6. Chủ trì thực hiện thống kê nhà nước về phòng, chống ma túy; quản lý thông\ntin tội phạm về ma túy, người sử dụng trái phép chất ma túy, người nghiện ma túy,\nngười bị quản lý sau cai nghiện ma túy và kết quả kiểm soát các hoạt động hợp\npháp liên quan đến ma túy."
+    },
+    {
+     "number": 7,
+     "id": "Điều 46 khoản 7",
+     "body_lines": [
+      1029
+     ],
+     "points": [],
+     "start": 1029,
+     "end": 1029,
+     "text": "    7. Thực hiện hợp tác quốc tế về phòng, chống ma túy."
+    }
+   ]
+  },
+  {
+   "number": 47,
+   "id": "Điều 47",
+   "chapter": "VI",
+   "title": "Trách nhiệm của Bộ Lao động - Thương binh và Xã hội",
+   "heading_lines": [
+    1032
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 47 khoản 1",
+     "body_lines": [
+      1033,
+      1034
+     ],
+     "points": [],
+     "start": 1033,
+     "end": 1034,
+     "text": "    1. Ban hành theo thẩm quyền hoặc trình cơ quan nhà nước có thẩm quyền ban\nhành văn bản quy phạm pháp luật về phòng, chống ma túy."
+    },
+    {
+     "number": 2,
+     "id": "Điều 47 khoản 2",
+     "body_lines": [
+      1035,
+      1036,
+      1037
+     ],
+     "points": [],
+     "start": 1035,
+     "end": 1037,
+     "text": "    2. Chủ trì, phối hợp với cơ quan, tổ chức có liên quan và chính quyền địa phương\nhướng dẫn việc tổ chức cai nghiện ma túy tự nguyện tại gia đình, cộng đồng, cai\nnghiện ma túy tại cơ sở cai nghiện ma túy và quản lý sau cai nghiện ma túy."
+    },
+    {
+     "number": 3,
+     "id": "Điều 47 khoản 3",
+     "body_lines": [
+      1038,
+      1039
+     ],
+     "points": [],
+     "start": 1038,
+     "end": 1039,
+     "text": "    3. Hướng dẫn việc thành lập, giải thể và tổ chức hoạt động của cơ sở cai\nnghiện ma túy công lập."
+    },
+    {
+     "number": 4,
+     "id": "Điều 47 khoản 4",
+     "body_lines": [
+      1040,
+      1041
+     ],
+     "points": [],
+     "start": 1040,
+     "end": 1041,
+     "text": "    4. Đào tạo, bồi dưỡng người làm công tác cai nghiện ma túy, quản lý sau cai\nnghiện ma túy."
+    },
+    {
+     "number": 5,
+     "id": "Điều 47 khoản 5",
+     "body_lines": [
+      1042,
+      1043
+     ],
+     "points": [],
+     "start": 1042,
+     "end": 1043,
+     "text": "    5. Hướng dẫn, chỉ đạo tổ chức thực hiện việc tuyên truyền, giáo dục về phòng,\nchống ma túy trong hệ thống cơ sở giáo dục nghề nghiệp."
+    },
+    {
+     "number": 6,
+     "id": "Điều 47 khoản 6",
+     "body_lines": [
+      1044
+     ],
+     "points": [],
+     "start": 1044,
+     "end": 1044,
+     "text": "    6. Thực hiện hợp tác quốc tế về cai nghiện ma túy."
+    },
+    {
+     "number": 7,
+     "id": "Điều 47 khoản 7",
+     "body_lines": [
+      1045,
+      1046
+     ],
+     "points": [],
+     "start": 1045,
+     "end": 1046,
+     "text": "    7. Thống kê người nghiện ma túy đang cai nghiện ma túy tự nguyện tại gia\nđình, cộng đồng, cai nghiện ma túy tại cơ sở cai nghiện ma túy."
+    }
+   ]
+  },
+  {
+   "number": 48,
+   "id": "Điều 48",
+   "chapter": "VI",
+   "title": "Trách nhiệm của Bộ Quốc phòng",
+   "heading_lines": [
+    1047
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 48 khoản 1",
+     "body_lines": [
+      1048,
+      1049
+     ],
+     "points": [],
+     "start": 1048,
+     "end": 1049,
+     "text": "    1. Ban hành theo thẩm quyền hoặc trình cơ quan nhà nước có thẩm quyền ban\nhành văn bản quy phạm pháp luật về phòng, chống ma túy."
+    },
+    {
+     "number": 2,
+     "id": "Điều 48 khoản 2",
+     "body_lines": [
+      1050,
+      1051
+     ],
+     "points": [],
+     "start": 1050,
+     "end": 1051,
+     "text": "    2. Tổ chức thực hiện kế hoạch phòng, chống ma túy ở khu vực biên giới trên\nđất liền, trên biển, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa."
+    },
+    {
+     "number": 3,
+     "id": "Điều 48 khoản 3",
+     "body_lines": [
+      1052,
+      1053,
+      1054,
+      1055,
+      1056,
+      1057
+     ],
+     "points": [],
+     "start": 1052,
+     "end": 1057,
+     "text": "    3. Chỉ đạo lực lượng Bộ đội Biên phòng, Cảnh sát biển Việt Nam chủ trì, phối\nhợp với cơ quan, tổ chức có liên quan, lực lượng chức năng để tiếp nhận, xử lý\nthông tin tội phạm về ma túy, phát hiện, ngăn chặn, đấu tranh với các hành vi vi\nphạm pháp luật về ma túy, kiểm soát các hoạt động hợp pháp liên quan đến ma túy\ntại khu vực, địa bàn quy định tại khoản 2 Điều này theo quy định của Luật này và\nquy định khác của pháp luật có liên quan."
+    },
+    {
+     "number": 4,
+     "id": "Điều 48 khoản 4",
+     "body_lines": [
+      1058,
+      1059
+     ],
+     "points": [],
+     "start": 1058,
+     "end": 1059,
+     "text": "    4. Đào tạo, bồi dưỡng người làm công tác chuyên trách phòng, chống tội phạm\nvề ma túy của Bộ đội Biên phòng và Cảnh sát biển Việt Nam."
+    },
+    {
+     "number": 5,
+     "id": "Điều 48 khoản 5",
+     "body_lines": [
+      1060,
+      1061
+     ],
+     "points": [],
+     "start": 1060,
+     "end": 1061,
+     "text": "    5. Thống kê người nghiện ma túy trong trại giam, trại tạm giam, nhà tạm giữ\ndo Bộ Quốc phòng quản lý."
+    }
+   ]
+  },
+  {
+   "number": 49,
+   "id": "Điều 49",
+   "chapter": "VI",
+   "title": "Trách nhiệm của Bộ Y tế",
+   "heading_lines": [
+    1064
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 49 khoản 1",
+     "body_lines": [
+      1065,
+      1066
+     ],
+     "points": [],
+     "start": 1065,
+     "end": 1066,
+     "text": "    1. Ban hành theo thẩm quyền hoặc trình cơ quan nhà nước có thẩm quyền ban\nhành văn bản quy phạm pháp luật về phòng, chống ma túy."
+    },
+    {
+     "number": 2,
+     "id": "Điều 49 khoản 2",
+     "body_lines": [
+      1067,
+      1068,
+      1069
+     ],
+     "points": [],
+     "start": 1067,
+     "end": 1069,
+     "text": "    2. Thực hiện việc nghiên cứu thuốc và phương pháp cai nghiện ma túy; cấp,\nthu hồi giấy phép lưu hành thuốc, phương pháp cai nghiện ma túy; hỗ trợ về người,\nchuyên môn kỹ thuật y tế để cai nghiện ma túy."
+    },
+    {
+     "number": 3,
+     "id": "Điều 49 khoản 3",
+     "body_lines": [
+      1070,
+      1071
+     ],
+     "points": [],
+     "start": 1070,
+     "end": 1071,
+     "text": "    3. Thống kê người đang tham gia điều trị nghiện các chất dạng thuốc phiện\nbằng thuốc thay thế."
+    }
+   ]
+  },
+  {
+   "number": 50,
+   "id": "Điều 50",
+   "chapter": "VI",
+   "title": "Trách nhiệm của Bộ Tài chính",
+   "heading_lines": [
+    1072
+   ],
+   "lead_in": {
+    "body_lines": [
+     1073,
+     1074
+    ],
+    "start": 1073,
+    "end": 1074,
+    "text": "    Chỉ đạo cơ quan Hải quan thực hiện hoạt động phòng, chống ma túy theo quy\nđịnh của Luật này và quy định khác của pháp luật có liên quan."
+   },
+   "clauses": []
+  },
+  {
+   "number": 51,
+   "id": "Điều 51",
+   "chapter": "VII",
+   "title": "Nguyên tắc trong hợp tác quốc tế về phòng, chống ma túy",
+   "heading_lines": [
+    1079
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 51 khoản 1",
+     "body_lines": [
+      1081,
+      1082,
+      1083,
+      1084,
+      1085
+     ],
+     "points": [],
+     "start": 1081,
+     "end": 1085,
+     "text": "    1. Nhà nước Việt Nam thực hiện điều ước quốc tế về phòng, chống ma túy và\nđiều ước quốc tế khác có liên quan mà nước Cộng hòa xã hội chủ nghĩa Việt Nam\nlà thành viên trên nguyên tắc tôn trọng độc lập, chủ quyền, toàn vẹn lãnh thổ và\ncác bên cùng có lợi; hợp tác với các nước, tổ chức quốc tế, tổ chức, cá nhân nước\nngoài trong hoạt động phòng, chống ma túy."
+    },
+    {
+     "number": 2,
+     "id": "Điều 51 khoản 2",
+     "body_lines": [
+      1087,
+      1088,
+      1089,
+      1090,
+      1091
+     ],
+     "points": [],
+     "start": 1087,
+     "end": 1091,
+     "text": "    2. Trên cơ sở điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam\nlà thành viên, quy định của Luật này và quy định khác của pháp luật có liên quan,\nthỏa thuận quốc tế đã ký kết, cơ quan có thẩm quyền của Việt Nam thực hiện\nchương trình hợp tác về phòng, chống ma túy với cơ quan có liên quan của các\nnước, tổ chức quốc tế, tổ chức, cá nhân nước ngoài."
+    }
+   ]
+  },
+  {
+   "number": 52,
+   "id": "Điều 52",
+   "chapter": "VII",
+   "title": "Chính sách hợp tác quốc tế về phòng, chống ma túy",
+   "heading_lines": [
+    1093
+   ],
+   "lead_in": {
+    "body_lines": [
+     1095,
+     1096,
+     1097,
+     1100,
+     1101,
+     1102
+    ],
+    "start": 1095,
+    "end": 1102,
+    "text": "    Nhà nước Việt Nam thực hiện chính sách hợp tác quốc tế đa phương và song\nphương trong lĩnh vực phòng, chống ma túy trên nguyên tắc tôn trọng độc lập, chủ\nquyền quốc gia với các nước; khuyến khích tổ chức quốc tế, tổ chức, cá nhân nước\nngoài hợp tác với cơ quan, tổ chức của Việt Nam hỗ trợ lẫn nhau về cơ sở vật chất,\ntăng cường năng lực pháp luật, thông tin, công nghệ đào tạo và y tế cho hoạt động\nphòng, chống ma túy."
+   },
+   "clauses": []
+  },
+  {
+   "number": 53,
+   "id": "Điều 53",
+   "chapter": "VII",
+   "title": "Chuyển giao hàng hóa có kiểm soát",
+   "heading_lines": [
+    1104
+   ],
+   "lead_in": {
+    "body_lines": [
+     1106,
+     1107,
+     1108,
+     1109,
+     1110
+    ],
+    "start": 1106,
+    "end": 1110,
+    "text": "    Nhà nước Việt Nam thực hiện yêu cầu chuyển giao hàng hóa có kiểm soát trên\ncơ sở điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên\nđể phát hiện và truy cứu trách nhiệm hình sự đối với người phạm tội về ma túy.\nViệc quyết định áp dụng và tiến hành biện pháp này thực hiện theo thỏa thuận giữa\ncơ quan có thẩm quyền của Việt Nam và của nước có liên quan."
+   },
+   "clauses": []
+  },
+  {
+   "number": 54,
+   "id": "Điều 54",
+   "chapter": "VIII",
+   "title": "Hiệu lực thi hành",
+   "heading_lines": [
+    1115
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 54 khoản 1",
+     "body_lines": [
+      1117
+     ],
+     "points": [],
+     "start": 1117,
+     "end": 1117,
+     "text": "    1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2022."
+    },
+    {
+     "number": 2,
+     "id": "Điều 54 khoản 2",
+     "body_lines": [
+      1119,
+      1120,
+      1121
+     ],
+     "points": [],
+     "start": 1119,
+     "end": 1121,
+     "text": "    2. Luật Phòng, chống ma túy số 23/2000/QH10 đã được sửa đổi, bổ sung một\nsố điều theo Luật số 16/2008/QH12 hết hiệu lực kể từ ngày Luật này có hiệu lực\nthi hành."
+    }
+   ]
+  },
+  {
+   "number": 55,
+   "id": "Điều 55",
+   "chapter": "VIII",
+   "title": "Quy định chuyển tiếp",
+   "heading_lines": [
+    1123
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 55 khoản 1",
+     "body_lines": [
+      1125
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        1127,
+        1128,
+        1129,
+        1130,
+        1131
+       ],
+       "id": "Điều 55 khoản 1 điểm a",
+       "start": 1127,
+       "end": 1131,
+       "text": "    a) Người đang thực hiện cai nghiện ma túy tự nguyện tại gia đình, cộng đồng\nhoặc tại cơ sở cai nghiện thì tiếp tục thực hiện cai nghiện ma túy tự nguyện đến\nhết thời hạn đã đăng ký theo quy định của Luật Phòng, chống ma túy số\n23/2000/QH10 đã được sửa đổi, bổ sung một số điều theo Luật số 16/2008/QH12\nvà bị quản lý sau cai nghiện ma túy theo quy định của Luật này;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        1133,
+        1134,
+        1135,
+        1136,
+        1137,
+        1138,
+        1139
+       ],
+       "id": "Điều 55 khoản 1 điểm b",
+       "start": 1133,
+       "end": 1139,
+       "text": "    b) Người đang bị quản lý sau cai nghiện ma túy thì tiếp tục chấp hành quyết\nđịnh quản lý sau cai nghiện ma túy đến hết thời hạn quản lý sau cai nghiện theo\nquy định của Luật Phòng, chống ma túy số 23/2000/QH10 đã được sửa đổi, bổ\nsung một số điều theo Luật số 16/2008/QH12. Trường hợp người đang trong thời\ngian quản lý sau cai nghiện ma túy đủ 18 tuổi kể từ ngày Luật này có hiệu lực thi\nhành mà tái nghiện thì áp dụng biện pháp xử lý hành chính đưa vào cơ sở cai\nnghiện bắt buộc;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        1142,
+        1143,
+        1144,
+        1145,
+        1146,
+        1147
+       ],
+       "id": "Điều 55 khoản 1 điểm c",
+       "start": 1142,
+       "end": 1147,
+       "text": "    c) Người đang chấp hành quyết định cai nghiện ma túy bắt buộc tại cộng\nđồng theo quy định của Luật Phòng, chống ma túy số 23/2000/QH10 đã được sửa\nđổi, bổ sung một số điều theo Luật số 16/2008/QH12 thì được đăng ký cai nghiện\ntự nguyện theo quy định của Luật này. Thời gian đã chấp hành quyết định cai\nnghiện ma túy bắt buộc tại cộng đồng được tính vào thời hạn cai nghiện ma túy\ntự nguyện;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        1149,
+        1150,
+        1151,
+        1152,
+        1153
+       ],
+       "id": "Điều 55 khoản 1 điểm d",
+       "start": 1149,
+       "end": 1153,
+       "text": "    d) Người thuộc trường hợp phải đưa vào cơ sở cai nghiện bắt buộc theo quy\nđịnh của Luật Phòng, chống ma túy số 23/2000/QH10 đã được sửa đổi, bổ sung\nmột số điều theo Luật số 16/2008/QH12 đang trong quá trình lập hồ sơ đưa vào\ncơ sở cai nghiện bắt buộc thì thực hiện việc cai nghiện ma túy theo quy định của\nLuật này;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        1155,
+        1156
+       ],
+       "id": "Điều 55 khoản 1 điểm đ",
+       "start": 1155,
+       "end": 1156,
+       "text": "    đ) Giấy phép liên quan đến hoạt động hợp pháp liên quan đến ma túy đã được\ncấp tiếp tục được sử dụng đến hết thời hạn ghi trên giấy phép."
+      }
+     ],
+     "start": 1125,
+     "end": 1125,
+     "text": "    1. Kể từ ngày Luật này có hiệu lực thi hành:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 55 khoản 2",
+     "body_lines": [
+      1158,
+      1159,
+      1160,
+      1161,
+      1162,
+      1164,
+      1165,
+      1166,
+      1167
+     ],
+     "points": [],
+     "start": 1158,
+     "end": 1167,
+     "text": "     2. Trong thời hạn 02 năm kể từ ngày Luật này có hiệu lực thi hành, cơ sở\ncai nghiện ma túy bắt buộc được thành lập theo quy định của Luật Phòng, chống\nma túy số 23/2000/QH10 đã được sửa đổi, bổ sung một số điều theo Luật số\n16/2008/QH12 phải đáp ứng đủ điều kiện của cơ sở cai nghiện ma túy công lập\ntheo quy định của Luật này.\n    Các cơ sở khác về cai nghiện ma túy theo quy định của Luật Phòng, chống ma\ntúy số 23/2000/QH10 đã được sửa đổi, bổ sung một số điều theo Luật số\n16/2008/QH12 đã được cấp giấy phép hoạt động trước ngày Luật này có hiệu lực\nthi hành được tiếp tục hoạt động cho đến khi hết thời hạn của giấy phép."
+    }
+   ]
+  }
+ ]
+}

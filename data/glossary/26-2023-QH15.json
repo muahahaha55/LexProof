@@ -1,0 +1,293 @@
+{
+ "doc_id": "26/2023/QH15",
+ "note": "Bảng hạt giống do AI (Claude) soạn ngày 2026-12-12 từ chữ văn bản (bản Công báo), CHƯA DUYỆT. Chỉ phủ các điều chọn cho phân tích nháp eval/laws10 (Điều 5, 7, 19, 29); các điều khác chưa có thuật ngữ. Level 1: đọc văn bản như khi ban hành, chưa rà văn bản sửa đổi. Số lượng, thời hạn chưa mã hóa.",
+ "acts": [
+  {
+   "id": "yeu_cau_cap_nhat_dieu_chinh_thong_tin",
+   "gloss": "yêu cầu cơ quan quản lý căn cước cập nhật, điều chỉnh thông tin của mình",
+   "sources": [
+    "Điều 5 khoản 1 điểm b",
+    "Điều 5 khoản 2 điểm b"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "su_dung_the_can_cuoc",
+   "gloss": "sử dụng thẻ căn cước, căn cước điện tử, giấy chứng nhận căn cước trong giao dịch, thực hiện quyền",
+   "sources": [
+    "Điều 5 khoản 1 điểm d",
+    "Điều 5 khoản 2 điểm d",
+    "Điều 29 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "khai_thac_thong_tin_cua_minh",
+   "gloss": "khai thác thông tin của mình trong Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước",
+   "sources": [
+    "Điều 5 khoản 1 điểm đ",
+    "Điều 5 khoản 2 điểm đ"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lam_thu_tuc_cap_the_can_cuoc",
+   "gloss": "làm thủ tục cấp, cấp đổi, cấp lại thẻ căn cước, giấy chứng nhận căn cước",
+   "sources": [
+    "Điều 5 khoản 3 điểm a",
+    "Điều 7 khoản 5",
+    "Điều 19 khoản 2",
+    "Điều 19 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "bao_quan_the_can_cuoc",
+   "gloss": "bảo quản thẻ căn cước, giấy chứng nhận căn cước đã được cấp",
+   "sources": [
+    "Điều 5 khoản 3 điểm a"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cung_cap_thong_tin_cua_minh",
+   "gloss": "cung cấp đầy đủ, chính xác, kịp thời thông tin, tài liệu của mình",
+   "sources": [
+    "Điều 5 khoản 3 điểm b",
+    "Điều 5 khoản 3 điểm c"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "xuat_trinh_the_can_cuoc",
+   "gloss": "xuất trình thẻ căn cước, căn cước điện tử, giấy chứng nhận căn cước hoặc cung cấp số định danh",
+   "sources": [
+    "Điều 5 khoản 3 điểm d"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nop_the_can_cuoc",
+   "gloss": "nộp thẻ căn cước, giấy chứng nhận căn cước cho cơ quan có thẩm quyền",
+   "sources": [
+    "Điều 5 khoản 3 điểm đ"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cap_thu_hoi_the_can_cuoc",
+   "gloss": "cấp, cấp đổi, cấp lại, thu hồi thẻ căn cước, giấy chứng nhận căn cước",
+   "sources": [
+    "Điều 7 khoản 1",
+    "Điều 29 khoản 1",
+    "Điều 29 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "giu_the_can_cuoc",
+   "gloss": "giữ thẻ căn cước, giấy chứng nhận căn cước của người khác",
+   "sources": [
+    "Điều 7 khoản 2",
+    "Điều 29 khoản 2",
+    "Điều 29 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "tra_lai_the_can_cuoc",
+   "gloss": "trả lại thẻ căn cước đã giữ",
+   "sources": [
+    "Điều 29 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "cho_phep_su_dung_the_bi_giu",
+   "gloss": "cơ quan giữ thẻ cho phép người bị giữ thẻ sử dụng thẻ của mình",
+   "sources": [
+    "Điều 29 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nhung_nhieu_phan_biet_doi_xu_khi_giai_quyet_thu_tuc",
+   "gloss": "nhũng nhiễu, gây phiền hà, phân biệt đối xử khi giải quyết thủ tục về căn cước",
+   "sources": [
+    "Điều 7 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lam_sai_lech_ho_so_cung_cap_sai_thong_tin",
+   "gloss": "làm sai lệch sổ sách, hồ sơ, thông tin; không cung cấp, cung cấp không đủ, không chính xác, trái quy định thông tin về căn cước",
+   "sources": [
+    "Điều 7 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "gay_can_tro_ha_tang_co_so_du_lieu",
+   "gloss": "sản xuất, đưa vào sử dụng công cụ hoặc hành vi gây cản trở, rối loạn hạ tầng cơ sở dữ liệu, hệ thống định danh",
+   "sources": [
+    "Điều 7 khoản 6"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "lam_gia_chiem_doat_thue_cam_co_the_can_cuoc",
+   "gloss": "làm giả, sửa chữa thẻ; chiếm đoạt, sử dụng trái phép thẻ người khác; thuê, cho thuê, cầm cố, hủy hoại thẻ; sử dụng thẻ giả",
+   "sources": [
+    "Điều 7 khoản 7"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "xu_ly_du_lieu_ca_nhan_trong_csdl",
+   "gloss": "truy nhập, thay đổi, xóa, hủy, phát tán, xử lý dữ liệu cá nhân trong cơ sở dữ liệu dân cư, căn cước, hệ thống định danh",
+   "sources": [
+    "Điều 7 khoản 8"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "khai_thac_mua_ban_thong_tin_csdl",
+   "gloss": "khai thác, chia sẻ, mua, bán, trao đổi, chiếm đoạt, sử dụng thông tin trong cơ sở dữ liệu dân cư, căn cước",
+   "sources": [
+    "Điều 7 khoản 9"
+   ],
+   "status": "proposed"
+  }
+ ],
+ "atoms": [
+  {
+   "id": "trai_quy_dinh_phap_luat",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "làm trái quy định của pháp luật (trái phép)",
+   "sources": [
+    "Điều 7 khoản 1",
+    "Điều 7 khoản 2",
+    "Điều 7 khoản 8",
+    "Điều 7 khoản 9"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "la_cong_dan_viet_nam",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người liên quan là công dân Việt Nam",
+   "sources": [
+    "Điều 19 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "do_tuoi",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "dưới 14 tuổi",
+     "source": "Điều 19 khoản 3"
+    },
+    {
+     "label": "từ đủ 14 tuổi trở lên",
+     "source": "Điều 19 khoản 2"
+    }
+   ],
+   "gloss": "độ tuổi của công dân",
+   "sources": [
+    "Điều 19"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_nhu_cau",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người đó (hoặc người đại diện) có nhu cầu",
+   "sources": [
+    "Điều 19 khoản 3"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "nguoi_co_tham_quyen_yeu_cau",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người có thẩm quyền yêu cầu theo quy định của pháp luật",
+   "sources": [
+    "Điều 5 khoản 3 điểm d"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "truong_hop_thu_hoi",
+   "kind": "situation",
+   "domain": [
+    {
+     "label": "công dân bị tước, được thôi, bị hủy quyết định nhập quốc tịch",
+     "source": "Điều 29 khoản 1 điểm a"
+    },
+    {
+     "label": "thẻ cấp sai quy định",
+     "source": "Điều 29 khoản 1 điểm b"
+    },
+    {
+     "label": "thẻ đã tẩy xóa, sửa chữa",
+     "source": "Điều 29 khoản 1 điểm c"
+    },
+    {
+     "label": "không thuộc trường hợp nào",
+     "note": "phần bù: không thuộc các nhãn trên"
+    }
+   ],
+   "gloss": "trường hợp thẻ căn cước bị thu hồi",
+   "sources": [
+    "Điều 29 khoản 1"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "dang_chap_hanh_bien_phap_tam_giu_tam_giam_an_phat_tu",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "đang chấp hành biện pháp giáo dưỡng, đưa vào cơ sở giáo dục, cai nghiện bắt buộc, hoặc bị tạm giữ, tạm giam, chấp hành án phạt tù",
+   "sources": [
+    "Điều 29 khoản 2"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "het_thoi_han_giu",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "đã hết thời hạn tạm giữ, tạm giam hoặc chấp hành xong án, biện pháp",
+   "sources": [
+    "Điều 29 khoản 4"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "la_co_quan_co_tham_quyen_thu_hoi_giu",
+   "kind": "situation",
+   "domain": "bool",
+   "gloss": "người thực hiện là cơ quan có thẩm quyền thu hồi, giữ theo Điều 29 khoản 5",
+   "sources": [
+    "Điều 29 khoản 5"
+   ],
+   "status": "proposed"
+  },
+  {
+   "id": "co_quan_giu_the_xem_xet_cho_phep",
+   "kind": "parameter",
+   "domain": "bool",
+   "gloss": "cơ quan giữ thẻ «xem xét cho phép» sử dụng thẻ (khái niệm mở: quyết định từng trường hợp)",
+   "sources": [
+    "Điều 29 khoản 3"
+   ],
+   "status": "proposed"
+  }
+ ]
+}

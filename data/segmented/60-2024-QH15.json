@@ -1,0 +1,7406 @@
+{
+ "tool": "segment.py 1.0",
+ "input": {
+  "path": "data/extracted/60-2024-QH15.txt",
+  "sha256": "c02b105ebca55ab7559a4a572bbf0862eafd74f6c651d77d2c321fc3a1cb25f7",
+  "lines": 1103
+ },
+ "line_class_runs": [
+  [
+   "preamble",
+   1,
+   4
+  ],
+  [
+   "blank",
+   5,
+   5
+  ],
+  [
+   "running_page",
+   6,
+   6
+  ],
+  [
+   "blank",
+   7,
+   7
+  ],
+  [
+   "preamble",
+   8,
+   9
+  ],
+  [
+   "blank",
+   10,
+   10
+  ],
+  [
+   "preamble",
+   11,
+   12
+  ],
+  [
+   "blank",
+   13,
+   13
+  ],
+  [
+   "preamble",
+   14,
+   15
+  ],
+  [
+   "blank",
+   16,
+   16
+  ],
+  [
+   "chapter_heading",
+   17,
+   18
+  ],
+  [
+   "blank",
+   19,
+   19
+  ],
+  [
+   "article_heading",
+   20,
+   20
+  ],
+  [
+   "body",
+   21,
+   24
+  ],
+  [
+   "article_heading",
+   25,
+   25
+  ],
+  [
+   "body",
+   26,
+   29
+  ],
+  [
+   "article_heading",
+   30,
+   30
+  ],
+  [
+   "body",
+   31,
+   40
+  ],
+  [
+   "running_page",
+   41,
+   41
+  ],
+  [
+   "blank",
+   42,
+   42
+  ],
+  [
+   "body",
+   43,
+   44
+  ],
+  [
+   "blank",
+   45,
+   45
+  ],
+  [
+   "body",
+   46,
+   48
+  ],
+  [
+   "blank",
+   49,
+   49
+  ],
+  [
+   "body",
+   50,
+   52
+  ],
+  [
+   "blank",
+   53,
+   53
+  ],
+  [
+   "body",
+   54,
+   56
+  ],
+  [
+   "blank",
+   57,
+   57
+  ],
+  [
+   "body",
+   58,
+   59
+  ],
+  [
+   "blank",
+   60,
+   60
+  ],
+  [
+   "body",
+   61,
+   62
+  ],
+  [
+   "blank",
+   63,
+   63
+  ],
+  [
+   "body",
+   64,
+   65
+  ],
+  [
+   "blank",
+   66,
+   66
+  ],
+  [
+   "body",
+   67,
+   68
+  ],
+  [
+   "blank",
+   69,
+   69
+  ],
+  [
+   "body",
+   70,
+   70
+  ],
+  [
+   "blank",
+   71,
+   71
+  ],
+  [
+   "body",
+   72,
+   73
+  ],
+  [
+   "blank",
+   74,
+   74
+  ],
+  [
+   "body",
+   75,
+   77
+  ],
+  [
+   "blank",
+   78,
+   78
+  ],
+  [
+   "body",
+   79,
+   80
+  ],
+  [
+   "blank",
+   81,
+   81
+  ],
+  [
+   "body",
+   82,
+   84
+  ],
+  [
+   "blank",
+   85,
+   85
+  ],
+  [
+   "body",
+   86,
+   88
+  ],
+  [
+   "running_page",
+   89,
+   89
+  ],
+  [
+   "blank",
+   90,
+   90
+  ],
+  [
+   "body",
+   91,
+   93
+  ],
+  [
+   "blank",
+   94,
+   94
+  ],
+  [
+   "article_heading",
+   95,
+   95
+  ],
+  [
+   "blank",
+   96,
+   96
+  ],
+  [
+   "body",
+   97,
+   101
+  ],
+  [
+   "blank",
+   102,
+   102
+  ],
+  [
+   "body",
+   103,
+   106
+  ],
+  [
+   "blank",
+   107,
+   107
+  ],
+  [
+   "article_heading",
+   108,
+   109
+  ],
+  [
+   "blank",
+   110,
+   110
+  ],
+  [
+   "body",
+   111,
+   113
+  ],
+  [
+   "blank",
+   114,
+   114
+  ],
+  [
+   "body",
+   115,
+   116
+  ],
+  [
+   "blank",
+   117,
+   117
+  ],
+  [
+   "body",
+   118,
+   119
+  ],
+  [
+   "blank",
+   120,
+   120
+  ],
+  [
+   "body",
+   121,
+   122
+  ],
+  [
+   "blank",
+   123,
+   123
+  ],
+  [
+   "body",
+   124,
+   126
+  ],
+  [
+   "blank",
+   127,
+   127
+  ],
+  [
+   "article_heading",
+   128,
+   128
+  ],
+  [
+   "blank",
+   129,
+   129
+  ],
+  [
+   "body",
+   130,
+   131
+  ],
+  [
+   "blank",
+   132,
+   132
+  ],
+  [
+   "body",
+   133,
+   135
+  ],
+  [
+   "running_page",
+   136,
+   136
+  ],
+  [
+   "blank",
+   137,
+   137
+  ],
+  [
+   "body",
+   138,
+   139
+  ],
+  [
+   "blank",
+   140,
+   140
+  ],
+  [
+   "body",
+   141,
+   143
+  ],
+  [
+   "blank",
+   144,
+   144
+  ],
+  [
+   "body",
+   145,
+   148
+  ],
+  [
+   "blank",
+   149,
+   149
+  ],
+  [
+   "body",
+   150,
+   154
+  ],
+  [
+   "blank",
+   155,
+   155
+  ],
+  [
+   "article_heading",
+   156,
+   156
+  ],
+  [
+   "blank",
+   157,
+   157
+  ],
+  [
+   "body",
+   158,
+   160
+  ],
+  [
+   "blank",
+   161,
+   161
+  ],
+  [
+   "body",
+   162,
+   166
+  ],
+  [
+   "blank",
+   167,
+   167
+  ],
+  [
+   "body",
+   168,
+   170
+  ],
+  [
+   "blank",
+   171,
+   171
+  ],
+  [
+   "article_heading",
+   172,
+   172
+  ],
+  [
+   "blank",
+   173,
+   173
+  ],
+  [
+   "body",
+   174,
+   174
+  ],
+  [
+   "blank",
+   175,
+   175
+  ],
+  [
+   "body",
+   176,
+   178
+  ],
+  [
+   "blank",
+   179,
+   179
+  ],
+  [
+   "body",
+   180,
+   182
+  ],
+  [
+   "running_page",
+   183,
+   183
+  ],
+  [
+   "blank",
+   184,
+   184
+  ],
+  [
+   "body",
+   185,
+   186
+  ],
+  [
+   "blank",
+   187,
+   187
+  ],
+  [
+   "body",
+   188,
+   190
+  ],
+  [
+   "blank",
+   191,
+   191
+  ],
+  [
+   "body",
+   192,
+   193
+  ],
+  [
+   "blank",
+   194,
+   194
+  ],
+  [
+   "body",
+   195,
+   195
+  ],
+  [
+   "blank",
+   196,
+   196
+  ],
+  [
+   "body",
+   197,
+   197
+  ],
+  [
+   "blank",
+   198,
+   198
+  ],
+  [
+   "body",
+   199,
+   199
+  ],
+  [
+   "blank",
+   200,
+   200
+  ],
+  [
+   "body",
+   201,
+   202
+  ],
+  [
+   "blank",
+   203,
+   203
+  ],
+  [
+   "body",
+   204,
+   205
+  ],
+  [
+   "blank",
+   206,
+   206
+  ],
+  [
+   "body",
+   207,
+   209
+  ],
+  [
+   "blank",
+   210,
+   210
+  ],
+  [
+   "body",
+   211,
+   213
+  ],
+  [
+   "blank",
+   214,
+   214
+  ],
+  [
+   "body",
+   215,
+   216
+  ],
+  [
+   "blank",
+   217,
+   217
+  ],
+  [
+   "article_heading",
+   218,
+   219
+  ],
+  [
+   "blank",
+   220,
+   220
+  ],
+  [
+   "body",
+   221,
+   223
+  ],
+  [
+   "blank",
+   224,
+   224
+  ],
+  [
+   "body",
+   225,
+   226
+  ],
+  [
+   "blank",
+   227,
+   227
+  ],
+  [
+   "article_heading",
+   228,
+   228
+  ],
+  [
+   "blank",
+   229,
+   229
+  ],
+  [
+   "body",
+   230,
+   231
+  ],
+  [
+   "running_page",
+   232,
+   232
+  ],
+  [
+   "blank",
+   233,
+   233
+  ],
+  [
+   "body",
+   234,
+   235
+  ],
+  [
+   "blank",
+   236,
+   236
+  ],
+  [
+   "body",
+   237,
+   239
+  ],
+  [
+   "blank",
+   240,
+   240
+  ],
+  [
+   "body",
+   241,
+   243
+  ],
+  [
+   "blank",
+   244,
+   244
+  ],
+  [
+   "body",
+   245,
+   246
+  ],
+  [
+   "blank",
+   247,
+   247
+  ],
+  [
+   "chapter_heading",
+   248,
+   249
+  ],
+  [
+   "blank",
+   250,
+   250
+  ],
+  [
+   "chapter_heading",
+   251,
+   251
+  ],
+  [
+   "blank",
+   252,
+   252
+  ],
+  [
+   "article_heading",
+   253,
+   253
+  ],
+  [
+   "body",
+   254,
+   255
+  ],
+  [
+   "blank",
+   256,
+   256
+  ],
+  [
+   "body",
+   257,
+   258
+  ],
+  [
+   "blank",
+   259,
+   259
+  ],
+  [
+   "body",
+   260,
+   261
+  ],
+  [
+   "blank",
+   262,
+   262
+  ],
+  [
+   "body",
+   263,
+   265
+  ],
+  [
+   "blank",
+   266,
+   266
+  ],
+  [
+   "body",
+   267,
+   267
+  ],
+  [
+   "blank",
+   268,
+   268
+  ],
+  [
+   "body",
+   269,
+   271
+  ],
+  [
+   "blank",
+   272,
+   272
+  ],
+  [
+   "body",
+   273,
+   275
+  ],
+  [
+   "running_page",
+   276,
+   276
+  ],
+  [
+   "blank",
+   277,
+   277
+  ],
+  [
+   "body",
+   278,
+   282
+  ],
+  [
+   "blank",
+   283,
+   283
+  ],
+  [
+   "body",
+   284,
+   285
+  ],
+  [
+   "blank",
+   286,
+   286
+  ],
+  [
+   "body",
+   287,
+   288
+  ],
+  [
+   "blank",
+   289,
+   289
+  ],
+  [
+   "body",
+   290,
+   291
+  ],
+  [
+   "blank",
+   292,
+   292
+  ],
+  [
+   "body",
+   293,
+   294
+  ],
+  [
+   "blank",
+   295,
+   295
+  ],
+  [
+   "body",
+   296,
+   298
+  ],
+  [
+   "blank",
+   299,
+   299
+  ],
+  [
+   "body",
+   300,
+   302
+  ],
+  [
+   "blank",
+   303,
+   303
+  ],
+  [
+   "article_heading",
+   304,
+   304
+  ],
+  [
+   "blank",
+   305,
+   305
+  ],
+  [
+   "body",
+   306,
+   307
+  ],
+  [
+   "blank",
+   308,
+   308
+  ],
+  [
+   "body",
+   309,
+   309
+  ],
+  [
+   "blank",
+   310,
+   310
+  ],
+  [
+   "body",
+   311,
+   313
+  ],
+  [
+   "blank",
+   314,
+   314
+  ],
+  [
+   "body",
+   315,
+   318
+  ],
+  [
+   "blank",
+   319,
+   319
+  ],
+  [
+   "article_heading",
+   320,
+   320
+  ],
+  [
+   "blank",
+   321,
+   321
+  ],
+  [
+   "body",
+   322,
+   323
+  ],
+  [
+   "running_page",
+   324,
+   324
+  ],
+  [
+   "blank",
+   325,
+   325
+  ],
+  [
+   "body",
+   326,
+   327
+  ],
+  [
+   "blank",
+   328,
+   328
+  ],
+  [
+   "body",
+   329,
+   330
+  ],
+  [
+   "blank",
+   331,
+   331
+  ],
+  [
+   "body",
+   332,
+   333
+  ],
+  [
+   "blank",
+   334,
+   334
+  ],
+  [
+   "body",
+   335,
+   337
+  ],
+  [
+   "blank",
+   338,
+   338
+  ],
+  [
+   "body",
+   339,
+   339
+  ],
+  [
+   "blank",
+   340,
+   340
+  ],
+  [
+   "article_heading",
+   341,
+   341
+  ],
+  [
+   "blank",
+   342,
+   342
+  ],
+  [
+   "body",
+   343,
+   343
+  ],
+  [
+   "blank",
+   344,
+   344
+  ],
+  [
+   "body",
+   345,
+   348
+  ],
+  [
+   "blank",
+   349,
+   349
+  ],
+  [
+   "body",
+   350,
+   351
+  ],
+  [
+   "blank",
+   352,
+   352
+  ],
+  [
+   "body",
+   353,
+   358
+  ],
+  [
+   "blank",
+   359,
+   359
+  ],
+  [
+   "body",
+   360,
+   363
+  ],
+  [
+   "blank",
+   364,
+   364
+  ],
+  [
+   "body",
+   365,
+   365
+  ],
+  [
+   "blank",
+   366,
+   366
+  ],
+  [
+   "article_heading",
+   367,
+   367
+  ],
+  [
+   "blank",
+   368,
+   368
+  ],
+  [
+   "body",
+   369,
+   372
+  ],
+  [
+   "running_page",
+   373,
+   373
+  ],
+  [
+   "blank",
+   374,
+   374
+  ],
+  [
+   "body",
+   375,
+   376
+  ],
+  [
+   "blank",
+   377,
+   377
+  ],
+  [
+   "body",
+   378,
+   380
+  ],
+  [
+   "blank",
+   381,
+   381
+  ],
+  [
+   "body",
+   382,
+   384
+  ],
+  [
+   "blank",
+   385,
+   385
+  ],
+  [
+   "body",
+   386,
+   386
+  ],
+  [
+   "blank",
+   387,
+   387
+  ],
+  [
+   "article_heading",
+   388,
+   388
+  ],
+  [
+   "blank",
+   389,
+   389
+  ],
+  [
+   "body",
+   390,
+   391
+  ],
+  [
+   "blank",
+   392,
+   392
+  ],
+  [
+   "body",
+   393,
+   395
+  ],
+  [
+   "blank",
+   396,
+   396
+  ],
+  [
+   "body",
+   397,
+   397
+  ],
+  [
+   "blank",
+   398,
+   398
+  ],
+  [
+   "article_heading",
+   399,
+   399
+  ],
+  [
+   "blank",
+   400,
+   400
+  ],
+  [
+   "body",
+   401,
+   403
+  ],
+  [
+   "blank",
+   404,
+   404
+  ],
+  [
+   "body",
+   405,
+   409
+  ],
+  [
+   "blank",
+   410,
+   410
+  ],
+  [
+   "body",
+   411,
+   415
+  ],
+  [
+   "blank",
+   416,
+   416
+  ],
+  [
+   "body",
+   417,
+   419
+  ],
+  [
+   "running_page",
+   420,
+   420
+  ],
+  [
+   "blank",
+   421,
+   421
+  ],
+  [
+   "article_heading",
+   422,
+   422
+  ],
+  [
+   "blank",
+   423,
+   423
+  ],
+  [
+   "body",
+   424,
+   425
+  ],
+  [
+   "blank",
+   426,
+   426
+  ],
+  [
+   "body",
+   427,
+   429
+  ],
+  [
+   "blank",
+   430,
+   430
+  ],
+  [
+   "body",
+   431,
+   431
+  ],
+  [
+   "blank",
+   432,
+   432
+  ],
+  [
+   "body",
+   433,
+   434
+  ],
+  [
+   "blank",
+   435,
+   435
+  ],
+  [
+   "body",
+   436,
+   436
+  ],
+  [
+   "blank",
+   437,
+   437
+  ],
+  [
+   "body",
+   438,
+   438
+  ],
+  [
+   "blank",
+   439,
+   439
+  ],
+  [
+   "body",
+   440,
+   440
+  ],
+  [
+   "blank",
+   441,
+   441
+  ],
+  [
+   "body",
+   442,
+   442
+  ],
+  [
+   "blank",
+   443,
+   443
+  ],
+  [
+   "body",
+   444,
+   445
+  ],
+  [
+   "blank",
+   446,
+   446
+  ],
+  [
+   "body",
+   447,
+   448
+  ],
+  [
+   "blank",
+   449,
+   449
+  ],
+  [
+   "body",
+   450,
+   451
+  ],
+  [
+   "blank",
+   452,
+   452
+  ],
+  [
+   "body",
+   453,
+   453
+  ],
+  [
+   "blank",
+   454,
+   454
+  ],
+  [
+   "article_heading",
+   455,
+   455
+  ],
+  [
+   "blank",
+   456,
+   456
+  ],
+  [
+   "body",
+   457,
+   459
+  ],
+  [
+   "blank",
+   460,
+   460
+  ],
+  [
+   "body",
+   461,
+   462
+  ],
+  [
+   "blank",
+   463,
+   463
+  ],
+  [
+   "body",
+   464,
+   466
+  ],
+  [
+   "blank",
+   467,
+   467
+  ],
+  [
+   "article_heading",
+   468,
+   468
+  ],
+  [
+   "blank",
+   469,
+   469
+  ],
+  [
+   "body",
+   470,
+   471
+  ],
+  [
+   "running_page",
+   472,
+   472
+  ],
+  [
+   "blank",
+   473,
+   473
+  ],
+  [
+   "body",
+   474,
+   476
+  ],
+  [
+   "blank",
+   477,
+   477
+  ],
+  [
+   "body",
+   478,
+   482
+  ],
+  [
+   "blank",
+   483,
+   483
+  ],
+  [
+   "body",
+   484,
+   484
+  ],
+  [
+   "blank",
+   485,
+   485
+  ],
+  [
+   "article_heading",
+   486,
+   486
+  ],
+  [
+   "blank",
+   487,
+   487
+  ],
+  [
+   "body",
+   488,
+   489
+  ],
+  [
+   "blank",
+   490,
+   490
+  ],
+  [
+   "body",
+   491,
+   493
+  ],
+  [
+   "blank",
+   494,
+   494
+  ],
+  [
+   "body",
+   495,
+   497
+  ],
+  [
+   "blank",
+   498,
+   498
+  ],
+  [
+   "body",
+   499,
+   502
+  ],
+  [
+   "blank",
+   503,
+   503
+  ],
+  [
+   "body",
+   504,
+   504
+  ],
+  [
+   "blank",
+   505,
+   505
+  ],
+  [
+   "article_heading",
+   506,
+   506
+  ],
+  [
+   "blank",
+   507,
+   507
+  ],
+  [
+   "body",
+   508,
+   509
+  ],
+  [
+   "blank",
+   510,
+   510
+  ],
+  [
+   "body",
+   511,
+   512
+  ],
+  [
+   "blank",
+   513,
+   513
+  ],
+  [
+   "body",
+   514,
+   514
+  ],
+  [
+   "blank",
+   515,
+   515
+  ],
+  [
+   "body",
+   516,
+   518
+  ],
+  [
+   "blank",
+   519,
+   519
+  ],
+  [
+   "body",
+   520,
+   520
+  ],
+  [
+   "running_page",
+   521,
+   521
+  ],
+  [
+   "blank",
+   522,
+   522
+  ],
+  [
+   "body",
+   523,
+   524
+  ],
+  [
+   "blank",
+   525,
+   525
+  ],
+  [
+   "body",
+   526,
+   526
+  ],
+  [
+   "blank",
+   527,
+   527
+  ],
+  [
+   "body",
+   528,
+   528
+  ],
+  [
+   "blank",
+   529,
+   529
+  ],
+  [
+   "body",
+   530,
+   530
+  ],
+  [
+   "blank",
+   531,
+   531
+  ],
+  [
+   "article_heading",
+   532,
+   532
+  ],
+  [
+   "blank",
+   533,
+   533
+  ],
+  [
+   "body",
+   534,
+   536
+  ],
+  [
+   "blank",
+   537,
+   537
+  ],
+  [
+   "body",
+   538,
+   538
+  ],
+  [
+   "blank",
+   539,
+   539
+  ],
+  [
+   "body",
+   540,
+   541
+  ],
+  [
+   "blank",
+   542,
+   542
+  ],
+  [
+   "body",
+   543,
+   544
+  ],
+  [
+   "blank",
+   545,
+   545
+  ],
+  [
+   "body",
+   546,
+   547
+  ],
+  [
+   "blank",
+   548,
+   548
+  ],
+  [
+   "body",
+   549,
+   553
+  ],
+  [
+   "blank",
+   554,
+   554
+  ],
+  [
+   "body",
+   555,
+   555
+  ],
+  [
+   "blank",
+   556,
+   556
+  ],
+  [
+   "article_heading",
+   557,
+   558
+  ],
+  [
+   "blank",
+   559,
+   559
+  ],
+  [
+   "body",
+   560,
+   564
+  ],
+  [
+   "blank",
+   565,
+   565
+  ],
+  [
+   "body",
+   566,
+   569
+  ],
+  [
+   "running_page",
+   570,
+   570
+  ],
+  [
+   "blank",
+   571,
+   571
+  ],
+  [
+   "body",
+   572,
+   575
+  ],
+  [
+   "blank",
+   576,
+   576
+  ],
+  [
+   "body",
+   577,
+   579
+  ],
+  [
+   "blank",
+   580,
+   580
+  ],
+  [
+   "article_heading",
+   581,
+   581
+  ],
+  [
+   "blank",
+   582,
+   582
+  ],
+  [
+   "body",
+   583,
+   584
+  ],
+  [
+   "blank",
+   585,
+   585
+  ],
+  [
+   "body",
+   586,
+   587
+  ],
+  [
+   "blank",
+   588,
+   588
+  ],
+  [
+   "body",
+   589,
+   592
+  ],
+  [
+   "blank",
+   593,
+   593
+  ],
+  [
+   "body",
+   594,
+   598
+  ],
+  [
+   "blank",
+   599,
+   599
+  ],
+  [
+   "body",
+   600,
+   600
+  ],
+  [
+   "blank",
+   601,
+   601
+  ],
+  [
+   "article_heading",
+   602,
+   602
+  ],
+  [
+   "blank",
+   603,
+   603
+  ],
+  [
+   "body",
+   604,
+   607
+  ],
+  [
+   "blank",
+   608,
+   608
+  ],
+  [
+   "body",
+   609,
+   612
+  ],
+  [
+   "blank",
+   613,
+   613
+  ],
+  [
+   "body",
+   614,
+   616
+  ],
+  [
+   "blank",
+   617,
+   617
+  ],
+  [
+   "body",
+   618,
+   618
+  ],
+  [
+   "running_page",
+   619,
+   619
+  ],
+  [
+   "blank",
+   620,
+   620
+  ],
+  [
+   "article_heading",
+   621,
+   621
+  ],
+  [
+   "blank",
+   622,
+   622
+  ],
+  [
+   "body",
+   623,
+   624
+  ],
+  [
+   "blank",
+   625,
+   625
+  ],
+  [
+   "body",
+   626,
+   626
+  ],
+  [
+   "blank",
+   627,
+   627
+  ],
+  [
+   "body",
+   628,
+   628
+  ],
+  [
+   "blank",
+   629,
+   629
+  ],
+  [
+   "body",
+   630,
+   630
+  ],
+  [
+   "blank",
+   631,
+   631
+  ],
+  [
+   "body",
+   632,
+   632
+  ],
+  [
+   "blank",
+   633,
+   633
+  ],
+  [
+   "body",
+   634,
+   634
+  ],
+  [
+   "blank",
+   635,
+   635
+  ],
+  [
+   "body",
+   636,
+   638
+  ],
+  [
+   "blank",
+   639,
+   639
+  ],
+  [
+   "body",
+   640,
+   641
+  ],
+  [
+   "blank",
+   642,
+   642
+  ],
+  [
+   "body",
+   643,
+   643
+  ],
+  [
+   "blank",
+   644,
+   644
+  ],
+  [
+   "article_heading",
+   645,
+   645
+  ],
+  [
+   "blank",
+   646,
+   646
+  ],
+  [
+   "body",
+   647,
+   649
+  ],
+  [
+   "blank",
+   650,
+   650
+  ],
+  [
+   "body",
+   651,
+   653
+  ],
+  [
+   "blank",
+   654,
+   654
+  ],
+  [
+   "body",
+   655,
+   657
+  ],
+  [
+   "blank",
+   658,
+   658
+  ],
+  [
+   "body",
+   659,
+   661
+  ],
+  [
+   "blank",
+   662,
+   662
+  ],
+  [
+   "article_heading",
+   663,
+   663
+  ],
+  [
+   "blank",
+   664,
+   664
+  ],
+  [
+   "body",
+   665,
+   667
+  ],
+  [
+   "running_page",
+   668,
+   668
+  ],
+  [
+   "blank",
+   669,
+   669
+  ],
+  [
+   "body",
+   670,
+   671
+  ],
+  [
+   "blank",
+   672,
+   672
+  ],
+  [
+   "body",
+   673,
+   673
+  ],
+  [
+   "blank",
+   674,
+   674
+  ],
+  [
+   "body",
+   675,
+   676
+  ],
+  [
+   "blank",
+   677,
+   677
+  ],
+  [
+   "body",
+   678,
+   678
+  ],
+  [
+   "blank",
+   679,
+   679
+  ],
+  [
+   "body",
+   680,
+   680
+  ],
+  [
+   "blank",
+   681,
+   681
+  ],
+  [
+   "body",
+   682,
+   682
+  ],
+  [
+   "blank",
+   683,
+   683
+  ],
+  [
+   "body",
+   684,
+   685
+  ],
+  [
+   "blank",
+   686,
+   686
+  ],
+  [
+   "body",
+   687,
+   688
+  ],
+  [
+   "blank",
+   689,
+   689
+  ],
+  [
+   "body",
+   690,
+   692
+  ],
+  [
+   "blank",
+   693,
+   693
+  ],
+  [
+   "chapter_heading",
+   694,
+   695
+  ],
+  [
+   "blank",
+   696,
+   696
+  ],
+  [
+   "chapter_heading",
+   697,
+   697
+  ],
+  [
+   "blank",
+   698,
+   698
+  ],
+  [
+   "section_heading",
+   699,
+   700
+  ],
+  [
+   "blank",
+   701,
+   701
+  ],
+  [
+   "article_heading",
+   702,
+   702
+  ],
+  [
+   "blank",
+   703,
+   703
+  ],
+  [
+   "body",
+   704,
+   705
+  ],
+  [
+   "blank",
+   706,
+   706
+  ],
+  [
+   "body",
+   707,
+   709
+  ],
+  [
+   "blank",
+   710,
+   710
+  ],
+  [
+   "body",
+   711,
+   713
+  ],
+  [
+   "blank",
+   714,
+   714
+  ],
+  [
+   "body",
+   715,
+   716
+  ],
+  [
+   "running_page",
+   717,
+   717
+  ],
+  [
+   "blank",
+   718,
+   718
+  ],
+  [
+   "body",
+   719,
+   723
+  ],
+  [
+   "blank",
+   724,
+   724
+  ],
+  [
+   "body",
+   725,
+   726
+  ],
+  [
+   "blank",
+   727,
+   727
+  ],
+  [
+   "body",
+   728,
+   730
+  ],
+  [
+   "blank",
+   731,
+   731
+  ],
+  [
+   "body",
+   732,
+   732
+  ],
+  [
+   "blank",
+   733,
+   733
+  ],
+  [
+   "article_heading",
+   734,
+   734
+  ],
+  [
+   "blank",
+   735,
+   735
+  ],
+  [
+   "body",
+   736,
+   738
+  ],
+  [
+   "blank",
+   739,
+   739
+  ],
+  [
+   "body",
+   740,
+   743
+  ],
+  [
+   "blank",
+   744,
+   744
+  ],
+  [
+   "body",
+   745,
+   749
+  ],
+  [
+   "blank",
+   750,
+   750
+  ],
+  [
+   "body",
+   751,
+   753
+  ],
+  [
+   "blank",
+   754,
+   754
+  ],
+  [
+   "body",
+   755,
+   755
+  ],
+  [
+   "blank",
+   756,
+   756
+  ],
+  [
+   "body",
+   757,
+   762
+  ],
+  [
+   "running_page",
+   763,
+   763
+  ],
+  [
+   "blank",
+   764,
+   764
+  ],
+  [
+   "body",
+   765,
+   765
+  ],
+  [
+   "blank",
+   766,
+   766
+  ],
+  [
+   "body",
+   767,
+   767
+  ],
+  [
+   "blank",
+   768,
+   768
+  ],
+  [
+   "article_heading",
+   769,
+   770
+  ],
+  [
+   "blank",
+   771,
+   771
+  ],
+  [
+   "body",
+   772,
+   775
+  ],
+  [
+   "blank",
+   776,
+   776
+  ],
+  [
+   "body",
+   777,
+   778
+  ],
+  [
+   "blank",
+   779,
+   779
+  ],
+  [
+   "body",
+   780,
+   781
+  ],
+  [
+   "blank",
+   782,
+   782
+  ],
+  [
+   "body",
+   783,
+   784
+  ],
+  [
+   "blank",
+   785,
+   785
+  ],
+  [
+   "section_heading",
+   786,
+   787
+  ],
+  [
+   "blank",
+   788,
+   788
+  ],
+  [
+   "article_heading",
+   789,
+   789
+  ],
+  [
+   "blank",
+   790,
+   790
+  ],
+  [
+   "body",
+   791,
+   792
+  ],
+  [
+   "blank",
+   793,
+   793
+  ],
+  [
+   "body",
+   794,
+   795
+  ],
+  [
+   "blank",
+   796,
+   796
+  ],
+  [
+   "body",
+   797,
+   798
+  ],
+  [
+   "blank",
+   799,
+   799
+  ],
+  [
+   "body",
+   800,
+   801
+  ],
+  [
+   "blank",
+   802,
+   802
+  ],
+  [
+   "body",
+   803,
+   804
+  ],
+  [
+   "blank",
+   805,
+   805
+  ],
+  [
+   "body",
+   806,
+   808
+  ],
+  [
+   "blank",
+   809,
+   809
+  ],
+  [
+   "body",
+   810,
+   810
+  ],
+  [
+   "running_page",
+   811,
+   811
+  ],
+  [
+   "blank",
+   812,
+   812
+  ],
+  [
+   "article_heading",
+   813,
+   814
+  ],
+  [
+   "blank",
+   815,
+   815
+  ],
+  [
+   "body",
+   816,
+   817
+  ],
+  [
+   "blank",
+   818,
+   818
+  ],
+  [
+   "body",
+   819,
+   819
+  ],
+  [
+   "blank",
+   820,
+   820
+  ],
+  [
+   "body",
+   821,
+   821
+  ],
+  [
+   "blank",
+   822,
+   822
+  ],
+  [
+   "body",
+   823,
+   825
+  ],
+  [
+   "blank",
+   826,
+   826
+  ],
+  [
+   "body",
+   827,
+   828
+  ],
+  [
+   "blank",
+   829,
+   829
+  ],
+  [
+   "body",
+   830,
+   830
+  ],
+  [
+   "blank",
+   831,
+   831
+  ],
+  [
+   "body",
+   832,
+   833
+  ],
+  [
+   "blank",
+   834,
+   834
+  ],
+  [
+   "body",
+   835,
+   835
+  ],
+  [
+   "blank",
+   836,
+   836
+  ],
+  [
+   "body",
+   837,
+   837
+  ],
+  [
+   "blank",
+   838,
+   838
+  ],
+  [
+   "body",
+   839,
+   839
+  ],
+  [
+   "blank",
+   840,
+   840
+  ],
+  [
+   "body",
+   841,
+   841
+  ],
+  [
+   "blank",
+   842,
+   842
+  ],
+  [
+   "body",
+   843,
+   848
+  ],
+  [
+   "blank",
+   849,
+   849
+  ],
+  [
+   "body",
+   850,
+   852
+  ],
+  [
+   "blank",
+   853,
+   853
+  ],
+  [
+   "article_heading",
+   854,
+   854
+  ],
+  [
+   "blank",
+   855,
+   855
+  ],
+  [
+   "body",
+   856,
+   859
+  ],
+  [
+   "running_page",
+   860,
+   860
+  ],
+  [
+   "blank",
+   861,
+   861
+  ],
+  [
+   "body",
+   862,
+   865
+  ],
+  [
+   "blank",
+   866,
+   866
+  ],
+  [
+   "body",
+   867,
+   868
+  ],
+  [
+   "blank",
+   869,
+   869
+  ],
+  [
+   "body",
+   870,
+   871
+  ],
+  [
+   "blank",
+   872,
+   872
+  ],
+  [
+   "body",
+   873,
+   875
+  ],
+  [
+   "blank",
+   876,
+   876
+  ],
+  [
+   "body",
+   877,
+   878
+  ],
+  [
+   "blank",
+   879,
+   879
+  ],
+  [
+   "body",
+   880,
+   884
+  ],
+  [
+   "blank",
+   885,
+   885
+  ],
+  [
+   "body",
+   886,
+   886
+  ],
+  [
+   "blank",
+   887,
+   887
+  ],
+  [
+   "body",
+   888,
+   889
+  ],
+  [
+   "blank",
+   890,
+   890
+  ],
+  [
+   "body",
+   891,
+   892
+  ],
+  [
+   "blank",
+   893,
+   893
+  ],
+  [
+   "body",
+   894,
+   894
+  ],
+  [
+   "blank",
+   895,
+   895
+  ],
+  [
+   "body",
+   896,
+   896
+  ],
+  [
+   "blank",
+   897,
+   897
+  ],
+  [
+   "body",
+   898,
+   898
+  ],
+  [
+   "blank",
+   899,
+   899
+  ],
+  [
+   "body",
+   900,
+   900
+  ],
+  [
+   "blank",
+   901,
+   901
+  ],
+  [
+   "body",
+   902,
+   902
+  ],
+  [
+   "blank",
+   903,
+   903
+  ],
+  [
+   "article_heading",
+   904,
+   904
+  ],
+  [
+   "blank",
+   905,
+   905
+  ],
+  [
+   "body",
+   906,
+   909
+  ],
+  [
+   "running_page",
+   910,
+   910
+  ],
+  [
+   "blank",
+   911,
+   911
+  ],
+  [
+   "body",
+   912,
+   913
+  ],
+  [
+   "blank",
+   914,
+   914
+  ],
+  [
+   "body",
+   915,
+   917
+  ],
+  [
+   "blank",
+   918,
+   918
+  ],
+  [
+   "body",
+   919,
+   921
+  ],
+  [
+   "blank",
+   922,
+   922
+  ],
+  [
+   "body",
+   923,
+   923
+  ],
+  [
+   "blank",
+   924,
+   924
+  ],
+  [
+   "article_heading",
+   925,
+   925
+  ],
+  [
+   "blank",
+   926,
+   926
+  ],
+  [
+   "body",
+   927,
+   929
+  ],
+  [
+   "blank",
+   930,
+   930
+  ],
+  [
+   "body",
+   931,
+   932
+  ],
+  [
+   "blank",
+   933,
+   933
+  ],
+  [
+   "body",
+   934,
+   934
+  ],
+  [
+   "blank",
+   935,
+   935
+  ],
+  [
+   "article_heading",
+   936,
+   937
+  ],
+  [
+   "blank",
+   938,
+   938
+  ],
+  [
+   "body",
+   939,
+   941
+  ],
+  [
+   "blank",
+   942,
+   942
+  ],
+  [
+   "body",
+   943,
+   944
+  ],
+  [
+   "blank",
+   945,
+   945
+  ],
+  [
+   "body",
+   946,
+   949
+  ],
+  [
+   "blank",
+   950,
+   950
+  ],
+  [
+   "chapter_heading",
+   951,
+   952
+  ],
+  [
+   "blank",
+   953,
+   953
+  ],
+  [
+   "article_heading",
+   954,
+   954
+  ],
+  [
+   "blank",
+   955,
+   955
+  ],
+  [
+   "body",
+   956,
+   958
+  ],
+  [
+   "running_page",
+   959,
+   959
+  ],
+  [
+   "blank",
+   960,
+   960
+  ],
+  [
+   "body",
+   961,
+   963
+  ],
+  [
+   "blank",
+   964,
+   964
+  ],
+  [
+   "body",
+   965,
+   967
+  ],
+  [
+   "blank",
+   968,
+   968
+  ],
+  [
+   "body",
+   969,
+   972
+  ],
+  [
+   "blank",
+   973,
+   973
+  ],
+  [
+   "body",
+   974,
+   974
+  ],
+  [
+   "blank",
+   975,
+   975
+  ],
+  [
+   "article_heading",
+   976,
+   976
+  ],
+  [
+   "blank",
+   977,
+   977
+  ],
+  [
+   "body",
+   978,
+   981
+  ],
+  [
+   "blank",
+   982,
+   982
+  ],
+  [
+   "body",
+   983,
+   985
+  ],
+  [
+   "blank",
+   986,
+   986
+  ],
+  [
+   "body",
+   987,
+   987
+  ],
+  [
+   "blank",
+   988,
+   988
+  ],
+  [
+   "article_heading",
+   989,
+   989
+  ],
+  [
+   "blank",
+   990,
+   990
+  ],
+  [
+   "body",
+   991,
+   994
+  ],
+  [
+   "blank",
+   995,
+   995
+  ],
+  [
+   "body",
+   996,
+   999
+  ],
+  [
+   "blank",
+   1000,
+   1000
+  ],
+  [
+   "body",
+   1001,
+   1003
+  ],
+  [
+   "blank",
+   1004,
+   1004
+  ],
+  [
+   "body",
+   1005,
+   1005
+  ],
+  [
+   "running_page",
+   1006,
+   1006
+  ],
+  [
+   "blank",
+   1007,
+   1007
+  ],
+  [
+   "article_heading",
+   1008,
+   1008
+  ],
+  [
+   "blank",
+   1009,
+   1009
+  ],
+  [
+   "body",
+   1010,
+   1013
+  ],
+  [
+   "blank",
+   1014,
+   1014
+  ],
+  [
+   "body",
+   1015,
+   1017
+  ],
+  [
+   "blank",
+   1018,
+   1018
+  ],
+  [
+   "body",
+   1019,
+   1019
+  ],
+  [
+   "blank",
+   1020,
+   1020
+  ],
+  [
+   "body",
+   1021,
+   1021
+  ],
+  [
+   "blank",
+   1022,
+   1022
+  ],
+  [
+   "body",
+   1023,
+   1024
+  ],
+  [
+   "blank",
+   1025,
+   1025
+  ],
+  [
+   "body",
+   1026,
+   1026
+  ],
+  [
+   "blank",
+   1027,
+   1027
+  ],
+  [
+   "body",
+   1028,
+   1028
+  ],
+  [
+   "blank",
+   1029,
+   1029
+  ],
+  [
+   "article_heading",
+   1030,
+   1031
+  ],
+  [
+   "blank",
+   1032,
+   1032
+  ],
+  [
+   "body",
+   1033,
+   1034
+  ],
+  [
+   "blank",
+   1035,
+   1035
+  ],
+  [
+   "body",
+   1036,
+   1036
+  ],
+  [
+   "blank",
+   1037,
+   1037
+  ],
+  [
+   "body",
+   1038,
+   1040
+  ],
+  [
+   "blank",
+   1041,
+   1041
+  ],
+  [
+   "body",
+   1042,
+   1043
+  ],
+  [
+   "blank",
+   1044,
+   1044
+  ],
+  [
+   "body",
+   1045,
+   1045
+  ],
+  [
+   "blank",
+   1046,
+   1046
+  ],
+  [
+   "chapter_heading",
+   1047,
+   1048
+  ],
+  [
+   "blank",
+   1049,
+   1049
+  ],
+  [
+   "article_heading",
+   1050,
+   1050
+  ],
+  [
+   "blank",
+   1051,
+   1051
+  ],
+  [
+   "body",
+   1052,
+   1056
+  ],
+  [
+   "running_page",
+   1057,
+   1057
+  ],
+  [
+   "blank",
+   1058,
+   1058
+  ],
+  [
+   "body",
+   1059,
+   1059
+  ],
+  [
+   "blank",
+   1060,
+   1060
+  ],
+  [
+   "body",
+   1061,
+   1062
+  ],
+  [
+   "blank",
+   1063,
+   1063
+  ],
+  [
+   "body",
+   1064,
+   1064
+  ],
+  [
+   "blank",
+   1065,
+   1065
+  ],
+  [
+   "body",
+   1066,
+   1067
+  ],
+  [
+   "blank",
+   1068,
+   1068
+  ],
+  [
+   "body",
+   1069,
+   1070
+  ],
+  [
+   "blank",
+   1071,
+   1071
+  ],
+  [
+   "body",
+   1072,
+   1072
+  ],
+  [
+   "blank",
+   1073,
+   1073
+  ],
+  [
+   "body",
+   1074,
+   1077
+  ],
+  [
+   "blank",
+   1078,
+   1078
+  ],
+  [
+   "body",
+   1079,
+   1079
+  ],
+  [
+   "blank",
+   1080,
+   1080
+  ],
+  [
+   "article_heading",
+   1081,
+   1081
+  ],
+  [
+   "blank",
+   1082,
+   1082
+  ],
+  [
+   "body",
+   1083,
+   1083
+  ],
+  [
+   "blank",
+   1084,
+   1084
+  ],
+  [
+   "article_heading",
+   1085,
+   1085
+  ],
+  [
+   "blank",
+   1086,
+   1086
+  ],
+  [
+   "body",
+   1087,
+   1091
+  ],
+  [
+   "blank",
+   1092,
+   1092
+  ],
+  [
+   "body",
+   1093,
+   1095
+  ],
+  [
+   "blank",
+   1096,
+   1096
+  ],
+  [
+   "signature",
+   1097,
+   1098
+  ],
+  [
+   "blank",
+   1099,
+   1099
+  ],
+  [
+   "signature",
+   1100,
+   1100
+  ],
+  [
+   "blank",
+   1101,
+   1101
+  ],
+  [
+   "signature",
+   1102,
+   1102
+  ],
+  [
+   "blank",
+   1103,
+   1103
+  ]
+ ],
+ "stray_paragraphs": 11,
+ "chapters": [
+  {
+   "id": "I",
+   "number": 1,
+   "heading_lines": [
+    17,
+    18
+   ],
+   "title": "QUY ĐỊNH CHUNG",
+   "articles": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "II",
+   "number": 2,
+   "heading_lines": [
+    248,
+    249,
+    251
+   ],
+   "title": "XÂY DỰNG, PHÁT TRIỂN, BẢO VỆ, QUẢN TRỊ, XỬ LÝ, SỬ DỤNG DỮ LIỆU; QUỸ PHÁT TRIỂN DỮ LIỆU QUỐC GIA",
+   "articles": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "id": "III",
+   "number": 3,
+   "heading_lines": [
+    694,
+    695,
+    697
+   ],
+   "title": "XÂY DỰNG, PHÁT TRIỂN TRUNG TÂM DỮ LIỆU QUỐC GIA; CƠ SỞ DỮ LIỆU TỔNG HỢP QUỐC GIA",
+   "articles": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "id": "IV",
+   "number": 4,
+   "heading_lines": [
+    951,
+    952
+   ],
+   "title": "SẢN PHẨM, DỊCH VỤ VỀ DỮ LIỆU",
+   "articles": [
+    39,
+    40,
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "id": "V",
+   "number": 5,
+   "heading_lines": [
+    1047,
+    1048
+   ],
+   "title": "ĐIỀU KHOẢN THI HÀNH",
+   "articles": [
+    44,
+    45,
+    46
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "number": 1,
+   "id": "Điều 1",
+   "chapter": "I",
+   "title": "Phạm vi điều chỉnh",
+   "heading_lines": [
+    20
+   ],
+   "lead_in": {
+    "body_lines": [
+     21,
+     22,
+     23,
+     24
+    ],
+    "start": 21,
+    "end": 24,
+    "text": "    Luật này quy định về dữ liệu số; xây dựng, phát triển, bảo vệ, quản trị, xử lý, sử\ndụng dữ liệu số; Trung tâm dữ liệu quốc gia; Cơ sở dữ liệu tổng hợp quốc gia; sản\nphẩm, dịch vụ về dữ liệu số; quản lý nhà nước về dữ liệu số; quyền, nghĩa vụ, trách\nnhiệm của cơ quan, tổ chức, cá nhân có liên quan đến hoạt động về dữ liệu số."
+   },
+   "clauses": []
+  },
+  {
+   "number": 2,
+   "id": "Điều 2",
+   "chapter": "I",
+   "title": "Đối tượng áp dụng",
+   "heading_lines": [
+    25
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 2 khoản 1",
+     "body_lines": [
+      26
+     ],
+     "points": [],
+     "start": 26,
+     "end": 26,
+     "text": "    1. Cơ quan, tổ chức, cá nhân Việt Nam."
+    },
+    {
+     "number": 2,
+     "id": "Điều 2 khoản 2",
+     "body_lines": [
+      27
+     ],
+     "points": [],
+     "start": 27,
+     "end": 27,
+     "text": "    2. Cơ quan, tổ chức, cá nhân nước ngoài tại Việt Nam."
+    },
+    {
+     "number": 3,
+     "id": "Điều 2 khoản 3",
+     "body_lines": [
+      28,
+      29
+     ],
+     "points": [],
+     "start": 28,
+     "end": 29,
+     "text": "    3. Cơ quan, tổ chức, cá nhân nước ngoài trực tiếp tham gia hoặc có liên quan\nđến hoạt động dữ liệu số tại Việt Nam."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "Điều 3",
+   "chapter": "I",
+   "title": "Giải thích từ ngữ",
+   "heading_lines": [
+    30
+   ],
+   "lead_in": {
+    "body_lines": [
+     31
+    ],
+    "start": 31,
+    "end": 31,
+    "text": "    Trong Luật này, các từ ngữ dưới đây được hiểu như sau:"
+   },
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 3 khoản 1",
+     "body_lines": [
+      32,
+      33,
+      34
+     ],
+     "points": [],
+     "start": 32,
+     "end": 34,
+     "text": "    1. Dữ liệu số là dữ liệu về sự vật, hiện tượng, sự kiện, bao gồm một hoặc kết\nhợp các dạng âm thanh, hình ảnh, chữ số, chữ viết, ký hiệu được thể hiện dưới\ndạng kỹ thuật số (sau đây gọi là dữ liệu)."
+    },
+    {
+     "number": 2,
+     "id": "Điều 3 khoản 2",
+     "body_lines": [
+      35,
+      36,
+      37
+     ],
+     "points": [],
+     "start": 35,
+     "end": 37,
+     "text": "    2. Dữ liệu dùng chung là dữ liệu được tiếp cận, chia sẻ, khai thác, sử dụng\nchung trong các cơ quan Đảng, Nhà nước, Ủy ban Mặt trận Tổ quốc Việt Nam và\ncác tổ chức chính trị - xã hội."
+    },
+    {
+     "number": 3,
+     "id": "Điều 3 khoản 3",
+     "body_lines": [
+      38,
+      39,
+      40
+     ],
+     "points": [],
+     "start": 38,
+     "end": 40,
+     "text": "    3. Dữ liệu dùng riêng là dữ liệu được tiếp cận, chia sẻ, khai thác, sử dụng trong\nphạm vi nội bộ của cơ quan Đảng, Nhà nước, Ủy ban Mặt trận Tổ quốc Việt Nam\nvà các tổ chức chính trị - xã hội."
+    },
+    {
+     "number": 4,
+     "id": "Điều 3 khoản 4",
+     "body_lines": [
+      43,
+      44
+     ],
+     "points": [],
+     "start": 43,
+     "end": 44,
+     "text": "    4. Dữ liệu mở là dữ liệu mà mọi cơ quan, tổ chức, cá nhân có nhu cầu đều\nđược tiếp cận, chia sẻ, khai thác, sử dụng."
+    },
+    {
+     "number": 5,
+     "id": "Điều 3 khoản 5",
+     "body_lines": [
+      46,
+      47,
+      48
+     ],
+     "points": [],
+     "start": 46,
+     "end": 48,
+     "text": "    5. Dữ liệu gốc là dữ liệu được tạo lập trong quá trình hoạt động của cơ quan, tổ\nchức, cá nhân hoặc thu thập, tạo lập từ số hóa bản chính giấy tờ, tài liệu, các dạng\nvật chất khác."
+    },
+    {
+     "number": 6,
+     "id": "Điều 3 khoản 6",
+     "body_lines": [
+      50,
+      51,
+      52
+     ],
+     "points": [],
+     "start": 50,
+     "end": 52,
+     "text": "    6. Dữ liệu quan trọng là dữ liệu có thể tác động đến quốc phòng, an ninh, đối\nngoại, kinh tế vĩ mô, ổn định xã hội, sức khỏe và an toàn cộng đồng thuộc danh\nmục do Thủ tướng Chính phủ ban hành."
+    },
+    {
+     "number": 7,
+     "id": "Điều 3 khoản 7",
+     "body_lines": [
+      54,
+      55,
+      56
+     ],
+     "points": [],
+     "start": 54,
+     "end": 56,
+     "text": "    7. Dữ liệu cốt lõi là dữ liệu quan trọng trực tiếp tác động đến quốc phòng, an\nninh, đối ngoại, kinh tế vĩ mô, ổn định xã hội, sức khỏe và an toàn cộng đồng\nthuộc danh mục do Thủ tướng Chính phủ ban hành."
+    },
+    {
+     "number": 8,
+     "id": "Điều 3 khoản 8",
+     "body_lines": [
+      58,
+      59
+     ],
+     "points": [],
+     "start": 58,
+     "end": 59,
+     "text": "    8. Xử lý dữ liệu là quá trình tiếp nhận, chuyển đổi, tổ chức dữ liệu và các hoạt\nđộng khác về dữ liệu để phục vụ hoạt động của cơ quan, tổ chức, cá nhân."
+    },
+    {
+     "number": 9,
+     "id": "Điều 3 khoản 9",
+     "body_lines": [
+      61,
+      62
+     ],
+     "points": [],
+     "start": 61,
+     "end": 62,
+     "text": "    9. Cơ sở dữ liệu là tập hợp các dữ liệu được sắp xếp, tổ chức để truy cập, khai\nthác, chia sẻ, quản lý và cập nhật."
+    },
+    {
+     "number": 10,
+     "id": "Điều 3 khoản 10",
+     "body_lines": [
+      64,
+      65
+     ],
+     "points": [],
+     "start": 64,
+     "end": 65,
+     "text": "    10. Cơ sở dữ liệu tổng hợp quốc gia là cơ sở dữ liệu được tổng hợp từ cơ sở dữ\nliệu quốc gia, cơ sở dữ liệu chuyên ngành và cơ sở dữ liệu khác."
+    },
+    {
+     "number": 11,
+     "id": "Điều 3 khoản 11",
+     "body_lines": [
+      67,
+      68
+     ],
+     "points": [],
+     "start": 67,
+     "end": 68,
+     "text": "    11. Nền tảng chia sẻ, điều phối dữ liệu là hạ tầng kết nối, tích hợp, chia sẻ và điều\nphối dữ liệu giữa Trung tâm dữ liệu quốc gia với các cơ quan, tổ chức, cá nhân."
+    },
+    {
+     "number": 12,
+     "id": "Điều 3 khoản 12",
+     "body_lines": [
+      70
+     ],
+     "points": [],
+     "start": 70,
+     "end": 70,
+     "text": "    12. Chủ thể dữ liệu là cơ quan, tổ chức, cá nhân được dữ liệu phản ánh."
+    },
+    {
+     "number": 13,
+     "id": "Điều 3 khoản 13",
+     "body_lines": [
+      72,
+      73
+     ],
+     "points": [],
+     "start": 72,
+     "end": 73,
+     "text": "    13. Chủ quản dữ liệu là cơ quan, tổ chức, cá nhân thực hiện hoạt động xây\ndựng, quản lý, vận hành, khai thác dữ liệu theo yêu cầu của chủ sở hữu dữ liệu."
+    },
+    {
+     "number": 14,
+     "id": "Điều 3 khoản 14",
+     "body_lines": [
+      75,
+      76,
+      77
+     ],
+     "points": [],
+     "start": 75,
+     "end": 77,
+     "text": "    14. Chủ sở hữu dữ liệu là cơ quan, tổ chức, cá nhân có quyền quyết định việc\nxây dựng, phát triển, bảo vệ, quản trị, xử lý, sử dụng và trao đổi giá trị của dữ liệu\ndo mình sở hữu."
+    },
+    {
+     "number": 15,
+     "id": "Điều 3 khoản 15",
+     "body_lines": [
+      79,
+      80
+     ],
+     "points": [],
+     "start": 79,
+     "end": 80,
+     "text": "    15. Quyền của chủ sở hữu dữ liệu đối với dữ liệu là quyền tài sản theo quy\nđịnh của pháp luật về dân sự."
+    },
+    {
+     "number": 16,
+     "id": "Điều 3 khoản 16",
+     "body_lines": [
+      82,
+      83,
+      84
+     ],
+     "points": [],
+     "start": 82,
+     "end": 84,
+     "text": "    16. Mã hóa dữ liệu là việc áp dụng các phương pháp, thuật toán mã hóa hoặc\ngiải pháp kỹ thuật để chuyển đổi dữ liệu từ định dạng nhận biết được sang định\ndạng không nhận biết được."
+    },
+    {
+     "number": 17,
+     "id": "Điều 3 khoản 17",
+     "body_lines": [
+      86,
+      87,
+      88
+     ],
+     "points": [],
+     "start": 86,
+     "end": 88,
+     "text": "    17. Giải mã dữ liệu là việc áp dụng các phương pháp, thuật toán mã hóa hoặc\ngiải pháp kỹ thuật để chuyển đổi dữ liệu được mã hóa từ định dạng không nhận\nbiết được sang định dạng nhận biết được."
+    },
+    {
+     "number": 18,
+     "id": "Điều 3 khoản 18",
+     "body_lines": [
+      91,
+      92,
+      93
+     ],
+     "points": [],
+     "start": 91,
+     "end": 93,
+     "text": "    18. Điều phối dữ liệu là hoạt động tổ chức điều động và phân phối dữ liệu,\nquản lý, giám sát, tối ưu hóa luồng dữ liệu chia sẻ giữa các hệ thống thông tin, cơ\nsở dữ liệu."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "Điều 4",
+   "chapter": "I",
+   "title": "Áp dụng Luật Dữ liệu",
+   "heading_lines": [
+    95
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 4 khoản 1",
+     "body_lines": [
+      97,
+      98,
+      99,
+      100,
+      101
+     ],
+     "points": [],
+     "start": 97,
+     "end": 101,
+     "text": "    1. Trường hợp luật khác ban hành trước ngày Luật Dữ liệu có hiệu lực thi hành\ncó quy định về hoạt động xây dựng, phát triển, bảo vệ, quản trị, xử lý, sử dụng dữ\nliệu; sản phẩm, dịch vụ về dữ liệu; quản lý nhà nước về dữ liệu, trách nhiệm của cơ\nquan, tổ chức, cá nhân có liên quan đến hoạt động về dữ liệu mà không trái với\nnguyên tắc của Luật này thì thực hiện theo quy định của luật đó."
+    },
+    {
+     "number": 2,
+     "id": "Điều 4 khoản 2",
+     "body_lines": [
+      103,
+      104,
+      105,
+      106
+     ],
+     "points": [],
+     "start": 103,
+     "end": 106,
+     "text": "    2. Trường hợp luật khác ban hành sau ngày Luật Dữ liệu có hiệu lực thi hành\ncó quy định khác với quy định của Luật Dữ liệu thì phải xác định cụ thể nội dung\nthực hiện hoặc không thực hiện theo quy định của Luật Dữ liệu và nội dung thực\nhiện theo quy định của luật khác đó."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "Điều 5",
+   "chapter": "I",
+   "title": "Nguyên tắc xây dựng, phát triển, bảo vệ, quản trị, xử lý, sử dụng dữ liệu",
+   "heading_lines": [
+    108,
+    109
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 5 khoản 1",
+     "body_lines": [
+      111,
+      112,
+      113
+     ],
+     "points": [],
+     "start": 111,
+     "end": 113,
+     "text": "    1. Tuân thủ quy định của Hiến pháp, quy định của Luật này và quy định khác\ncủa pháp luật có liên quan; bảo đảm quyền con người, quyền công dân, quyền và\nlợi ích hợp pháp khác của cơ quan, tổ chức, cá nhân."
+    },
+    {
+     "number": 2,
+     "id": "Điều 5 khoản 2",
+     "body_lines": [
+      115,
+      116
+     ],
+     "points": [],
+     "start": 115,
+     "end": 116,
+     "text": "    2. Bảo đảm công khai, minh bạch, bình đẳng trong tiếp cận, khai thác và sử\ndụng dữ liệu theo quy định của pháp luật."
+    },
+    {
+     "number": 3,
+     "id": "Điều 5 khoản 3",
+     "body_lines": [
+      118,
+      119
+     ],
+     "points": [],
+     "start": 118,
+     "end": 119,
+     "text": "    3. Thu thập, cập nhật, điều chỉnh dữ liệu chính xác, có tính kế thừa; bảo đảm\ntính toàn vẹn, tin cậy, an ninh, an toàn."
+    },
+    {
+     "number": 4,
+     "id": "Điều 5 khoản 4",
+     "body_lines": [
+      121,
+      122
+     ],
+     "points": [],
+     "start": 121,
+     "end": 122,
+     "text": "    4. Bảo vệ dữ liệu được thực hiện đồng bộ, chặt chẽ với xây dựng, phát triển\ndữ liệu."
+    },
+    {
+     "number": 5,
+     "id": "Điều 5 khoản 5",
+     "body_lines": [
+      124,
+      125,
+      126
+     ],
+     "points": [],
+     "start": 124,
+     "end": 126,
+     "text": "    5. Lưu trữ, kết nối, điều phối, chia sẻ, khai thác, sử dụng dữ liệu bảo đảm hiệu\nquả, đơn giản, thuận tiện cho cơ quan, tổ chức, cá nhân trong thực hiện dịch vụ\ncông, thủ tục hành chính và các hoạt động khác."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "id": "Điều 6",
+   "chapter": "I",
+   "title": "Chính sách của Nhà nước về dữ liệu",
+   "heading_lines": [
+    128
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 6 khoản 1",
+     "body_lines": [
+      130,
+      131
+     ],
+     "points": [],
+     "start": 130,
+     "end": 131,
+     "text": "    1. Dữ liệu là tài nguyên, Nhà nước có chính sách huy động mọi nguồn lực để\nlàm giàu dữ liệu, phát triển dữ liệu trở thành tài sản."
+    },
+    {
+     "number": 2,
+     "id": "Điều 6 khoản 2",
+     "body_lines": [
+      133,
+      134,
+      135
+     ],
+     "points": [],
+     "start": 133,
+     "end": 135,
+     "text": "    2. Ưu tiên xây dựng, phát triển dữ liệu trong các lĩnh vực kinh tế - xã hội phục\nvụ chuyển đổi số quốc gia và phát triển kinh tế số gắn với bảo đảm quốc phòng, an\nninh, đối ngoại, cơ yếu."
+    },
+    {
+     "number": 3,
+     "id": "Điều 6 khoản 3",
+     "body_lines": [
+      138,
+      139
+     ],
+     "points": [],
+     "start": 138,
+     "end": 139,
+     "text": "    3. Đầu tư xây dựng và phát triển Cơ sở dữ liệu tổng hợp quốc gia, Trung tâm dữ\nliệu quốc gia đáp ứng yêu cầu xây dựng Chính phủ số, kinh tế số, xã hội số."
+    },
+    {
+     "number": 4,
+     "id": "Điều 6 khoản 4",
+     "body_lines": [
+      141,
+      142,
+      143
+     ],
+     "points": [],
+     "start": 141,
+     "end": 143,
+     "text": "    4. Tập trung đào tạo, bồi dưỡng nâng cao năng lực, trình độ của người làm\ncông tác về dữ liệu; có cơ chế thu hút nhân lực có trình độ cao để xây dựng và phát\ntriển dữ liệu quốc gia."
+    },
+    {
+     "number": 5,
+     "id": "Điều 6 khoản 5",
+     "body_lines": [
+      145,
+      146,
+      147,
+      148
+     ],
+     "points": [],
+     "start": 145,
+     "end": 148,
+     "text": "    5. Khuyến khích, tạo điều kiện để cơ quan, tổ chức, cá nhân trong nước và\nngoài nước đầu tư, nghiên cứu, phát triển công nghệ, sản phẩm, dịch vụ, đổi mới\nsáng tạo, ứng dụng trong lĩnh vực dữ liệu; xây dựng trung tâm lưu trữ, xử lý dữ\nliệu tại Việt Nam; phát triển thị trường dữ liệu."
+    },
+    {
+     "number": 6,
+     "id": "Điều 6 khoản 6",
+     "body_lines": [
+      150,
+      151,
+      152,
+      153,
+      154
+     ],
+     "points": [],
+     "start": 150,
+     "end": 154,
+     "text": "    6. Hoạt động của cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành và cơ sở\ndữ liệu khác do cơ quan Đảng, Nhà nước, Ủy ban Mặt trận Tổ quốc Việt Nam và\ncác tổ chức chính trị - xã hội quản lý được bảo đảm từ nguồn lực của Nhà nước và\ncác nguồn hợp pháp khác. Nhà nước khuyến khích tổ chức, cá nhân trong nước và\nngoài nước tài trợ, hỗ trợ để xây dựng, quản trị, vận hành cơ sở dữ liệu."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "id": "Điều 7",
+   "chapter": "I",
+   "title": "Hợp tác quốc tế về dữ liệu",
+   "heading_lines": [
+    156
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 7 khoản 1",
+     "body_lines": [
+      158,
+      159,
+      160
+     ],
+     "points": [],
+     "start": 158,
+     "end": 160,
+     "text": "    1. Tuân thủ pháp luật Việt Nam, điều ước quốc tế mà nước Cộng hòa xã hội\nchủ nghĩa Việt Nam là thành viên và thỏa thuận quốc tế về dữ liệu trên cơ sở bình\nđẳng, cùng có lợi, tôn trọng độc lập, chủ quyền và toàn vẹn lãnh thổ."
+    },
+    {
+     "number": 2,
+     "id": "Điều 7 khoản 2",
+     "body_lines": [
+      162,
+      163,
+      164,
+      165,
+      166
+     ],
+     "points": [],
+     "start": 162,
+     "end": 166,
+     "text": "    2. Nội dung hợp tác quốc tế về dữ liệu bao gồm: đào tạo nguồn nhân lực;\nnghiên cứu khoa học, ứng dụng khoa học và công nghệ trong xây dựng, phát triển,\nbảo vệ, quản trị, xử lý, sử dụng dữ liệu; chuyển giao công nghệ tiên tiến, đầu tư\nxây dựng hạ tầng trung tâm dữ liệu; tham gia xây dựng các quy tắc, tiêu chuẩn\nquốc tế về dữ liệu và các hoạt động khác về trao đổi dữ liệu xuyên biên giới."
+    },
+    {
+     "number": 3,
+     "id": "Điều 7 khoản 3",
+     "body_lines": [
+      168,
+      169,
+      170
+     ],
+     "points": [],
+     "start": 168,
+     "end": 170,
+     "text": "    3. Việc giải quyết các yêu cầu cung cấp dữ liệu của cơ quan thực thi pháp luật\nhoặc tư pháp nước ngoài đối với dữ liệu của tổ chức, cá nhân Việt Nam do cơ quan\ncó thẩm quyền của Việt Nam xem xét, quyết định."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "id": "Điều 8",
+   "chapter": "I",
+   "title": "Quản lý nhà nước về dữ liệu",
+   "heading_lines": [
+    172
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 8 khoản 1",
+     "body_lines": [
+      174
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        176,
+        177,
+        178
+       ],
+       "id": "Điều 8 khoản 1 điểm a",
+       "start": 176,
+       "end": 178,
+       "text": "    a) Xây dựng, ban hành, tổ chức thực hiện Chiến lược dữ liệu quốc gia; văn bản\nquy phạm pháp luật về dữ liệu; tiêu chuẩn, quy chuẩn kỹ thuật, định mức kinh tế -\nkỹ thuật, chất lượng dữ liệu;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        180,
+        181,
+        182
+       ],
+       "id": "Điều 8 khoản 1 điểm b",
+       "start": 180,
+       "end": 182,
+       "text": "    b) Tuyên truyền, phổ biến chính sách, pháp luật về dữ liệu; hướng dẫn cơ quan\nquản lý cơ sở dữ liệu, hệ thống thông tin trong xây dựng, phát triển, bảo vệ, quản\ntrị, xử lý, sử dụng dữ liệu;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        185,
+        186
+       ],
+       "id": "Điều 8 khoản 1 điểm c",
+       "start": 185,
+       "end": 186,
+       "text": "    c) Quản lý, giám sát các hoạt động xây dựng, phát triển, bảo vệ, quản trị, xử lý,\nsử dụng dữ liệu, bảo đảm an ninh, an toàn dữ liệu;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        188,
+        189,
+        190
+       ],
+       "id": "Điều 8 khoản 1 điểm d",
+       "start": 188,
+       "end": 190,
+       "text": "    d) Báo cáo, thống kê về dữ liệu; nghiên cứu, ứng dụng khoa học và công\nnghệ về dữ liệu; sản phẩm, dịch vụ về dữ liệu; quản lý, giám sát, phát triển thị\ntrường dữ liệu;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        192,
+        193
+       ],
+       "id": "Điều 8 khoản 1 điểm đ",
+       "start": 192,
+       "end": 193,
+       "text": "    đ) Thanh tra, kiểm tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm pháp luật\nvề dữ liệu;"
+      },
+      {
+       "letter": "e",
+       "body_lines": [
+        195
+       ],
+       "id": "Điều 8 khoản 1 điểm e",
+       "start": 195,
+       "end": 195,
+       "text": "    e) Đào tạo, bồi dưỡng, phát triển nguồn nhân lực và hợp tác quốc tế về dữ liệu."
+      }
+     ],
+     "start": 174,
+     "end": 174,
+     "text": "    1. Nội dung quản lý nhà nước về dữ liệu bao gồm:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 8 khoản 2",
+     "body_lines": [
+      197
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        199
+       ],
+       "id": "Điều 8 khoản 2 điểm a",
+       "start": 199,
+       "end": 199,
+       "text": "    a) Chính phủ thống nhất quản lý nhà nước về dữ liệu;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        201,
+        202
+       ],
+       "id": "Điều 8 khoản 2 điểm b",
+       "start": 201,
+       "end": 202,
+       "text": "    b) Bộ Công an là cơ quan đầu mối chịu trách nhiệm trước Chính phủ thực hiện\nquản lý nhà nước về dữ liệu, trừ quy định tại điểm c khoản này;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        204,
+        205,
+        207,
+        208,
+        209
+       ],
+       "id": "Điều 8 khoản 2 điểm c",
+       "start": 204,
+       "end": 209,
+       "text": "    c) Bộ Quốc phòng chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà\nnước về dữ liệu thuộc phạm vi quản lý.\n    Bộ trưởng Bộ Quốc phòng chịu trách nhiệm trước Chính phủ thực hiện quản lý\nnhà nước về dữ liệu cơ yếu thuộc phạm vi quản lý theo quy định của pháp luật về\ncơ yếu;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        211,
+        212,
+        213
+       ],
+       "id": "Điều 8 khoản 2 điểm d",
+       "start": 211,
+       "end": 213,
+       "text": "    d) Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ trong phạm vi chức năng,\nnhiệm vụ, quyền hạn của mình xây dựng, phát triển cơ sở dữ liệu; phối hợp với Bộ\nCông an thực hiện quản lý nhà nước về dữ liệu;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        215,
+        216
+       ],
+       "id": "Điều 8 khoản 2 điểm đ",
+       "start": 215,
+       "end": 216,
+       "text": "    đ) Ủy ban nhân dân cấp tỉnh xây dựng, phát triển cơ sở dữ liệu; thực hiện quản\nlý nhà nước về dữ liệu tại địa phương."
+      }
+     ],
+     "start": 197,
+     "end": 197,
+     "text": "    2. Trách nhiệm quản lý nhà nước về dữ liệu được quy định như sau:"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "id": "Điều 9",
+   "chapter": "I",
+   "title": "Xây dựng, phát triển dữ liệu trong các cơ quan Đảng, Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội",
+   "heading_lines": [
+    218,
+    219
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 9 khoản 1",
+     "body_lines": [
+      221,
+      222,
+      223
+     ],
+     "points": [],
+     "start": 221,
+     "end": 223,
+     "text": "    1. Việc xây dựng, phát triển, bảo vệ, quản trị, xử lý, sử dụng dữ liệu trong các\ncơ quan Đảng, Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội\ndo cơ quan có thẩm quyền quyết định."
+    },
+    {
+     "number": 2,
+     "id": "Điều 9 khoản 2",
+     "body_lines": [
+      225,
+      226
+     ],
+     "points": [],
+     "start": 225,
+     "end": 226,
+     "text": "    2. Tỉnh ủy, thành ủy trực thuộc trung ương thực hiện xây dựng, phát triển, bảo\nvệ, quản trị, xử lý, sử dụng dữ liệu theo nhiệm vụ, quyền hạn của mình."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "id": "Điều 10",
+   "chapter": "I",
+   "title": "Các hành vi bị nghiêm cấm",
+   "heading_lines": [
+    228
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 10 khoản 1",
+     "body_lines": [
+      230,
+      231,
+      234,
+      235
+     ],
+     "points": [],
+     "start": 230,
+     "end": 235,
+     "text": "    1. Lợi dụng việc xử lý dữ liệu, quản trị dữ liệu, phát triển, kinh doanh, lưu\nhành sản phẩm, dịch vụ về dữ liệu để xâm phạm đến lợi ích quốc gia, dân tộc, quốc\nphòng, an ninh, trật tự, an toàn xã hội, lợi ích công cộng, quyền và lợi ích hợp pháp\ncủa cơ quan, tổ chức, cá nhân."
+    },
+    {
+     "number": 2,
+     "id": "Điều 10 khoản 2",
+     "body_lines": [
+      237,
+      238,
+      239
+     ],
+     "points": [],
+     "start": 237,
+     "end": 239,
+     "text": "    2. Cản trở hoặc ngăn chặn trái pháp luật quá trình xử lý dữ liệu, quản trị dữ\nliệu hoặc tấn công, chiếm đoạt, phá hoại cơ sở dữ liệu, hệ thống thông tin phục vụ\nquản lý, xử lý, quản trị, bảo vệ dữ liệu."
+    },
+    {
+     "number": 3,
+     "id": "Điều 10 khoản 3",
+     "body_lines": [
+      241,
+      242,
+      243
+     ],
+     "points": [],
+     "start": 241,
+     "end": 243,
+     "text": "    3. Giả mạo, cố ý làm sai lệch, làm mất, làm hư hỏng dữ liệu trong cơ sở dữ\nliệu của cơ quan Đảng, Nhà nước, Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ\nchức chính trị - xã hội."
+    },
+    {
+     "number": 4,
+     "id": "Điều 10 khoản 4",
+     "body_lines": [
+      245,
+      246
+     ],
+     "points": [],
+     "start": 245,
+     "end": 246,
+     "text": "    4. Cố ý cung cấp dữ liệu sai lệch hoặc không cung cấp dữ liệu theo quy định\ncủa pháp luật."
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "id": "Điều 11",
+   "chapter": "II",
+   "title": "Thu thập, tạo lập dữ liệu",
+   "heading_lines": [
+    253
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 11 khoản 1",
+     "body_lines": [
+      254,
+      255,
+      257,
+      258
+     ],
+     "points": [],
+     "start": 254,
+     "end": 258,
+     "text": "    1. Dữ liệu được thu thập, tạo lập từ các nguồn bao gồm: trực tiếp tạo lập; số\nhóa giấy tờ, tài liệu và các dạng vật chất khác.\n    Dữ liệu gốc được tạo lập có giá trị sử dụng như bản chính giấy tờ, tài liệu, các\ndạng vật chất khác được số hóa."
+    },
+    {
+     "number": 2,
+     "id": "Điều 11 khoản 2",
+     "body_lines": [
+      260,
+      261
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        263,
+        264,
+        265
+       ],
+       "id": "Điều 11 khoản 2 điểm a",
+       "start": 263,
+       "end": 265,
+       "text": "    a) Thu thập, tạo lập dữ liệu để xây dựng cơ sở dữ liệu theo quy định của pháp\nluật hoặc quyết định của cấp có thẩm quyền và sử dụng thống nhất bảng mã danh\nmục dùng chung, thống nhất với dữ liệu chủ trong cơ sở dữ liệu quốc gia;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        267
+       ],
+       "id": "Điều 11 khoản 2 điểm b",
+       "start": 267,
+       "end": 267,
+       "text": "    b) Dữ liệu có trong các cơ sở dữ liệu được kết nối, chia sẻ thì không thu thập lại;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        269,
+        270,
+        271
+       ],
+       "id": "Điều 11 khoản 2 điểm c",
+       "start": 269,
+       "end": 271,
+       "text": "    c) Dữ liệu phục vụ quản lý nhà nước, bảo đảm quốc phòng, an ninh, đối ngoại,\ncơ yếu, thực hiện thủ tục hành chính, giải quyết dịch vụ công phải được tạo lập, số\nhóa theo quy định của pháp luật;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        273,
+        274,
+        275
+       ],
+       "id": "Điều 11 khoản 2 điểm d",
+       "start": 273,
+       "end": 275,
+       "text": "    d) Thu thập từ kết quả giải quyết thủ tục hành chính; thu thập từ số hóa giấy tờ,\ntài liệu và các dạng vật chất khác; thu thập qua phương thức điện tử; thu thập trực\ntiếp từ tổ chức, cá nhân;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        278,
+        279,
+        280,
+        281,
+        282
+       ],
+       "id": "Điều 11 khoản 2 điểm đ",
+       "start": 278,
+       "end": 282,
+       "text": "    đ) Việc thực hiện chuyển đổi giấy tờ, tài liệu số hóa thành dữ diệu phải tuân\nthủ theo quy định của pháp luật về lưu trữ; chỉ được thu thập dữ liệu từ giấy tờ, tài\nliệu là bản gốc, bản chính hoặc bản sao hợp pháp trong trường hợp không còn bản\ngốc, bản chính; dữ liệu được thu thập, tạo lập phải bảo đảm việc xác thực, truy\nnguyên được đến bản số hóa giấy tờ, tài liệu."
+      }
+     ],
+     "start": 260,
+     "end": 261,
+     "text": "    2. Việc thu thập, tạo lập dữ liệu đối với cơ quan Đảng, Nhà nước, Ủy ban Mặt\ntrận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội được quy định như sau:"
+    },
+    {
+     "number": 3,
+     "id": "Điều 11 khoản 3",
+     "body_lines": [
+      284,
+      285
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        287,
+        288
+       ],
+       "id": "Điều 11 khoản 3 điểm a",
+       "start": 287,
+       "end": 288,
+       "text": "    a) Được thu thập, tạo lập dữ liệu để phục vụ cho hoạt động của mình phù hợp\nvới quy định của pháp luật;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        290,
+        291
+       ],
+       "id": "Điều 11 khoản 3 điểm b",
+       "start": 290,
+       "end": 291,
+       "text": "    b) Được bảo vệ các quyền đối với chủ sở hữu dữ liệu theo quy định của Luật này,\nquy định của pháp luật về dân sự và quy định khác của pháp luật có liên quan;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        293,
+        294
+       ],
+       "id": "Điều 11 khoản 3 điểm c",
+       "start": 293,
+       "end": 294,
+       "text": "    c) Chịu trách nhiệm đối với dữ liệu do mình thu thập, tạo lập theo quy định của\npháp luật."
+      }
+     ],
+     "start": 284,
+     "end": 285,
+     "text": "    3. Quyền và trách nhiệm của tổ chức, cá nhân đối với hoạt động thu thập, tạo\nlập dữ liệu được quy định như sau:"
+    },
+    {
+     "number": 4,
+     "id": "Điều 11 khoản 4",
+     "body_lines": [
+      296,
+      297,
+      298
+     ],
+     "points": [],
+     "start": 296,
+     "end": 298,
+     "text": "    4. Cơ quan quản lý cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành quyết\nđịnh lộ trình tạo lập, số hóa dữ liệu phục vụ hoạt động chuyển đổi số theo Chiến\nlược dữ liệu quốc gia do Thủ tướng Chính phủ ban hành."
+    },
+    {
+     "number": 5,
+     "id": "Điều 11 khoản 5",
+     "body_lines": [
+      300,
+      301,
+      302
+     ],
+     "points": [],
+     "start": 300,
+     "end": 302,
+     "text": "    5. Bộ Công an chủ trì, phối hợp với cơ quan có liên quan tổng hợp và công bố\ndanh sách các cơ quan cung cấp dữ liệu, danh mục dữ liệu được cung cấp, bảng mã\ndanh mục dùng chung để cơ quan, tổ chức, cá nhân tra cứu, khai thác."
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "id": "Điều 12",
+   "chapter": "II",
+   "title": "Bảo đảm chất lượng dữ liệu",
+   "heading_lines": [
+    304
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 12 khoản 1",
+     "body_lines": [
+      306,
+      307
+     ],
+     "points": [],
+     "start": 306,
+     "end": 307,
+     "text": "    1. Bảo đảm chất lượng dữ liệu là bảo đảm tính chính xác, hợp lệ, toàn vẹn, đầy\nđủ, cập nhật kịp thời, thống nhất của dữ liệu."
+    },
+    {
+     "number": 2,
+     "id": "Điều 12 khoản 2",
+     "body_lines": [
+      309
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        311,
+        312,
+        313
+       ],
+       "id": "Điều 12 khoản 2 điểm a",
+       "start": 311,
+       "end": 313,
+       "text": "    a) Hướng dẫn, triển khai, áp dụng đồng bộ tiêu chuẩn, quy chuẩn kỹ thuật quốc\ngia về bảo đảm chất lượng dữ liệu, quy trình bảo đảm chất lượng dữ liệu để áp\ndụng đối với cơ sở dữ liệu do cơ quan quản lý;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        315,
+        316,
+        317,
+        318
+       ],
+       "id": "Điều 12 khoản 2 điểm b",
+       "start": 315,
+       "end": 318,
+       "text": "    b) Thường xuyên kiểm tra, giám sát, khắc phục sai sót; thực hiện đồng bộ dữ\nliệu trong phạm vi cơ quan và phối hợp với các cơ quan, tổ chức có liên quan để\nthường xuyên cập nhật, điều chỉnh, bảo đảm chất lượng dữ liệu trong khai thác,\nsử dụng."
+      }
+     ],
+     "start": 309,
+     "end": 309,
+     "text": "    2. Cơ quan nhà nước quản lý cơ sở dữ liệu có trách nhiệm sau đây:"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "id": "Điều 13",
+   "chapter": "II",
+   "title": "Phân loại dữ liệu",
+   "heading_lines": [
+    320
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 13 khoản 1",
+     "body_lines": [
+      322,
+      323
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        326,
+        327
+       ],
+       "id": "Điều 13 khoản 1 điểm a",
+       "start": 326,
+       "end": 327,
+       "text": "    a) Phân loại theo tính chất chia sẻ dữ liệu gồm: dữ liệu dùng chung, dữ liệu\ndùng riêng, dữ liệu mở;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        329,
+        330
+       ],
+       "id": "Điều 13 khoản 1 điểm b",
+       "start": 329,
+       "end": 330,
+       "text": "    b) Phân loại theo tính chất quan trọng của dữ liệu gồm: dữ liệu cốt lõi, dữ liệu\nquan trọng, dữ liệu khác;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        332,
+        333
+       ],
+       "id": "Điều 13 khoản 1 điểm c",
+       "start": 332,
+       "end": 333,
+       "text": "    c) Phân loại theo tiêu chí khác đáp ứng yêu cầu quản trị, xử lý, bảo vệ dữ liệu\ndo chủ quản dữ liệu quyết định."
+      }
+     ],
+     "start": 322,
+     "end": 323,
+     "text": "    1. Cơ quan nhà nước phải phân loại dữ liệu dựa trên yêu cầu quản trị, xử lý,\nbảo vệ dữ liệu, bao gồm:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 13 khoản 2",
+     "body_lines": [
+      335,
+      336,
+      337
+     ],
+     "points": [],
+     "start": 335,
+     "end": 337,
+     "text": "    2. Chủ sở hữu dữ liệu, chủ quản dữ liệu không thuộc quy định tại khoản 1 Điều\nnày phải phân loại dữ liệu theo quy định tại điểm b khoản 1 Điều này và được\nphân loại dữ liệu theo các tiêu chí khác."
+    },
+    {
+     "number": 3,
+     "id": "Điều 13 khoản 3",
+     "body_lines": [
+      339
+     ],
+     "points": [],
+     "start": 339,
+     "end": 339,
+     "text": "    3. Chính phủ quy định tiêu chí xác định dữ liệu cốt lõi, dữ liệu quan trọng."
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "id": "Điều 14",
+   "chapter": "II",
+   "title": "Hoạt động lưu trữ dữ liệu",
+   "heading_lines": [
+    341
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 14 khoản 1",
+     "body_lines": [
+      343
+     ],
+     "points": [],
+     "start": 343,
+     "end": 343,
+     "text": "    1. Cơ quan nhà nước chịu trách nhiệm tổ chức lưu trữ dữ liệu bảo đảm an toàn."
+    },
+    {
+     "number": 2,
+     "id": "Điều 14 khoản 2",
+     "body_lines": [
+      345,
+      346,
+      347,
+      348
+     ],
+     "points": [],
+     "start": 345,
+     "end": 348,
+     "text": "    2. Tổ chức, cá nhân không thuộc quy định tại khoản 1 Điều này là chủ sở hữu\ndữ liệu được quyền quyết định việc lưu trữ dữ liệu do mình thu thập, tạo lập, sở\nhữu; trường hợp lưu trữ dữ liệu cốt lõi, dữ liệu quan trọng phải bảo đảm tuân thủ\ntheo quy định tại khoản 3 Điều 27 của Luật này."
+    },
+    {
+     "number": 3,
+     "id": "Điều 14 khoản 3",
+     "body_lines": [
+      350,
+      351
+     ],
+     "points": [],
+     "start": 350,
+     "end": 351,
+     "text": "    3. Cơ sở dữ liệu quốc gia phải được lưu trữ dữ liệu trên cơ sở hạ tầng của\nTrung tâm dữ liệu quốc gia."
+    },
+    {
+     "number": 4,
+     "id": "Điều 14 khoản 4",
+     "body_lines": [
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      360,
+      361,
+      362,
+      363
+     ],
+     "points": [],
+     "start": 353,
+     "end": 363,
+     "text": "    4. Cơ sở dữ liệu chuyên ngành và cơ sở dữ liệu khác của cơ quan nhà nước\nđược lưu trữ dữ liệu trên hạ tầng của Trung tâm dữ liệu quốc gia hoặc hạ tầng của\ncơ quan, tổ chức khác đáp ứng tiêu chuẩn về trung tâm dữ liệu. Đối với dữ liệu\ndùng riêng và dữ liệu thuộc lĩnh vực quốc phòng, an ninh, đối ngoại, cơ yếu thực\nhiện lưu trữ dữ liệu trên cơ sở hạ tầng của Trung tâm dữ liệu quốc gia khi được sự\nđồng ý của chủ sở hữu dữ liệu.\n    Tổ chức, cá nhân không thuộc quy định tại khoản 1 Điều này là chủ sở hữu dữ\nliệu được quyền thỏa thuận lưu trữ dữ liệu trên cơ sở hạ tầng của Trung tâm dữ liệu\nquốc gia bằng hợp đồng cung cấp dịch vụ giữa tổ chức, cá nhân đó với tổ chức cung\ncấp dịch vụ khai thác dữ liệu, cơ sở hạ tầng tại Trung tâm dữ liệu quốc gia."
+    },
+    {
+     "number": 5,
+     "id": "Điều 14 khoản 5",
+     "body_lines": [
+      365
+     ],
+     "points": [],
+     "start": 365,
+     "end": 365,
+     "text": "    5. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "id": "Điều 15",
+   "chapter": "II",
+   "title": "Quản trị, quản lý dữ liệu",
+   "heading_lines": [
+    367
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 15 khoản 1",
+     "body_lines": [
+      369,
+      370,
+      371,
+      372
+     ],
+     "points": [],
+     "start": 369,
+     "end": 372,
+     "text": "    1. Quản trị dữ liệu bao gồm: xây dựng chính sách, kế hoạch, chương trình, quy\ntrình, tiêu chuẩn về dữ liệu của chủ sở hữu dữ liệu, chủ quản dữ liệu để quản lý dữ\nliệu một cách liên tục, hiệu quả, bảo đảm tính đầy đủ, chính xác, toàn vẹn, nhất\nquán, thống nhất, được chuẩn hóa, an toàn, bảo mật, kịp thời của dữ liệu."
+    },
+    {
+     "number": 2,
+     "id": "Điều 15 khoản 2",
+     "body_lines": [
+      375,
+      376
+     ],
+     "points": [],
+     "start": 375,
+     "end": 376,
+     "text": "    2. Quản lý dữ liệu là việc tổ chức thực hiện quản trị dữ liệu quy định tại khoản 1\nĐiều này."
+    },
+    {
+     "number": 3,
+     "id": "Điều 15 khoản 3",
+     "body_lines": [
+      378,
+      379,
+      380
+     ],
+     "points": [],
+     "start": 378,
+     "end": 380,
+     "text": "    3. Chủ sở hữu dữ liệu, chủ quản dữ liệu là cơ quan nhà nước có trách nhiệm\nphối hợp với Trung tâm dữ liệu quốc gia thực hiện quản trị, quản lý dữ liệu quy\nđịnh tại khoản 1 và khoản 2 Điều này."
+    },
+    {
+     "number": 4,
+     "id": "Điều 15 khoản 4",
+     "body_lines": [
+      382,
+      383,
+      384
+     ],
+     "points": [],
+     "start": 382,
+     "end": 384,
+     "text": "    4. Chủ sở hữu dữ liệu, chủ quản dữ liệu là tổ chức, cá nhân không thuộc quy\nđịnh tại khoản 3 Điều này căn cứ vào điều kiện thực tế thực hiện quản trị, quản lý\ndữ liệu do mình thu thập, tạo lập, sở hữu."
+    },
+    {
+     "number": 5,
+     "id": "Điều 15 khoản 5",
+     "body_lines": [
+      386
+     ],
+     "points": [],
+     "start": 386,
+     "end": 386,
+     "text": "    5. Chính phủ quy định chi tiết khoản 3 Điều này."
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "id": "Điều 16",
+   "chapter": "II",
+   "title": "Truy cập, truy xuất dữ liệu",
+   "heading_lines": [
+    388
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 16 khoản 1",
+     "body_lines": [
+      390,
+      391
+     ],
+     "points": [],
+     "start": 390,
+     "end": 391,
+     "text": "    1. Việc truy cập, truy xuất dữ liệu phải tuân thủ quy định, quy trình kỹ thuật về\ntruy cập, truy xuất dữ liệu; bảo đảm an ninh, an toàn và đúng mục đích."
+    },
+    {
+     "number": 2,
+     "id": "Điều 16 khoản 2",
+     "body_lines": [
+      393,
+      394,
+      395
+     ],
+     "points": [],
+     "start": 393,
+     "end": 395,
+     "text": "    2. Cơ quan nhà nước phải cung cấp công cụ và phân quyền truy cập, truy xuất\ndữ liệu để bảo đảm an ninh, an toàn, bảo vệ dữ liệu. Khuyến khích chủ sở hữu dữ\nliệu, chủ quản dữ liệu khác thực hiện cung cấp công cụ truy cập, truy xuất dữ liệu."
+    },
+    {
+     "number": 3,
+     "id": "Điều 16 khoản 3",
+     "body_lines": [
+      397
+     ],
+     "points": [],
+     "start": 397,
+     "end": 397,
+     "text": "    3. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "id": "Điều 17",
+   "chapter": "II",
+   "title": "Kết nối, chia sẻ, điều phối dữ liệu",
+   "heading_lines": [
+    399
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 17 khoản 1",
+     "body_lines": [
+      401,
+      402,
+      403
+     ],
+     "points": [],
+     "start": 401,
+     "end": 403,
+     "text": "    1. Chủ sở hữu dữ liệu, chủ quản dữ liệu kết nối, chia sẻ dữ liệu cho người dùng\ndữ liệu theo quy định của pháp luật hoặc theo thỏa thuận, bằng cách trực tiếp hoặc\nthông qua một bên trung gian."
+    },
+    {
+     "number": 2,
+     "id": "Điều 17 khoản 2",
+     "body_lines": [
+      405,
+      406,
+      407,
+      408,
+      409
+     ],
+     "points": [],
+     "start": 405,
+     "end": 409,
+     "text": "    2. Cơ quan nhà nước thực hiện điều phối dữ liệu thuộc phạm vi quản lý, bảo\nđảm dữ liệu chia sẻ an toàn, đồng bộ, hiệu quả, phục vụ phát triển kinh tế - xã hội,\nbảo đảm quốc phòng, an ninh, đối ngoại; sẵn sàng để kết nối, chia sẻ, điều phối dữ\nliệu cho cơ quan, tổ chức, cá nhân được phép khai thác dữ liệu theo quy định của\nLuật này và quy định khác của pháp luật có liên quan."
+    },
+    {
+     "number": 3,
+     "id": "Điều 17 khoản 3",
+     "body_lines": [
+      411,
+      412,
+      413,
+      414,
+      415
+     ],
+     "points": [],
+     "start": 411,
+     "end": 415,
+     "text": "    3. Thủ tướng Chính phủ quyết định việc chia sẻ dữ liệu dùng riêng do các Bộ,\ncơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp tỉnh quản lý\ntrong trường hợp đột xuất, cấp bách trong phòng, chống thiên tai, dịch bệnh,\ncháy, nổ hoặc trường hợp cần thiết khác để giải quyết những vấn đề phát sinh\ntrong thực tiễn."
+    },
+    {
+     "number": 4,
+     "id": "Điều 17 khoản 4",
+     "body_lines": [
+      417,
+      418,
+      419
+     ],
+     "points": [],
+     "start": 417,
+     "end": 419,
+     "text": "    4. Chính phủ quy định việc hỗ trợ chủ sở hữu dữ liệu không thuộc quy định tại\nkhoản 2 Điều này khi thực hiện kết nối, chia sẻ dữ liệu cho cơ quan nhà nước theo\nquy định của Luật này."
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "id": "Điều 18",
+   "chapter": "II",
+   "title": "Cung cấp dữ liệu cho cơ quan nhà nước",
+   "heading_lines": [
+    422
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 18 khoản 1",
+     "body_lines": [
+      424,
+      425
+     ],
+     "points": [],
+     "start": 424,
+     "end": 425,
+     "text": "    1. Khuyến khích tổ chức, cá nhân trong nước và ngoài nước cung cấp dữ liệu\nthuộc quyền sở hữu cho cơ quan nhà nước."
+    },
+    {
+     "number": 2,
+     "id": "Điều 18 khoản 2",
+     "body_lines": [
+      427,
+      428,
+      429
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        431
+       ],
+       "id": "Điều 18 khoản 2 điểm a",
+       "start": 431,
+       "end": 431,
+       "text": "    a) Ứng phó với tình trạng khẩn cấp;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        433,
+        434
+       ],
+       "id": "Điều 18 khoản 2 điểm b",
+       "start": 433,
+       "end": 434,
+       "text": "    b) Khi có nguy cơ đe dọa an ninh quốc gia nhưng chưa đến mức ban bố tình\ntrạng khẩn cấp;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        436
+       ],
+       "id": "Điều 18 khoản 2 điểm c",
+       "start": 436,
+       "end": 436,
+       "text": "    c) Thảm họa;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        438
+       ],
+       "id": "Điều 18 khoản 2 điểm d",
+       "start": 438,
+       "end": 438,
+       "text": "    d) Phòng, chống bạo loạn, khủng bố."
+      }
+     ],
+     "start": 427,
+     "end": 429,
+     "text": "    2. Tổ chức, cá nhân phải cung cấp dữ liệu cho cơ quan nhà nước khi có yêu\ncầu của cơ quan có thẩm quyền mà không cần chủ thể dữ liệu đồng ý trong các\ntrường hợp sau đây:"
+    },
+    {
+     "number": 3,
+     "id": "Điều 18 khoản 3",
+     "body_lines": [
+      440
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        442
+       ],
+       "id": "Điều 18 khoản 3 điểm a",
+       "start": 442,
+       "end": 442,
+       "text": "    a) Sử dụng dữ liệu đúng mục đích;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        444,
+        445
+       ],
+       "id": "Điều 18 khoản 3 điểm b",
+       "start": 444,
+       "end": 445,
+       "text": "    b) Bảo đảm an ninh, an toàn dữ liệu, bảo vệ dữ liệu, lợi ích hợp pháp khác của\nchủ thể dữ liệu, tổ chức, cá nhân cung cấp dữ liệu theo quy định của pháp luật;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        447,
+        448
+       ],
+       "id": "Điều 18 khoản 3 điểm c",
+       "start": 447,
+       "end": 448,
+       "text": "    c) Hủy dữ liệu ngay khi dữ liệu đó không còn cần thiết cho mục đích đã yêu\ncầu và thông báo cho chủ thể dữ liệu, tổ chức, cá nhân đã cung cấp dữ liệu;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        450,
+        451
+       ],
+       "id": "Điều 18 khoản 3 điểm d",
+       "start": 450,
+       "end": 451,
+       "text": "    d) Thông báo việc lưu trữ, sử dụng dữ liệu khi có yêu cầu của tổ chức, cá nhân\ncung cấp dữ liệu, trừ trường hợp bảo vệ bí mật nhà nước, bí mật công tác."
+      }
+     ],
+     "start": 440,
+     "end": 440,
+     "text": "    3. Cơ quan nhà nước nhận được dữ liệu có trách nhiệm sau đây:"
+    },
+    {
+     "number": 4,
+     "id": "Điều 18 khoản 4",
+     "body_lines": [
+      453
+     ],
+     "points": [],
+     "start": 453,
+     "end": 453,
+     "text": "    4. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "id": "Điều 19",
+   "chapter": "II",
+   "title": "Phân tích, tổng hợp dữ liệu",
+   "heading_lines": [
+    455
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 19 khoản 1",
+     "body_lines": [
+      457,
+      458,
+      459
+     ],
+     "points": [],
+     "start": 457,
+     "end": 459,
+     "text": "    1. Cơ quan nhà nước phải phân tích, tổng hợp dữ liệu từ nguồn dữ liệu tự tạo\nlập hoặc được chia sẻ, cung cấp, khai thác, sử dụng để phục vụ công tác lãnh đạo,\nchỉ đạo, quản lý nhà nước, phát triển kinh tế - xã hội."
+    },
+    {
+     "number": 2,
+     "id": "Điều 19 khoản 2",
+     "body_lines": [
+      461,
+      462
+     ],
+     "points": [],
+     "start": 461,
+     "end": 462,
+     "text": "    2. Tổ chức, cá nhân không thuộc quy định tại khoản 1 Điều này được phân\ntích, tổng hợp dữ liệu từ nguồn dữ liệu được phép truy cập, sử dụng."
+    },
+    {
+     "number": 3,
+     "id": "Điều 19 khoản 3",
+     "body_lines": [
+      464,
+      465,
+      466
+     ],
+     "points": [],
+     "start": 464,
+     "end": 466,
+     "text": "    3. Khuyến khích chủ sở hữu dữ liệu, chủ quản dữ liệu phát triển các tiện ích,\ncông cụ, ứng dụng phân tích, tổng hợp dữ liệu cung cấp cho cơ quan nhà nước, tổ\nchức, cá nhân khác để phục vụ phát triển kinh tế - xã hội và các hoạt động khác."
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "id": "Điều 20",
+   "chapter": "II",
+   "title": "Xác nhận, xác thực dữ liệu",
+   "heading_lines": [
+    468
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 20 khoản 1",
+     "body_lines": [
+      470,
+      471,
+      474,
+      475,
+      476
+     ],
+     "points": [],
+     "start": 470,
+     "end": 476,
+     "text": "    1. Xác nhận dữ liệu được thực hiện bởi chủ sở hữu dữ liệu, chủ quản dữ liệu\nhoặc tổ chức cung cấp dịch vụ xác thực điện tử.\n    Dữ liệu được xác nhận có giá trị chứng minh sự tồn tại, thời gian, nơi lưu trữ\ncủa dữ liệu trên không gian mạng theo quy định của Luật này và quy định khác của\npháp luật có liên quan."
+    },
+    {
+     "number": 2,
+     "id": "Điều 20 khoản 2",
+     "body_lines": [
+      478,
+      479,
+      480,
+      481,
+      482
+     ],
+     "points": [],
+     "start": 478,
+     "end": 482,
+     "text": "    2. Xác thực dữ liệu được thực hiện bởi chủ sở hữu dữ liệu, chủ quản dữ liệu\ntạo lập dữ liệu gốc, tổ chức cung cấp dịch vụ xác thực điện tử, Trung tâm dữ liệu\nquốc gia. Dữ liệu đã được xác thực có giá trị tương đương với dữ liệu gốc được\nlưu trữ tại cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành, cơ sở dữ liệu khác\ntrong phạm vi và thời gian nhất định."
+    },
+    {
+     "number": 3,
+     "id": "Điều 20 khoản 3",
+     "body_lines": [
+      484
+     ],
+     "points": [],
+     "start": 484,
+     "end": 484,
+     "text": "    3. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "id": "Điều 21",
+   "chapter": "II",
+   "title": "Công khai dữ liệu",
+   "heading_lines": [
+    486
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 21 khoản 1",
+     "body_lines": [
+      488,
+      489
+     ],
+     "points": [],
+     "start": 488,
+     "end": 489,
+     "text": "    1. Việc công khai dữ liệu phải bảo đảm phản ánh đúng dữ liệu từ nguồn dữ\nliệu gốc, thuận lợi cho tổ chức, cá nhân trong việc khai thác, sử dụng, chia sẻ."
+    },
+    {
+     "number": 2,
+     "id": "Điều 21 khoản 2",
+     "body_lines": [
+      491,
+      492,
+      493
+     ],
+     "points": [],
+     "start": 491,
+     "end": 493,
+     "text": "    2. Dữ liệu được công khai, công khai có điều kiện, không được công khai phải\ncăn cứ vào thông tin được dữ liệu phản ánh theo quy định của pháp luật về tiếp cận\nthông tin."
+    },
+    {
+     "number": 3,
+     "id": "Điều 21 khoản 3",
+     "body_lines": [
+      495,
+      496,
+      497
+     ],
+     "points": [],
+     "start": 495,
+     "end": 497,
+     "text": "    3. Hình thức công khai dữ liệu, bao gồm: đăng tải dữ liệu trên cổng dữ liệu,\ncổng thông tin điện tử, trang thông tin điện tử, phương tiện thông tin đại chúng và\ncác hình thức khác theo quy định của pháp luật."
+    },
+    {
+     "number": 4,
+     "id": "Điều 21 khoản 4",
+     "body_lines": [
+      499,
+      500,
+      501,
+      502
+     ],
+     "points": [],
+     "start": 499,
+     "end": 502,
+     "text": "    4. Cơ quan nhà nước có trách nhiệm công bố danh mục dữ liệu mở và tổ chức\ncông khai dữ liệu mở theo quy định tại Điều này để tổ chức, cá nhân khai thác, sử\ndụng, chia sẻ. Thời điểm công khai dữ liệu đối với từng lĩnh vực được thực hiện\ntheo quy định của pháp luật."
+    },
+    {
+     "number": 5,
+     "id": "Điều 21 khoản 5",
+     "body_lines": [
+      504
+     ],
+     "points": [],
+     "start": 504,
+     "end": 504,
+     "text": "    5. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "id": "Điều 22",
+   "chapter": "II",
+   "title": "Mã hóa, giải mã dữ liệu",
+   "heading_lines": [
+    506
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 22 khoản 1",
+     "body_lines": [
+      508,
+      509
+     ],
+     "points": [],
+     "start": 508,
+     "end": 509,
+     "text": "    1. Dữ liệu thuộc danh mục bí mật nhà nước phải được mã hóa bằng mật mã\ncủa cơ yếu khi lưu trữ, truyền, nhận, chia sẻ trên mạng máy tính."
+    },
+    {
+     "number": 2,
+     "id": "Điều 22 khoản 2",
+     "body_lines": [
+      511,
+      512
+     ],
+     "points": [],
+     "start": 511,
+     "end": 512,
+     "text": "    2. Cơ quan, tổ chức, cá nhân được sử dụng một hoặc nhiều giải pháp mã hóa và\nquy trình mã hóa, giải mã phù hợp với hoạt động quản trị, quản lý dữ liệu của mình."
+    },
+    {
+     "number": 3,
+     "id": "Điều 22 khoản 3",
+     "body_lines": [
+      514
+     ],
+     "points": [],
+     "start": 514,
+     "end": 514,
+     "text": "    3. Chủ sở hữu dữ liệu, chủ quản dữ liệu quyết định việc mã hóa, giải mã dữ liệu."
+    },
+    {
+     "number": 4,
+     "id": "Điều 22 khoản 4",
+     "body_lines": [
+      516,
+      517,
+      518
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        520
+       ],
+       "id": "Điều 22 khoản 4 điểm a",
+       "start": 520,
+       "end": 520,
+       "text": "    a) Tình trạng khẩn cấp;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        523,
+        524
+       ],
+       "id": "Điều 22 khoản 4 điểm b",
+       "start": 523,
+       "end": 524,
+       "text": "    b) Khi có nguy cơ đe dọa an ninh quốc gia nhưng chưa đến mức ban bố tình\ntrạng khẩn cấp;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        526
+       ],
+       "id": "Điều 22 khoản 4 điểm c",
+       "start": 526,
+       "end": 526,
+       "text": "    c) Thảm họa;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        528
+       ],
+       "id": "Điều 22 khoản 4 điểm d",
+       "start": 528,
+       "end": 528,
+       "text": "    d) Phòng, chống bạo loạn, khủng bố."
+      }
+     ],
+     "start": 516,
+     "end": 518,
+     "text": "    4. Cơ quan nhà nước có thẩm quyền được quyền áp dụng các biện pháp để giải\nmã dữ liệu mà không cần chủ sở hữu dữ liệu, chủ quản dữ liệu đồng ý trong các\ntrường hợp sau đây:"
+    },
+    {
+     "number": 5,
+     "id": "Điều 22 khoản 5",
+     "body_lines": [
+      530
+     ],
+     "points": [],
+     "start": 530,
+     "end": 530,
+     "text": "    5. Chính phủ quy định chi tiết khoản 2 và khoản 4 Điều này."
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "id": "Điều 23",
+   "chapter": "II",
+   "title": "Chuyển, xử lý dữ liệu xuyên biên giới",
+   "heading_lines": [
+    532
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 23 khoản 1",
+     "body_lines": [
+      534,
+      535,
+      536
+     ],
+     "points": [],
+     "start": 534,
+     "end": 536,
+     "text": "    1. Cơ quan, tổ chức, cá nhân được tự do chuyển dữ liệu từ nước ngoài về Việt\nNam, xử lý dữ liệu của nước ngoài tại Việt Nam, được Nhà nước bảo vệ các quyền\nvà lợi ích hợp pháp theo quy định của pháp luật."
+    },
+    {
+     "number": 2,
+     "id": "Điều 23 khoản 2",
+     "body_lines": [
+      538
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        540,
+        541
+       ],
+       "id": "Điều 23 khoản 2 điểm a",
+       "start": 540,
+       "end": 541,
+       "text": "    a) Chuyển dữ liệu đang lưu trữ tại Việt Nam tới hệ thống lưu trữ dữ liệu đặt\nngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        543,
+        544
+       ],
+       "id": "Điều 23 khoản 2 điểm b",
+       "start": 543,
+       "end": 544,
+       "text": "    b) Cơ quan, tổ chức, cá nhân Việt Nam chuyển dữ liệu cho tổ chức, cá nhân\nnước ngoài;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        546,
+        547
+       ],
+       "id": "Điều 23 khoản 2 điểm c",
+       "start": 546,
+       "end": 547,
+       "text": "    c) Cơ quan, tổ chức, cá nhân Việt Nam sử dụng nền tảng ở ngoài lãnh thổ nước\nCộng hòa xã hội chủ nghĩa Việt Nam để xử lý dữ liệu."
+      }
+     ],
+     "start": 538,
+     "end": 538,
+     "text": "    2. Chuyển, xử lý dữ liệu cốt lõi, dữ liệu quan trọng xuyên biên giới bao gồm:"
+    },
+    {
+     "number": 3,
+     "id": "Điều 23 khoản 3",
+     "body_lines": [
+      549,
+      550,
+      551,
+      552,
+      553
+     ],
+     "points": [],
+     "start": 549,
+     "end": 553,
+     "text": "    3. Việc chuyển, xử lý dữ liệu quy định tại khoản 1 và khoản 2 Điều này phải\nbảo đảm quốc phòng, an ninh, bảo vệ lợi ích quốc gia, lợi ích công cộng, quyền và\nlợi ích hợp pháp của chủ thể dữ liệu, chủ sở hữu dữ liệu theo quy định của pháp\nluật Việt Nam và các điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt\nNam là thành viên."
+    },
+    {
+     "number": 4,
+     "id": "Điều 23 khoản 4",
+     "body_lines": [
+      555
+     ],
+     "points": [],
+     "start": 555,
+     "end": 555,
+     "text": "    4. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "id": "Điều 24",
+   "chapter": "II",
+   "title": "Hoạt động khoa học, công nghệ và đổi mới sáng tạo trong xây dựng, phát triển, bảo vệ, quản trị, xử lý, sử dụng dữ liệu",
+   "heading_lines": [
+    557,
+    558
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 24 khoản 1",
+     "body_lines": [
+      560,
+      561,
+      562,
+      563,
+      564
+     ],
+     "points": [],
+     "start": 560,
+     "end": 564,
+     "text": "    1. Hoạt động khoa học, công nghệ và đổi mới sáng tạo trong xây dựng, phát\ntriển, bảo vệ, quản trị, xử lý, sử dụng dữ liệu phải phù hợp với chiến lược phát\ntriển dữ liệu quốc gia; phát huy nội lực trong hoạt động khoa học, công nghệ và\nđổi mới sáng tạo; tuân thủ nguyên tắc xây dựng, phát triển, bảo vệ, quản trị, xử lý,\nsử dụng dữ liệu theo quy định của Luật này."
+    },
+    {
+     "number": 2,
+     "id": "Điều 24 khoản 2",
+     "body_lines": [
+      566,
+      567,
+      568,
+      569
+     ],
+     "points": [],
+     "start": 566,
+     "end": 569,
+     "text": "    2. Các nền tảng khoa học và công nghệ trong xây dựng, phát triển, bảo vệ,\nquản trị, xử lý, sử dụng dữ liệu bao gồm: trí tuệ nhân tạo, điện toán đám mây,\nchuỗi khối, truyền thông dữ liệu, Internet vạn vật, dữ liệu lớn và công nghệ hiện\nđại khác."
+    },
+    {
+     "number": 3,
+     "id": "Điều 24 khoản 3",
+     "body_lines": [
+      572,
+      573,
+      574,
+      575
+     ],
+     "points": [],
+     "start": 572,
+     "end": 575,
+     "text": "    3. Tập trung nguồn lực quốc gia cho hoạt động phát triển, ứng dụng nền tảng\nkhoa học và công nghệ trong xây dựng, phát triển, bảo vệ, quản trị, xử lý, sử dụng\ndữ liệu phục vụ chuyển đổi số quốc gia, bảo đảm quốc phòng, an ninh, phát triển\nkinh tế - xã hội."
+    },
+    {
+     "number": 4,
+     "id": "Điều 24 khoản 4",
+     "body_lines": [
+      577,
+      578,
+      579
+     ],
+     "points": [],
+     "start": 577,
+     "end": 579,
+     "text": "    4. Chính phủ quy định việc quản lý, phát triển, thử nghiệm có kiểm soát các\nhoạt động nghiên cứu, ứng dụng khoa học, công nghệ và đổi mới sáng tạo trong\nxây dựng, phát triển, bảo vệ, quản trị, xử lý, sử dụng dữ liệu."
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "id": "Điều 25",
+   "chapter": "II",
+   "title": "Xác định và quản lý rủi ro phát sinh trong xử lý dữ liệu",
+   "heading_lines": [
+    581
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 25 khoản 1",
+     "body_lines": [
+      583,
+      584
+     ],
+     "points": [],
+     "start": 583,
+     "end": 584,
+     "text": "    1. Rủi ro phát sinh trong xử lý dữ liệu bao gồm: rủi ro quyền riêng tư, rủi ro an\nninh mạng, rủi ro nhận dạng và quản lý truy cập, rủi ro khác trong xử lý dữ liệu."
+    },
+    {
+     "number": 2,
+     "id": "Điều 25 khoản 2",
+     "body_lines": [
+      586,
+      587
+     ],
+     "points": [],
+     "start": 586,
+     "end": 587,
+     "text": "    2. Cơ quan nhà nước phải xác định, thiết lập cơ chế cảnh báo sớm về rủi ro\nphát sinh trong xử lý dữ liệu, xây dựng biện pháp để bảo vệ dữ liệu."
+    },
+    {
+     "number": 3,
+     "id": "Điều 25 khoản 3",
+     "body_lines": [
+      589,
+      590,
+      591,
+      592
+     ],
+     "points": [],
+     "start": 589,
+     "end": 592,
+     "text": "    3. Chủ quản dữ liệu không thuộc quy định tại khoản 2 Điều này tự đánh giá,\nxác định rủi ro và thực hiện các biện pháp để bảo vệ dữ liệu; kịp thời khắc phục\nrủi ro phát sinh và thông báo cho chủ thể dữ liệu, cơ quan, tổ chức, cá nhân có\nliên quan."
+    },
+    {
+     "number": 4,
+     "id": "Điều 25 khoản 4",
+     "body_lines": [
+      594,
+      595,
+      596,
+      597,
+      598
+     ],
+     "points": [],
+     "start": 594,
+     "end": 598,
+     "text": "    4. Chủ quản dữ liệu cốt lõi, dữ liệu quan trọng phải định kỳ tiến hành đánh giá\nrủi ro đối với các hoạt động xử lý dữ liệu đó theo quy định và thông báo tới đơn vị\nchuyên trách về an ninh mạng, an toàn thông tin thuộc Bộ Công an, Bộ Quốc\nphòng và cơ quan có liên quan để phối hợp thực hiện việc bảo vệ an toàn, an ninh\ndữ liệu."
+    },
+    {
+     "number": 5,
+     "id": "Điều 25 khoản 5",
+     "body_lines": [
+      600
+     ],
+     "points": [],
+     "start": 600,
+     "end": 600,
+     "text": "    5. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "id": "Điều 26",
+   "chapter": "II",
+   "title": "Các hoạt động khác trong xử lý dữ liệu",
+   "heading_lines": [
+    602
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 26 khoản 1",
+     "body_lines": [
+      604,
+      605,
+      606,
+      607
+     ],
+     "points": [],
+     "start": 604,
+     "end": 607,
+     "text": "    1. Chủ thể dữ liệu có quyền yêu cầu chủ sở hữu dữ liệu, chủ quản dữ liệu thu\nhồi, xóa hoặc hủy dữ liệu của mình đã cung cấp, trừ trường hợp pháp luật có quy\nđịnh khác. Chủ quản dữ liệu có trách nhiệm thiết lập quy trình, triển khai các biện\npháp, phương thức thu hồi, xóa hoặc hủy dữ liệu theo yêu cầu của chủ thể dữ liệu."
+    },
+    {
+     "number": 2,
+     "id": "Điều 26 khoản 2",
+     "body_lines": [
+      609,
+      610,
+      611,
+      612
+     ],
+     "points": [],
+     "start": 609,
+     "end": 612,
+     "text": "    2. Cơ quan nhà nước tổ chức thực hiện điều chỉnh, cập nhật dữ liệu thường\nxuyên, liên tục; quyết định lưu trữ lịch sử quá trình thực hiện kết hợp, điều chỉnh,\ncập nhật, sao chép, truyền đưa, chuyển giao, thu hồi, xóa, hủy dữ liệu do mình\nquản lý."
+    },
+    {
+     "number": 3,
+     "id": "Điều 26 khoản 3",
+     "body_lines": [
+      614,
+      615,
+      616
+     ],
+     "points": [],
+     "start": 614,
+     "end": 616,
+     "text": "    3. Chủ sở hữu dữ liệu, chủ quản dữ liệu không thuộc quy định tại khoản 2 Điều\nnày thực hiện kết hợp, điều chỉnh, cập nhật, sao chép, truyền đưa, chuyển giao dữ\nliệu theo quy định của Luật này và quy định khác của pháp luật có liên quan."
+    },
+    {
+     "number": 4,
+     "id": "Điều 26 khoản 4",
+     "body_lines": [
+      618
+     ],
+     "points": [],
+     "start": 618,
+     "end": 618,
+     "text": "    4. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "id": "Điều 27",
+   "chapter": "II",
+   "title": "Bảo vệ dữ liệu",
+   "heading_lines": [
+    621
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 27 khoản 1",
+     "body_lines": [
+      623,
+      624
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        626
+       ],
+       "id": "Điều 27 khoản 1 điểm a",
+       "start": 626,
+       "end": 626,
+       "text": "    a) Xây dựng và tổ chức thực hiện chính sách, quy định bảo vệ dữ liệu;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        628
+       ],
+       "id": "Điều 27 khoản 1 điểm b",
+       "start": 628,
+       "end": 628,
+       "text": "    b) Quản lý hoạt động xử lý dữ liệu;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        630
+       ],
+       "id": "Điều 27 khoản 1 điểm c",
+       "start": 630,
+       "end": 630,
+       "text": "    c) Xây dựng và triển khai các giải pháp kỹ thuật;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        632
+       ],
+       "id": "Điều 27 khoản 1 điểm d",
+       "start": 632,
+       "end": 632,
+       "text": "    d) Đào tạo, bồi dưỡng, phát triển, quản lý nguồn nhân lực;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        634
+       ],
+       "id": "Điều 27 khoản 1 điểm đ",
+       "start": 634,
+       "end": 634,
+       "text": "    đ) Các biện pháp bảo vệ dữ liệu khác theo quy định của pháp luật."
+      }
+     ],
+     "start": 623,
+     "end": 624,
+     "text": "    1. Biện pháp bảo vệ dữ liệu được áp dụng trong toàn bộ quá trình xử lý dữ liệu,\nbao gồm:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 27 khoản 2",
+     "body_lines": [
+      636,
+      637,
+      638
+     ],
+     "points": [],
+     "start": 636,
+     "end": 638,
+     "text": "    2. Cơ quan nhà nước phải bảo vệ dữ liệu trong ngành, lĩnh vực do mình quản lý,\ntuân thủ các chính sách chung về quốc phòng, an ninh; thiết lập hệ thống bảo vệ dữ\nliệu thống nhất để đánh giá rủi ro an ninh dữ liệu, giám sát và cảnh báo sớm."
+    },
+    {
+     "number": 3,
+     "id": "Điều 27 khoản 3",
+     "body_lines": [
+      640,
+      641
+     ],
+     "points": [],
+     "start": 640,
+     "end": 641,
+     "text": "    3. Chủ sở hữu dữ liệu, chủ quản dữ liệu quản lý dữ liệu cốt lõi, dữ liệu quan\ntrọng phải tuân thủ các quy định về bảo vệ dữ liệu."
+    },
+    {
+     "number": 4,
+     "id": "Điều 27 khoản 4",
+     "body_lines": [
+      643
+     ],
+     "points": [],
+     "start": 643,
+     "end": 643,
+     "text": "    4. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "id": "Điều 28",
+   "chapter": "II",
+   "title": "Tiêu chuẩn, quy chuẩn kỹ thuật về dữ liệu",
+   "heading_lines": [
+    645
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 28 khoản 1",
+     "body_lines": [
+      647,
+      648,
+      649
+     ],
+     "points": [],
+     "start": 647,
+     "end": 649,
+     "text": "    1. Tiêu chuẩn về dữ liệu gồm tiêu chuẩn đối với hệ thống thông tin, phần cứng,\nphần mềm, hệ thống quản lý, vận hành, xử lý, bảo đảm chất lượng dữ liệu, bảo vệ\ndữ liệu được công bố, thừa nhận áp dụng tại Việt Nam."
+    },
+    {
+     "number": 2,
+     "id": "Điều 28 khoản 2",
+     "body_lines": [
+      651,
+      652,
+      653
+     ],
+     "points": [],
+     "start": 651,
+     "end": 653,
+     "text": "    2. Quy chuẩn kỹ thuật về dữ liệu gồm quy chuẩn kỹ thuật đối với hệ thống\nthông tin, phần cứng, phần mềm, hệ thống quản lý, vận hành, xử lý, bảo đảm chất\nlượng dữ liệu, bảo vệ dữ liệu được xây dựng, ban hành và áp dụng tại Việt Nam."
+    },
+    {
+     "number": 3,
+     "id": "Điều 28 khoản 3",
+     "body_lines": [
+      655,
+      656,
+      657
+     ],
+     "points": [],
+     "start": 655,
+     "end": 657,
+     "text": "    3. Bộ Công an chủ trì, phối hợp với cơ quan có liên quan ban hành danh mục\ntiêu chuẩn, quy chuẩn kỹ thuật về dữ liệu; trừ danh mục tiêu chuẩn, quy chuẩn kỹ\nthuật về dữ liệu thuộc lĩnh vực quốc phòng, cơ yếu."
+    },
+    {
+     "number": 4,
+     "id": "Điều 28 khoản 4",
+     "body_lines": [
+      659,
+      660,
+      661
+     ],
+     "points": [],
+     "start": 659,
+     "end": 661,
+     "text": "    4. Cơ quan quản lý cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành phải\nxây dựng tiêu chuẩn, quy chuẩn kỹ thuật về dữ liệu theo danh mục đã ban hành\ntheo quy định tại khoản 3 Điều này."
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "id": "Điều 29",
+   "chapter": "II",
+   "title": "Quỹ phát triển dữ liệu quốc gia",
+   "heading_lines": [
+    663
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 29 khoản 1",
+     "body_lines": [
+      665,
+      666,
+      667
+     ],
+     "points": [],
+     "start": 665,
+     "end": 667,
+     "text": "    1. Quỹ phát triển dữ liệu quốc gia là quỹ tài chính nhà nước ngoài ngân sách,\nđược hình thành ở trung ương để thúc đẩy phát triển, khai thác, ứng dụng, quản trị\ndữ liệu quốc gia."
+    },
+    {
+     "number": 2,
+     "id": "Điều 29 khoản 2",
+     "body_lines": [
+      670,
+      671
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        673
+       ],
+       "id": "Điều 29 khoản 2 điểm a",
+       "start": 673,
+       "end": 673,
+       "text": "    a) Hỗ trợ từ nguồn ngân sách nhà nước;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        675,
+        676
+       ],
+       "id": "Điều 29 khoản 2 điểm b",
+       "start": 675,
+       "end": 676,
+       "text": "    b) Nguồn đóng góp tự nguyện của các tổ chức, cá nhân trong nước và\nngoài nước;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        678
+       ],
+       "id": "Điều 29 khoản 2 điểm c",
+       "start": 678,
+       "end": 678,
+       "text": "    c) Nguồn tài chính hợp pháp khác theo quy định của pháp luật."
+      }
+     ],
+     "start": 670,
+     "end": 671,
+     "text": "    2. Quỹ phát triển dữ liệu quốc gia được hình thành từ các nguồn tài chính\nsau đây:"
+    },
+    {
+     "number": 3,
+     "id": "Điều 29 khoản 3",
+     "body_lines": [
+      680
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        682
+       ],
+       "id": "Điều 29 khoản 3 điểm a",
+       "start": 682,
+       "end": 682,
+       "text": "    a) Không vì mục đích lợi nhuận;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        684,
+        685
+       ],
+       "id": "Điều 29 khoản 3 điểm b",
+       "start": 684,
+       "end": 685,
+       "text": "    b) Quản lý, sử dụng đúng mục đích, đúng pháp luật, kịp thời, hiệu quả, bảo\nđảm công khai, minh bạch;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        687,
+        688
+       ],
+       "id": "Điều 29 khoản 3 điểm c",
+       "start": 687,
+       "end": 688,
+       "text": "    c) Hỗ trợ cho các hoạt động xây dựng, phát triển, bảo vệ, quản trị, xử lý, sử\ndụng dữ liệu;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        690
+       ],
+       "id": "Điều 29 khoản 3 điểm d",
+       "start": 690,
+       "end": 690,
+       "text": "    d) Được chi cho các hoạt động khi ngân sách nhà nước bố trí chưa đáp ứng yêu cầu."
+      }
+     ],
+     "start": 680,
+     "end": 680,
+     "text": "    3. Quỹ phát triển dữ liệu quốc gia hoạt động theo nguyên tắc sau đây:"
+    },
+    {
+     "number": 4,
+     "id": "Điều 29 khoản 4",
+     "body_lines": [
+      691,
+      692
+     ],
+     "points": [],
+     "start": 691,
+     "end": 692,
+     "text": "    4. Chính phủ quy định việc thành lập, quản lý, sử dụng Quỹ phát triển dữ liệu\nquốc gia."
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "id": "Điều 30",
+   "chapter": "III",
+   "title": "Cơ sở hạ tầng của Trung tâm dữ liệu quốc gia",
+   "heading_lines": [
+    702
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 30 khoản 1",
+     "body_lines": [
+      704,
+      705
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        707,
+        708,
+        709
+       ],
+       "id": "Điều 30 khoản 1 điểm a",
+       "start": 707,
+       "end": 709,
+       "text": "    a) Bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật về trung tâm dữ liệu; yêu cầu kỹ\nthuật quốc tế; phù hợp với quy hoạch hạ tầng thông tin và truyền thông; bảo đảm\nchống bom đạn, khủng bố, thiên tai; bảo vệ môi trường; tiết kiệm năng lượng;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        711,
+        712,
+        713
+       ],
+       "id": "Điều 30 khoản 1 điểm b",
+       "start": 711,
+       "end": 713,
+       "text": "    b) Có giải pháp bảo đảm an ninh, bảo mật để kiểm soát, phát hiện, ngăn chặn\ntấn công, đột nhập, phá hoại; bảo đảm mức độ sẵn sàng của hệ thống, thiết kế hệ\nthống với mức dự phòng nhằm sẵn sàng trong trường hợp mở rộng khi cần thiết;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        715,
+        716,
+        719,
+        720,
+        721,
+        722,
+        723
+       ],
+       "id": "Điều 30 khoản 1 điểm c",
+       "start": 715,
+       "end": 723,
+       "text": "    c) Bảo đảm các thành phần công nghệ thông tin chính của Trung tâm dữ liệu\nquốc gia, bao gồm: Cơ sở dữ liệu tổng hợp quốc gia; Nền tảng chia sẻ, điều phối\ndữ liệu; Cổng dịch vụ công quốc gia; hạ tầng công nghệ xử lý dữ liệu và phân bổ\ntài nguyên; hệ thống phân tích dữ liệu phục vụ công tác quản lý, chỉ đạo điều hành;\nhệ thống, phần mềm quản lý, khai thác, cung cấp dịch vụ dữ liệu, cổng dữ liệu mở,\ncổng dịch vụ dữ liệu; các nền tảng, phần mềm, hệ thống nghiệp vụ khác do Chính\nphủ, Thủ tướng Chính phủ quyết định."
+      }
+     ],
+     "start": 704,
+     "end": 705,
+     "text": "    1. Cơ sở hạ tầng của Trung tâm dữ liệu quốc gia được thiết kế, xây dựng, sử\ndụng đáp ứng các yêu cầu sau đây:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 30 khoản 2",
+     "body_lines": [
+      725,
+      726,
+      728,
+      729,
+      730
+     ],
+     "points": [],
+     "start": 725,
+     "end": 730,
+     "text": "    2. Cơ sở dữ liệu quốc gia phải sử dụng cơ sở hạ tầng của Trung tâm dữ liệu\nquốc gia.\n    Căn cứ vào nhu cầu, cơ sở dữ liệu thuộc lĩnh vực quốc phòng, an ninh, đối\nngoại, cơ yếu và cơ sở dữ liệu chuyên ngành, cơ sở dữ liệu khác sử dụng cơ sở hạ\ntầng của Trung tâm dữ liệu quốc gia."
+    },
+    {
+     "number": 3,
+     "id": "Điều 30 khoản 3",
+     "body_lines": [
+      732
+     ],
+     "points": [],
+     "start": 732,
+     "end": 732,
+     "text": "    3. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 31,
+   "id": "Điều 31",
+   "chapter": "III",
+   "title": "Trách nhiệm của Trung tâm dữ liệu quốc gia",
+   "heading_lines": [
+    734
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 31 khoản 1",
+     "body_lines": [
+      736,
+      737,
+      738
+     ],
+     "points": [],
+     "start": 736,
+     "end": 738,
+     "text": "    1. Tích hợp, đồng bộ, lưu trữ, phân tích, khai thác dữ liệu của các cơ quan nhà\nnước theo quy định của pháp luật nhằm tạo lập, quản trị Cơ sở dữ liệu tổng hợp\nquốc gia."
+    },
+    {
+     "number": 2,
+     "id": "Điều 31 khoản 2",
+     "body_lines": [
+      740,
+      741,
+      742,
+      743
+     ],
+     "points": [],
+     "start": 740,
+     "end": 743,
+     "text": "    2. Quản trị, vận hành hạ tầng kỹ thuật, hạ tầng công nghệ thông tin và sàn dữ\nliệu tại Trung tâm dữ liệu quốc gia; cung cấp hạ tầng kỹ thuật, hạ tầng công nghệ\nthông tin cho các cơ quan Đảng, Nhà nước, Ủy ban Mặt trận Tổ quốc Việt Nam và\ncác tổ chức chính trị - xã hội khi có nhu cầu sử dụng."
+    },
+    {
+     "number": 3,
+     "id": "Điều 31 khoản 3",
+     "body_lines": [
+      745,
+      746,
+      747,
+      748,
+      749
+     ],
+     "points": [],
+     "start": 745,
+     "end": 749,
+     "text": "    3. Tổ chức vận hành, quản trị, lưu trữ, quản lý, khai thác, điều phối dữ liệu\ntrong Cơ sở dữ liệu tổng hợp quốc gia cho cơ quan Đảng, Nhà nước, Ủy ban Mặt\ntrận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội để thực hiện chức năng,\nnhiệm vụ được giao hoặc theo yêu cầu của chủ sở hữu dữ liệu, chủ quản dữ liệu,\nchủ thể dữ liệu phù hợp với quy định của pháp luật."
+    },
+    {
+     "number": 4,
+     "id": "Điều 31 khoản 4",
+     "body_lines": [
+      751,
+      752,
+      753
+     ],
+     "points": [],
+     "start": 751,
+     "end": 753,
+     "text": "    4. Giám sát việc bảo đảm chất lượng dữ liệu, hoạt động điều phối dữ liệu;\nxây dựng các hệ thống chỉ số đo lường và đánh giá hiệu suất cho hoạt động quản\ntrị dữ liệu."
+    },
+    {
+     "number": 5,
+     "id": "Điều 31 khoản 5",
+     "body_lines": [
+      755
+     ],
+     "points": [],
+     "start": 755,
+     "end": 755,
+     "text": "    5. Thực hiện biện pháp bảo vệ dữ liệu."
+    },
+    {
+     "number": 6,
+     "id": "Điều 31 khoản 6",
+     "body_lines": [
+      757,
+      758,
+      759,
+      760,
+      761,
+      762
+     ],
+     "points": [],
+     "start": 757,
+     "end": 762,
+     "text": "    6. Nghiên cứu khoa học về dữ liệu, ứng dụng công nghệ trong xử lý dữ liệu,\ncung cấp hạ tầng công nghệ, sản phẩm, dịch vụ về dữ liệu; hỗ trợ tổ chức, cá nhân\ntrong xử lý dữ liệu; xây dựng trung tâm đổi mới sáng tạo, hỗ trợ đổi mới sáng tạo\nvề khoa học dữ liệu; phát triển hoạt động đổi mới sáng tạo về khoa học dữ liệu;\nphát triển hệ sinh thái khởi nghiệp đổi mới sáng tạo về khoa học và công nghệ trên\nnền tảng dữ liệu của Cơ sở dữ liệu tổng hợp quốc gia."
+    },
+    {
+     "number": 7,
+     "id": "Điều 31 khoản 7",
+     "body_lines": [
+      765
+     ],
+     "points": [],
+     "start": 765,
+     "end": 765,
+     "text": "    7. Tổ chức thực hiện các nội dung hợp tác quốc tế về dữ liệu."
+    },
+    {
+     "number": 8,
+     "id": "Điều 31 khoản 8",
+     "body_lines": [
+      767
+     ],
+     "points": [],
+     "start": 767,
+     "end": 767,
+     "text": "    8. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "id": "Điều 32",
+   "chapter": "III",
+   "title": "Bảo đảm nguồn lực xây dựng, phát triển Trung tâm dữ liệu quốc gia",
+   "heading_lines": [
+    769,
+    770
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 32 khoản 1",
+     "body_lines": [
+      772,
+      773,
+      774,
+      775
+     ],
+     "points": [],
+     "start": 772,
+     "end": 775,
+     "text": "    1. Nhà nước ưu tiên đầu tư cơ sở hạ tầng, cơ sở vật chất, đất đai, trụ sở, công\ntrình, công nghệ, bảo đảm ngân sách cho xây dựng và quản lý nhà nước về dữ liệu,\nquản trị dữ liệu, xây dựng, quản lý và vận hành Trung tâm dữ liệu quốc gia, Cơ sở\ndữ liệu tổng hợp quốc gia."
+    },
+    {
+     "number": 2,
+     "id": "Điều 32 khoản 2",
+     "body_lines": [
+      777,
+      778
+     ],
+     "points": [],
+     "start": 777,
+     "end": 778,
+     "text": "    2. Hoạt động của Trung tâm dữ liệu quốc gia sử dụng ngân sách nhà nước và\ncác nguồn kinh phí hợp pháp khác."
+    },
+    {
+     "number": 3,
+     "id": "Điều 32 khoản 3",
+     "body_lines": [
+      780,
+      781
+     ],
+     "points": [],
+     "start": 780,
+     "end": 781,
+     "text": "    3. Nhà nước bảo đảm nguồn nhân lực cho các hoạt động của Trung tâm dữ liệu\nquốc gia; có cơ chế thu hút, đãi ngộ đối với nhân lực chất lượng cao."
+    },
+    {
+     "number": 4,
+     "id": "Điều 32 khoản 4",
+     "body_lines": [
+      783,
+      784
+     ],
+     "points": [],
+     "start": 783,
+     "end": 784,
+     "text": "    4. Trung tâm dữ liệu quốc gia được bảo đảm nguồn lực để thực hiện nâng cấp,\nbảo trì, sửa chữa cơ sở hạ tầng, thiết bị do Trung tâm dữ liệu quốc gia đầu tư."
+    }
+   ]
+  },
+  {
+   "number": 33,
+   "id": "Điều 33",
+   "chapter": "III",
+   "title": "Xây dựng Cơ sở dữ liệu tổng hợp quốc gia",
+   "heading_lines": [
+    789
+   ],
+   "lead_in": {
+    "body_lines": [
+     791,
+     792
+    ],
+    "start": 791,
+    "end": 792,
+    "text": "    Cơ sở dữ liệu tổng hợp quốc gia được Chính phủ xây dựng và quản lý tập\ntrung, thống nhất tại Trung tâm dữ liệu quốc gia và đáp ứng các yêu cầu sau đây:"
+   },
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 33 khoản 1",
+     "body_lines": [
+      794,
+      795
+     ],
+     "points": [],
+     "start": 794,
+     "end": 795,
+     "text": "    1. Tuân thủ tiêu chuẩn, quy chuẩn kỹ thuật, định mức kinh tế - kỹ thuật về dữ\nliệu, công nghệ thông tin có liên quan;"
+    },
+    {
+     "number": 2,
+     "id": "Điều 33 khoản 2",
+     "body_lines": [
+      797,
+      798
+     ],
+     "points": [],
+     "start": 797,
+     "end": 798,
+     "text": "    2. Bảo đảm an ninh, an toàn thông tin, bảo vệ dữ liệu cá nhân, thuận lợi cho\nviệc thu thập, cập nhật, điều chỉnh, khai thác, sử dụng;"
+    },
+    {
+     "number": 3,
+     "id": "Điều 33 khoản 3",
+     "body_lines": [
+      800,
+      801
+     ],
+     "points": [],
+     "start": 800,
+     "end": 801,
+     "text": "    3. Bảo đảm hoạt động ổn định, liên tục, kết nối, chia sẻ với các cơ sở dữ liệu quốc\ngia, cơ sở dữ liệu chuyên ngành, cơ sở dữ liệu khác và hệ thống thông tin khác;"
+    },
+    {
+     "number": 4,
+     "id": "Điều 33 khoản 4",
+     "body_lines": [
+      803,
+      804
+     ],
+     "points": [],
+     "start": 803,
+     "end": 804,
+     "text": "    4. Bảo đảm quyền khai thác dữ liệu của cơ quan, tổ chức, cá nhân theo quy\nđịnh của pháp luật;"
+    },
+    {
+     "number": 5,
+     "id": "Điều 33 khoản 5",
+     "body_lines": [
+      806,
+      807,
+      808
+     ],
+     "points": [],
+     "start": 806,
+     "end": 808,
+     "text": "    5. Bảo đảm yêu cầu tích hợp, đồng bộ, lưu trữ, khai thác, chia sẻ và điều phối dữ\nliệu tổng hợp từ các cơ sở dữ liệu và thực hiện việc phân tích chuyên sâu các dữ liệu,\nhỗ trợ công tác xây dựng cơ chế, chính sách và phục vụ phát triển kinh tế - xã hội;"
+    },
+    {
+     "number": 6,
+     "id": "Điều 33 khoản 6",
+     "body_lines": [
+      810
+     ],
+     "points": [],
+     "start": 810,
+     "end": 810,
+     "text": "    6. Phục vụ việc hỗ trợ, phát triển sản phẩm, dịch vụ về dữ liệu."
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "id": "Điều 34",
+   "chapter": "III",
+   "title": "Thu thập, cập nhật, đồng bộ dữ liệu vào Cơ sở dữ liệu tổng hợp quốc gia",
+   "heading_lines": [
+    813,
+    814
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 34 khoản 1",
+     "body_lines": [
+      816,
+      817
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        819
+       ],
+       "id": "Điều 34 khoản 1 điểm a",
+       "start": 819,
+       "end": 819,
+       "text": "    a) Dữ liệu mở;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        821
+       ],
+       "id": "Điều 34 khoản 1 điểm b",
+       "start": 821,
+       "end": 821,
+       "text": "    b) Dữ liệu dùng chung của cơ quan nhà nước;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        823,
+        824,
+        825
+       ],
+       "id": "Điều 34 khoản 1 điểm c",
+       "start": 823,
+       "end": 825,
+       "text": "    c) Dữ liệu dùng riêng của cơ quan nhà nước theo quyết định của Thủ tướng\nChính phủ để phục vụ nhiệm vụ quốc phòng, an ninh, đối ngoại, cơ yếu, phát triển\nkinh tế - xã hội, chuyển đổi số, lợi ích quốc gia, lợi ích công cộng;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        827,
+        828
+       ],
+       "id": "Điều 34 khoản 1 điểm d",
+       "start": 827,
+       "end": 828,
+       "text": "    d) Dữ liệu của cơ quan Đảng, Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ\nchức chính trị - xã hội khi được chủ sở hữu dữ liệu đồng ý;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        830
+       ],
+       "id": "Điều 34 khoản 1 điểm đ",
+       "start": 830,
+       "end": 830,
+       "text": "    đ) Dữ liệu khác do tổ chức, cá nhân cung cấp."
+      }
+     ],
+     "start": 816,
+     "end": 817,
+     "text": "    1. Dữ liệu được thu thập, cập nhật, đồng bộ vào Cơ sở dữ liệu tổng hợp quốc\ngia, bao gồm:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 34 khoản 2",
+     "body_lines": [
+      832,
+      833
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        835
+       ],
+       "id": "Điều 34 khoản 2 điểm a",
+       "start": 835,
+       "end": 835,
+       "text": "    a) Từ quá trình thực hiện thủ tục hành chính, dịch vụ công;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        837
+       ],
+       "id": "Điều 34 khoản 2 điểm b",
+       "start": 837,
+       "end": 837,
+       "text": "    b) Được cập nhật, chia sẻ, đồng bộ từ các cơ sở dữ liệu khác;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        839
+       ],
+       "id": "Điều 34 khoản 2 điểm c",
+       "start": 839,
+       "end": 839,
+       "text": "    c) Được số hóa, cung cấp, tích hợp bởi cá nhân, tổ chức;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        841
+       ],
+       "id": "Điều 34 khoản 2 điểm d",
+       "start": 841,
+       "end": 841,
+       "text": "    d) Nguồn khác theo quy định của pháp luật."
+      }
+     ],
+     "start": 832,
+     "end": 833,
+     "text": "    2. Nguồn thu thập, cập nhật, đồng bộ dữ liệu trong Cơ sở dữ liệu tổng hợp\nquốc gia, bao gồm:"
+    },
+    {
+     "number": 3,
+     "id": "Điều 34 khoản 3",
+     "body_lines": [
+      843,
+      844,
+      845,
+      846,
+      847,
+      848
+     ],
+     "points": [],
+     "start": 843,
+     "end": 848,
+     "text": "    3. Trung tâm dữ liệu quốc gia phối hợp với cơ quan, tổ chức, cá nhân có liên\nquan kiểm tra dữ liệu khi thu thập, cập nhật, đồng bộ để bảo đảm tính chính xác,\nthống nhất. Trường hợp dữ liệu trong cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên\nngành, cơ sở dữ liệu khác không thống nhất với dữ liệu trong Cơ sở dữ liệu tổng\nhợp quốc gia, Trung tâm dữ liệu quốc gia phối hợp với cơ quan có liên quan kiểm\ntra, đối soát dữ liệu và cập nhật, đồng bộ trong các cơ sở dữ liệu."
+    },
+    {
+     "number": 4,
+     "id": "Điều 34 khoản 4",
+     "body_lines": [
+      850,
+      851,
+      852
+     ],
+     "points": [],
+     "start": 850,
+     "end": 852,
+     "text": "    4. Thủ tướng Chính phủ quyết định lộ trình xây dựng, phát triển cơ sở dữ liệu\nquốc gia, cơ sở dữ liệu chuyên ngành và lộ trình thực hiện việc thu thập, cập nhật,\nđồng bộ dữ liệu vào Cơ sở dữ liệu tổng hợp quốc gia."
+    }
+   ]
+  },
+  {
+   "number": 35,
+   "id": "Điều 35",
+   "chapter": "III",
+   "title": "Khai thác và sử dụng Cơ sở dữ liệu tổng hợp quốc gia",
+   "heading_lines": [
+    854
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 35 khoản 1",
+     "body_lines": [
+      856,
+      857,
+      858,
+      859,
+      862,
+      863,
+      864,
+      865
+     ],
+     "points": [],
+     "start": 856,
+     "end": 865,
+     "text": "    1. Cơ sở dữ liệu tổng hợp quốc gia được xây dựng phục vụ việc khai thác, sử\ndụng chung đáp ứng hoạt động của cơ quan Đảng, Nhà nước, Ủy ban Mặt trận Tổ\nquốc Việt Nam và các tổ chức chính trị - xã hội; phục vụ thực hiện thủ tục hành\nchính, dịch vụ công, phục vụ chỉ đạo điều hành của Chính phủ; phục vụ công tác\nthống kê, hoạch định chính sách, xây dựng quy hoạch, chiến lược phát triển\nkinh tế - xã hội, quốc phòng, an ninh, đối ngoại, cơ yếu, đấu tranh phòng, chống\ntội phạm, xử lý vi phạm pháp luật; phục vụ nhu cầu khai thác, sử dụng, ứng dụng\ndữ liệu của tổ chức, cá nhân."
+    },
+    {
+     "number": 2,
+     "id": "Điều 35 khoản 2",
+     "body_lines": [
+      867,
+      868
+     ],
+     "points": [],
+     "start": 867,
+     "end": 868,
+     "text": "    2. Dữ liệu trong Cơ sở dữ liệu tổng hợp quốc gia có giá trị khai thác và sử\ndụng như dữ liệu gốc."
+    },
+    {
+     "number": 3,
+     "id": "Điều 35 khoản 3",
+     "body_lines": [
+      870,
+      871
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        873,
+        874,
+        875
+       ],
+       "id": "Điều 35 khoản 3 điểm a",
+       "start": 873,
+       "end": 875,
+       "text": "    a) Cơ quan Đảng, Nhà nước, Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ\nchức chính trị - xã hội được khai thác và sử dụng dữ liệu phù hợp với chức năng,\nnhiệm vụ của cơ quan, tổ chức đó;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        877,
+        878
+       ],
+       "id": "Điều 35 khoản 3 điểm b",
+       "start": 877,
+       "end": 878,
+       "text": "    b) Chủ thể dữ liệu được khai thác và sử dụng dữ liệu phản ánh về chủ thể dữ\nliệu đó;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        880,
+        881,
+        882,
+        883,
+        884
+       ],
+       "id": "Điều 35 khoản 3 điểm c",
+       "start": 880,
+       "end": 884,
+       "text": "    c) Tổ chức và cá nhân không thuộc quy định tại điểm a và điểm b khoản này\nđược khai thác và sử dụng dữ liệu như sau: tự do khai thác và sử dụng dữ liệu mở;\nkhai thác và sử dụng dữ liệu cá nhân khi được sự đồng ý của Trung tâm dữ liệu\nquốc gia và cá nhân là chủ thể dữ liệu được khai thác; khai thác và sử dụng dữ liệu\nkhác khi được sự đồng ý của Trung tâm dữ liệu quốc gia."
+      }
+     ],
+     "start": 870,
+     "end": 871,
+     "text": "    3. Chủ thể khai thác và sử dụng dữ liệu trong Cơ sở dữ liệu tổng hợp quốc gia,\nbao gồm:"
+    },
+    {
+     "number": 4,
+     "id": "Điều 35 khoản 4",
+     "body_lines": [
+      886
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        888,
+        889
+       ],
+       "id": "Điều 35 khoản 4 điểm a",
+       "start": 888,
+       "end": 889,
+       "text": "    a) Kết nối, chia sẻ dữ liệu giữa cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên\nngành, cơ sở dữ liệu, hệ thống thông tin khác với Cơ sở dữ liệu tổng hợp quốc gia;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        891,
+        892
+       ],
+       "id": "Điều 35 khoản 4 điểm b",
+       "start": 891,
+       "end": 892,
+       "text": "    b) Cổng dữ liệu quốc gia, Cổng Dịch vụ công quốc gia, cổng thông tin điện tử,\nhệ thống thông tin giải quyết thủ tục hành chính;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        894
+       ],
+       "id": "Điều 35 khoản 4 điểm c",
+       "start": 894,
+       "end": 894,
+       "text": "    c) Nền tảng định danh và xác thực điện tử;"
+      },
+      {
+       "letter": "d",
+       "body_lines": [
+        896
+       ],
+       "id": "Điều 35 khoản 4 điểm d",
+       "start": 896,
+       "end": 896,
+       "text": "    d) Ứng dụng định danh quốc gia;"
+      },
+      {
+       "letter": "đ",
+       "body_lines": [
+        898
+       ],
+       "id": "Điều 35 khoản 4 điểm đ",
+       "start": 898,
+       "end": 898,
+       "text": "    đ) Thiết bị, phương tiện, phần mềm do Trung tâm dữ liệu quốc gia cung cấp;"
+      },
+      {
+       "letter": "e",
+       "body_lines": [
+        900
+       ],
+       "id": "Điều 35 khoản 4 điểm e",
+       "start": 900,
+       "end": 900,
+       "text": "    e) Phương thức khác."
+      }
+     ],
+     "start": 886,
+     "end": 886,
+     "text": "    4. Việc khai thác và sử dụng dữ liệu thực hiện qua các phương thức sau đây:"
+    },
+    {
+     "number": 5,
+     "id": "Điều 35 khoản 5",
+     "body_lines": [
+      902
+     ],
+     "points": [],
+     "start": 902,
+     "end": 902,
+     "text": "    5. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 36,
+   "id": "Điều 36",
+   "chapter": "III",
+   "title": "Kết nối, chia sẻ dữ liệu với Cơ sở dữ liệu tổng hợp quốc gia",
+   "heading_lines": [
+    904
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 36 khoản 1",
+     "body_lines": [
+      906,
+      907,
+      908,
+      909,
+      912,
+      913
+     ],
+     "points": [],
+     "start": 906,
+     "end": 913,
+     "text": "    1. Các cơ sở dữ liệu quốc gia khác, cơ sở dữ liệu chuyên ngành và hệ thống\nthông tin khác của cơ quan Đảng, Nhà nước, Ủy ban Mặt trận Tổ quốc Việt Nam\nvà các tổ chức chính trị - xã hội kết nối với Cơ sở dữ liệu tổng hợp quốc gia thông\nqua Nền tảng chia sẻ, điều phối dữ liệu; Nền tảng tích hợp, chia sẻ dữ liệu quốc\ngia; nền tảng tích hợp, chia sẻ dữ liệu cấp bộ, cấp tỉnh, mạng Internet, mạng máy\ntính, hệ thống thông tin."
+    },
+    {
+     "number": 2,
+     "id": "Điều 36 khoản 2",
+     "body_lines": [
+      915,
+      916,
+      917
+     ],
+     "points": [],
+     "start": 915,
+     "end": 917,
+     "text": "    2. Việc kết nối, chia sẻ dữ liệu giữa Cơ sở dữ liệu tổng hợp quốc gia và các cơ\nsở dữ liệu khác phải bảo đảm hiệu quả, an toàn, phù hợp với chức năng, nhiệm vụ,\nquyền hạn của cơ quan, tổ chức, cá nhân theo quy định của pháp luật."
+    },
+    {
+     "number": 3,
+     "id": "Điều 36 khoản 3",
+     "body_lines": [
+      919,
+      920,
+      921
+     ],
+     "points": [],
+     "start": 919,
+     "end": 921,
+     "text": "    3. Việc kết nối, chia sẻ dữ liệu giữa Cơ sở dữ liệu tổng hợp quốc gia với hệ\nthống thông tin khác được thực hiện trên cơ sở thống nhất bằng văn bản giữa Bộ\nCông an và chủ sở hữu dữ liệu."
+    },
+    {
+     "number": 4,
+     "id": "Điều 36 khoản 4",
+     "body_lines": [
+      923
+     ],
+     "points": [],
+     "start": 923,
+     "end": 923,
+     "text": "    4. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 37,
+   "id": "Điều 37",
+   "chapter": "III",
+   "title": "Cung cấp dữ liệu cho Cơ sở dữ liệu tổng hợp quốc gia",
+   "heading_lines": [
+    925
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 37 khoản 1",
+     "body_lines": [
+      927,
+      928,
+      929
+     ],
+     "points": [],
+     "start": 927,
+     "end": 929,
+     "text": "    1. Cơ quan quản lý cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành, cơ sở\ndữ liệu khác cung cấp dữ liệu cho Cơ sở dữ liệu tổng hợp quốc gia theo quy định\ntại khoản 1 Điều 34 của Luật này."
+    },
+    {
+     "number": 2,
+     "id": "Điều 37 khoản 2",
+     "body_lines": [
+      931,
+      932
+     ],
+     "points": [],
+     "start": 931,
+     "end": 932,
+     "text": "    2. Nhà nước bảo đảm điều kiện cần thiết để thực hiện việc tiếp nhận dữ liệu do\ncơ quan, tổ chức, cá nhân cung cấp."
+    },
+    {
+     "number": 3,
+     "id": "Điều 37 khoản 3",
+     "body_lines": [
+      934
+     ],
+     "points": [],
+     "start": 934,
+     "end": 934,
+     "text": "    3. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 38,
+   "id": "Điều 38",
+   "chapter": "III",
+   "title": "Phí khai thác, sử dụng dữ liệu trong Cơ sở dữ liệu tổng hợp quốc gia và cơ sở dữ liệu khác do cơ quan nhà nước quản lý",
+   "heading_lines": [
+    936,
+    937
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 38 khoản 1",
+     "body_lines": [
+      939,
+      940,
+      941
+     ],
+     "points": [],
+     "start": 939,
+     "end": 941,
+     "text": "    1. Cơ quan Đảng, Nhà nước, Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ\nchức chính trị - xã hội khai thác, sử dụng thông tin trong Cơ sở dữ liệu tổng hợp\nquốc gia và cơ sở dữ liệu khác do cơ quan nhà nước quản lý không phải nộp phí."
+    },
+    {
+     "number": 2,
+     "id": "Điều 38 khoản 2",
+     "body_lines": [
+      943,
+      944
+     ],
+     "points": [],
+     "start": 943,
+     "end": 944,
+     "text": "    2. Tổ chức, cá nhân khai thác, sử dụng dữ liệu của mình trong Cơ sở dữ liệu tổng\nhợp quốc gia và cơ sở dữ liệu khác do cơ quan nhà nước quản lý không phải nộp phí."
+    },
+    {
+     "number": 3,
+     "id": "Điều 38 khoản 3",
+     "body_lines": [
+      946,
+      947,
+      948,
+      949
+     ],
+     "points": [],
+     "start": 946,
+     "end": 949,
+     "text": "    3. Tổ chức, cá nhân không thuộc quy định tại khoản 1 và khoản 2 Điều này\nkhai thác, sử dụng dữ liệu trong Cơ sở dữ liệu tổng hợp quốc gia và cơ sở dữ liệu\nkhác do cơ quan nhà nước quản lý phải nộp phí theo quy định của pháp luật về phí\nvà lệ phí."
+    }
+   ]
+  },
+  {
+   "number": 39,
+   "id": "Điều 39",
+   "chapter": "IV",
+   "title": "Sản phẩm, dịch vụ về dữ liệu",
+   "heading_lines": [
+    954
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 39 khoản 1",
+     "body_lines": [
+      956,
+      957,
+      958
+     ],
+     "points": [],
+     "start": 956,
+     "end": 958,
+     "text": "    1. Sản phẩm, dịch vụ về dữ liệu trong hoạt động trung gian dữ liệu, phân tích,\ntổng hợp dữ liệu, xác thực điện tử, sàn dữ liệu thực hiện theo quy định của Luật\nnày và quy định khác của pháp luật có liên quan."
+    },
+    {
+     "number": 2,
+     "id": "Điều 39 khoản 2",
+     "body_lines": [
+      961,
+      962,
+      963
+     ],
+     "points": [],
+     "start": 961,
+     "end": 963,
+     "text": "    2. Dịch vụ xác thực điện tử thực hiện việc xác thực dữ liệu trong các cơ sở dữ liệu\nquốc gia, cơ sở dữ liệu chuyên ngành, hệ thống định danh và xác thực điện tử do đơn\nvị sự nghiệp công lập, doanh nghiệp nhà nước đáp ứng điều kiện cung cấp dịch vụ."
+    },
+    {
+     "number": 3,
+     "id": "Điều 39 khoản 3",
+     "body_lines": [
+      965,
+      966,
+      967
+     ],
+     "points": [],
+     "start": 965,
+     "end": 967,
+     "text": "    3. Tổ chức cung cấp sản phẩm, dịch vụ trung gian dữ liệu, phân tích, tổng hợp\ndữ liệu được hưởng ưu đãi như các doanh nghiệp hoạt động trong lĩnh vực công\nnghệ cao, đổi mới sáng tạo, khởi nghiệp sáng tạo, công nghiệp công nghệ số."
+    },
+    {
+     "number": 4,
+     "id": "Điều 39 khoản 4",
+     "body_lines": [
+      969,
+      970,
+      971,
+      972
+     ],
+     "points": [],
+     "start": 969,
+     "end": 972,
+     "text": "    4. Các sản phẩm, dịch vụ khác về dữ liệu trong hoạt động giao dịch điện tử,\nviễn thông, an ninh mạng, an toàn thông tin mạng, công nghiệp công nghệ số, cơ\nyếu, công nghiệp quốc phòng, an ninh và động viên công nghiệp thực hiện theo\nquy định của pháp luật có liên quan."
+    },
+    {
+     "number": 5,
+     "id": "Điều 39 khoản 5",
+     "body_lines": [
+      974
+     ],
+     "points": [],
+     "start": 974,
+     "end": 974,
+     "text": "    5. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 40,
+   "id": "Điều 40",
+   "chapter": "IV",
+   "title": "Sản phẩm, dịch vụ trung gian dữ liệu",
+   "heading_lines": [
+    976
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 40 khoản 1",
+     "body_lines": [
+      978,
+      979,
+      980,
+      981
+     ],
+     "points": [],
+     "start": 978,
+     "end": 981,
+     "text": "    1. Sản phẩm, dịch vụ trung gian dữ liệu là sản phẩm, dịch vụ nhằm thiết lập mối\nquan hệ thương mại giữa chủ thể dữ liệu, chủ sở hữu dữ liệu và bên sử dụng sản\nphẩm, dịch vụ, thông qua thỏa thuận nhằm mục đích trao đổi, chia sẻ, truy cập dữ\nliệu, thực hiện các quyền của chủ thể dữ liệu, chủ sở hữu dữ liệu, người dùng dữ liệu."
+    },
+    {
+     "number": 2,
+     "id": "Điều 40 khoản 2",
+     "body_lines": [
+      983,
+      984,
+      985
+     ],
+     "points": [],
+     "start": 983,
+     "end": 985,
+     "text": "    2. Tổ chức cung cấp sản phẩm, dịch vụ trung gian dữ liệu phải được đăng ký\nhoạt động và quản lý theo quy định của pháp luật về đầu tư; trừ trường hợp cung\ncấp sản phẩm, dịch vụ trung gian dữ liệu trong nội bộ tổ chức."
+    },
+    {
+     "number": 3,
+     "id": "Điều 40 khoản 3",
+     "body_lines": [
+      987
+     ],
+     "points": [],
+     "start": 987,
+     "end": 987,
+     "text": "    3. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 41,
+   "id": "Điều 41",
+   "chapter": "IV",
+   "title": "Sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu",
+   "heading_lines": [
+    989
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 41 khoản 1",
+     "body_lines": [
+      991,
+      992,
+      993,
+      994
+     ],
+     "points": [],
+     "start": 991,
+     "end": 994,
+     "text": "    1. Sản phẩm phân tích, tổng hợp dữ liệu là kết quả của quá trình phân tích,\ntổng hợp dữ liệu thành thông tin chuyên sâu hữu ích ở các cấp độ khác nhau theo\nyêu cầu của bên sử dụng sản phẩm. Dịch vụ phân tích, tổng hợp dữ liệu là hoạt\nđộng phân tích, tổng hợp dữ liệu theo yêu cầu của bên sử dụng dịch vụ."
+    },
+    {
+     "number": 2,
+     "id": "Điều 41 khoản 2",
+     "body_lines": [
+      996,
+      997,
+      998,
+      999,
+      1001,
+      1002,
+      1003
+     ],
+     "points": [],
+     "start": 996,
+     "end": 1003,
+     "text": "    2. Tổ chức kinh doanh sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu có thể\ngây nguy hại đến quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, đạo đức xã\nhội, sức khỏe của cộng đồng phải đăng ký hoạt động, quản lý theo quy định của\npháp luật về đầu tư.\n    Trường hợp có kết nối, chia sẻ với cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên\nngành để kinh doanh sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu phải được quản\nlý theo quy định của pháp luật."
+    },
+    {
+     "number": 3,
+     "id": "Điều 41 khoản 3",
+     "body_lines": [
+      1005
+     ],
+     "points": [],
+     "start": 1005,
+     "end": 1005,
+     "text": "    3. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 42,
+   "id": "Điều 42",
+   "chapter": "IV",
+   "title": "Sàn dữ liệu",
+   "heading_lines": [
+    1008
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 42 khoản 1",
+     "body_lines": [
+      1010,
+      1011,
+      1012,
+      1013
+     ],
+     "points": [],
+     "start": 1010,
+     "end": 1013,
+     "text": "    1. Sàn dữ liệu là nền tảng cung cấp tài nguyên liên quan đến dữ liệu để phục\nvụ nghiên cứu, phát triển khởi nghiệp, đổi mới sáng tạo; cung cấp các sản phẩm,\ndịch vụ liên quan đến dữ liệu phục vụ phát triển kinh tế - xã hội; là môi trường để\ngiao dịch, trao đổi dữ liệu và các sản phẩm, dịch vụ liên quan đến dữ liệu."
+    },
+    {
+     "number": 2,
+     "id": "Điều 42 khoản 2",
+     "body_lines": [
+      1015,
+      1016,
+      1017
+     ],
+     "points": [],
+     "start": 1015,
+     "end": 1017,
+     "text": "    2. Tổ chức cung cấp dịch vụ sàn dữ liệu là đơn vị sự nghiệp công lập, doanh\nnghiệp nhà nước đáp ứng điều kiện cung cấp dịch vụ và được cấp phép thành lập\ntheo quy định của pháp luật."
+    },
+    {
+     "number": 3,
+     "id": "Điều 42 khoản 3",
+     "body_lines": [
+      1019
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        1021
+       ],
+       "id": "Điều 42 khoản 3 điểm a",
+       "start": 1021,
+       "end": 1021,
+       "text": "    a) Dữ liệu gây nguy hại đến quốc phòng, an ninh, đối ngoại, cơ yếu;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        1023,
+        1024
+       ],
+       "id": "Điều 42 khoản 3 điểm b",
+       "start": 1023,
+       "end": 1024,
+       "text": "    b) Dữ liệu không được chủ thể dữ liệu đồng ý, trừ trường hợp pháp luật có quy\nđịnh khác;"
+      },
+      {
+       "letter": "c",
+       "body_lines": [
+        1026
+       ],
+       "id": "Điều 42 khoản 3 điểm c",
+       "start": 1026,
+       "end": 1026,
+       "text": "    c) Dữ liệu khác bị cấm giao dịch theo quy định của pháp luật."
+      }
+     ],
+     "start": 1019,
+     "end": 1019,
+     "text": "    3. Dữ liệu không được phép giao dịch bao gồm:"
+    },
+    {
+     "number": 4,
+     "id": "Điều 42 khoản 4",
+     "body_lines": [
+      1028
+     ],
+     "points": [],
+     "start": 1028,
+     "end": 1028,
+     "text": "    4. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 43,
+   "id": "Điều 43",
+   "chapter": "IV",
+   "title": "Trách nhiệm của tổ chức cung cấp sản phẩm, dịch vụ trung gian dữ liệu, phân tích, tổng hợp dữ liệu, sàn dữ liệu",
+   "heading_lines": [
+    1030,
+    1031
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 43 khoản 1",
+     "body_lines": [
+      1033,
+      1034
+     ],
+     "points": [],
+     "start": 1033,
+     "end": 1034,
+     "text": "    1. Cung cấp dịch vụ cho tổ chức, cá nhân trên cơ sở thỏa thuận bằng hợp đồng\ncung cấp dịch vụ."
+    },
+    {
+     "number": 2,
+     "id": "Điều 43 khoản 2",
+     "body_lines": [
+      1036
+     ],
+     "points": [],
+     "start": 1036,
+     "end": 1036,
+     "text": "    2. Bảo đảm kênh tiếp nhận thông tin và việc sử dụng dịch vụ thông suốt, liên tục."
+    },
+    {
+     "number": 3,
+     "id": "Điều 43 khoản 3",
+     "body_lines": [
+      1038,
+      1039,
+      1040
+     ],
+     "points": [],
+     "start": 1038,
+     "end": 1040,
+     "text": "    3. Thực hiện quản lý, kiểm tra, giám sát an toàn dữ liệu, bảo mật dữ liệu\nthường xuyên; phòng ngừa, ngăn chặn và xử lý rủi ro dữ liệu; giám sát hành vi có\nthể ảnh hưởng đến việc bảo vệ dữ liệu."
+    },
+    {
+     "number": 4,
+     "id": "Điều 43 khoản 4",
+     "body_lines": [
+      1042,
+      1043
+     ],
+     "points": [],
+     "start": 1042,
+     "end": 1043,
+     "text": "    4. Tuân thủ quy định của pháp luật về an toàn thông tin mạng, pháp luật về an ninh\nmạng, pháp luật về giao dịch điện tử và quy định khác của pháp luật có liên quan."
+    },
+    {
+     "number": 5,
+     "id": "Điều 43 khoản 5",
+     "body_lines": [
+      1045
+     ],
+     "points": [],
+     "start": 1045,
+     "end": 1045,
+     "text": "    5. Chính phủ quy định chi tiết Điều này."
+    }
+   ]
+  },
+  {
+   "number": 44,
+   "id": "Điều 44",
+   "chapter": "V",
+   "title": "Sửa đổi, bổ sung một số điều của các luật có liên quan",
+   "heading_lines": [
+    1050
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 44 khoản 1",
+     "body_lines": [
+      1052,
+      1053,
+      1054,
+      1055,
+      1056
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        1059,
+        1061,
+        1062
+       ],
+       "id": "Điều 44 khoản 1 điểm a",
+       "start": 1059,
+       "end": 1062,
+       "text": "       a) Bổ sung số thứ tự 6 vào sau số thứ tự 5 mục IV phần A như sau:\n    6  Phí khai thác và sử dụng thông tin trong Cơ sở dữ       Bộ Tài chính\n       liệu tổng hợp quốc gia"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        1064,
+        1066,
+        1067
+       ],
+       "id": "Điều 44 khoản 1 điểm b",
+       "start": 1064,
+       "end": 1067,
+       "text": "       b) Bổ sung số thứ tự 5 vào sau số thứ tự 4.2 mục XIII phần A như sau:\n    5  Phí khai thác và sử dụng thông tin trong cơ sở dữ liệu  Bộ Tài chính\n       quốc gia, cơ sở dữ liệu chuyên ngành khác"
+      }
+     ],
+     "start": 1052,
+     "end": 1056,
+     "text": "    1. Sửa đổi, bổ sung Phụ lục số 01 về Danh mục phí, lệ phí ban hành kèm theo\nLuật Phí và lệ phí số 97/2015/QH13 đã được sửa đổi, bổ sung một số điều theo\nLuật số 09/2017/QH14, Luật số 23/2018/QH14, Luật số 72/2020/QH14, Luật\nsố 16/2023/QH15, Luật số 20/2023/QH15, Luật số 24/2023/QH15, Luật số\n33/2024/QH15 và Luật số 35/2024/QH15 như sau:"
+    },
+    {
+     "number": 2,
+     "id": "Điều 44 khoản 2",
+     "body_lines": [
+      1069,
+      1070
+     ],
+     "points": [
+      {
+       "letter": "a",
+       "body_lines": [
+        1072,
+        1074,
+        1075,
+        1076,
+        1077
+       ],
+       "id": "Điều 44 khoản 2 điểm a",
+       "start": 1072,
+       "end": 1077,
+       "text": "    a) Sửa đổi, bổ sung điểm a khoản 4 Điều 42 như sau:\n    “a) Kết nối, chia sẻ qua các hệ thống trung gian bao gồm: Nền tảng chia sẻ,\nđiều phối dữ liệu của Trung tâm dữ liệu quốc gia; Nền tảng tích hợp, chia sẻ dữ\nliệu quốc gia; hạ tầng kết nối, chia sẻ dữ liệu cấp bộ, cấp tỉnh theo Khung kiến trúc\ntổng thể quốc gia số;”;"
+      },
+      {
+       "letter": "b",
+       "body_lines": [
+        1079
+       ],
+       "id": "Điều 44 khoản 2 điểm b",
+       "start": 1079,
+       "end": 1079,
+       "text": "    b) Bãi bỏ khoản 8 Điều 3 và Điều 41."
+      }
+     ],
+     "start": 1069,
+     "end": 1070,
+     "text": "    2. Sửa đổi, bổ sung, bãi bỏ một số điểm, khoản, điều của Luật Giao dịch điện\ntử số 20/2023/QH15 như sau:"
+    }
+   ]
+  },
+  {
+   "number": 45,
+   "id": "Điều 45",
+   "chapter": "V",
+   "title": "Hiệu lực thi hành",
+   "heading_lines": [
+    1081
+   ],
+   "lead_in": {
+    "body_lines": [
+     1083
+    ],
+    "start": 1083,
+    "end": 1083,
+    "text": "    Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025."
+   },
+   "clauses": []
+  },
+  {
+   "number": 46,
+   "id": "Điều 46",
+   "chapter": "V",
+   "title": "Quy định chuyển tiếp",
+   "heading_lines": [
+    1085
+   ],
+   "lead_in": null,
+   "clauses": [
+    {
+     "number": 1,
+     "id": "Điều 46 khoản 1",
+     "body_lines": [
+      1087,
+      1088,
+      1089,
+      1090,
+      1091
+     ],
+     "points": [],
+     "start": 1087,
+     "end": 1091,
+     "text": "    1. Cơ quan quản lý cơ sở dữ liệu quốc gia đã đầu tư xây dựng hoặc thuê dịch\nvụ cơ sở hạ tầng dữ liệu trước ngày Luật này có hiệu lực thi hành được tiếp tục sử\ndụng hệ thống, thiết bị đã đầu tư hoặc thuê dịch vụ cho đến khi Trung tâm dữ liệu\nquốc gia đủ điều kiện tiếp nhận, cung cấp cơ sở hạ tầng cho cơ sở dữ liệu quốc gia\ntheo quy định của Luật này."
+    },
+    {
+     "number": 2,
+     "id": "Điều 46 khoản 2",
+     "body_lines": [
+      1093,
+      1094,
+      1095
+     ],
+     "points": [],
+     "start": 1093,
+     "end": 1095,
+     "text": "    2. Thủ tướng Chính phủ quy định lộ trình thực hiện việc tiếp nhận, chuyển đổi,\nsử dụng cơ sở hạ tầng của Trung tâm dữ liệu quốc gia đối với cơ sở dữ liệu quốc\ngia theo quy định tại khoản 1 Điều này./."
+    }
+   ]
+  }
+ ]
+}
