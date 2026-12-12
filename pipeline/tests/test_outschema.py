@@ -253,5 +253,25 @@ class CoverRun11(unittest.TestCase):
             OS.schema(self.seg, 33, "44/2019/QH14", "law", self.rel, closed=True, requirement=True, cover=True)
 
 
+class NoEmptyEnum(unittest.TestCase):
+    """A glossary without parameters (09/2012/QH13) must not give an empty enum: Ollama refuses the whole schema."""
+
+    def test_no_empty_enum_anywhere(self):
+        seg = T.load_segmented("09/2012/QH13")
+        _, _, rel = T.load_glossary("09/2012/QH13")
+        s = OS.schema(seg, 13, "09/2012/QH13", "law", rel, closed=True, requirement=True)
+
+        def walk(x):
+            if isinstance(x, dict):
+                if "enum" in x:
+                    self.assertTrue(x["enum"], x)
+                for v in x.values():
+                    walk(v)
+            elif isinstance(x, list):
+                for v in x:
+                    walk(v)
+        walk(s)
+
+
 if __name__ == "__main__":
     unittest.main()

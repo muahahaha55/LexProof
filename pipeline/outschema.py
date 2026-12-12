@@ -158,12 +158,14 @@ def schema(seg, article, doc_id, doc_type, glossary_rel=None, closed=False, requ
             raise ValueError("lược đồ đóng (v4) chỉ dùng với bảng thuật ngữ")
         acts, bools, enums, params = closed_terms(doc_id)
         act = {"enum": acts}
-        sits = [{"type": "object", "properties": {"sit": {"enum": bools}}, "required": ["sit"], "additionalProperties": False}]
+        # an empty enum is not a valid schema (Ollama refuses it): a glossary with no bool atom or no parameter gets no
+        # alternative for it (laws added 2026-12-12)
+        sits = [{"type": "object", "properties": {"sit": {"enum": bools}}, "required": ["sit"], "additionalProperties": False}] if bools else []
         sits += [{"type": "object", "properties": {"sit": {"const": i}, "value": {"enum": labs}}, "required": ["sit", "value"],
                   "additionalProperties": False} for i, labs in sorted(enums.items())]
-        cond["anyOf"] = [cond["anyOf"][0]] + sits + [
-            {"type": "object", "properties": {"param": {"enum": params}}, "required": ["param"], "additionalProperties": False}
-        ] + cond["anyOf"][3:]
+        pars = [{"type": "object", "properties": {"param": {"enum": params}}, "required": ["param"],
+                 "additionalProperties": False}] if params else []
+        cond["anyOf"] = [cond["anyOf"][0]] + sits + pars + cond["anyOf"][3:]
 
     def norm_for(src, quote):
         return {"type": "object", "additionalProperties": False,
