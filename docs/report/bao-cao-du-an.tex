@@ -683,6 +683,44 @@ không có gì của model vào thư viện mà chưa qua người duyệt; nó 
 lần 11 trên một model lớn hơn (GPU lớn trên Kaggle), để biết giới hạn ở điều kiện là do cỡ model hay do cách làm. Mọi bộ câu đo
 trên đây do AI soạn và đã dùng để sửa, nên các con số là lạc quan; phép đo thật là trên văn bản thứ hai.
 
+% ================================================================ 6a
+\subsection{Thử trên mười luật khác}\label{sec:ten}
+
+Để xem cả quy trình chạy ra sao trên văn bản mới, mười luật lấy từ Công báo được tách điều khoản. Mỗi luật chỉ chọn điều «hành vi bị
+nghiêm cấm» và vài điều về quyền, nghĩa vụ, tổng cộng 32 điều; Qwen3.5-9B trên máy dịch theo cách của lần đo 11. 31 điều dịch xong
+và qua bộ kiểm, được 310 quy định; một điều model lặp quá 60 phút nên bị dừng, tính là chưa mã hóa. Bảng thuật ngữ do AI soạn và bản
+dịch của model đều \textbf{chưa ai duyệt}, nên các kết quả ở Bảng~\ref{tab:ten} là \textbf{bản nháp}: chúng không phải định lý của thư
+viện và không nói gì chắc chắn về luật.
+
+\begin{table}[H]
+\centering\small
+\caption{Kết quả nháp trên mười luật. «Cặp» là hai quy định cùng hành vi, Lean đã kiểm; «xung đột» là số cặp Lean dựng được tình
+huống trái nhau.}
+\label{tab:ten}
+\begin{tabular}{llrrr}
+\toprule
+\thead \textbf{Luật} & \textbf{Lĩnh vực} & \textbf{Quy định} & \textbf{Cặp kiểm} & \textbf{Xung đột}\\
+\midrule
+09/2012/QH13 & thuốc lá & 33 & 91 & 12\\
+73/2021/QH14 & ma túy & 28 & 20 & 10\\
+13/2022/QH15 & bạo lực gia đình & 23 & 6 & 1\\
+19/2023/QH15 & người tiêu dùng & 47 & 32 & 0\\
+20/2023/QH15 & giao dịch điện tử & 13 & 2 & 0\\
+26/2023/QH15 & căn cước & 33 & 37 & 10\\
+36/2024/QH15 & giao thông đường bộ & 96 & 2024 & 0\\
+53/2024/QH15 & mua bán người & 14 & 2 & 2\\
+55/2024/QH15 & phòng cháy, chữa cháy & 19 & 4 & 0\\
+60/2024/QH15 & dữ liệu (một điều) & 4 & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+AI đã đối chiếu cả 35 cặp với chữ luật và cho rằng \textbf{cả 35 đều do bản dịch sai}, không phải luật mâu thuẫn: 16 cặp do điều kiện
+sai hoặc bị bỏ, 7 do sai tính chất, 7 do mất chữ «không» (ví dụ «\emph{không} thực hiện thủ tục» bị cấm thành cấm làm thủ tục), 5 do
+gán nhầm hành vi. Đây mới là ý kiến của AI, đang chờ người duyệt xác nhận. Kết quả «0 xung đột» cũng không có nghĩa bản dịch đúng:
+ở vài luật có rất ít cặp để so (luật dữ liệu không có cặp nào). Các bản nháp này đã nạp được lên trang web để xem thử
+(\code{python eval/laws10/to\_web.py}).
+
 % ================================================================ 6b
 \section{Dùng thử}\label{sec:try}
 
@@ -709,7 +747,7 @@ Mọi câu trả lời là của \emph{bản mã hóa} đã duyệt (trang ghi r
 \begin{itemize}
   \item \textbf{Mới một văn bản hoàn tất.} Hai văn bản đã được tách và có bảng thuật ngữ nháp, đang chờ duyệt: Luật Bảo vệ dữ liệu
     cá nhân 91/2025/QH15, nhiều quyền, nghĩa vụ và ngoại lệ chéo; Nghị định 105/2017/NĐ-CP về kinh doanh rượu, có điều kiện cấp phép
-    và ngưỡng số.
+    và ngưỡng số. Mười luật khác mới chạy ở mức nháp (mục~\ref{sec:ten}).
   \item \textbf{Chưa tìm ra mâu thuẫn thật.} Bộ «mâu thuẫn đã biết» đang được lập từ các chỗ mâu thuẫn đã được công bố (bài tạp chí
     luật, báo cáo giải trình dự thảo) để đo khả năng tìm lại. Lượt tìm đầu cho thấy phần lớn các «mâu thuẫn» được nhắc tới nằm ngoài
     mô hình cấm, bắt buộc, cho phép (định nghĩa, thang chế tài); điều này sẽ được báo cáo như một kết quả.
@@ -747,7 +785,7 @@ Cạnh kéo theo & Cách đọc «làm A thì nhất thiết làm B» giữa hai
 {\color{rule}\rule{\linewidth}{0.4pt}}\par
 {\sffamily\footnotesize\color{muted}
 Mã nguồn: \code{LexProof/} (Lean, 61 tệp, khoảng 16\,000 dòng, 405 định lý, không \code{sorry}, không tiên đề lạ);
-\code{pipeline/} và \code{eval/} (Python, 209 kiểm thử); 40 quyết định thiết kế ở \code{docs/decisions.md}. Bản chi tiết (thuật toán, thiết kế lõi,
+\code{pipeline/} và \code{eval/} (Python, 213 kiểm thử); 40 quyết định thiết kế ở \code{docs/decisions.md}. Bản chi tiết (thuật toán, thiết kế lõi,
 nghiên cứu trường hợp): \code{docs/report/bao-cao-du-an-2026-11.pdf}.\par}
 
 \end{document}
