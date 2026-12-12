@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Deterministic generation of the mutants fixed in docs/mutation-experiment.md.
+"""Deterministic generation of the mutants fixed in docs/experiments.md#mutation-experiment.
 
 seed 20261031; every random choice uses random.Random("<seed>-<op>-<base>").
 Writes mutants.csv (one line per mutant, no results) and Run.lean (the harness + the mutant data).

@@ -4,7 +4,7 @@ Lean 4 system that checks the logical consistency of legal texts.
 Graduation thesis project; research follow-up later. A journal paper has top
 priority (first target: Artificial Intelligence and Law). Paper submission
 is postponed (2026-11-28): work follows `docs/roadmap.md`; the venue is
-chosen later. See `docs/publication-q1.md`.
+chosen later. See `docs/research.md#publication-q1`.
 
 ## Scope
 - Level 1 only: consistency WITHIN a single document (conflicting obligation /
@@ -28,7 +28,7 @@ chosen later. See `docs/publication-q1.md`.
   declares a document invalid. Until theorems L2-a (time segmentation),
   L2-b (projection) and L2-c (resolution) are proven, Level 2 results are
   candidates only, reported apart from Level 1 conclusions. Design the `Core`
-  extension in an ADR before writing code. Corpus: `docs/corpus-level2.md`.
+  extension in an ADR before writing code. Corpus: `docs/corpus.md#corpus-level2`.
 - Focus of the project: verification and repair proposals (ADR-0034):
   (b) repair of the encoding, where the kernel proves the patch valid, fixing
   the triggering case, local and non-regressing before a human reviews it;
@@ -74,36 +74,32 @@ chosen later. See `docs/publication-q1.md`.
   approved by a human before it enters `Laws`.
 
 ## Docs
-Documentation lives in `docs/`. Do not restate its content here; update the
-file and leave this list as pointers only.
-- `docs/requirements.md` — FR/NFR (ISO/IEC/IEEE 29148, ISO/IEC 25010), each with
-  acceptance criterion, verification method and status.
-- `docs/architecture.md` — HLD (arc42 + C4): the 4 tiers, trust boundary,
-  Loop A (translate/repair) and Loop B (counterexample), risks.
-- `docs/design-core.md` — LLD of `Core` and `Verify`, written from the code:
-  every declaration, the two linking theorems, and what is *not* proven.
-- `docs/decisions/` — one ADR per decision (MADR), `README.md` is the index.
-- `docs/traceability.md` — requirement → design → Lean declaration → test, plus
-  the G1/G2/G3 claims table and the **trust base** list.
-- `docs/plan.md` — task-level progress tracker (status, owner, milestone); update it
-  whenever a task changes state.
-- `docs/roadmap.md` — goal, progress estimate (%), roadmap steps, parked items.
-- `docs/conventions.md` — standards, repo layout, review checklists, and how to
-  run the build and the axiom audit.
-- `docs/corpus-level2.md` — Level 2 corpus (alcohol cluster D0–D11), delegation
-  map, relation kinds R1–R7; AI draft.
-- `docs/related-work.md` — literature survey 2019–2026 (abstracts only) and
-  candidate research directions; not a decision.
-- `docs/thesis-outline.md` — outline of the khóa luận (built on the project
-  report) and defence slides, each chapter pointing to its sources in the repo.
-- `docs/publication-q1.md` — Q1 journal targets, publication process, and the
-  gap between the current evidence and the Q1 bar; not a decision.
-- `docs/research-plan.md` — phase 2: contribution claim, RQ1–RQ6, evaluation
-  design, risks, Level 2 research ideas I1–I8 (§8); not a decision. Workstreams and open decisions: `docs/roadmap.md`.
-- `docs/report/` — project report: short version (about 10 pages, updated 2026-12-11) and the detailed 2026-11 version, and the shared HLD/LLD
-  figures (`fig-*.tex`).
+Documentation lives in `docs/`: ten files, plus `docs/report/` and `docs/review/`. Do not restate their content
+here. **Do not create new files in `docs/`**: add a section to the file that covers the topic. No status notes,
+summaries of a session, or documents nobody asked for. A new ADR is a section at the end of `docs/decisions.md`.
+Generated results go next to the script that makes them, in `eval/`.
+- `docs/requirements.md` — FR/NFR with acceptance criteria (§requirements); traceability requirement → design →
+  Lean declaration → test, the G1/G2/G3 claims table and the **trust base** (§traceability).
+- `docs/design.md` — HLD (arc42 + C4, trust boundary, Loop A / Loop B) and LLD of `Core` and `Verify`
+  (every declaration, the linking theorems, what is *not* proven).
+- `docs/decisions.md` — every ADR (MADR), index first; anchors `#adr-NNNN`.
+- `docs/roadmap.md` — goal, progress (%), roadmap steps, parked items (§roadmap) and the task tracker
+  (§plan: status, owner, milestone; update it whenever a task changes state).
+- `docs/conventions.md` — standards, repo layout, review checklists, build and axiom audit, install guide.
+- `docs/corpus.md` — Law 44 triage and coverage; Level 2 corpus (alcohol cluster D0–D11), delegation map,
+  relation kinds R1–R7 (AI draft).
+- `docs/experiments.md` — situation model, kernel cost, scaling, mutation experiments (Level 1 and 2),
+  known-conflict set.
+- `docs/research.md` — research plan (RQ1–RQ6, Level 2 ideas I1–I8), Q1 publication targets, thesis outline,
+  related work 2019–2026 (abstracts only). None of it is a decision.
+- `docs/slice1-notes.md` — notes of slice 1 (referenced by `Laws/AlcoholSale.lean`, kept as is).
+- `docs/report/` — project report: short version (about 10 pages, 2026-12-11), detailed 2026-11 version,
+  HLD/LLD figures (`fig-*.tex`).
+- `docs/review/` — human review: active signed sheets (referenced by `Laws` modules and reports, never edited),
+  sheets waiting for a reviewer, guides for reviewer and annotators, `luu-tru-phieu-da-duyet.md` (superseded or
+  applied sheets, verbatim).
 
-Read first: `docs/traceability.md` for what is actually proven versus trusted —
+Read first: `docs/requirements.md#traceability` for what is actually proven versus trusted —
 in particular the trust base, which includes `Atoms.valid`. Priority-cycle
 detection is now proved in both directions (`cycle_of_validate_finding`,
 `cycle_finding_of_reaches`) and is no longer trusted.

@@ -15,7 +15,7 @@ index, dangling reference (against a catalog passed in), unknown id in
 Two things are proved here: `wf_of_validate_nil` (backs theorem (f)) and
 `cycle_of_validate_finding` — a reported priority cycle is a **real** cycle of
 the `overrides` relation. The converse (every cycle is reported) is **not**
-proved; see the trust base section of `docs/traceability.md`.
+proved; see the trust base section of `docs/requirements.md#traceability`.
 -/
 
 namespace LexProof
@@ -280,7 +280,7 @@ theorem wf_of_validate_nil {A : Atoms S P} {catalog : List String} {ns : List No
 
 /-! ## Proved property 2: a reported cycle is a real cycle
 
-Only this direction is proved. See `docs/traceability.md` for why the converse
+Only this direction is proved. See `docs/requirements.md#traceability` for why the converse
 is not, and what that costs. -/
 
 /-- The accumulator survives the iteration. -/

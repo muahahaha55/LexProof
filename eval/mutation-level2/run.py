@@ -1,4 +1,4 @@
-"""Level 2 mutation run (docs/mutation-level2.md). Untrusted tool; it only edits, builds and restores files.
+"""Level 2 mutation run (docs/experiments.md#mutation-level2). Untrusted tool; it only edits, builds and restores files.
 
 usage: python -I eval/mutation-level2/run.py  (from the repo root)
 """

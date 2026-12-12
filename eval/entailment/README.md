@@ -1,6 +1,6 @@
 # Thử nghiệm E1–E9: xung đột qua quan hệ giữa các hành vi (2026-11-25)
 
-Bằng chứng cho [ADR-0029](../../docs/decisions/0029-act-entailment-edges.md). Mọi số liệu dưới đây đo trên 14 bản dịch
+Bằng chứng cho [ADR-0029](../../docs/decisions.md#adr-0029). Mọi số liệu dưới đây đo trên 14 bản dịch
 đã được người duyệt chấp nhận (Điều 5, 10, 12–14, 16–21, 32–34), gộp bằng `pipeline/run.py` (69 norm). Module `Law44`
 thêm Điều 15 (bản dịch không theo bảng thuật ngữ), thành 73 norm.
 
@@ -39,7 +39,7 @@ id theo chuỗi con nên đếm sai; đã sửa trước khi ghi số ở trên.
 
 ## Việc phải làm để các số này thành bằng chứng
 
-- Người duyệt quyết hai cạnh E9, E10 (`docs/review/duyet-canh-keo-theo-44-2019-QH14.md`).
+- Người duyệt quyết hai cạnh E9, E10 (`docs/review/luu-tru-phieu-da-duyet.md#duyet-canh-keo-theo-44-2019-QH14`).
 - Người học luật chọn R0, R1 hay R2 cho ứng viên Điều 32 khoản 4 × Điều 5 khoản 12.
 - E5: nhãn «nên bắt» do người gán trước, độc lập với cạnh, và nhiều ca dương hơn.
 - E9: đo tiền đăng ký trên lần duyệt tới (chạy bộ dò trước, ghi dự đoán, rồi so với dòng bị bác).

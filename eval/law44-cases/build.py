@@ -9,7 +9,7 @@ consulted, and any later edit is visible in RECORD.md.
 
 Outputs
   eval/law44-cases/Run.lean, run_output.txt          the Lean run (untrusted scratch, not part of the library)
-  docs/review/law44-cases-key.md                     key for the project: AI label, encoding answer, scope. NEVER sent
+  eval/law44-cases/key.md                            key for the project: AI label, encoding answer, scope. NEVER sent
                                                      to annotators
   docs/review/phieu-tinh-huong-A1.md, -A2.md          blind sheets: situation and question only, own order per annotator
 """
@@ -31,7 +31,7 @@ DRAFT = os.path.join(HERE, "cases_draft.py")
 RECORD = os.path.join(HERE, "RECORD.md")
 RUN_LEAN = os.path.join(HERE, "Run.lean")
 RUN_OUT = os.path.join(HERE, "run_output.txt")
-KEY = os.path.join(ROOT, "docs", "review", "law44-cases-key.md")
+KEY = os.path.join(ROOT, "eval", "law44-cases", "key.md")
 SHEETS = {"A1": 1101, "A2": 2202}          # annotator -> shuffle seed
 CODE_SEED = 44                             # seed of the shared neutral codes Q01.. (same code on every sheet)
 

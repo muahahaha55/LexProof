@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Writes docs/mutation-results.md from summary.json / results.csv (tables), around fixed prose."""
+"""Writes eval/mutation/results.md from summary.json / results.csv (tables), around fixed prose."""
 import csv
 import json
 import os
@@ -106,5 +106,5 @@ doc = TEMPLATE
 for k, v in vals.items():
     doc = doc.replace("{{%s}}" % k, str(v))
 assert "{{" not in doc
-open(os.path.join(ROOT, "docs", "mutation-results.md"), "w", encoding="utf-8", newline="\n").write(doc)
+open(os.path.join(ROOT, "eval", "mutation", "results.md"), "w", encoding="utf-8", newline="\n").write(doc)
 print("ok")

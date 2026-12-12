@@ -5,7 +5,7 @@ flag? Designed AFTER the mutation results were known, aimed at the M7 blind spot
 Setting: what a reviewer has already seen = the unmutated base of the same variant (B0/B1/B2) and the act sources of
 the Law44 glossary. A mutant is flagged when one of its norms uses an act that is not in the glossary (catalog, like
 D49) or uses a known act in a clause no base norm or glossary source covers it for. Writes
-docs/mutation-posthoc-acts.md and prints the table."""
+eval/mutation/posthoc-acts.md and prints the table."""
 import collections
 import csv
 import json
@@ -59,7 +59,7 @@ def main():
     doc = """# POST-HOC: cảnh báo «lần đầu dùng act ở khoản» (B3) trên các mutant
 
 **Nhãn: post-hoc.** Cảnh báo này (`pipeline/acts.py`, B3) được thiết kế ngày 2026-12-10, **sau khi đã thấy** kết quả ở
-[mutation-results.md](mutation-results.md) và nhắm đúng điểm mù M7 (đổi act của norm). Vì vậy đây **không phải tỉ lệ phát
+[results.md](results.md) và nhắm đúng điểm mù M7 (đổi act của norm). Vì vậy đây **không phải tỉ lệ phát
 hiện**. Tài liệu thí nghiệm gốc không sửa; tệp này chỉ thêm. Sinh bằng `python eval/mutation/posthoc_acts.py`.
 
 **Cách đếm.** Điều người duyệt đã thấy = các norm của bản gốc cùng biến thể (B0/B1/B2) và nguồn của act trong bảng thuật ngữ
@@ -89,7 +89,7 @@ chúng đã nằm trong phiếu đã duyệt. Trước khi tính các cặp đã
 `Law44` bị cảnh báo (act dùng lại ở điều khác, ví dụ `uong_ruou_bia` ở Điều 10): nguồn trong bảng không đủ để làm danh sách
 «đã duyệt».
 """ % (table, ex)
-    open(os.path.join(ROOT, "docs", "mutation-posthoc-acts.md"), "w", encoding="utf-8", newline="\n").write(doc)
+    open(os.path.join(ROOT, "eval", "mutation", "posthoc-acts.md"), "w", encoding="utf-8", newline="\n").write(doc)
 
 
 if __name__ == "__main__":

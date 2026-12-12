@@ -2,7 +2,7 @@
 
 Thí nghiệm **bỏ đi**, không thuộc thư viện `lake` và không được `LexProof.lean`
 import. Mô tả, tiêu chí và dự đoán cố định trước khi làm:
-[../../docs/situation-model-experiment.md](../../docs/situation-model-experiment.md).
+[../../docs/experiments.md#situation-model-experiment](../../docs/experiments.md#situation-model-experiment).
 Kết quả và kết luận: cuối file đó.
 
 ## Cách chạy

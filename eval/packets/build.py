@@ -24,7 +24,7 @@ L2_PDF = LAW44 + [RAW + n for n in (
 
 def annotator(who):
     # Round 1: Level 1 only. The Level 2 sheet is sent after task 1 is returned.
-    return [R + "huong-dan-gan-nhan.md", R + "mau-dong-y-tham-gia.md", R + f"phieu-tinh-huong-{who}.md"] + LAW44
+    return [R + "huong-dan-gan-nhan.md", R + f"phieu-tinh-huong-{who}.md"] + LAW44
 
 
 PACKETS = {
@@ -32,13 +32,12 @@ PACKETS = {
     "A2": annotator("A2"),
     "A-level2-gui-sau": [R + "gioi-thieu-level-2.md", R + "phieu-level2-dot1.md"] + L2_PDF,
     "baseline-LLM": ["eval/baseline/README.md", "eval/baseline/prompt-law44.txt", "eval/baseline/prompt-level2.txt"] + L2_PDF,
-    "nguoi-duyet": [R + n for n in ("viec-can-nguoi.md", "gioi-thieu-level-2.md", "huong-dan-doi-chieu.md",
-                                    "phieu-nq66-mau.md")]
+    "nguoi-duyet": [R + n for n in ("gioi-thieu-level-2.md", "huong-dan-doi-chieu.md", "phieu-nq66-mau.md")]
     + ["data/level2/" + n for n in ("alcohol-s1.md", "alcohol-s2.md", "alcohol-s2b.md", "alcohol-s3.md",
                                     "nq66-ung-vien.md")]
-    + ["docs/corpus-level2.md"] + L2_PDF + [RAW + "congbao-703-704-105-2017-ND-CP.pdf"],
+    + ["docs/corpus.md"] + L2_PDF + [RAW + "congbao-703-704-105-2017-ND-CP.pdf"],
 }
-FORBIDDEN = ("key", "duyet-ban-dich", "ai-draft", "alcohol-s", "level2/", "corpus-level2", "ung-vien", "Laws/")
+FORBIDDEN = ("key", "duyet-ban-dich", "ai-draft", "alcohol-s", "level2/", "corpus", "ung-vien", "Laws/")
 
 
 def main():

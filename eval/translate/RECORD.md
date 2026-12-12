@@ -80,11 +80,11 @@ Thêm quy tắc 11: khi khoản liệt kê điều kiện («Điều kiện ... 
 4. **Enum `loai_chu_the`** liệt kê 6 loại; LLM ghi nó không đầy đủ.
 5. **Level 2:** Nghị quyết 66.18/2026/NQ-CP «không thực hiện điều kiện quy định tại Điều 15» từ 01/7/2026 đến hết 28/02/2027; bản dịch là của luật gốc.
 
-Phiếu duyệt đã lập: `docs/review/duyet-ban-dich-dieu-15.md` (sha256 bản dịch trong phiếu).
+Phiếu duyệt đã lập: `docs/review/luu-tru-phieu-da-duyet.md#duyet-ban-dich-dieu-15` (sha256 bản dịch trong phiếu).
 
 ## Ý kiến của người duyệt về bản dịch Điều 5 (2026-11-18)
 
-Nguồn: `docs/review/ket-qua-doi-chieu-Phong-2026-11-18.md` (Vũ Đức Phong; ghi là **không xem bản nháp AI trước khi trả lời**; một người duyệt, chưa có ý kiến thứ hai).
+Nguồn: `docs/review/luu-tru-phieu-da-duyet.md#ket-qua-doi-chieu-Phong-2026-11-18` (Vũ Đức Phong; ghi là **không xem bản nháp AI trước khi trả lời**; một người duyệt, chưa có ý kiến thứ hai).
 
 | Điểm trong `article5.llm.json` | Cách đọc của LLM | Ý kiến người duyệt | Kết luận ghi nhận |
 |---|---|---|---|
@@ -158,7 +158,7 @@ Bản dịch Điều 5 cũ (`article5.llm.json`) và phiếu duyệt của nó g
 Điều bảng **có** làm được (thấy ở Điều 5): dùng lại đúng các act và atom của bản mã hóa tay, và tách đúng khi nghĩa khác (tuổi người uống khác tuổi người nhận). Lợi ích về số cặp chỉ có khi nhiều điều điều chỉnh **cùng một hành vi**, ví dụ Điều 5 khoản 3 và Điều 19 (cùng `ban_ruou_bia`).
 
 - `glossary.py adopt`: chép 18 đề xuất của Điều 15. Bảng nay có 20 act, 41 atom, cả 61 mục `proposed`; sha256 `65f3dc9f47036fd2315d7e2b094d78c0c061da87a1ef70b93a911aab48aba020`. Cả hai bản dịch vẫn qua `check` với bảng mới.
-- Phiếu duyệt bảng lập lại: `docs/review/duyet-bang-thuat-ngu-44-2019-QH14.md`, 61 hàng.
+- Phiếu duyệt bảng lập lại: `docs/review/luu-tru-phieu-da-duyet.md#duyet-bang-thuat-ngu-44-2019-QH14`, 61 hàng.
 
 ### Lần 4, bước 5: Điều 5 + 15 với norm suy ra (ADR-0028), 2026-11-20
 

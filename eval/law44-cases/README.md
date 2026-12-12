@@ -11,7 +11,7 @@ Bộ tình huống để đo bản mã hóa `LexProof/Laws/Law44.lean` với nh�
 | `build.py run` | kiểm ca, sinh `Run.lean`, chạy `lake env lean --run`, sinh khóa và hai phiếu mù |
 | `Run.lean`, `run_output.txt` | sinh ra; tệp nháp, không thuộc thư viện |
 
-Đầu ra: `docs/review/law44-cases-key.md` (khóa, **không** gửi người gán nhãn), `docs/review/phieu-tinh-huong-A1.md`,
+Đầu ra: `eval/law44-cases/key.md` (khóa, **không** gửi người gán nhãn), `docs/review/phieu-tinh-huong-A1.md`,
 `-A2.md` (phiếu mù, thứ tự xáo riêng, mã trung tính Q01–Q70 chung cho hai phiếu để đối chiếu bất đồng).
 
 ## Quy tắc

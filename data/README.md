@@ -106,7 +106,7 @@ Biên chương (theo dòng trong bản trích xuất):
 ## Tình trạng hiệu lực (STEP 1) — tóm tắt
 
 Kết luận chi tiết và các URL nguồn nằm trong
-[`../docs/corpus-triage.md`](../docs/corpus-triage.md) mục 1. Tóm tắt:
+[`../docs/corpus.md#corpus-triage`](../docs/corpus.md#corpus-triage) mục 1. Tóm tắt:
 
 - Luật ban hành 14/6/2019, hiệu lực **01/01/2020**.
 - **Không tìm thấy** luật nào sửa đổi, thay thế hay bãi bỏ phần nội dung của
@@ -121,7 +121,7 @@ Kết luận chi tiết và các URL nguồn nằm trong
 
 ## Nghị định số 24/2020/NĐ-CP quy định chi tiết một số điều của Luật Phòng, chống tác hại của rượu, bia
 
-Ngày tải: **2026-11-28**. Văn bản thứ hai của cụm Level 2 (ADR-0032); quan hệ với Luật 44: [`../docs/corpus-level2.md`](../docs/corpus-level2.md).
+Ngày tải: **2026-11-28**. Văn bản thứ hai của cụm Level 2 (ADR-0032); quan hệ với Luật 44: [`../docs/corpus.md#corpus-level2`](../docs/corpus.md#corpus-level2).
 
 **Tình trạng (từ nguồn chính thức):** Cổng TTĐT Chính phủ, `https://vanban.chinhphu.vn/?pageid=27160&docid=199236`: số ký hiệu
 24/2020/NĐ-CP, ban hành 24-02-2020, hiệu lực 24-02-2020, người ký Nguyễn Xuân Phúc. Điều 26 của chính nghị định ghi cùng ngày
@@ -151,7 +151,7 @@ SHA-256 `94c2b402ffae275f18a7c290629353da3f2c3c4980fce5c4cf09086e0b91adda`, 52 8
 
 ## Nghị quyết số 66.18/2026/NQ-CP phân quyền, cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh
 
-Ngày tải: **2026-11-28**. D3 của cụm Level 2 ([`../docs/corpus-level2.md`](../docs/corpus-level2.md)).
+Ngày tải: **2026-11-28**. D3 của cụm Level 2 ([`../docs/corpus.md#corpus-level2`](../docs/corpus.md#corpus-level2)).
 
 **Tình trạng (từ nguồn chính thức):** Cổng TTĐT Chính phủ, `https://vanban.chinhphu.vn/?pageid=27160&docid=218181`: số ký hiệu
 66.18/2026/NQ-CP, ban hành 18-05-2026, hiệu lực 01-07-2026, người ký Phạm Thị Thanh Trà. Điều 7 của chính nghị quyết: hiệu lực từ

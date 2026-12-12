@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Paper model for docs/scaling-analysis.md.  NOT part of the repository.
+Paper model for docs/experiments.md#scaling-analysis.  NOT part of the repository.
 
 The norm table below is HAND-AUTHORED from docs/slice1-notes.md (B1, B2, C).
 It is a model of how an encoder might read each clause, not the law.

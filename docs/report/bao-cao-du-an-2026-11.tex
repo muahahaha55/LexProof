@@ -357,7 +357,7 @@ Lean (\code{analyzeReport}, \code{counterexampleLines}) sinh ra; công cụ Pyth
 
 \subsection{Nhờ Lean, người đọc chỉ cần tin những gì}
 
-Một kết luận của LexProof đúng nếu các mục sau đúng (danh sách đầy đủ ở \code{docs/traceability.md}, mục «trust base»):
+Một kết luận của LexProof đúng nếu các mục sau đúng (danh sách đầy đủ ở \code{docs/requirements.md}, mục «trust base»):
 \begin{enumerate}
   \item \textbf{Kernel Lean và 3 tiên đề chuẩn} (\code{propext}, \code{Classical.choice}, \code{Quot.sound}): được kiểm tự động.
   \item \textbf{Các định nghĩa}: \code{Conflict}, \code{Incompatible}, \code{applies}. Ngắn, người đọc kiểm được bằng mắt.
@@ -466,7 +466,7 @@ Hình~\ref{fig:pipeline} cho thấy đường đi của một điều luật:
 
 \subsection{Kiến trúc tổng thể (HLD)}
 
-Hình~\ref{fig:hld} xếp các thành phần thành bốn tầng, theo \code{docs/architecture.md}. Tầng 1 và tầng 2 không được tin,
+Hình~\ref{fig:hld} xếp các thành phần thành bốn tầng, theo \code{docs/design.md}. Tầng 1 và tầng 2 không được tin,
 trừ người duyệt; tầng 3 là lõi Lean, nơi duy nhất tạo ra kết luận; tầng 4 là đầu ra. Hai vòng phản hồi đi ngược về người duyệt:
 vòng A khi người duyệt bác một giả định (bản dịch phải làm lại), vòng B khi bản kết quả có phản ví dụ (người duyệt xét luật sai
 hay bản dịch sai). Không có mũi tên nào đi thẳng từ AI vào \code{Laws}.
@@ -527,7 +527,7 @@ Hình~\ref{fig:lld} cho thấy luồng xử lý bên trong lõi Lean và định
 của một module \code{Laws} đi qua bước kiểm dữ liệu; có lỗi thì dừng với kết quả \code{.invalid} («không biết»); không có lỗi
 thì mỗi cặp norm cùng hành vi được kiểm trên các phép gán một phần; kết quả được in thành lời. Phần B là bộ kiểm lỗi soạn thảo:
 chứng nhân do công cụ Python tìm được giải mã, rồi được kiểm trong Lean. Mũi tên chấm nối mỗi bước với định lý bảo đảm nó.
-Chi tiết từng khai báo nằm trong \code{docs/design-core.md}.
+Chi tiết từng khai báo nằm trong \code{docs/design.md}.
 
 \begin{figure}[H]
 \centering

@@ -1,10 +1,10 @@
-# eval/mutation — thí nghiệm đột biến (xem docs/mutation-experiment.md, docs/mutation-results.md)
+# eval/mutation — thí nghiệm đột biến (xem docs/experiments.md#mutation-experiment, eval/mutation/results.md)
 
 Tệp thử bỏ đi, **không** thuộc thư viện `lake`. Từ gốc repo:
 
     python eval/mutation/run_all.py --lean   # sinh Run.lean, chạy Lean (~5 phút), so sánh (a)/(b)/(c), ghi results.csv
     python eval/mutation/run_all.py          # chỉ phân tích lại lean_out.tsv
-    python eval/mutation/make_results_doc.py # sinh docs/mutation-results.md
+    python eval/mutation/make_results_doc.py # sinh eval/mutation/results.md
 
 | Tệp | Việc |
 |---|---|

@@ -1,7 +1,7 @@
 # Kết quả thí nghiệm đột biến
 
 Thiết kế, toán tử, kỳ vọng, chỉ số, seed (`20261031`) và ngày (2026-10-31) đã chốt trước ở
-[mutation-experiment.md](mutation-experiment.md) và **không được sửa**. Tệp này chỉ ghi kết quả. Mã và số đo thô: `eval/mutation/`
+[docs/experiments.md#mutation-experiment](../../docs/experiments.md#mutation-experiment) và **không được sửa**. Tệp này chỉ ghi kết quả. Mã và số đo thô: `eval/mutation/`
 (`mutants.csv`, `results.csv`, `disagreements.txt`, `summary.json`).
 
 **Các mutant là tổng hợp.** Các con số dưới đây nói về *các toán tử này trên bản mã hóa nháp này*; chúng **không** nói gì về tần suất lỗi thật
@@ -19,10 +19,10 @@ Hai điều cần ghi dù không phải bất đồng giữa (a), (b), (c):
 1. **FINDING — `analyze` hiện có im lặng với lỗi bảng và bộ đọc.** Với {{N_TAB}} mutant chỉ có finding của bảng hoặc của bộ đọc (M8b, M8c, M11a–d),
    `validate` (do đó `analyze`) không thấy gì: `analyze` trả `consistentOn` cho {{TAB_CONS}} mutant và `conflict` cho {{TAB_CONF}} mutant, như thể bảng đúng.
    Chỉ `analyzeP` trả `.invalid` kèm finding nêu tên. (Ví dụ nặng nhất: enum không có dải nào, không gian rỗng, `analyze` → `consistentOn` rỗng; xem A0 trong
-   [design-core.md](design-core.md) mục 11.)
+   [docs/design.md#design-core](../../docs/design.md#design-core) mục 11.)
 2. **Lỗi của chính script phân tích (đã sửa, không phải của bộ kiểm).** Lần chạy đầu tôi so `analyze` với «phải trả `invalid` khi có bất kỳ finding nào» và thu được 84 «bất đồng»
    — thực chất do kỳ vọng sai của tôi (`analyze` chỉ chạy `validate`). Sau đó một kỳ vọng của M7b sai vì dấu «:» thừa khi tách chuỗi (1 «kỳ vọng sai» giả).
-   Cả hai đã sửa trong `run_all.py`; kỳ vọng ở `mutation-experiment.md` không đổi.
+   Cả hai đã sửa trong `run_all.py`; kỳ vọng ở `docs/experiments.md#mutation-experiment` không đổi.
 
 ## 2. Kiểm hồi quy
 
@@ -31,8 +31,8 @@ số cặp được báo mà kiểm toàn miền không xác nhận: **{{REG_BAD
 
 ## 3. Số đếm theo nhóm và toán tử
 
-Định nghĩa các cột ở `mutation-experiment.md` mục 5. «unconstrained-only» đếm *cặp* xung đột `analyzeP` báo mà mọi điểm xung đột đều vi phạm IC-A.
-«kỳ vọng sai» = kết cục thực khác kỳ vọng đặt trước ở mục 3 của `mutation-experiment.md`.
+Định nghĩa các cột ở `docs/experiments.md#mutation-experiment` mục 5. «unconstrained-only» đếm *cặp* xung đột `analyzeP` báo mà mọi điểm xung đột đều vi phạm IC-A.
+«kỳ vọng sai» = kết cục thực khác kỳ vọng đặt trước ở mục 3 của `docs/experiments.md#mutation-experiment`.
 
 ### Nhóm A — lỗi cấu trúc (kỳ vọng: bắt được, nêu đúng đối tượng, không finding thừa)
 
@@ -90,7 +90,7 @@ Lần gọi đầu (B0) mất {{FIRST}} µs do khởi động. Không so sánh �
 
 Mục này được thêm **sau** khi đã thấy kết quả ở trên; D47 (độ rỗng theo act), D48 (ưu tiên mức cặp), D49 (dùng act so với danh mục do người gọi cung cấp) và D50 (trạng thái duyệt)
 là các trường của `analyzeReport` (`Verify/AnalyzeReport.lean`). Bảng chỉ là **kỳ vọng suy ra từ định nghĩa các trường**, chưa phải phép đo. Số đo post-hoc tương ứng (có nhãn rõ) ở
-[mutation-posthoc-analyzereport.md](mutation-posthoc-analyzereport.md).
+[posthoc-analyzereport.md](posthoc-analyzereport.md).
 
 | Điểm mù | D47 (modality theo act, cờ rỗng) | D48 (ưu tiên mức cặp) | D49 (act so với danh mục) | D50 (trạng thái) |
 |---|---|---|---|---|

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """POST-HOC: for each missed-invisible mutant, does any `analyzeReport` field (other than `core`) differ
-from the report of its base? Writes docs/mutation-posthoc-analyzereport.md.  Not a detection rate."""
+from the report of its base? Writes eval/mutation/posthoc-analyzereport.md.  Not a detection rate."""
 import csv
 import os
 from collections import defaultdict
@@ -49,7 +49,7 @@ for o in ops:
 doc = """# POST-HOC: các mutant `missed-invisible` đi qua `analyzeReport`
 
 **Nhãn: post-hoc.** D47 đến D50 (`LexProof/Verify/AnalyzeReport.lean`) được thiết kế **sau khi đã thấy** kết quả ở
-[mutation-results.md](mutation-results.md); các trường báo cáo được chọn vì chúng liên quan tới điểm mù đã biết. Vì vậy đây **không phải tỉ lệ phát hiện** và không đo
+[results.md](results.md); các trường báo cáo được chọn vì chúng liên quan tới điểm mù đã biết. Vì vậy đây **không phải tỉ lệ phát hiện** và không đo
 khả năng bắt lỗi thật. Hai tài liệu thí nghiệm gốc không được sửa; tệp này chỉ thêm.
 
 **Cách đếm.** Với mỗi mutant `missed-invisible` (kết quả `analyzeP` giống hệt gốc), so các trường của `analyzeReport` *ngoài* `core` với báo cáo của gốc cùng loại
@@ -63,5 +63,5 @@ chúng đổi mỗi khi norm đổi modality hay act, nhưng chỉ là **số li
 Các điểm mù mà **không trường nào đổi** (cột cuối) là điểm mù D47–D50 không chạm tới: bỏ ngoại lệ, đổi tập dải/ngưỡng, bộ đọc đọc sai atom, `Cond.sit` trỏ nhầm.
 Mutant `missed-hiding` (4 mutant) không nằm trong bảng này.
 """ % "\n".join(tab)
-open(os.path.join(ROOT, "docs", "mutation-posthoc-analyzereport.md"), "w", encoding="utf-8", newline="\n").write(doc)
+open(os.path.join(ROOT, "eval", "mutation", "posthoc-analyzereport.md"), "w", encoding="utf-8", newline="\n").write(doc)
 for o in ops: print(o, dict(per[o]))

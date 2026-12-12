@@ -1,19 +1,28 @@
-# LexProof — Quy ước
+# LexProof — Quy ước và cài đặt
+
+Mục lục:
+
+- [LexProof — Quy ước](#conventions)
+- [Cài LexProof trên một máy khác (Windows)](#huong-dan-cai-dat)
+
+<a id="conventions"></a>
+
+## LexProof — Quy ước
 
 Chuẩn áp dụng, bố cục repo, luật duyệt, và cách chạy build cùng audit axiom.
 Các khuôn mẫu ở đây dùng ở mức **nhẹ**: lấy phần có ích, không làm lễ nghi.
 
 ---
 
-## 1. Chuẩn áp dụng
+### 1. Chuẩn áp dụng
 
 | Việc | Chuẩn | Dùng ở đâu |
 |---|---|---|
 | Chất lượng yêu cầu | **ISO/IEC/IEEE 29148** — ID duy nhất, một phát biểu "phải", ưu tiên MoSCoW, tiêu chí chấp nhận, phương pháp kiểm chứng, trạng thái | [requirements.md](requirements.md) |
 | Nhóm yêu cầu phi chức năng | **ISO/IEC 25010** — nhóm theo đặc tính chất lượng, và **nói rõ đặc tính nào chủ động để ngoài phạm vi** | [requirements.md](requirements.md) mục 2–3 |
-| Tài liệu kiến trúc | **arc42** (chỉ mục có nội dung thực) | [architecture.md](architecture.md) |
-| Sơ đồ | **C4** mức Context và Container, vẽ bằng **Mermaid** | [architecture.md](architecture.md) mục 3, 5 |
-| Quyết định | **MADR** — một tệp một quyết định, số tăng dần, không sửa nội dung cũ | [decisions/](decisions/README.md) |
+| Tài liệu kiến trúc | **arc42** (chỉ mục có nội dung thực) | [design.md#architecture](design.md#architecture) |
+| Sơ đồ | **C4** mức Context và Container, vẽ bằng **Mermaid** | [design.md#architecture](design.md#architecture) mục 3, 5 |
+| Quyết định | **MADR** — mỗi quyết định một mục trong một tệp, số tăng dần, không sửa nội dung cũ | [decisions.md](decisions.md) |
 | Commit | **Conventional Commits** | mục 5 dưới đây |
 | Đặt tên Lean | mục 4 dưới đây | toàn bộ `LexProof/` |
 
@@ -36,7 +45,7 @@ chưa kiểm thì ghi thẳng **"chưa kiểm"**, không ghi là đã xong.
 
 ---
 
-## 2. Bố cục repo
+### 2. Bố cục repo
 
 ```
 LexProof/            thư viện Lean (TIN CẬY)
@@ -55,12 +64,12 @@ lean-toolchain       leanprover/lean4:v4.35.0 — không sửa mà không hỏi
 
 Biên tin cậy: mọi thứ ngoài `LexProof/` là **không tin cậy**. Đầu ra LLM phải
 được người duyệt phê duyệt trước khi vào `Laws`
-([ADR-0011](decisions/0011-trust-boundary-human-approval.md)). Nhưng trust base
-còn rộng hơn kernel — xem mục 3 của [traceability.md](traceability.md).
+([ADR-0011](decisions.md#adr-0011)). Nhưng trust base
+còn rộng hơn kernel — xem mục 3 của [requirements.md#traceability](requirements.md#traceability).
 
 ---
 
-## 3. Quy ước Lean
+### 3. Quy ước Lean
 
 | Loại | Quy ước | Ví dụ trong code |
 |---|---|---|
@@ -78,17 +87,17 @@ Thêm:
   dùng bằng **tiếng Việt**.
 - Không `sorry`, không axiom mới, không `native_decide`, không `bv_decide` trong
   bất cứ thứ gì chống lưng một kết luận
-  ([ADR-0010](decisions/0010-axiom-whitelist-decide-only.md)).
+  ([ADR-0010](decisions.md#adr-0010)).
 - Mỗi norm hình thức hóa giữ ID điều khoản nguồn (`SourceId.article`).
 
 **Nợ đã biết**: quy ước docstring hiện **chưa đạt**. Danh sách khai báo còn
-thiếu docstring nằm ở [design-core.md](design-core.md) mục 6.
+thiếu docstring nằm ở [design.md#design-core](design.md#design-core) mục 6.
 
 ---
 
-## 4. Luật duyệt
+### 4. Luật duyệt
 
-### 4.1 Duyệt code Lean
+#### 4.1 Duyệt code Lean
 
 1. `lake build` **cho các module thật** (mục 6) phải xanh trước khi nói là xong.
 2. Audit axiom (mục 7) phải sạch cho mọi định lý mới.
@@ -102,37 +111,37 @@ thiếu docstring nằm ở [design-core.md](design-core.md) mục 6.
 4. Không mở rộng phạm vi ngoài phần được yêu cầu. Thêm phụ thuộc, đổi cấu trúc
    thư mục, sửa `lakefile.toml` hay `lean-toolchain` thì **phải hỏi trước**.
 
-### 4.2 Duyệt bản mã hóa luật (faithfulness)
+#### 4.2 Duyệt bản mã hóa luật (faithfulness)
 
 Đây là việc **của con người** và là bằng chứng duy nhất cho G2
-([traceability.md](traceability.md)). Checklist:
+([requirements.md#traceability](requirements.md#traceability)). Checklist:
 
 - [ ] `source.article` trỏ đúng điều/khoản/điểm.
 - [ ] `act` dùng đúng id trong glossary — và **không** có hành vi nào đáng ra
-      cùng act lại bị gán id khác ([ADR-0004](decisions/0004-act-as-opaque-glossary-id.md)).
+      cùng act lại bị gán id khác ([ADR-0004](decisions.md#adr-0004)).
 - [ ] `modality` đúng: "phải" / "không được" / "được".
 - [ ] Mỗi câu "trừ trường hợp…" đã được phân loại **đúng** là ngoại lệ hay ưu
-      tiên ([ADR-0005](decisions/0005-exceptions-vs-priority.md)) — đây là nguồn
+      tiên ([ADR-0005](decisions.md#adr-0005)) — đây là nguồn
       sai faithfulness thường gặp nhất.
 - [ ] Mọi khái niệm mở đã thành **tham số**, không bị nhúng thành hằng.
 - [ ] **`Atoms.valid` được duyệt như một norm**: mỗi cặp `(π, s)` nó loại bỏ
       phải thật sự không thể xảy ra. `valid` quá mạnh **che xung đột thật** và
       không định lý nào phát hiện được
-      ([ADR-0021](decisions/0021-integrity-constraint-valid.md)). Đối chiếu
+      ([ADR-0021](decisions.md#adr-0021)). Đối chiếu
       `Scope.validExcluded` / `validTotal` xem con số có hợp lý.
 - [ ] `docId`, `docType`, `effective` điền đúng, dù Level 1 chưa dùng
-      ([ADR-0007](decisions/0007-keep-level2-fields-in-sourceid.md)).
+      ([ADR-0007](decisions.md#adr-0007)).
 - [ ] Bản dịch ngược tiếng Việt khớp với văn bản gốc khi đọc song song.
 - [ ] Điều khoản không mã hóa được đã có bản ghi lý do, **không** bị bỏ im lặng.
 
-### 4.3 Phán xử phản ví dụ (Loop B)
+#### 4.3 Phán xử phản ví dụ (Loop B)
 
 Người duyệt quyết định: **luật sai** hay **bản dịch sai**. Hệ thống **không bao
 giờ tự sửa**. Kết luận phải ghi lại kèm phản ví dụ.
 
 ---
 
-## 5. Commit
+### 5. Commit
 
 **Conventional Commits**: `<type>(<scope>): <mô tả>`
 
@@ -154,7 +163,7 @@ phải chứng minh lại.
 
 ---
 
-## 6. Chạy build
+### 6. Chạy build
 
 `LexProof.lean` import cả năm module, nên **`lake build` trần là đủ** (20 jobs):
 
@@ -195,7 +204,7 @@ lake build LexProof.Verify.Conflict
 
 ---
 
-## 6b. Sinh báo cáo
+### 6b. Sinh báo cáo
 
 ```powershell
 python pipeline/report.py --module alcohol-sale --status draft
@@ -258,11 +267,11 @@ người duyệt điền, rồi `python pipeline/derived.py apply data/derived/4
 Không ghi `approved` bằng tay: `check` đòi `reviewed_content_sha256` do `apply` ghi.
 
 Báo cáo (`reports/`) chỉ do lệnh này tạo, **không sửa tay**. `reviewed` bị từ chối nếu phiếu `docs/review/sale-group-cases.md`
-chưa điền đủ hoặc mô-đun đã đổi (xem `docs/design-core.md` §18). Test: `python -m pytest pipeline/tests` (hoặc
+chưa điền đủ hoặc mô-đun đã đổi (xem `docs/design.md#design-core` §18). Test: `python -m pytest pipeline/tests` (hoặc
 `python -m unittest discover -s pipeline/tests`); phụ thuộc test được ghim ở `pipeline/requirements-dev.txt`. Sinh lại sổ phủ bằng
 `eval/ledger/make_ledger.py` sẽ ghi đè lời sửa D58 ở `docs/review/alcohol-coverage-ledger.md` nếu `make_ledger.py` chưa được sửa theo.
 
-## 7. Chạy audit axiom
+### 7. Chạy audit axiom
 
 Whitelist: **`{propext, Classical.choice, Quot.sound}`**. Bất cứ thứ gì khác, và
 bất cứ `sorryAx` nào, là **thất bại**.
@@ -270,9 +279,9 @@ bất cứ `sorryAx` nào, là **thất bại**.
 Audit theo **whitelist**, không phải blacklist theo tên: `native_decide` sinh ra
 axiom **đặt tên theo từng định lý** (ví dụ `t._native.native_decide.ax_1_1`),
 không phải `Lean.ofReduceBool`, nên tìm theo tên sẽ **không bắt được gì**
-([ADR-0010](decisions/0010-axiom-whitelist-decide-only.md)).
+([ADR-0010](decisions.md#adr-0010)).
 
-### PowerShell
+#### PowerShell
 
 ```powershell
 $audit = "$env:TEMP\lexproof-audit.lean"
@@ -294,7 +303,7 @@ lake env lean $audit
 > `#print axioms` sau đó sẽ báo `Unknown constant`, rất dễ hiểu nhầm là lỗi
 > code. Đã kiểm cả hai cách; dùng `[System.IO.File]::WriteAllText` như trên.
 
-### Bash (Git Bash)
+#### Bash (Git Bash)
 
 ```bash
 cat <<'EOF' | lake env lean --stdin
@@ -304,7 +313,7 @@ import LexProof.Verify.Smoke
 EOF
 ```
 
-### Quét các cấu trúc bị cấm
+#### Quét các cấu trúc bị cấm
 
 ```powershell
 Select-String -Path LexProof\Core\*.lean, LexProof\Verify\*.lean `
@@ -313,11 +322,11 @@ Select-String -Path LexProof\Core\*.lean, LexProof\Verify\*.lean `
 
 Không có dòng nào khớp là đạt.
 
-### Kết quả hiện tại
+#### Kết quả hiện tại
 
 Mọi định lý trong repo chỉ dùng `propext` và `Quot.sound` — còn chưa cần tới
 `Classical.choice`. Không có `sorryAx`. Bảng đầy đủ:
-[design-core.md](design-core.md) mục 5.
+[design.md#design-core](design.md#design-core) mục 5.
 
 Audit này đang là **thao tác tay**. Tự động hóa nó là FR11 (`LexProof/Cert/`,
 hiện rỗng), và việc đó chỉ có nghĩa sau khi N12 được sửa — vì hiện CI còn không
@@ -325,7 +334,7 @@ build các module cần audit.
 
 ---
 
-## 8. Quy trình dữ liệu
+### 8. Quy trình dữ liệu
 
 Mọi văn bản đi qua cùng một quy trình. Cột «Ai» cho biết bước nào cần người; bước «Người» không được để AI làm thay, và kết quả của
 nó luôn ghi vào một tệp có tên người, ngày, và sha256 của thứ đã duyệt.
@@ -337,18 +346,18 @@ Hai vai người, không được trộn:
 - **Người gán nhãn độc lập** (A1, A2…): chưa từng xem kho, phiếu duyệt hay bản nháp AI; trả lời ca thử để làm đáp án chuẩn
   (`docs/review/huong-dan-gan-nhan.md`). Một người đã làm người duyệt thì không làm người gán nhãn, cũng không phân xử bất đồng.
 
-### A. Thu thập (mỗi văn bản)
+#### A. Thu thập (mỗi văn bản)
 
 | # | Bước | Ai | Ra |
 |---|---|---|---|
-| A1 | Xác định văn bản, tình trạng hiệu lực, từ nguồn chính thức (Cổng TTĐT Chính phủ, Công báo); không dùng số hiệu nhớ | AI | dòng trong `docs/corpus-level2.md` |
+| A1 | Xác định văn bản, tình trạng hiệu lực, từ nguồn chính thức (Cổng TTĐT Chính phủ, Công báo); không dùng số hiệu nhớ | AI | dòng trong `docs/corpus.md#corpus-level2` |
 | A2 | Tải bản gốc, ưu tiên bản có lớp chữ (Công báo) hơn ảnh quét; ghi sha256, kích thước, URL | AI | `data/raw/` (không bao giờ sửa) |
 | A3 | Trích chữ bằng lệnh ghi lại; kiểm NFC, `U+FFFD` | AI | `data/extracted/` |
 | A4 | Đếm cấu trúc (chương, điều liên tục); ghi tạo tác (dòng chạy trang, lỗi in) | AI | `data/README.md` |
 | A5 | Đối chiếu hai bản chính thức (PDF với `.doc`/`.docx`) ở phần sẽ dùng | AI | `data/README.md` |
 | A6 | Đọc lại trên bản gốc mọi điều sẽ mã hóa; xác nhận tình trạng hiệu lực | **Người duyệt** | `docs/review/ket-qua-doi-chieu-*.md` |
 
-### B. Chuẩn bị mã hóa (mỗi văn bản)
+#### B. Chuẩn bị mã hóa (mỗi văn bản)
 
 | # | Bước | Ai | Ra |
 |---|---|---|---|
@@ -356,7 +365,7 @@ Hai vai người, không được trộn:
 | B2 | Chọn phạm vi: đơn vị nào mã hóa, đơn vị nào `notEncoded` kèm lý do, tham chiếu bằng `ClauseRef` | AI đề xuất, **người duyệt** quyết | phiếu `duyet-phan-loai-khong-ma-hoa*.md` |
 | B3 | Bảng thuật ngữ act, atom (`pipeline/glossary.py`) | AI đề xuất, **người duyệt** `approved` | `data/glossary/` + phiếu |
 
-### C. Dịch và duyệt (ranh giới tin cậy, ADR-0011)
+#### C. Dịch và duyệt (ranh giới tin cậy, ADR-0011)
 
 | # | Bước | Ai | Ra |
 |---|---|---|---|
@@ -366,25 +375,97 @@ Hai vai người, không được trộn:
 | C4 | Dữ liệu phụ: cạnh kéo theo, norm suy ra, cách đọc (`edges.py`, `derived.py`, `readings.py`) | AI đề xuất, **người duyệt** | `data/edges/`, `data/derived/`, `data/readings/` + phiếu |
 | C5 | Quyết cách đọc chỗ tranh cãi (Q1, Q2…) | **Người duyệt** (nên có hai người, ghi riêng) | `docs/review/` |
 
-### D. Dữ liệu giữa văn bản (Level 2, ADR-0035; định dạng tệp chốt ở ADR thiết kế `Core`)
+#### D. Dữ liệu giữa văn bản (Level 2, ADR-0035; định dạng tệp chốt ở ADR thiết kế `Core`)
 
 | # | Bước | Ai | Ra |
 |---|---|---|---|
-| D1 | Siêu dữ liệu văn bản: hình thức, cơ quan, bậc, ngày ban hành, khoảng hiệu lực; hiệu lực theo đơn vị | AI trích từ chữ kèm vị trí, **người duyệt** | nháp ở `corpus-level2.md` mục 1 |
-| D2 | Quan hệ `delegates`, `details`, `amends`, `repeals`, `suspends`, `cites`, mỗi quan hệ có điều khoản nguồn | AI trích, **người duyệt** | nháp ở `corpus-level2.md` mục 2, 5 |
+| D1 | Siêu dữ liệu văn bản: hình thức, cơ quan, bậc, ngày ban hành, khoảng hiệu lực; hiệu lực theo đơn vị | AI trích từ chữ kèm vị trí, **người duyệt** | nháp ở `corpus.md#corpus-level2` mục 1 |
+| D2 | Quan hệ `delegates`, `details`, `amends`, `repeals`, `suspends`, `cites`, mỗi quan hệ có điều khoản nguồn | AI trích, **người duyệt** | nháp ở `corpus.md#corpus-level2` mục 2, 5 |
 | D3 | Bảng đồng nhất atom giữa văn bản | AI đề xuất, **người duyệt** (không mặc định theo tên) | chưa có |
 | D4 | Ngày mốc | máy suy từ D1, D2; không nhập tay | chưa có |
 | D5 | Quy tắc M1, M2 từ luật về ban hành văn bản quy phạm pháp luật (D0) | AI tìm nguồn, **người duyệt** | chưa có |
 
 Không mục D nào do LLM suy ra mà không có chữ của văn bản làm nguồn.
 
-### E. Dữ liệu đánh giá
+#### E. Dữ liệu đánh giá
 
 | # | Bước | Ai | Ra |
 |---|---|---|---|
-| E1 | Soạn ca thử, khóa đáp án của AI riêng | AI | `eval/*-cases/`, `docs/review/*-key.md` |
+| E1 | Soạn ca thử, khóa đáp án của AI riêng | AI | `eval/*-cases/`, `eval/*/key.md` |
 | E2 | Trả lời ca thử, tự viết ca, tìm mâu thuẫn | **Người gán nhãn độc lập**, ít nhất hai người | `phieu-tinh-huong-A?.md` |
 | E3 | Tính kappa; danh sách bất đồng; hai người gán nhãn thảo luận, giữ nhãn ban đầu | máy tính, **người gán nhãn** thảo luận | `eval/` |
 | E4 | Ca Level 2 từ danh sách điểm giao giữa hai văn bản | AI soạn, **người gán nhãn độc lập** trả lời | chưa có |
 
 Báo cáo (`reports/`) chỉ sinh bằng `python pipeline/report.py`, không sửa tay (mục 6b).
+
+<a id="huong-dan-cai-dat"></a>
+
+## Cài LexProof trên một máy khác (Windows)
+
+Viết cho: người muốn tự chạy LexProof trên máy mình để đọc kết quả và hỏi tình huống qua trang web. Không cần biết Lean.
+Mọi thứ chạy trên máy đó; không có máy chủ chung.
+
+### Cần gì
+
+| Thứ | Ghi chú |
+|---|---|
+| Windows 10/11, khoảng 15 GB trống | Lean và các tệp build khoảng 3 GB, model khoảng 7 GB |
+| GPU NVIDIA từ 6 GB (khuyên dùng) | Không có GPU vẫn chạy được, nhưng mỗi câu hỏi bằng lời mất vài phút thay vì khoảng 1,5 phút |
+| Quyền đọc repo GitHub | Repo riêng: chủ repo phải mời bạn làm cộng tác viên |
+
+### Cài (một lần, khoảng 30–60 phút, phần lớn là chờ tải)
+
+1. **Git for Windows**: https://git-scm.com/download/win (để mặc định). Bộ cài này có sẵn `pdftotext`, dùng để đọc PDF.
+2. **Python 3.12**: https://www.python.org/downloads/ (đánh dấu «Add python.exe to PATH»). Không cần cài thêm gói nào.
+3. **Lean (qua elan)**: mở PowerShell, chạy
+   ```
+   curl -O --location https://raw.githubusercontent.com/leanprover/elan/master/elan-init.ps1
+   powershell -ExecutionPolicy Bypass -f elan-init.ps1
+   ```
+   rồi đóng và mở lại PowerShell.
+4. **Tải LexProof và build** (lần đầu khoảng 5–6 phút; Lean kernel kiểm mọi định lý trong lúc này):
+   ```
+   git clone https://github.com/muahahaha55/LexProof.git
+   cd LexProof
+   lake build
+   ```
+   Build xong mà không báo lỗi nghĩa là mọi chứng minh đã được kernel chấp nhận.
+5. **Ollama và model Qwen3.5-9B** (chỉ cần nếu muốn hỏi bằng lời hoặc dịch bằng model): cài Ollama từ
+   https://ollama.com/download, rồi chạy
+   ```
+   ollama pull qwen3.5:9b
+   ```
+   (khoảng 6,6 GB).
+
+### Dùng
+
+```
+cd LexProof
+python pipeline/web.py
+```
+
+Mở trình duyệt vào **http://127.0.0.1:8765**. Trang chỉ mở trên chính máy này; người khác trong mạng không vào được.
+
+- **Đọc kết quả**: văn bản đã duyệt, kernel đã chứng minh gì, từng điều nói gì. Không cần model.
+- **Hỏi tình huống**: gõ câu hỏi, bấm «Đọc câu hỏi», kiểm các sự kiện model đọc ra, bấm «Hỏi». Câu trả lời do Lean tính.
+- **Cách đọc kết quả**: ý nghĩa của bảy loại câu trả lời.
+
+Dừng bằng Ctrl+C trong cửa sổ PowerShell.
+
+### Cập nhật khi repo có bản mới
+
+```
+git pull
+lake build
+```
+
+### Khi có lỗi
+
+| Hiện tượng | Cách xử lý |
+|---|---|
+| Trang báo «Ollama chưa chạy» | Mở ứng dụng Ollama (biểu tượng ở khay hệ thống), tải lại trang |
+| `lake` không phải lệnh | Đóng và mở lại PowerShell sau khi cài elan |
+| Trang «Đọc kết quả» chậm lần đầu | Bình thường: lần đầu chạy Lean khoảng 25 giây, sau đó nhanh |
+| Hỏi bằng lời rất chậm | Máy không có GPU hoặc GPU đang bận; vẫn chọn sự kiện trực tiếp được, không cần model |
+
+Nhắc lại: mọi câu trả lời là của **bản mã hóa** văn bản (đã có người duyệt, ghi trên trang), không phải ý kiến pháp lý.

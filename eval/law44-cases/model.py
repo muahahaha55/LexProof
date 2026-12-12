@@ -35,7 +35,7 @@ NORM_ARTICLES = sorted(set(re.findall(r'nrm "[^"]+" \.\w+ "[^"]+" .*? "(Điều 
 NOT_ENCODED = re.findall(r'\("(Điều [^"]+)", "', _src.split("def notEncoded", 1)[1].split("\ndef ", 1)[0])
 ACTS = re.findall(r'"([a-z0-9_]+)"', _src.split("def acts : List Act :=", 1)[1].split("\n", 1)[0])
 
-# Articles with no norm in the module at all (docs/coverage.md: AI proposed «not encodable», reviewer agreed, 21/21).
+# Articles with no norm in the module at all (docs/corpus.md#coverage: AI proposed «not encodable», reviewer agreed, 21/21).
 ENCODED_ARTICLES = {5, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 32, 33, 34}
 OUTSIDE = ["Điều %d" % i for i in range(1, 37) if i not in ENCODED_ARTICLES]
 

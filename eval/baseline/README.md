@@ -1,4 +1,4 @@
-# Baseline: hỏi thẳng một LLM (RQ so sánh, `docs/research-plan.md`)
+# Baseline: hỏi thẳng một LLM (RQ so sánh, `docs/research.md#research-plan`)
 
 Ghi **trước khi chạy** (2026-12-08). Câu lệnh sinh bằng `python eval/baseline/build.py` từ đúng phiếu mù của người gán nhãn:
 

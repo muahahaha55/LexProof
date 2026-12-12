@@ -123,7 +123,7 @@ def make_sheet(path, dd):
          "- **Bác**: cách đọc sai, hoặc rộng hơn hay hẹp hơn luật. Phải ghi lý do. Nếu chỉ thiếu một ngoại lệ, ghi ngoại lệ đó "
          "vào lý do; người sửa sẽ thêm và mục được duyệt lại.",
          "- **Để sau**: chưa quyết.", "",
-         "Gợi ý: mục «Kết quả đầu tiên» của `docs/decisions/0028-derived-norms.md` cho biết mỗi cách đọc va chạm với norm nào "
+         "Gợi ý: mục «Kết quả đầu tiên» của `docs/decisions.md#adr-0028` cho biết mỗi cách đọc va chạm với norm nào "
          "của luật. Một va chạm không tự nó là lý do bác, nhưng cho thấy chỗ cần đọc kỹ.", "",
          "Sau khi duyệt, sửa một mục đã duyệt làm nó hết hiệu lực (công cụ ghi sha256 nội dung lúc duyệt).", "",
          "Tệp norm suy ra: `%s`" % G.rel(path), "", "sha256 tệp norm suy ra: %s" % G.sha_lf(path), "",

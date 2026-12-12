@@ -25,7 +25,7 @@ chủ yếu Điều 4 (hệ thống văn bản) và Điều 58 (áp dụng văn 
 ## 3. Các văn bản trong kho
 
 Một cụm hẹp quanh Luật 44, mọi văn bản tải từ Công báo hoặc Cổng Thông tin điện tử Chính phủ (danh sách và nguồn:
-`docs/corpus-level2.md` mục 1; tệp gốc ở `data/raw/`):
+`docs/corpus.md#corpus-level2` mục 1; tệp gốc ở `data/raw/`):
 
 - Luật 44/2019/QH14 (gốc) và Nghị định 24/2020/NĐ-CP quy định chi tiết luật đó.
 - Nghị quyết 66.18/2026/NQ-CP (có hiệu lực từ 01/7/2026 đến hết 28/02/2027) và căn cứ của nó, Nghị quyết 206/2025/QH15.

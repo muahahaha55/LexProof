@@ -2,7 +2,7 @@
 """Builds the two review files from eval/cases/cases_draft.py, run_output.txt (made by Print.lean against the
 encoding) and data/extracted/44-2019-QH14.txt:
   docs/review/sale-group-cases.md      for the human; NO expectation and NO encoding answer anywhere
-  docs/review/sale-group-cases-key.md  the answers, results, coverage
+  eval/cases/key.md                    the answers, results, coverage
 """
 import os
 import re
@@ -67,7 +67,7 @@ A("> Các tình huống dưới đây do AI soạn từ chữ của khoản lu�
 A("")
 A("## Cách làm (đọc kỹ)")
 A("")
-A("1. **Trả lời trước, chỉ dựa vào khoản được trích.** Đọc tình huống và khoản luật, rồi ghi câu trả lời của bạn ở cột «Câu trả lời của bạn» **trước khi** nhìn bất kỳ nơi nào khác (kể cả `docs/review/sale-group-cases-key.md` và `docs/review/sale-group-review.md`).")
+A("1. **Trả lời trước, chỉ dựa vào khoản được trích.** Đọc tình huống và khoản luật, rồi ghi câu trả lời của bạn ở cột «Câu trả lời của bạn» **trước khi** nhìn bất kỳ nơi nào khác (kể cả `eval/cases/key.md` và `docs/review/sale-group-review.md`).")
 A("2. Các lựa chọn: **cấm** · **bắt buộc** · **được phép** · **không biết**. «Không biết» là câu trả lời hợp lệ và hữu ích: nó cho thấy khoản trích chưa đủ để quyết.")
 A("3. Nếu theo khoản trích hành vi này **không** bị cấm, không bị bắt buộc và cũng không được cho phép một cách rõ ràng (khoản không điều chỉnh nó), hãy ghi «**khoản này không điều chỉnh**». Đừng ghi «được phép» chỉ vì không thấy lệnh cấm: luật khác có thể cấm.")
 A("4. Cột «Đúng ý / Sai ý» hỏi về **chính ca thử**: tình huống và câu hỏi có nêu đúng điều khoản muốn kiểm không (Đúng ý), hay đặt câu hỏi sai, mơ hồ, thiếu dữ kiện (Sai ý). Ghi lý do ở «Ghi chú».")
@@ -214,5 +214,5 @@ B("* **Điều 11, 15, 16, 32** không có ca nào: ngoài lát cắt, chưa ph�
 B("* **Ranh giới chỉ là nhãn dải** (xem mục 3.3). Các ca không phát hiện sai số ở chỗ cắt dải.")
 B("* **Ca và mã hóa cùng một nguồn**: việc 36/37 ca đạt không phải bằng chứng khớp luật; chỉ người duyệt (`sale-group-cases.md`) trả lời được điều đó.")
 B("")
-io.open(os.path.join(OUT_DIR, "sale-group-cases-key.md"), "w", encoding="utf-8", newline="\n").write("\n".join(K))
+io.open(os.path.join(ROOT, "eval", "cases", "key.md"), "w", encoding="utf-8", newline="\n").write("\n".join(K))
 print("written", len(CASES), "cases; pass", n_pass)

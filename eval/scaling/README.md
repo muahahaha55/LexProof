@@ -1,7 +1,7 @@
-# eval/scaling — mô hình Python sau `docs/scaling-analysis.md`
+# eval/scaling — mô hình Python sau `docs/experiments.md#scaling-analysis`
 
 Các file ở đây là bản sao **không sửa** của mô hình đã sinh ra các con số trong
-`docs/scaling-analysis.md`. Chúng được lưu lại sau khi tài liệu đã viết; nội dung
+`docs/experiments.md#scaling-analysis`. Chúng được lưu lại sau khi tài liệu đã viết; nội dung
 đúng như lúc chạy (đã kiểm: `run_all.py` cho cùng đầu ra byte-for-byte với bản gốc).
 
 ## Cách chạy

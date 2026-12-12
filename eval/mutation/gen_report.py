@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""POST-HOC (added after seeing the mutation results; see docs/mutation-posthoc-analyzereport.md).
+"""POST-HOC (added after seeing the mutation results; see eval/mutation/posthoc-analyzereport.md).
 
 Runs the SAME mutants through `analyzeReport` and prints its non-core fields. Reuses the mutant data of
 gen_mutants.emit_lean; only the `main` differs. Writes ReportRun.lean (scratch, not part of the library).

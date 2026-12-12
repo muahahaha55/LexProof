@@ -34,7 +34,7 @@ người học luật (FR12); Level 2 (nhiều văn bản, thứ bậc hiệu l�
 
 ## Cài đặt
 
-Người chỉ muốn dùng trang web (đọc kết quả, hỏi tình huống): xem [`docs/huong-dan-cai-dat.md`](docs/huong-dan-cai-dat.md).
+Người chỉ muốn dùng trang web (đọc kết quả, hỏi tình huống): xem [`docs/conventions.md#huong-dan-cai-dat`](docs/conventions.md#huong-dan-cai-dat).
 
 - **Lean 4** qua [elan](https://github.com/leanprover/elan); phiên bản được ghim trong `lean-toolchain` (`v4.35.0`). Không dùng Mathlib.
 - **Python 3.12**, chỉ thư viện chuẩn. Test dùng `pytest` (`pipeline/requirements-dev.txt`) hoặc `unittest`.
@@ -68,7 +68,7 @@ python -m unittest discover -s pipeline/tests               # test Python
 | `eval/` | Bản dịch, thử nghiệm và số đo |
 | `reports/` | Báo cáo, chỉ do `pipeline/report.py` tạo |
 
-Đọc trước: [`docs/traceability.md`](docs/traceability.md) (cái gì được chứng minh, cái gì được tin) và
+Đọc trước: [`docs/requirements.md#traceability`](docs/requirements.md#traceability) (cái gì được chứng minh, cái gì được tin) và
 [`docs/roadmap.md`](docs/roadmap.md) (tiến độ).
 
 ## Nguồn dữ liệu và điều kiện dùng

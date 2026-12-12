@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """POST-HOC: for each missed-invisible mutant, does any case that passes on its base stop passing?
-Writes docs/mutation-posthoc-cases.md. Not an independent detection rate."""
+Writes eval/mutation/posthoc-cases.md. Not an independent detection rate."""
 import csv
 import os
 from collections import defaultdict
@@ -49,6 +49,6 @@ Ca không đạt ở các gốc: B0 = %s; B1 = %s; B2 = %s.
 **Cách đọc.** Các đột biến đổi ngưỡng/dải (M4), bộ đọc (M8a), `Cond.sit` (M8d) và ưu tiên (M9a) là chỗ `analyzeP` và `analyzeReport` không thấy; cột thứ ba cho biết ca thử có thấy hay không.
 Ca thử chỉ thấy đột biến khi một ca **chạm** đúng norm bị đổi, nên độ nhạy phụ thuộc hoàn toàn vào việc người soạn có viết ca cho chỗ đó. Đột biến M7b (đổi sang act mới) làm ca của act đó trả `noNormApplies` nên bị bắt.
 """ % (", ".join(base_fail["B0"]) or "—", ", ".join(base_fail["B1"]) or "—", ", ".join(base_fail["B2"]) or "—", "\n".join(tab))
-open(os.path.join(ROOT, "docs", "mutation-posthoc-cases.md"), "w", encoding="utf-8", newline="\n").write(doc)
+open(os.path.join(ROOT, "eval", "mutation", "posthoc-cases.md"), "w", encoding="utf-8", newline="\n").write(doc)
 for o in ops: print(o, dict(per[o]), ex.get(o))
 print(base_fail)

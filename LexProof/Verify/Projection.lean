@@ -5,7 +5,7 @@ import LexProof.Verify.Conflict
 
 **Experiment only.** Nothing here is used by `check`, `analyze`, `Result` or
 `Scope`, and no existing declaration is changed. It tests the claim behind
-design (a) in `docs/scaling-analysis.md`: whether `Conflict` for a pair of
+design (a) in `docs/experiments.md#scaling-analysis`: whether `Conflict` for a pair of
 norms depends only on the atoms the pair reads, and whether a search over
 valuations of exactly those atoms is sound.
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Compare the three computations (a) Lean full-domain, (b) Python reference, (c) analyzeP, then
-classify each mutant and count (docs/mutation-experiment.md, sections 4 and 5).
+classify each mutant and count (docs/experiments.md#mutation-experiment, sections 4 and 5).
 
   python run_all.py          # reads lean_out.tsv (made by: lake env lean --run eval/mutation/Run.lean)
   python run_all.py --lean   # regenerates Run.lean and re-runs Lean first (about 5 minutes)
