@@ -22,6 +22,10 @@ Lệnh chạy: `python eval/laws10/run.py`. Chỉ chạy lại Lean: `--lean-onl
 
 Nguồn văn bản là PDF Công báo, mã băm ghi trong `data/README.md`.
 
+**Xem trên web.** Chạy `python eval/laws10/to_web.py` (thêm `--force` để nạp lại thư mục do chính script này tạo), rồi `python pipeline/web.py`. Mở `http://127.0.0.1:8765/docs` và chọn một luật để xem từng điều, bản dịch và báo cáo Lean. Script dựng lại `eval/web/<luật>/` (git bỏ qua thư mục này) từ `data/` và `out/`, rồi chạy lại `check` và Lean.
+
+**Duyệt.** Phiếu cho người duyệt: `docs/review/duyet-xung-dot-laws10.md`. Ở đó người duyệt xác nhận hoặc bác phân loại 35 cặp dưới đây.
+
 ## Kết quả
 
 32 điều được chọn. 31 điều dịch xong và qua `translate.check`, cho 310 norm.

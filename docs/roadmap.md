@@ -187,6 +187,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 | B5 | Cổng duyệt cưỡng chế (G2.1): `promote` từ chối norm không có phiếu đã duyệt khớp sha256 | test chứng tỏ bản chưa duyệt bị từ chối | ✅ 2026-12-10: `pipeline/gate.py` (chạy trong CI qua test); 16 module ghi «đã duyệt» đều đạt; 3 test (module tự ghi «đã duyệt» không có phiếu, bản dịch đổi, người duyệt khác: đều bị từ chối) |
 | B7 | Văn bản thứ ba cho Level 1: Nghị định 105/2017/NĐ-CP (kinh doanh rượu; khác loại văn bản, có quyền và điều kiện cấp phép; là D4 của cụm Level 2 nên Level 2 dùng lại) | bảng thuật ngữ duyệt, dịch, duyệt norm, chạy | 🟡 2026-12-11: đã tách (`data/segmented/105-2017-ND-CP.json`, S1–S5 đạt), bảng thuật ngữ nháp 26 act, 47 atom (`docs/review/duyet-bang-thuat-ngu-105-2017-ND-CP.md`), chờ Phong sau văn bản 2 |
 | B8 | Bộ «mâu thuẫn đã biết» (`docs/experiments.md#known-defects`): mâu thuẫn trong một văn bản đã được công bố, phân loại D/R/S/X/N, đo tỉ lệ LexProof tìm lại | ≥ 10 ứng viên đã kiểm nguồn, các ứng viên D/R/S đã mã hóa và chạy | 🟡 2026-12-11: lượt tìm đầu 3 ứng viên (đều loại N); cần người học luật tìm có hệ thống |
+| B9 | Mười luật thử (`eval/laws10/`): bảng thuật ngữ AI soạn, 32 điều dịch bằng Qwen3.5-9B, chạy Lean (nháp), nạp lên web (`eval/laws10/to_web.py`) | Phong xác nhận phân loại 35 cặp xung đột (phiếu `docs/review/duyet-xung-dot-laws10.md`) | 🟡 2026-12-12: 31/32 điều qua `check`, 310 norm, 35 cặp ở 5 luật; AI cho là cả 35 do bản dịch (điều kiện 16, loại quy định 7, mất phủ định 7, nhầm hành vi 5). Chờ Phong |
 | B6 | ADR-0038 (sửa (b), (c)): làm sau B2, khi có xung đột thật để sửa | — | ⏸ P8 |
 
 ### Người phụ trách dự án
@@ -227,6 +228,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 
 ### Nhật ký
 
+- 2026-12-12: B9 mười luật thử: 31/32 điều qua `check`, 310 norm. Lean báo 35 cặp ở 5 luật, AI đối chiếu chữ luật và cho là cả 35 do bản dịch. Kiểu lỗi mới là mất phủ định («không thực hiện», «chấm dứt»). Điều 11 của 60/2024 bị dừng tay vì model lặp quá 60 phút. Mười luật đã nạp lên web; phiếu cho Phong `docs/review/duyet-xung-dot-laws10.md`.
 - 2026-12-12: W2 lần 11 (`--cover`: mỗi khoản có nhãn phải có norm, `not_encoded` chỉ cho «không mã hóa»): tính chất 50 → 54/69, sáu điều đích 7 → 15/20, nhưng hành vi quyết định giống 20 → 17/48, norm giống 24 → 20/77. Chỗ nghẽn đã sang điều kiện; bước tiếp là model lớn hơn, không thêm ràng buộc lược đồ.
 - 2026-12-12: W2 lần 10 (một mẫu nhiệt độ 0,7): chỗ hai lần trả lời quyết định khác nhau bắt được 16/21 hành vi sai, 16/20 chỗ bị đánh dấu là sai (bỏ Điều 5: mẫu hỏng JSON khi máy ngủ; tính cả Điều 5 theo cách ghi trước: 22/35 = 63%, dưới dự đoán 70%).
 - 2026-12-12: đọc câu hỏi lần 3 (nói lại câu hỏi bằng từ của luật trước): hành vi khớp nhất 12 → 15/20, trong 3 đề xuất 20 → 19/20, sự kiện 16 → 18/25, 18 phút. Web chưa đổi; cần bộ câu hỏi mới để đo thật.
