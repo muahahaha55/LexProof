@@ -1,0 +1,102 @@
+{
+  "doc_id": "19/2023/QH15",
+  "doc_type": "law",
+  "effective": "2024-07-01",
+  "article": 5,
+  "norms_by_clause": {
+    "Điều 5 khoản 1": [
+      {
+        "id": "5.1",
+        "modality": "obligation",
+        "act": "kiem_tra_san_pham_truoc_khi_nhan",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 5 khoản 1",
+        "quote": "Kiểm tra sản phẩm, hàng hóa trước khi nhận theo quy định của pháp luật; lựa chọn tiêu dùng sản phẩm, hàng hóa có nguồn gốc, xuất xứ rõ ràng.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 2": [
+      {
+        "id": "5.2",
+        "modality": "obligation",
+        "act": "tieu_dung",
+        "condition": {"and": [{"sit": "trai_y_muon_nguoi_tieu_dung"}, {"sit": "co_thoa_thuan_truoc"}]},
+        "exceptions": [],
+        "source": "Điều 5 khoản 2",
+        "quote": "Tiêu dùng không vi phạm pháp luật, không trái với thuần phong mỹ tục và đạo đức xã hội, không xâm phạm đến lợi ích quốc gia, dân tộc, lợi ích công cộng, không gây nguy hại đến tính mạng, sức khỏe, tài sản của mình và của người khác.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 3": [
+      {
+        "id": "5.3",
+        "modality": "obligation",
+        "act": "tieu_dung",
+        "condition": {"and": [{"sit": "trai_y_muon_nguoi_tieu_dung"}, {"sit": "co_thoa_thuan_truoc"}]},
+        "exceptions": [],
+        "source": "Điều 5 khoản 3",
+        "quote": "Tuân thủ điều kiện, hướng dẫn vận chuyển, bảo quản, sử dụng sản phẩm, hàng hóa, dịch vụ; quy định về kiểm định, bảo vệ môi trường, tiêu dùng bền vững theo quy định của pháp luật.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 4": [
+      {
+        "id": "5.4",
+        "modality": "obligation",
+        "act": "thong_bao_san_pham_khong_an_toan",
+        "condition": {"and": [{"sit": "trai_y_muon_nguoi_tieu_dung"}, {"sit": "co_thoa_thuan_truoc"}]},
+        "exceptions": [],
+        "source": "Điều 5 khoản 4",
+        "quote": "Thông tin kịp thời, chính xác cho cơ quan nhà nước, tổ chức, cá nhân có liên quan khi phát hiện sản phẩm, hàng hóa, dịch vụ lưu hành trên thị trường không bảo đảm an toàn, gây thiệt hại hoặc đe dọa gây thiệt hại đến tính mạng, sức khỏe, danh dự, nhân phẩm, uy tín, tài sản của người tiêu dùng; hành vi của tổ chức, cá nhân kinh doanh xâm phạm đến quyền, lợi ích hợp pháp của người tiêu dùng.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 5": [
+      {
+        "id": "5.5",
+        "modality": "obligation",
+        "act": "tieu_dung",
+        "condition": {"and": [{"sit": "trai_y_muon_nguoi_tieu_dung"}, {"sit": "co_thoa_thuan_truoc"}]},
+        "exceptions": [],
+        "source": "Điều 5 khoản 5",
+        "quote": "Chịu trách nhiệm về việc cung cấp không chính xác hoặc không đầy đủ về thông tin liên quan đến giao dịch giữa người tiêu dùng và tổ chức, cá nhân kinh doanh theo quy định của pháp luật.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 6": [
+      {
+        "id": "5.6",
+        "modality": "obligation",
+        "act": "tieu_dung",
+        "condition": {"and": [{"sit": "trai_y_muon_nguoi_tieu_dung"}, {"sit": "co_thoa_thuan_truoc"}]},
+        "exceptions": [],
+        "source": "Điều 5 khoản 6",
+        "quote": "Nghĩa vụ khác theo quy định của pháp luật.",
+        "references": []
+      }
+    ]
+  },
+  "not_encoded": [
+    {
+      "clause": "Điều 5",
+      "reason": "Tiêu đề điều không nêu rõ chủ thể cụ thể (người tiêu dùng) trong toàn bộ điều, nhưng nội dung các khoản đều hướng đến nghĩa vụ của người tiêu dùng. Việc áp dụng cho 'người khác' hoặc 'tổ chức kinh doanh' nếu có sẽ cần thêm act/atom mới và được xử lý riêng."
+    }
+  ],
+  "assumptions": [
+    "Điều 5 quy định các nghĩa vụ của người tiêu dùng. Các khoản 1-6 đều là nghĩa vụ bắt buộc (obligation).",
+    "Các điều kiện 'trái ý muốn' và 'có thỏa thuận trước' được áp dụng chung cho các hành vi tiêu dùng để đảm bảo tính hợp pháp theo tinh thần luật, mặc dù Điều 5 không nêu rõ từng trường hợp cụ thể như Điều 10.",
+    "Khoản 4 yêu cầu thông báo khi phát hiện sản phẩm không an toàn hoặc hành vi xâm phạm quyền. Hành động này được mã hóa là 'thong_bao_san_pham_khong_an_toan'.",
+    "Khoản 5 quy định trách nhiệm về thông tin cung cấp không chính xác. Đây là một phần của nghĩa vụ tiêu dùng chung.",
+    "Khoản 6 là điều khoản mở, được mã hóa với act 'tieu_dung' và điều kiện chung để bao quát mọi nghĩa vụ khác theo luật."
+  ],
+  "glossary": "data/glossary/19-2023-QH15.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

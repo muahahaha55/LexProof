@@ -1,0 +1,44 @@
+{
+ "doc_id": "73/2021/QH14",
+ "doc_type": "law",
+ "effective": "2022-01-01",
+ "article": 24,
+ "not_encoded": [],
+ "assumptions": [
+  "Tiêu đề Điều 24 «Trách nhiệm của người sử dụng trái phép chất ma túy» xác định chủ thể là người sử dụng trái phép (la_nguoi_su_dung_trai_phep_chat_ma_tuy) và tính chất là nghĩa vụ.",
+  "Khoản 1 yêu cầu cung cấp thông tin cho công an; hành vi này đã có trong bảng thuật ngữ với id «cung_cap_thong_tin_su_dung_ma_tuy_cho_cong_an_xa».",
+  "Khoản 2 yêu cầu chấp hành quản lý của UBND cấp xã; hành vi này đã có trong bảng thuật ngữ với id «chap_hanh_quan_ly_cua_ubnd_xa».",
+  "Không có các khoản nào khác trong Điều 24 được cung cấp trong văn bản gốc, nên không mã hóa thêm."
+ ],
+ "glossary": "data/glossary/73-2021-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "24.1",
+   "modality": "obligation",
+   "act": "cung_cap_thong_tin_su_dung_ma_tuy_cho_cong_an_xa",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 24 khoản 1",
+   "quote": "Cung cấp đầy đủ, chính xác thông tin về hành vi sử dụng trái phép chất ma túy của mình cho công an cấp xã nơi cư trú.",
+   "references": []
+  },
+  {
+   "id": "24.2",
+   "modality": "obligation",
+   "act": "chap_hanh_quan_ly_cua_ubnd_xa",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 24 khoản 2",
+   "quote": "Chấp hành việc quản lý của Ủy ban nhân dân cấp xã.",
+   "references": []
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "doc_id": "36/2024/QH15",
+ "doc_type": "law",
+ "effective": "2025-01-01",
+ "article": 9,
+ "not_encoded": [],
+ "assumptions": [
+  "Tiêu đề Điều 9 «Các hành vi bị nghiêm cấm» xác lập tính chất cấm cho toàn bộ các khoản dưới nó (quy tắc 7).",
+  "Tất cả các khoản trong Điều 9 đều được mã hóa thành các mục trong «norms». Không có khoản nào bỏ qua.",
+  "Các khái niệm như «trái phép», «không đủ điều kiện» được biểu diễn bằng atom tình huống «trai_phep» hoặc «co_giay_phep_lai_xe_phu_hop» (quy tắc 12).",
+  "Các khoản có cấu trúc liệt kê (ví dụ: «vượt quá... hoặc...») được xử lý bằng toán tử «or» trong điều kiện.",
+  "Khoản 10 và 27 sử dụng logic phủ định cho ngoại lệ («trừ...», «được cấp phép bay»).",
+  "Các dẫn chiếu đến «pháp luật về...», «quy định của pháp luật» không được ghi vào «references» mà để trong «assumptions» hoặc bỏ qua nếu không có tên văn bản cụ thể.",
+  "Ngày hiệu lực được đặt là 2025-01-01 theo yêu cầu."
+ ],
+ "glossary": "data/glossary/36-2024-QH15.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "9.1.a",
+   "modality": "prohibition",
+   "act": "dieu_khien_phuong_tien",
+   "condition": {
+    "not": {
+     "sit": "co_giay_phep_lai_xe_phu_hop"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 1",
+   "quote": "Điều khiển xe cơ giới tham gia giao thông đường bộ không có giấy phép lái xe theo quy định của pháp luật; điều khiển xe máy chuyên dùng tham gia giao thông đường bộ không có giấy phép lái xe hoặc chứng chỉ bồi dưỡng kiến thức pháp luật về giao thông đường bộ, bằng hoặc chứng chỉ điều khiển xe máy chuyên dùng.",
+   "references": []
+  },
+  {
+   "id": "9.2",
+   "modality": "prohibition",
+   "act": "dieu_khien_phuong_tien",
+   "condition": {
+    "sit": "co_nong_do_con"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 2",
+   "quote": "Điều khiển phương tiện tham gia giao thông đường bộ mà trong máu hoặc hơi thở có nồng độ cồn.",
+   "references": []
+  },
+  {
+   "id": "9.3",
+   "modality": "prohibition",
+   "act": "dieu_khien_phuong_tien",
+   "condition": {
+    "sit": "co_chat_ma_tuy_chat_kich_thich_cam"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 3",
+   "quote": "Điều khiển phương tiện tham gia giao thông đường bộ mà trong cơ thể có chất ma túy hoặc chất kích thích khác mà pháp luật cấm sử dụng.",
+   "references": []
+  },
+  {
+   "id": "9.4",
+   "modality": "prohibition",
+   "act": "chong_doi_khong_chap_hanh_hieu_lenh",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 9 khoản 4",
+   "quote": "Xúc phạm, đe dọa, cản trở, chống đối hoặc không chấp hành hiệu lệnh, hướng dẫn, yêu cầu kiểm tra, kiểm soát của người thi hành công vụ về bảo đảm trật tự, an toàn giao thông đường bộ.",
+   "references": []
+  },
+  {
+   "id": "9.5.a",
+   "modality": "prohibition",
+   "act": "dua_xe_to_chuc_co_vu_dua_xe",
+   "condition": {
+    "or": [
+     {
+      "sit": "lang_lach_danh_vong_ru_ga"
+     },
+     {
+      "sit": "trai_phep"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 5",
+   "quote": "Đua xe, tổ chức đua xe, xúi giục, giúp sức, cổ vũ đua xe trái phép; điều khiển phương tiện tham gia giao thông đường bộ lạng lách, đánh võng, rú ga liên tục.",
+   "references": []
+  },
+  {
+   "id": "9.6",
+   "modality": "prohibition",
+   "act": "dieu_khien_phuong_tien",
+   "condition": {
+    "sit": "cam_dien_thoai_khi_xe_dang_di_chuyen"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 6",
+   "quote": "Dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác khi điều khiển phương tiện tham gia giao thông đang di chuyển trên đường bộ.",
+   "references": []
+  },
+  {
+   "id": "9.7",
+   "modality": "prohibition",
+   "act": "giao_xe_cho_nguoi_khong_du_dieu_kien",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 7",
+   "quote": "Giao xe cơ giới, xe máy chuyên dùng cho người không đủ điều kiện theo quy định của pháp luật để điều khiển xe tham gia giao thông đường bộ.",
+   "references": []
+  },
+  {
+   "id": "9.8",
+   "modality": "prohibition",
+   "act": "dua_xe_khong_dam_bao_an_toan_vao_giao_thong",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 8",
+   "quote": "Đưa xe cơ giới, xe máy chuyên dùng không bảo đảm quy định của pháp luật về an toàn kỹ thuật và bảo vệ môi trường, phương tiện khác không đủ điều kiện theo quy định của pháp luật để tham gia giao thông đường bộ.",
+   "references": []
+  },
+  {
+   "id": "9.9",
+   "modality": "prohibition",
+   "act": "nhap_khau_san_xuat_lap_rap_xe",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 9",
+   "quote": "Nhập khẩu, sản xuất, lắp ráp xe cơ giới, xe máy chuyên dùng không bảo đảm quy định của pháp luật về chất lượng an toàn kỹ thuật và bảo vệ môi trường.",
+   "references": []
+  },
+  {
+   "id": "9.10",
+   "modality": "prohibition",
+   "act": "cai_tao_xe",
+   "condition": {
+    "not": {
+     "sit": "phuc_vu_quoc_phong_an_ninh"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 10",
+   "quote": "Cải tạo xe ô tô loại khác thành xe ô tô chở người, trừ cải tạo thành xe ô tô chở người phục vụ mục đích quốc phòng, an ninh.",
+   "references": []
+  },
+  {
+   "id": "9.11",
+   "modality": "prohibition",
+   "act": "cai_tao_xe",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 11",
+   "quote": "Cải tạo trái phép; cố ý can thiệp làm sai lệch chỉ số trên đồng hồ báo quãng đường đã chạy của xe ô tô; cắt, hàn, tẩy xóa, đục sửa, đóng lại trái phép số khung, số động cơ của xe cơ giới, xe máy chuyên dùng.",
+   "references": []
+  },
+  {
+   "id": "9.12",
+   "modality": "prohibition",
+   "act": "can_thiep_phan_mem_gian_lan_kiem_dinh",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 12",
+   "quote": "Cố ý can thiệp, thay đổi phần mềm điều khiển của xe, động cơ của xe đã được đăng ký với cơ quan quản lý, nhằm mục đích gian lận kết quả kiểm tra, thử nghiệm, kiểm định; thuê, mượn phụ tùng xe cơ giới chỉ để thực hiện việc kiểm định.",
+   "references": []
+  },
+  {
+   "id": "9.13",
+   "modality": "prohibition",
+   "act": "cho_hang_cho_nguoi",
+   "condition": {
+    "sit": "vuot_tai_qua_kich_thuoc_qua_so_nguoi"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 13",
+   "quote": "Chở hàng hóa vượt quá khối lượng toàn bộ, tải trọng trục, kích thước cho phép của xe hoặc vượt quá tải trọng, kích thước giới hạn cho phép của đường bộ khi chưa được cơ quan quản lý cấp phép hoặc không bảo đảm yêu cầu theo quy định của Luật này; chở hàng hóa trên xe có quy định phải chằng buộc nhưng không chằng buộc hoặc chằng buộc không đúng quy định của pháp luật; chở quá số người theo quy định của pháp luật.",
+   "references": []
+  },
+  {
+   "id": "9.14",
+   "modality": "prohibition",
+   "act": "van_chuyen_hang_cam_hang_nguy_hiem",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 14",
+   "quote": "Vận chuyển hàng hóa cấm lưu hành, vận chuyển trái phép hoặc không thực hiện đầy đủ các quy định của pháp luật về vận chuyển hàng hóa nguy hiểm, động vật hoang dã.",
+   "references": []
+  },
+  {
+   "id": "9.15",
+   "modality": "prohibition",
+   "act": "tranh_gianh_ep_buoc_hanh_khach",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 15",
+   "quote": "Đe dọa, xúc phạm, tranh giành, lôi kéo hành khách; đe dọa, cưỡng ép hành khách sử dụng dịch vụ ngoài ý muốn; chuyển tải, xuống khách hoặc các hành vi khác nhằm trốn tránh phát hiện xe chở quá tải, quá số người theo quy định của pháp luật.",
+   "references": []
+  },
+  {
+   "id": "9.16",
+   "modality": "prohibition",
+   "act": "lap_thiet_bi_am_thanh_anh_sang_gay_mat_trat_tu",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 16",
+   "quote": "Lắp đặt, sử dụng thiết bị âm thanh, ánh sáng trên xe cơ giới, xe máy chuyên dùng gây mất trật tự, an toàn giao thông đường bộ.",
+   "references": []
+  },
+  {
+   "id": "9.17",
+   "modality": "prohibition",
+   "act": "san_xuat_mua_ban_sua_bien_so_xe",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 17",
+   "quote": "Sản xuất, sử dụng, mua, bán trái phép biển số xe; điều khiển xe cơ giới, xe máy chuyên dùng gắn biển số xe không do cơ quan nhà nước có thẩm quyền cấp, gắn biển số xe không đúng vị trí; bẻ cong, che lấp biển số xe; làm thay đổi chữ, số, màu sắc, hình dạng, kích thước của biển số xe.",
+   "references": []
+  },
+  {
+   "id": "9.18",
+   "modality": "prohibition",
+   "act": "lam_gian_doan_thiet_bi_giam_sat_hanh_trinh",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 18",
+   "quote": "Làm gián đoạn hoạt động hoặc làm sai lệch dữ liệu của thiết bị giám sát hành trình, camera lắp trên xe theo quy định của Luật này.",
+   "references": []
+  },
+  {
+   "id": "9.19",
+   "modality": "prohibition",
+   "act": "pha_hoai_thiet_bi_dieu_khien_giao_thong",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 19",
+   "quote": "Hủy hoại, làm hư hỏng, làm mất tác dụng thiết bị điều khiển, giám sát giao thông đường bộ, thiết bị thông minh hỗ trợ chỉ huy, điều khiển giao thông đường bộ.",
+   "references": []
+  },
+  {
+   "id": "9.20",
+   "modality": "prohibition",
+   "act": "dat_chuong_ngai_vat_xa_thai_tren_duong",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 20",
+   "quote": "Đặt, để chướng ngại vật, vật cản khác trái phép trên đường bộ; rải vật sắc nhọn, đổ chất gây trơn trượt trên đường bộ; làm rơi vãi đất đá, hàng hóa, vật liệu xây dựng, phế thải trên đường bộ; đổ, xả thải, làm rơi vãi hóa chất, chất thải gây mất an toàn giao thông đường bộ.",
+   "references": []
+  },
+  {
+   "id": "9.21",
+   "modality": "prohibition",
+   "act": "can_tro_nem_vat_vao_nguoi_phuong_tien",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 21",
+   "quote": "Cản trở người, phương tiện tham gia giao thông trên đường bộ; ném gạch, đất, đá, cát hoặc vật thể khác vào người, phương tiện đang tham gia giao thông trên đường bộ.",
+   "references": []
+  },
+  {
+   "id": "9.22",
+   "modality": "prohibition",
+   "act": "loi_dung_nhiem_vu_chuc_vu_vi_pham",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 22",
+   "quote": "Lợi dụng, lạm dụng nhiệm vụ bảo đảm trật tự, an toàn giao thông đường bộ để thực hiện hành vi vi phạm pháp luật, nhũng nhiễu, xâm phạm lợi ích của Nhà nước, quyền và lợi ích hợp pháp của tổ chức, cá nhân.",
+   "references": []
+  },
+  {
+   "id": "9.23",
+   "modality": "prohibition",
+   "act": "loi_dung_nhiem_vu_chuc_vu_vi_pham",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 23",
+   "quote": "Lợi dụng chức vụ, quyền hạn, nghề nghiệp của bản thân hoặc người khác để vi phạm pháp luật về trật tự, an toàn giao thông đường bộ hoặc can thiệp, tác động vào quá trình xử lý vi phạm pháp luật về trật tự, an toàn giao thông đường bộ.",
+   "references": []
+  },
+  {
+   "id": "9.24",
+   "modality": "prohibition",
+   "act": "su_dung_quyen_xe_uu_tien",
+   "condition": {
+    "not": {
+     "sit": "dang_thuc_hien_nhiem_vu_uu_tien"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 24",
+   "quote": "Sử dụng quyền của xe ưu tiên khi không thực hiện nhiệm vụ theo quy định của pháp luật; lắp đặt, sử dụng thiết bị phát tín hiệu ưu tiên không đúng quy định của pháp luật.",
+   "references": []
+  },
+  {
+   "id": "9.25",
+   "modality": "prohibition",
+   "act": "khai_bao_gian_doi_tron_tranh_trach_nhiem",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 25",
+   "quote": "Không khai báo, khai báo gian dối hoặc cung cấp thông tin, tài liệu không đúng sự thật để trốn tránh trách nhiệm khi bị phát hiện vi phạm pháp luật về trật tự, an toàn giao thông đường bộ.",
+   "references": []
+  },
+  {
+   "id": "9.26",
+   "modality": "prohibition",
+   "act": "bo_tron_khong_cuu_giup_khi_tai_nan",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 26",
+   "quote": "Bỏ trốn sau khi gây tai nạn giao thông đường bộ để trốn tránh trách nhiệm; khi có điều kiện mà cố ý không cứu giúp người bị tai nạn giao thông đường bộ; xâm phạm tính mạng, sức khỏe, tài sản của người bị nạn, người gây tai nạn giao thông đường bộ hoặc người giúp đỡ, cứu chữa, đưa người bị nạn đi cấp cứu; lợi dụng việc xảy ra tai nạn giao thông đường bộ để hành hung, đe dọa, xúi giục, gây sức ép, làm mất trật tự, cản trở việc xử lý tai nạn giao thông đường bộ.",
+   "references": []
+  },
+  {
+   "id": "9.27",
+   "modality": "prohibition",
+   "act": "dieu_khien_vat_the_bay_tren_duong",
+   "condition": {
+    "not": {
+     "sit": "tau_bay_duoc_cap_phep_bay"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 27",
+   "quote": "Điều khiển vật thể bay, tàu bay không người lái, phương tiện bay siêu nhẹ hoạt động trong phạm vi khổ giới hạn đường bộ gây cản trở hoặc nguy cơ mất an toàn cho người, phương tiện tham gia giao thông đường bộ, trừ tàu bay không người lái, phương tiện bay siêu nhẹ được cấp phép bay.",
+   "references": []
+  },
+  {
+   "id": "9.28",
+   "modality": "prohibition",
+   "act": "vi_pham_quy_tac_giao_thong_khac",
+   "condition": {
+    "sit": "trai_phep"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 28",
+   "quote": "Hành vi khác vi phạm quy tắc giao thông đường bộ quy định tại Chương II của Luật này.",
+   "references": []
+  }
+ ]
+}

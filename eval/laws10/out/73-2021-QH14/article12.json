@@ -1,0 +1,71 @@
+{
+  "doc_id": "73/2021/QH14",
+  "doc_type": "law",
+  "effective": "2022-01-01",
+  "article": 12,
+  "norms_by_clause": {
+    "Điều 12 khoản 1": [
+      {
+        "id": "12.1.a",
+        "modality": "permission",
+        "act": "hoat_dong_voi_chat_ma_tuy_tien_chat",
+        "condition": {"and": [{"sit": "duoc_co_quan_co_tham_quyen_cho_phep"}, {"sit": "trai_quy_dinh_phap_luat"}]},
+        "exceptions": [],
+        "source": "Điều 12 khoản 1 điểm a",
+        "quote": "Nghiên cứu, giám định, kiểm nghiệm, kiểm định, sản xuất chất ma túy (không bao gồm trồng cây có chứa chất ma túy), tiền chất, thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất, nguyên liệu làm thuốc là dược chất gây nghiện, dược chất hướng thần, tiền chất dùng làm thuốc và thuốc thú y có chứa chất ma túy, tiền chất;",
+        "references": ["Điều 12 khoản 1"]
+      },
+      {
+        "id": "12.1.b",
+        "modality": "permission",
+        "act": "hoat_dong_voi_chat_ma_tuy_tien_chat",
+        "condition": {"and": [{"sit": "duoc_co_quan_co_tham_quyen_cho_phep"}, {"sit": "trai_quy_dinh_phap_luat"}]},
+        "exceptions": [],
+        "source": "Điều 12 khoản 1 điểm b",
+        "quote": "Vận chuyển, bảo quản, tồn trữ, mua bán, phân phối, sử dụng, xử lý, trao đổi chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất, nguyên liệu làm thuốc là dược chất gây nghiện, dược chất hướng thần, tiền chất dùng làm thuốc và thuốc thú y có chứa chất ma túy, tiền chất;",
+        "references": ["Điều 12 khoản 1"]
+      },
+      {
+        "id": "12.1.c",
+        "modality": "permission",
+        "act": "hoat_dong_voi_chat_ma_tuy_tien_chat",
+        "condition": {"and": [{"sit": "duoc_co_quan_co_tham_quyen_cho_phep"}, {"sit": "trai_quy_dinh_phap_luat"}]},
+        "exceptions": [],
+        "source": "Điều 12 khoản 1 điểm c",
+        "quote": "Nhập khẩu, xuất khẩu, tạm nhập, tái xuất, tạm xuất, tái nhập, quá cảnh chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất, nguyên liệu làm thuốc là dược chất gây nghiện, dược chất hướng thần, tiền chất dùng làm thuốc và thuốc thú y có chứa chất ma túy, tiền chất.",
+        "references": ["Điều 12 khoản 1"]
+      }
+    ],
+    "Điều 12 khoản 2": [
+      {
+        "id": "12.2",
+        "modality": "requirement",
+        "act": "hoat_dong_voi_chat_ma_tuy_tien_chat",
+        "context": {"sit": "duoc_co_quan_co_tham_quyen_cho_phep"},
+        "requirement": {"and": [{"not": {"sit": "trai_quy_dinh_phap_luat"}}, {"sit": "duoc_co_quan_co_tham_quyen_cho_phep"}]},
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 12 khoản 2",
+        "quote": "Hoạt động hợp pháp liên quan đến ma túy quy định tại khoản 1 Điều này được kiểm soát chặt chẽ theo quy định của Luật này và quy định khác của pháp luật có liên quan.",
+        "references": ["Điều 12 khoản 1"]
+      }
+    ]
+  },
+  "not_encoded": [],
+  "assumptions": [
+    "Tiêu đề Điều 12 «Các hoạt động hợp pháp...» xác định tính chất cho phép (permission) của các khoản dưới nó.",
+    "Điều kiện «duoc_co_quan_co_tham_quyen_cho_phep» là bắt buộc để được thực hiện bất kỳ hoạt động nào trong Điều 12 khoản 1.",
+    "Các hành vi cụ thể (nghiên cứu, vận chuyển...) được mã hóa chung dưới act «hoat_dong_voi_chat_ma_tuy_tien_chat» theo bảng thuật ngữ.",
+    "Khoản 2 quy định về việc kiểm soát chặt chẽ các hoạt động đã được phép; được biểu diễn là yêu cầu (requirement) phải tuân thủ quy định pháp luật, không phải là lệnh cấm trực tiếp nhưng hàm ý cấm nếu vi phạm.",
+    "Không có khái niệm mở nào trong văn bản này cần tạo atom «parameter»."
+  ],
+  "glossary": "data/glossary/73-2021-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

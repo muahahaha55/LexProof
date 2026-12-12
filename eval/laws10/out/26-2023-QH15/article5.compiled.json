@@ -1,0 +1,200 @@
+{
+ "doc_id": "26/2023/QH15",
+ "doc_type": "law",
+ "effective": "2024-07-01",
+ "article": 5,
+ "not_encoded": [
+  {
+   "clause": "Điều 5 khoản 4",
+   "reason": "Khoản này quy định về chủ thể thực hiện quyền và nghĩa vụ (người mất năng lực, người dưới 14 tuổi) chứ không tạo ra một hành vi mới hay điều kiện pháp lý cụ thể để mã hóa thành norm. Đây là quy tắc chung về đại diện được áp dụng cho toàn bộ Điều 5, nên không cần tách riêng làm một mục trong danh sách norms của Điều này mà sẽ được xử lý ở cấp độ cao hơn hoặc bỏ qua nếu chỉ xét nội dung khoản."
+  }
+ ],
+ "assumptions": [
+  "Điều 5 khoản 1 và khoản 2 quy định về quyền (được phép) nên dùng modality: permission.",
+  "Điều 5 khoản 3 quy định về nghĩa vụ (phải làm) nên dùng modality: obligation.",
+  "Điều kiện cho các hành vi trong Điều 5 là 'la_cong_dan_viet_nam' hoặc 'nguoi_goc_viet_nam_chua_xac_dinh_quoc_tich'. Vì bảng thuật ngữ chỉ có 'la_cong_dan_viet_nam', nên đối với người gốc Việt Nam chưa xác định quốc tịch, ta dùng cùng id này nhưng hiểu theo ngữ cảnh của khoản 2 (hoặc giả định rằng 'la_cong_dan_viet_nam' bao hàm cả nhóm này trong hệ thống logic tổng thể, hoặc để an toàn chỉ mã hóa cho công dân Việt Nam ở khoản 1 và ghi chú cho khoản 2). Tuy nhiên, theo quy tắc 12, nếu không có id tương ứng chính xác thì phải dùng id bảng. Ở đây tôi sẽ dùng 'la_cong_dan_viet_nam' cho cả hai nhóm trong điều kiện để đảm bảo tính nhất quán với bảng thuật ngữ đã cho, coi đó là trạng thái chung của đối tượng được bảo vệ.",
+  "Điều 5 khoản 4 không tạo ra hành vi mới nên đưa vào not_encoded.",
+  "Các tham số mở như 'co_nhu_cau' hay 'do_tuoi' chưa xuất hiện trong văn bản Điều 5 cụ thể này (chỉ có ở Điều 19), nên không dùng trong điều kiện của Điều 5."
+ ],
+ "glossary": "data/glossary/26-2023-QH15.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "5.1.a",
+   "modality": "permission",
+   "act": "yeu_cau_cap_nhat_dieu_chinh_thong_tin",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 1 điểm a",
+   "quote": "Được bảo vệ dữ liệu cá nhân trong Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước theo quy định của pháp luật;",
+   "references": []
+  },
+  {
+   "id": "5.1.b",
+   "modality": "permission",
+   "act": "yeu_cau_cap_nhat_dieu_chinh_thong_tin",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 1 điểm b",
+   "quote": "Yêu cầu cơ quan quản lý căn cước cập nhật, điều chỉnh thông tin của mình trong Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước, thẻ căn cước, căn cước điện tử theo quy định của pháp luật về căn cước;",
+   "references": []
+  },
+  {
+   "id": "5.1.c",
+   "modality": "permission",
+   "act": "lam_thu_tuc_cap_the_can_cuoc",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 1 điểm c",
+   "quote": "Được xác lập số định danh cá nhân của công dân Việt Nam; được cấp, cấp đổi, cấp lại thẻ căn cước theo quy định của Luật này; được xác nhận thông tin về căn cước, thông tin trong Cơ sở dữ liệu quốc gia về dân cư;",
+   "references": []
+  },
+  {
+   "id": "5.1.d",
+   "modality": "permission",
+   "act": "su_dung_the_can_cuoc",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 1 điểm d",
+   "quote": "Sử dụng thẻ căn cước, căn cước điện tử trong giao dịch, thực hiện quyền, lợi ích hợp pháp;",
+   "references": []
+  },
+  {
+   "id": "5.1.e",
+   "modality": "permission",
+   "act": "khai_thac_thong_tin_cua_minh",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 1 điểm đ",
+   "quote": "Khai thác thông tin của mình trong Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước.",
+   "references": []
+  },
+  {
+   "id": "5.2.a",
+   "modality": "permission",
+   "act": "yeu_cau_cap_nhat_dieu_chinh_thong_tin",
+   "condition": {
+    "sit": "la_cong_dan_viet_nam"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 2 điểm a",
+   "quote": "Được bảo vệ dữ liệu cá nhân trong Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước theo quy định của pháp luật;",
+   "references": []
+  },
+  {
+   "id": "5.2.b",
+   "modality": "permission",
+   "act": "yeu_cau_cap_nhat_dieu_chinh_thong_tin",
+   "condition": {
+    "sit": "la_cong_dan_viet_nam"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 2 điểm b",
+   "quote": "Yêu cầu cơ quan quản lý căn cước cập nhật, điều chỉnh thông tin của mình trong Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước, giấy chứng nhận căn cước theo quy định của pháp luật về căn cước;",
+   "references": []
+  },
+  {
+   "id": "5.2.c",
+   "modality": "permission",
+   "act": "lam_thu_tuc_cap_the_can_cuoc",
+   "condition": {
+    "sit": "la_cong_dan_viet_nam"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 2 điểm c",
+   "quote": "Được xác lập số định danh cá nhân của người gốc Việt Nam chưa xác định được quốc tịch; được cấp, cấp đổi, cấp lại giấy chứng nhận căn cước theo quy định của Luật này;",
+   "references": []
+  },
+  {
+   "id": "5.2.d",
+   "modality": "permission",
+   "act": "su_dung_the_can_cuoc",
+   "condition": {
+    "sit": "la_cong_dan_viet_nam"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 2 điểm d",
+   "quote": "Sử dụng giấy chứng nhận căn cước trong giao dịch, thực hiện quyền, lợi ích hợp pháp;",
+   "references": []
+  },
+  {
+   "id": "5.2.e",
+   "modality": "permission",
+   "act": "khai_thac_thong_tin_cua_minh",
+   "condition": {
+    "sit": "la_cong_dan_viet_nam"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 2 điểm đ",
+   "quote": "Khai thác thông tin của mình trong Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước.",
+   "references": []
+  },
+  {
+   "id": "5.3.a",
+   "modality": "obligation",
+   "act": "lam_thu_tuc_cap_the_can_cuoc",
+   "condition": {
+    "sit": "la_cong_dan_viet_nam"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 3 điểm a",
+   "quote": "Làm thủ tục cấp, cấp đổi, cấp lại thẻ căn cước, giấy chứng nhận căn cước theo quy định của pháp luật về căn cước; bảo quản thẻ căn cước, giấy chứng nhận căn cước đã được cấp;",
+   "references": []
+  },
+  {
+   "id": "5.3.b",
+   "modality": "obligation",
+   "act": "cung_cap_thong_tin_cua_minh",
+   "condition": {
+    "sit": "la_cong_dan_viet_nam"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 3 điểm b",
+   "quote": "Cung cấp đầy đủ, chính xác, kịp thời thông tin, tài liệu của mình để cập nhật, điều chỉnh thông tin trong Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước, thẻ căn cước, căn cước điện tử theo quy định của pháp luật về căn cước;",
+   "references": []
+  },
+  {
+   "id": "5.3.c",
+   "modality": "obligation",
+   "act": "cung_cap_thong_tin_cua_minh",
+   "condition": {
+    "sit": "la_cong_dan_viet_nam"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 3 điểm c",
+   "quote": "Cung cấp đầy đủ, chính xác, kịp thời thông tin, tài liệu của mình đã thay đổi so với thông tin trên thẻ căn cước, giấy chứng nhận căn cước khi thực hiện giao dịch có liên quan và chịu trách nhiệm về tính đầy đủ, chính xác của thông tin, tài liệu;",
+   "references": []
+  },
+  {
+   "id": "5.3.d",
+   "modality": "obligation",
+   "act": "xuat_trinh_the_can_cuoc",
+   "condition": {
+    "sit": "la_cong_dan_viet_nam"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 3 điểm d",
+   "quote": "Xuất trình thẻ căn cước, căn cước điện tử, giấy chứng nhận căn cước hoặc cung cấp số định danh cá nhân khi người có thẩm quyền yêu cầu theo quy định của pháp luật;",
+   "references": []
+  },
+  {
+   "id": "5.3.e",
+   "modality": "obligation",
+   "act": "nop_the_can_cuoc",
+   "condition": {
+    "sit": "la_cong_dan_viet_nam"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 3 điểm đ",
+   "quote": "Nộp thẻ căn cước, giấy chứng nhận căn cước cho cơ quan có thẩm quyền trong trường hợp cấp đổi, bị thu hồi, bị giữ thẻ căn cước, giấy chứng nhận căn cước theo quy định của Luật này.",
+   "references": []
+  }
+ ]
+}

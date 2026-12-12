@@ -1,0 +1,159 @@
+{
+  "doc_id": "55/2024/QH15",
+  "doc_type": "law",
+  "effective": "2025-07-01",
+  "article": 14,
+  "norms_by_clause": {
+    "Điều 14 khoản 1": [
+      {
+        "id": "14.1",
+        "modality": "prohibition",
+        "act": "co_y_gay_chay_no_xui_giuc",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 14 khoản 1",
+        "quote": "Cố ý gây cháy, nổ, tai nạn, sự cố hoặc kích động, xúi giục, dụ dỗ người khác gây cháy, nổ, tai nạn, sự cố gây thiệt hại hoặc có khả năng gây thiệt hại về người, tài sản của cơ quan, tổ chức, cá nhân, ảnh hưởng đến kinh tế, môi trường, an ninh, trật tự.",
+        "references": []
+      }
+    ],
+    "Điều 14 khoản 2": [
+      {
+        "id": "14.2",
+        "modality": "prohibition",
+        "act": "chong_doi_luc_luong_chua_chay",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 14 khoản 2",
+        "quote": "Xúc phạm, đe dọa, cản trở, chống đối lực lượng thực hiện nhiệm vụ và người tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ.",
+        "references": []
+      }
+    ],
+    "Điều 14 khoản 3": [
+      {
+        "id": "14.3",
+        "modality": "prohibition",
+        "act": "loi_dung_nhiem_vu_chua_chay_vi_pham",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 14 khoản 3",
+        "quote": "Lợi dụng, lạm dụng việc thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ để thực hiện hành vi vi phạm pháp luật, nhũng nhiễu, xâm phạm lợi ích của Nhà nước, quyền, lợi ích hợp pháp của cơ quan, tổ chức, cá nhân.",
+        "references": []
+      }
+    ],
+    "Điều 14 khoản 4": [
+      {
+        "id": "14.4",
+        "modality": "prohibition",
+        "act": "loi_dung_nhiem_vu_chua_chay_vi_pham",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 14 khoản 4",
+        "quote": "Lợi dụng việc tham gia chữa cháy, cứu nạn, cứu hộ để thực hiện hành vi vi phạm pháp luật, xâm phạm lợi ích của Nhà nước, quyền, lợi ích hợp pháp của cơ quan, tổ chức, cá nhân.",
+        "references": []
+      }
+    ],
+    "Điều 14 khoản 5": [
+      {
+        "id": "14.5",
+        "modality": "prohibition",
+        "act": "lam_gia_ket_qua_tham_dinh_nghiem_thu",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 14 khoản 5",
+        "quote": "Làm giả, làm sai lệch kết quả thẩm định thiết kế về phòng cháy và chữa cháy, kết quả kiểm tra nghiệm thu về phòng cháy và chữa cháy.",
+        "references": []
+      }
+    ],
+    "Điều 14 khoản 6": [
+      {
+        "id": "14.6",
+        "modality": "prohibition",
+        "act": "bao_chay_gia",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 14 khoản 6",
+        "quote": "Báo cháy giả; báo tình huống cứu nạn, cứu hộ giả.",
+        "references": []
+      }
+    ],
+    "Điều 14 khoản 7": [
+      {
+        "id": "14.7",
+        "modality": "prohibition",
+        "act": "kinh_doanh_hang_nguy_hiem_chay_no",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 14 khoản 7",
+        "quote": "Sản xuất, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hàng hóa, chất, vật phẩm nguy hiểm về cháy, nổ.",
+        "references": []
+      }
+    ],
+    "Điều 14 khoản 8": [
+      {
+        "id": "14.8",
+        "modality": "prohibition",
+        "act": "chuyen_doi_cong_nang_cong_trinh",
+        "condition": {"not": {"sit": "dam_bao_an_toan_phong_chay_chua_chay"}},
+        "exceptions": [],
+        "source": "Điều 14 khoản 8",
+        "quote": "Chuyển đổi, bổ sung công năng sử dụng công trình, hạng mục công trình không bảo đảm an toàn phòng cháy và chữa cháy theo quy định của pháp luật.",
+        "references": []
+      }
+    ],
+    "Điều 14 khoản 9": [
+      {
+        "id": "14.9",
+        "modality": "prohibition",
+        "act": "kinh_doanh_phuong_tien_pccc",
+        "condition": {"not": {"sit": "dung_tieu_chuan_quy_chuan_cong_bo"}},
+        "exceptions": [],
+        "source": "Điều 14 khoản 9",
+        "quote": "Kinh doanh phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ có chất lượng không đúng với tiêu chuẩn công bố áp dụng, quy chuẩn kỹ thuật tương ứng.",
+        "references": []
+      }
+    ],
+    "Điều 14 khoản 10": [
+      {
+        "id": "14.10",
+        "modality": "prohibition",
+        "act": "pha_hoai_che_khuat_phuong_tien_loi_thoat",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 14 khoản 10",
+        "quote": "Chiếm đoạt, hủy hoại, cố ý làm hư hỏng phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ; tự ý thay đổi, di chuyển, che khuất phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ, biển báo, biển chỉ dẫn đã được trang bị theo quy định; cản trở lối thoát nạn; làm mất tác dụng của lối thoát nạn, đường thoát nạn, ngăn cháy lan.",
+        "references": []
+      }
+    ],
+    "Điều 14 khoản 11": [
+      {
+        "id": "14.11",
+        "modality": "prohibition",
+        "act": "lan_chiem_can_tro_xe_chua_chay",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 14 khoản 11",
+        "quote": "Lấn chiếm, bố trí vật cản gây cản trở hoạt động của phương tiện chữa cháy, cứu nạn, cứu hộ cơ giới.",
+        "references": []
+      }
+    ]
+  },
+  "not_encoded": [],
+  "assumptions": [
+    "Tiêu đề Điều 14 là 'Các hành vi bị nghiêm cấm', xác định tính chất của tất cả các khoản dưới đây là lệnh cấm (prohibition).",
+    "Điều 14 khoản 8 và khoản 9 sử dụng cấu trúc 'cấm X khi Y không đúng'. Để mã hóa chính xác, tôi đã tạo các atom tình huống bool: 'dam_bao_an_toan_phong_chay_chua_chay' (cho khoản 8) và 'dung_tieu_chuan_quy_chuan_cong_bo' (cho khoản 9). Điều kiện của norm là phủ định của các atom này.",
+    "Tất cả các hành vi trong bảng thuật ngữ đều có mặt trong văn bản nguồn, không cần đề xuất mục mới cho 'glossary_proposals'.",
+    "Không có khái niệm mở nào (parameter) trong Điều 14; tất cả các điều kiện đều là cụ thể hoặc dựa trên trạng thái của phương tiện/tài sản.",
+    "Các khoản 3 và 4 cùng sử dụng một act ('loi_dung_nhiem_vu_chua_chay_vi_pham') nhưng được tách thành hai norm riêng biệt để phản ánh nguồn gốc pháp lý khác nhau (khoản 3 vs khoản 4) và nội dung cụ thể của từng hành vi bị cấm.",
+    "Không có trường hợp ngoại lệ ('exceptions') nào được nêu trong Điều 14."
+  ],
+  "glossary": "data/glossary/55-2024-QH15.json",
+  "atoms": {
+    "situation": [
+      ],
+      "parameters": []
+    },
+    "glossary_proposals": {
+      "acts": [],
+      "atoms": []
+    }
+  }

@@ -1,0 +1,58 @@
+{
+  "doc_id": "20/2023/QH15",
+  "doc_type": "law",
+  "effective": "2024-07-01",
+  "article": 25,
+  "norms_by_clause": {
+    "Điều 25 khoản 1": [
+      {
+        "id": "25.1",
+        "modality": "prohibition",
+        "act": "kinh_doanh_dich_vu_chu_ky_chuyen_dung",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 25 khoản 1",
+        "quote": "Cơ quan, tổ chức tạo lập chữ ký điện tử chuyên dùng không được kinh doanh dịch vụ về chữ ký điện tử chuyên dùng.",
+        "references": []
+      }
+    ],
+    "Điều 25 khoản 3": [
+      {
+        "id": "25.3",
+        "modality": "obligation",
+        "act": "dang_ky_chung_nhan_chu_ky_chuyen_dung",
+        "condition": {"sit": "la_co_quan_to_chuc_tao_lap_chu_ky_chuyen_dung"},
+        "exceptions": [],
+        "source": "Điều 25 khoản 3",
+        "quote": "Trường hợp cơ quan, tổ chức sử dụng chữ ký điện tử chuyên dùng để giao dịch với tổ chức, cá nhân khác hoặc có nhu cầu công nhận chữ ký điện tử chuyên dùng bảo đảm an toàn thì đăng ký với Bộ Thông tin và Truyền thông để được cấp chứng nhận chữ ký điện tử chuyên dùng bảo đảm an toàn.",
+        "references": []
+      }
+    ]
+  },
+  "not_encoded": [
+    {
+      "clause": "Điều 25 khoản 2",
+      "reason": "Khoản này định nghĩa khái niệm 'chữ ký điện tử chuyên dùng bảo đảm an toàn' dựa trên việc được cấp chứng nhận. Đây là một điều kiện xác định trạng thái pháp lý của đối tượng chứ không phải là một mệnh lệnh hành vi (obligation) hay cấm đoán (prohibition) trực tiếp đối với chủ thể để tạo ra một 'act' mới trong bảng thuật ngữ hiện có. Việc mã hóa nó thành 'requirement' sẽ cần một 'act' cho việc 'sử dụng chữ ký chuyên dùng bảo đảm an toàn', nhưng mục đích của khoản này là định nghĩa, không phải quy định điều kiện sử dụng. Do đó, để tuân thủ nguyên tắc không tự ý thêm act mới và chỉ mã hóa mệnh lệnh rõ ràng, khoản này được đưa vào not_encoded."
+    },
+    {
+      "clause": "Điều 25 khoản 4",
+      "reason": "Khoản này giao quyền cho Chính phủ quy định chi tiết. Đây là điều khoản ủy quyền lập pháp, không chứa mệnh lệnh hành vi cụ thể nào để mã hóa thành norm hay act trong ngữ cảnh kiểm tra tuân thủ trực tiếp."
+    }
+  ],
+  "assumptions": [
+    "Ngày hiệu lực được đặt là 2024-07-01 theo yêu cầu của đề bài.",
+    "Điều 25 khoản 1: Chủ thể bị cấm là 'Cơ quan, tổ chức tạo lập chữ ký điện tử chuyên dùng'. Hành vi bị cấm là 'kinh doanh dịch vụ về chữ ký điện tử chuyên dùng'.",
+    "Điều 25 khoản 3: Chỉ áp dụng cho chủ thể 'cơ quan, tổ chức tạo lập chữ ký điện tử chuyên dùng' (sử dụng để giao dịch hoặc có nhu cầu công nhận). Hành vi bắt buộc là 'đăng ký với Bộ Thông tin và Truyền thông'.",
+    "Điều 25 khoản 2: Được đưa vào not_encoded vì đây là định nghĩa khái niệm, không phải mệnh lệnh hành vi.",
+    "Điều 25 khoản 4: Được đưa vào not_encoded vì đây là điều khoản ủy quyền quy định chi tiết."
+  ],
+  "glossary": "data/glossary/20-2023-QH15.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

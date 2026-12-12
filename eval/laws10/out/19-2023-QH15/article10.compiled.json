@@ -1,0 +1,337 @@
+{
+ "doc_id": "19/2023/QH15",
+ "doc_type": "law",
+ "effective": "2024-07-01",
+ "article": 10,
+ "not_encoded": [
+  {
+   "clause": "Điều 10 khoản 5",
+   "reason": "Khoản này giao cho Chính phủ quy định chi tiết, không chứa hành vi cụ thể để mã hóa thành norm cấm hay nghĩa vụ trong phạm vi văn bản hiện tại. Việc quy định chi tiết sẽ tạo ra các điều khoản pháp lý mới hoặc làm rõ các khái niệm mở."
+  }
+ ],
+ "assumptions": [
+  "Điều 10 khoản 1 và khoản 2, 3 đều bắt đầu bằng cụm từ 'bị nghiêm cấm thực hiện các hành vi sau đây', do đó tính chất của toàn bộ điều là cấm (prohibition).",
+  "Điều 10 khoản 4 cũng sử dụng từ 'bị nghiêm cấm', xác nhận tính chất cấm đối với hành vi lợi dụng.",
+  "Điều 10 khoản 5 không mã hóa thành norm vì nó là văn bản ủy quyền quy định chi tiết, chưa có nội dung cụ thể để chuyển đổi.",
+  "Các điều kiện trong 'condition' được xây dựng dựa trên các atom tình huống (situation) và tham số (parameter) đã định nghĩa trong bảng thuật ngữ.",
+  "Đối với Điều 10 khoản 3 điểm c, điều kiện cấm là khi hiển thị không trung thực TRỪ KHI đánh giá đó vi phạm pháp luật hoặc trái đạo đức. Do đó, hành vi bị cấm xảy ra khi 'danh_gia_vi_pham_phap_luat_dao_duc' là false.",
+  "Đối với Điều 10 khoản 3 điểm b, hành vi bị cấm là hạn chế quyền lựa chọn KHI không công khai tiêu chí. Do đó, điều kiện là phủ định của 'cong_khai_tieu_chi_sap_xep'.",
+  "Đối với Điều 10 khoản 1 điểm i, hành vi bị cấm là ngăn cản kiểm tra TRỪ KHI pháp luật có quy định khác. Do đó, điều kiện là phủ định của 'phap_luat_co_quy_dinh_khac'.",
+  "Đối với Điều 10 khoản 2 điểm d và đ, các hành vi kinh doanh đa cấp không dựa trên giao dịch hàng hóa bị cấm, trừ trường hợp pháp luật có quy định khác.",
+  "Các act được sử dụng đều nằm trong bảng thuật ngữ đã cung cấp (data/glossary/19-2023-QH15.json).",
+  "Không đề xuất các mục mới trong 'glossary_proposals' vì tất cả các hành vi và khái niệm cần thiết đều đã có trong bảng thuật ngữ."
+ ],
+ "glossary": "data/glossary/19-2023-QH15.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "10.1.a",
+   "modality": "prohibition",
+   "act": "lua_doi_gay_nham_lan_nguoi_tieu_dung",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm a",
+   "quote": "Lừa dối hoặc gây nhầm lẫn cho người tiêu dùng thông qua việc cung cấp thông tin sai lệch, không đầy đủ, không chính xác về một trong các nội dung sau đây: sản phẩm, hàng hóa, dịch vụ mà tổ chức, cá nhân kinh doanh bán, cung cấp; uy tín, khả năng kinh doanh, khả năng cung cấp sản phẩm, hàng hóa, dịch vụ của tổ chức, cá nhân kinh doanh; nội dung, đặc điểm giao dịch giữa người tiêu dùng với tổ chức, cá nhân kinh doanh; hình ảnh, giấy tờ, tài liệu chứng nhận của cơ quan nhà nước có thẩm quyền về sản phẩm, hàng hóa, dịch vụ hoặc tổ chức, cá nhân kinh doanh;",
+   "references": []
+  },
+  {
+   "id": "10.1.b",
+   "modality": "prohibition",
+   "act": "quay_roi_nguoi_tieu_dung",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm b",
+   "quote": "Quấy rối người tiêu dùng thông qua hành vi tiếp xúc trực tiếp hoặc gián tiếp trái với ý muốn của người tiêu dùng để giới thiệu về sản phẩm, hàng hóa, dịch vụ, tổ chức, cá nhân kinh doanh, đề nghị giao kết hợp đồng hoặc có hành vi khác gây cản trở công việc, sinh hoạt bình thường của người tiêu dùng;",
+   "references": []
+  },
+  {
+   "id": "10.1.c",
+   "modality": "prohibition",
+   "act": "ep_buoc_mua_thanh_toan",
+   "condition": {
+    "sit": "trai_y_muon_nguoi_tieu_dung"
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm c",
+   "quote": "Ép buộc người tiêu dùng mua sản phẩm, hàng hóa, dịch vụ trái với ý muốn của người tiêu dùng thông qua việc thực hiện hành vi dùng vũ lực, đe dọa dùng vũ lực hoặc hành vi khác có tính chất tương tự;",
+   "references": []
+  },
+  {
+   "id": "10.1.d",
+   "modality": "prohibition",
+   "act": "ep_buoc_mua_thanh_toan",
+   "condition": {
+    "not": {
+     "sit": "co_thoa_thuan_truoc"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm d",
+   "quote": "Ép buộc người tiêu dùng thanh toán cho sản phẩm, hàng hóa, dịch vụ đã cung cấp mà không có thỏa thuận trước với người tiêu dùng;",
+   "references": []
+  },
+  {
+   "id": "10.1.doi",
+   "modality": "prohibition",
+   "act": "den_bu_tra_tien_doi_san_pham",
+   "condition": {
+    "sit": "do_loi_hoac_san_pham_khong_dung_cam_ket"
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm đ",
+   "quote": "Không đền bù, trả lại tiền hoặc đổi lại sản phẩm, hàng hóa, dịch vụ cho người tiêu dùng do nhầm lẫn của tổ chức, cá nhân kinh doanh;",
+   "references": []
+  },
+  {
+   "id": "10.1.e",
+   "modality": "prohibition",
+   "act": "den_bu_tra_tien_doi_san_pham",
+   "condition": {
+    "sit": "do_loi_hoac_san_pham_khong_dung_cam_ket"
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm e",
+   "quote": "Không đền bù, trả lại tiền hoặc đổi lại sản phẩm, hàng hóa, dịch vụ cho người tiêu dùng do sản phẩm, hàng hóa, dịch vụ không đúng với đăng ký, thông báo, công bố, niêm yết, quảng cáo, giới thiệu, giao kết, cam kết của tổ chức, cá nhân kinh doanh;",
+   "references": []
+  },
+  {
+   "id": "10.1.g",
+   "modality": "prohibition",
+   "act": "danh_trao_gian_lan_khi_giao_hang",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm g",
+   "quote": "Đánh tráo, gian lận sản phẩm, hàng hóa, dịch vụ khi giao hàng, cung cấp dịch vụ cho người tiêu dùng;",
+   "references": []
+  },
+  {
+   "id": "10.1.h",
+   "modality": "prohibition",
+   "act": "cong_khai_tai_tro_nguoi_co_anh_huong",
+   "condition": {
+    "not": {
+     "sit": "cong_khai_tieu_chi_sap_xep"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm h",
+   "quote": "Không thông báo trước, không công khai cho người tiêu dùng việc tài trợ cho người có ảnh hưởng dưới mọi hình thức để sử dụng hình ảnh, lời khuyên, khuyến nghị của người này nhằm xúc tiến thương mại hoặc khuyến khích người tiêu dùng mua, sử dụng sản phẩm, hàng hóa, dịch vụ;",
+   "references": []
+  },
+  {
+   "id": "10.1.i",
+   "modality": "prohibition",
+   "act": "ngan_can_kiem_tra_san_pham",
+   "condition": {
+    "not": {
+     "sit": "phap_luat_co_quy_dinh_khac"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm i",
+   "quote": "Ngăn cản người tiêu dùng kiểm tra về sản phẩm, hàng hóa, dịch vụ, trừ trường hợp pháp luật có quy định khác;",
+   "references": []
+  },
+  {
+   "id": "10.1.k",
+   "modality": "prohibition",
+   "act": "yeu_cau_mua_them_de_giao_ket",
+   "condition": {
+    "sit": "trai_y_muon_nguoi_tieu_dung"
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm k",
+   "quote": "Yêu cầu người tiêu dùng phải mua thêm sản phẩm, hàng hóa, dịch vụ như là điều kiện bắt buộc để giao kết hợp đồng trái với ý muốn của người tiêu dùng;",
+   "references": []
+  },
+  {
+   "id": "10.1.l",
+   "modality": "prohibition",
+   "act": "quy_dinh_dieu_khoan_khong_duoc_phep",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm l",
+   "quote": "Quy định điều khoản không được phép tại Điều 25 của Luật này trong hợp đồng giao kết với người tiêu dùng, hợp đồng theo mẫu, điều kiện giao dịch chung;",
+   "references": [
+    "Điều 25"
+   ]
+  },
+  {
+   "id": "10.1.m",
+   "modality": "prohibition",
+   "act": "xu_ly_thong_tin_nguoi_tieu_dung",
+   "condition": {
+    "sit": "trai_quy_dinh_phap_luat"
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm m",
+   "quote": "Thu thập, lưu trữ, sử dụng, chỉnh sửa, cập nhật, hủy bỏ thông tin của người tiêu dùng trái quy định của pháp luật.",
+   "references": []
+  },
+  {
+   "id": "10.2.a",
+   "modality": "prohibition",
+   "act": "yeu_cau_dat_coc_de_tham_gia_da_cap",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 2 điểm a",
+   "quote": "Yêu cầu người khác phải đặt cọc, nộp một khoản tiền hoặc mua một số lượng hàng hóa nhất định để tham gia bán hàng đa cấp;",
+   "references": []
+  },
+  {
+   "id": "10.2.b",
+   "modality": "prohibition",
+   "act": "lua_doi_gay_nham_lan_nguoi_tieu_dung",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 2 điểm b",
+   "quote": "Cung cấp thông tin gian dối, gây nhầm lẫn cho người tiêu dùng, cá nhân tham gia bán hàng đa cấp;",
+   "references": []
+  },
+  {
+   "id": "10.2.c",
+   "modality": "prohibition",
+   "act": "kinh_doanh_da_cap",
+   "condition": {
+    "not": {
+     "sit": "co_giay_chung_nhan_da_cap"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 2 điểm c",
+   "quote": "Kinh doanh theo phương thức đa cấp không có giấy chứng nhận đăng ký hoạt động bán hàng đa cấp; tổ chức hoạt động giới thiệu về hoạt động kinh doanh theo phương thức đa cấp không có giấy chứng nhận đăng ký hoạt động bán hàng đa cấp;",
+   "references": []
+  },
+  {
+   "id": "10.2.d",
+   "modality": "prohibition",
+   "act": "kinh_doanh_da_cap",
+   "condition": {
+    "not": {
+     "sit": "da_cap_mua_ban_hang_hoa"
+    }
+   },
+   "exceptions": [
+    {
+     "sit": "phap_luat_co_quy_dinh_khac"
+    }
+   ],
+   "source": "Điều 10 khoản 2 điểm d",
+   "quote": "Kinh doanh theo phương thức đa cấp đối với dịch vụ hoặc hình thức khác không phải là mua bán hàng hóa, trừ trường hợp pháp luật có quy định khác;",
+   "references": []
+  },
+  {
+   "id": "10.2.doi",
+   "modality": "prohibition",
+   "act": "kinh_doanh_da_cap",
+   "condition": {
+    "not": {
+     "sit": "da_cap_mua_ban_hang_hoa"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 2 điểm đ",
+   "quote": "Phát triển mạng lưới bán hàng đa cấp không dựa trên giao dịch mua bán hàng hóa;",
+   "references": []
+  },
+  {
+   "id": "10.2.e",
+   "modality": "prohibition",
+   "act": "lua_doi_gay_nham_lan_nguoi_tieu_dung",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 2 điểm e",
+   "quote": "Thực hiện hành vi quy định tại khoản 1 Điều này.",
+   "references": [
+    "Điều 10 khoản 1"
+   ]
+  },
+  {
+   "id": "10.3.a",
+   "modality": "prohibition",
+   "act": "ep_buoc_ngan_can_dung_nen_tang_khac",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 3 điểm a",
+   "quote": "Ép buộc hoặc ngăn cản người tiêu dùng đăng ký sử dụng hoặc sử dụng nền tảng số trung gian khác như là điều kiện bắt buộc để sử dụng dịch vụ;",
+   "references": []
+  },
+  {
+   "id": "10.3.b",
+   "modality": "prohibition",
+   "act": "sap_xep_uu_tien_san_pham_tren_nen_tang",
+   "condition": {
+    "not": {
+     "sit": "cong_khai_tieu_chi_sap_xep"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 3 điểm b",
+   "quote": "Hạn chế quyền lựa chọn của người tiêu dùng thông qua việc sắp xếp ưu tiên lựa chọn sản phẩm, hàng hóa, dịch vụ giữa các tổ chức, cá nhân kinh doanh cung cấp trên nền tảng số mà không công khai tiêu chí lựa chọn;",
+   "references": []
+  },
+  {
+   "id": "10.3.c",
+   "modality": "prohibition",
+   "act": "an_hien_thi_sai_danh_gia",
+   "condition": {
+    "not": {
+     "sit": "danh_gia_vi_pham_phap_luat_dao_duc"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 3 điểm c",
+   "quote": "Sử dụng biện pháp ngăn hiển thị hoặc hiển thị không trung thực kết quả phản hồi, đánh giá của người tiêu dùng về sản phẩm, hàng hóa, dịch vụ, tổ chức, cá nhân kinh doanh trên nền tảng số, trừ trường hợp phản hồi, đánh giá đó vi phạm quy định của pháp luật, trái đạo đức xã hội;",
+   "references": []
+  },
+  {
+   "id": "10.3.d",
+   "modality": "prohibition",
+   "act": "can_tro_to_chuc_xa_hoi_bao_ve_ntd",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 3 điểm d",
+   "quote": "Sử dụng biện pháp ngăn cản đăng ký, hoạt động, đánh giá, hiển thị phản hồi của tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng;",
+   "references": []
+  },
+  {
+   "id": "10.3.doi",
+   "modality": "prohibition",
+   "act": "ngan_go_ung_dung_ep_cai_dat",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 3 điểm đ",
+   "quote": "Ngăn cản người tiêu dùng gỡ bỏ phần mềm, ứng dụng cài đặt sẵn mà không ảnh hưởng đến tính năng kỹ thuật cơ bản giúp nền tảng số vận hành bình thường hoặc buộc người tiêu dùng cài đặt phần mềm, ứng dụng kèm theo trên nền tảng số;",
+   "references": []
+  },
+  {
+   "id": "10.3.e",
+   "modality": "prohibition",
+   "act": "lua_doi_gay_nham_lan_nguoi_tieu_dung",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 3 điểm e",
+   "quote": "Thực hiện hành vi quy định tại khoản 1 Điều này.",
+   "references": [
+    "Điều 10 khoản 1"
+   ]
+  },
+  {
+   "id": "10.4",
+   "modality": "prohibition",
+   "act": "loi_dung_bao_ve_ntd_xam_pham_loi_ich",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 4",
+   "quote": "Tổ chức, cá nhân bị nghiêm cấm lợi dụng việc bảo vệ quyền lợi người tiêu dùng để xâm phạm lợi ích của Nhà nước, quyền, lợi ích hợp pháp của tổ chức, cá nhân khác.",
+   "references": []
+  }
+ ]
+}

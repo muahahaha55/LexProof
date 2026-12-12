@@ -1,0 +1,115 @@
+{
+  "doc_id": "73/2021/QH14",
+  "doc_type": "law",
+  "effective": "2022-01-01",
+  "article": 22,
+  "norms_by_clause": {
+    "Điều 22 khoản 1": [
+      {
+        "id": "22.1.a",
+        "modality": "requirement",
+        "act": "xet_nghiem_chat_ma_tuy_trong_co_the",
+        "context": "true",
+        "requirement": {
+          "sit": "tinh_trang_nguoi_duoc_xet_nghiem",
+          "value": "bị phát hiện sử dụng trái phép chất ma túy"
+        },
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 22 khoản 1 điểm a",
+        "quote": "Người bị phát hiện sử dụng trái phép chất ma túy;",
+        "references": []
+      },
+      {
+        "id": "22.1.b",
+        "modality": "requirement",
+        "act": "xet_nghiem_chat_ma_tuy_trong_co_the",
+        "context": "true",
+        "requirement": {
+          "sit": "tinh_trang_nguoi_duoc_xet_nghiem",
+          "value": "có căn cứ cho rằng có hành vi sử dụng trái phép chất ma túy"
+        },
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 22 khoản 1 điểm b",
+        "quote": "Người mà cơ quan, người có thẩm quyền có căn cứ cho rằng có hành vi sử dụng trái phép chất ma túy;",
+        "references": []
+      },
+      {
+        "id": "22.1.c",
+        "modality": "requirement",
+        "act": "xet_nghiem_chat_ma_tuy_trong_co_the",
+        "context": "true",
+        "requirement": {
+          "sit": "tinh_trang_nguoi_duoc_xet_nghiem",
+          "value": "người sử dụng trái phép đang trong thời hạn quản lý"
+        },
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 22 khoản 1 điểm c",
+        "quote": "Người sử dụng trái phép chất ma túy đang trong thời hạn quản lý;",
+        "references": []
+      },
+      {
+        "id": "22.1.d.i",
+        "modality": "requirement",
+        "act": "xet_nghiem_chat_ma_tuy_trong_co_the",
+        "context": "true",
+        "requirement": {
+          "sit": "tinh_trang_nguoi_duoc_xet_nghiem",
+          "value": "đang bị áp dụng biện pháp giáo dục tại xã, đang cai nghiện, điều trị thay thế hoặc quản lý sau cai nghiện"
+        },
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 22 khoản 1 điểm d",
+        "quote": "Người đang trong thời gian bị áp dụng biện pháp xử lý hành chính giáo dục tại xã, phường, thị trấn do có hành vi sử dụng trái phép chất ma túy; đang cai nghiện ma túy; đang điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế; đang trong thời hạn quản lý sau cai nghiện ma túy.",
+        "references": []
+      }
+    ],
+    "Điều 22 khoản 2": [
+      {
+        "id": "22.2",
+        "modality": "obligation",
+        "act": "xet_nghiem_chat_ma_tuy_trong_co_the",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 22 khoản 2",
+        "quote": "Người đứng đầu cơ sở cai nghiện ma túy, cơ sở điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế; người có thẩm quyền xử phạt vi phạm hành chính đối với hành vi sử dụng trái phép chất ma túy tiến hành xét nghiệm chất ma túy theo thẩm quyền hoặc đề nghị cơ quan, người có chuyên môn xét nghiệm chất ma túy trong cơ thể đối với các trường hợp quy định tại khoản 1 Điều này. Trường hợp có kết quả xét nghiệm dương tính thì gửi ngay kết quả đến Chủ tịch Ủy ban nhân dân cấp xã nơi người có kết quả xét nghiệm dương tính cư trú, trừ trường hợp người đó đang cai nghiện ma túy bắt buộc.",
+        "references": [
+          "Điều 22 khoản 1"
+        ]
+      }
+    ],
+    "Điều 22 khoản 3": [
+      {
+        "id": "22.3",
+        "modality": "obligation",
+        "act": "bao_dam_kinh_phi_xet_nghiem",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 22 khoản 3",
+        "quote": "Nhà nước bảo đảm kinh phí xét nghiệm chất ma túy trong cơ thể đối với các trường hợp quy định tại khoản 1 Điều này.",
+        "references": [
+          "Điều 22 khoản 1"
+        ]
+      }
+    ]
+  },
+  "not_encoded": [],
+  "assumptions": [
+    "Tiêu đề «Xét nghiệm chất ma túy trong cơ thể» cho biết tính chất bắt buộc (quy tắc 7).",
+    "Điều kiện áp dụng xét nghiệm được biểu diễn bằng atom «tinh_trang_nguoi_duoc_xet_nghiem» với các nhãn tương ứng từng điểm của khoản 1.",
+    "Khoản 2 quy định nghĩa vụ tiến hành xét nghiệm và gửi kết quả; do có điều kiện phụ «trừ trường hợp người đó đang cai nghiện ma túy bắt buộc», toàn bộ đoạn được đưa vào một norm duy nhất để giữ nguyên văn bản gốc, không tách nhỏ thành các điều kiện logic phức tạp trong JSON.",
+    "Khoản 3 quy định nghĩa vụ bảo đảm kinh phí; dẫn chiếu đến khoản 1.",
+    "Không có khái niệm mở nào cần mã hóa thành tham số (parameter) trong đoạn văn này."
+  ],
+  "glossary": "data/glossary/73-2021-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

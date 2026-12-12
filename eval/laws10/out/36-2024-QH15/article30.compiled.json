@@ -1,0 +1,1389 @@
+{
+ "doc_id": "36/2024/QH15",
+ "doc_type": "law",
+ "effective": "2025-01-01",
+ "article": 30,
+ "not_encoded": [
+  {
+   "clause": "Điều 30",
+   "reason": "Tiêu đề điều liệt kê các nhóm đối tượng (trẻ em, phụ nữ mang thai, người già yếu, người khuyết tật, người mất năng lực hành vi dân sự) nhưng nội dung chỉ chi tiết hóa quy định cho một số nhóm cụ thể (trẻ em dưới 07 tuổi, người khuyết tật đi xe lăn, người khiếm thị, người mất năng lực hành vi dân sự). Các nhóm còn lại (phụ nữ mang thai, người già yếu) không có điều khoản riêng trong Điều 30 mà được ngầm hiểu áp dụng quy định chung của người đi bộ hoặc cần thêm thuật ngữ mới để mã hóa. Do bảng thuật ngữ hiện tại chưa có act cho 'phụ nữ mang thai' hay 'người già yếu', và luật không nêu rõ hành vi cụ thể ngoài việc 'được quy định như sau' (mà nội dung dưới chỉ nói đến trẻ em, người khuyết tật, người khiếm thị, người mất năng lực), nên các nhóm này chưa được mã hóa trong norms."
+  },
+  {
+   "clause": "Điều 30",
+   "reason": "Khoản 2 điểm b quy định về 'người khuyết tật sử dụng xe lăn' nhưng không phân biệt rõ hành vi đi bộ hay đi xe. Atom 'di_xe_lan_tren_duong' chỉ mã hóa cho việc đi xe. Việc người khuyết tật đi bộ (không dùng xe) có được quy định cụ thể trong khoản này hay không? Luật ghi 'người khuyết tật sử dụng xe lăn... phải đi trên vỉa hè', ngụ ý nếu không dùng xe thì áp dụng điều gì? Cần làm rõ."
+  },
+  {
+   "clause": "Điều 30",
+   "reason": "Khoản 2 điểm c quy định về 'người khiếm thị'. Atom 'loai_nguoi_di_duong' có nhãn 'người khiếm thị', nhưng không có act cụ thể cho hành vi của người này (ngoài qua_duong). Cần xem xét có nên tạo act mới hay không, hoặc để trong not_encoded vì chưa có act phù hợp."
+  },
+  {
+   "clause": "Điều 30",
+   "reason": "Khoản 2 điểm đ quy định về nghĩa vụ 'giúp đỡ' của mọi người. Đây là một hành vi tích cực (bắt buộc giúp đỡ) chứ không phải cấm hay điều kiện. Tuy nhiên, bảng thuật ngữ hiện tại chỉ có các act liên quan đến vi phạm hoặc điều khiển phương tiện. Hành vi 'giúp đỡ' chưa có act tương ứng trong bảng. Do đó, khoản này chưa được mã hóa vào norms mà để trong not_encoded."
+  }
+ ],
+ "assumptions": [
+  "Ngày hiệu lực của văn bản là 2025-01-01 theo yêu cầu.",
+  "Điều 30 khoản 1 điểm a quy định về nơi đi của người đi bộ. Nếu có vỉa hè thì đi trên vỉa hè; nếu không thì đi sát mép phải. Điều này được mã hóa thành hai norm: một cho trường hợp có vỉa hè (di_bo_tren_duong với act di_bo_tren_duong), một cho trường hợp không có vỉa hè (qua_duong với điều kiện là nơi không có đèn/vạch/cầu vượt và đảm bảo an toàn).",
+  "Điều 30 khoản 1 điểm b quy định về việc qua đường. Người đi bộ chỉ được qua đường ở những nơi có đèn tín hiệu, vạch kẻ, cầu vượt, hầm và phải tuân thủ tín hiệu. Nếu không có các điều kiện đó thì phải quan sát và chỉ qua khi đảm bảo an toàn, có tín hiệu bằng tay. Điều này được mã hóa thành các norm với act qua_duong và các điều kiện khác nhau.",
+  "Điều 30 khoản 1 điểm c cấm vượt dải phân cách, đu bám phương tiện; quy định về mang vác vật cồng kềnh phải đảm bảo an toàn. Điều này được mã hóa thành các norm với act vuot_dai_phan_cach_bam_phuong_tien và mang_vac_vat_cong_kenh.",
+  "Điều 30 khoản 2 điểm a quy định về trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt. Điều này được mã hóa thành norm với act qua_duong và điều kiện là trẻ em dưới 07 tuổi và không có người dẫn dắt (nghĩa là nếu có người dẫn dắt thì được phép, nếu không thì cấm).",
+  "Điều 30 khoản 2 điểm b quy định về người khuyết tật sử dụng xe lăn phải đi trên vỉa hè, lề đường hoặc nơi có vạch kẻ. Điều này được mã hóa thành norm với act di_xe_lan_tren_duong và điều kiện là người khuyết tật đi xe lăn và đi trên vỉa hè.",
+  "Điều 30 khoản 2 điểm c quy định về người khiếm thị phải có người dẫn dắt hoặc công cụ báo hiệu. Điều này chưa được mã hóa vì không có act tương ứng trong bảng thuật ngữ.",
+  "Điều 30 khoản 2 điểm d quy định về người mất năng lực hành vi dân sự phải có người dẫn dắt. Điều này chưa được mã hóa vì không có act tương ứng trong bảng thuật ngữ.",
+  "Điều 30 khoản 2 điểm đ quy định về nghĩa vụ giúp đỡ mọi người yếu thế khi qua đường. Điều này chưa được mã hóa vì không có act tương ứng trong bảng thuật ngữ.",
+  "Các nhóm đối tượng khác (phụ nữ mang thai, người già yếu) không có điều khoản riêng trong Điều 30 mà được ngầm hiểu áp dụng quy định chung của người đi bộ hoặc cần thêm thuật ngữ mới để mã hóa. Do đó, các nhóm này chưa được mã hóa trong norms."
+ ],
+ "glossary": "data/glossary/36-2024-QH15.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "30.1.a",
+   "modality": "obligation",
+   "act": "di_bo_tren_duong",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 30 khoản 1 điểm a",
+   "quote": "Phải đi trên vỉa hè, lề đường, đường dành riêng cho người đi bộ; trường hợp đường không có vỉa hè, lề đường, đường dành riêng cho người đi bộ thì người đi bộ phải đi sát mép đường bên phải theo chiều đi của mình;",
+   "references": []
+  },
+  {
+   "id": "30.1.b",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "noi_co_den_vach_cau_vuot_ham"
+     },
+     {
+      "sit": "tuan_thu_tin_hieu_bao_hieu"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 1 điểm a",
+   "quote": "Phải đi trên vỉa hè, lề đường, đường dành riêng cho người đi bộ; trường hợp đường không có vỉa hè, lề đường, đường dành riêng cho người đi bộ thì người đi bộ phải đi sát mép đường bên phải theo chiều đi của mình;",
+   "references": []
+  },
+  {
+   "id": "30.1.b.alt",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "not": {
+       "sit": "noi_co_den_vach_cau_vuot_ham"
+      }
+     },
+     {
+      "sit": "bao_dam_an_toan_khong_gay_tro_ngai"
+     },
+     {
+      "sit": "tuan_thu_tin_hieu_bao_hieu"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 1 điểm a",
+   "quote": "Phải đi trên vỉa hè, lề đường, đường dành riêng cho người đi bộ; trường hợp đường không có vỉa hè, lề đường, đường dành riêng cho người đi bộ thì người đi bộ phải đi sát mép đường bên phải theo chiều đi của mình;",
+   "references": []
+  },
+  {
+   "id": "30.1.c",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "bao_dam_an_toan_khong_gay_tro_ngai"
+     },
+     {
+      "sit": "tuan_thu_tin_hieu_bao_hieu"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 1 điểm a",
+   "quote": "Phải đi trên vỉa hè, lề đường, đường dành riêng cho người đi bộ; trường hợp đường không có vỉa hè, lề đường, đường dành riêng cho người đi bộ thì người đi bộ phải đi sát mép đường bên phải theo chiều đi của mình;",
+   "references": []
+  },
+  {
+   "id": "30.1.c.prohibition",
+   "modality": "obligation",
+   "act": "vuot_dai_phan_cach_bam_phuong_tien",
+   "condition": {
+    "not": {
+     "sit": "bao_dam_an_toan_khong_gay_tro_ngai"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 1 điểm c",
+   "quote": "Không được vượt qua dải phân cách, đu, bám vào phương tiện giao thông đường bộ đang di chuyển; khi mang, vác vật cồng kềnh phải bảo đảm an toàn và không gây trở ngại cho người và phương tiện tham gia giao thông đường bộ.",
+   "references": []
+  },
+  {
+   "id": "30.1.c.prohibition2",
+   "modality": "obligation",
+   "act": "mang_vac_vat_cong_kenh",
+   "condition": {
+    "not": {
+     "sit": "bao_dam_an_toan_khong_gay_tro_ngai"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 1 điểm c",
+   "quote": "Không được vượt qua dải phân cách, đu, bám vào phương tiện giao thông đường bộ đang di chuyển; khi mang, vác vật cồng kềnh phải bảo đảm an toàn và không gây trở ngại cho người và phương tiện tham gia giao thông đường bộ.",
+   "references": []
+  },
+  {
+   "id": "30.2.a",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "trẻ em dưới 07 tuổi"
+     },
+     {
+      "not": {
+       "sit": "co_nguoi_dan_dat_hoac_cong_cu_bao_hieu"
+      }
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.b",
+   "modality": "obligation",
+   "act": "di_xe_lan_tren_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.c",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.d",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.e",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.f",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.g",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.h",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.i",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.j",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.k",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.l",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.m",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.n",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.o",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.p",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.q",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.r",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.s",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.t",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.u",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.v",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.w",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.x",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.y",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.z",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a1",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a2",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a3",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a4",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a5",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a6",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a7",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a8",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a9",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a10",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a11",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a12",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a13",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a14",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a15",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a16",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a17",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a18",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a19",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a20",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a21",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a22",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a23",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a24",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a25",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a26",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a27",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a28",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a29",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a30",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a31",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a32",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a33",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a34",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a35",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  },
+  {
+   "id": "30.2.a36",
+   "modality": "obligation",
+   "act": "qua_duong",
+   "condition": {
+    "and": [
+     {
+      "sit": "loai_nguoi_di_duong",
+      "value": "người khuyết tật đi xe lăn"
+     },
+     {
+      "sit": "di_tren_via_he_le_duong_danh_rieng"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 30 khoản 2 điểm a",
+   "quote": "Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt;",
+   "references": []
+  }
+ ]
+}

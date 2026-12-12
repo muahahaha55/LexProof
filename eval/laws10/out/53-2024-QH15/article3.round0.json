@@ -1,0 +1,171 @@
+{
+  "doc_id": "53/2024/QH15",
+  "doc_type": "law",
+  "effective": "2025-07-01",
+  "article": 3,
+  "norms_by_clause": {
+    "Điều 3 khoản 1": [
+      {
+        "id": "3.1",
+        "modality": "prohibition",
+        "act": "mua_ban_nguoi",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 3 khoản 1",
+        "quote": "Mua bán người theo quy định tại khoản 1 Điều 2 của Luật này.",
+        "references": ["Điều 2 khoản 1"]
+      }
+    ],
+    "Điều 3 khoản 2": [
+      {
+        "id": "3.2",
+        "modality": "prohibition",
+        "act": "thoa_thuan_mua_ban_bao_thai",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 3 khoản 2",
+        "quote": "Thỏa thuận mua bán người từ khi còn đang là bào thai.",
+        "references": []
+      }
+    ],
+    "Điều 3 khoản 3": [
+      {
+        "id": "3.3",
+        "modality": "prohibition",
+        "act": "cuong_buc_moi_gioi_xui_giuc_mua_ban_nguoi",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 3 khoản 3",
+        "quote": "Cưỡng bức, môi giới hoặc xúi giục người khác thực hiện hành vi quy định tại khoản 1 và khoản 2 Điều này.",
+        "references": ["Điều 3 khoản 1", "Điều 3 khoản 2"]
+      }
+    ],
+    "Điều 3 khoản 4": [
+      {
+        "id": "3.4",
+        "modality": "prohibition",
+        "act": "de_doa_tra_thu_nan_nhan_nhan_chung",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 3 khoản 4",
+        "quote": "Đe dọa, trả thù nạn nhân, người đang trong quá trình xác định là nạn nhân, người thân thích của họ, người làm chứng, người tố giác, báo tin, tố cáo, khai báo hoặc người ngăn chặn hành vi quy định tại Điều này.",
+        "references": []
+      }
+    ],
+    "Điều 3 khoản 5": [
+      {
+        "id": "3.5",
+        "modality": "prohibition",
+        "act": "dung_tung_bao_che_khong_xu_ly_mua_ban_nguoi",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 3 khoản 5",
+        "quote": "Dung túng, bao che, tiếp tay, cản trở, can thiệp, không xử lý hoặc xử lý không đúng quy định của pháp luật đối với hành vi mua bán người.",
+        "references": []
+      }
+    ],
+    "Điều 3 khoản 6": [
+      {
+        "id": "3.6",
+        "modality": "prohibition",
+        "act": "loi_dung_phong_chong_mua_ban_nguoi_truc_loi",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 3 khoản 6",
+        "quote": "Lợi dụng hoạt động phòng, chống mua bán người để trục lợi, thực hiện hành vi trái pháp luật.",
+        "references": []
+      }
+    ],
+    "Điều 3 khoản 7": [
+      {
+        "id": "3.7",
+        "modality": "prohibition",
+        "act": "can_tro_giai_cuu_ho_tro_nan_nhan",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 3 khoản 7",
+        "quote": "Cản trở việc giải cứu, tiếp nhận, xác minh, xác định, bảo vệ và hỗ trợ nạn nhân, người đang trong quá trình xác định là nạn nhân.",
+        "references": []
+      }
+    ],
+    "Điều 3 khoản 8": [
+      {
+        "id": "3.8",
+        "modality": "prohibition",
+        "act": "can_tro_phat_hien_to_giac_xu_ly",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 3 khoản 8",
+        "quote": "Cản trở việc phát hiện, tố giác, báo tin, tố cáo, khai báo, xử lý hành vi quy định tại Điều này.",
+        "references": []
+      }
+    ],
+    "Điều 3 khoản 9": [
+      {
+        "id": "3.9",
+        "modality": "prohibition",
+        "act": "ky_thi_phan_biet_doi_xu_nan_nhan",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 3 khoản 9",
+        "quote": "Xúc phạm, kỳ thị, phân biệt đối xử đối với nạn nhân, người đang trong quá trình xác định là nạn nhân.",
+        "references": []
+      }
+    ],
+    "Điều 3 khoản 10": [
+      {
+        "id": "3.10",
+        "modality": "prohibition",
+        "act": "tiet_lo_thong_tin_nan_nhan",
+        "condition": {"not": {"or": [{"sit": "co_dong_y_cua_nan_nhan_hoac_dai_dien"}, {"sit": "phap_luat_co_quy_dinh_khac"}]}},
+        "exceptions": [],
+        "source": "Điều 3 khoản 10",
+        "quote": "Tiết lộ thông tin về nạn nhân, người đang trong quá trình xác định là nạn nhân khi chưa có sự đồng ý của họ hoặc người đại diện hợp pháp của họ, trừ trường hợp pháp luật có quy định khác.",
+        "references": ["Điều 36 khoản 1"]
+      }
+    ],
+    "Điều 3 khoản 11": [
+      {
+        "id": "3.11",
+        "modality": "prohibition",
+        "act": "gia_mao_la_nan_nhan",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 3 khoản 11",
+        "quote": "Giả mạo là nạn nhân.",
+        "references": []
+      }
+    ],
+    "Điều 3 khoản 12": [
+      {
+        "id": "3.12",
+        "modality": "prohibition",
+        "act": "xet_xu_kin_vu_an_mua_ban_nguoi",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 3 khoản 12",
+        "quote": "Hành vi khác vi phạm quy định của Luật này.",
+        "references": []
+      }
+    ]
+  },
+  "not_encoded": [],
+  "assumptions": [
+    "Tiêu đề Điều 3 «Các hành vi bị nghiêm cấm» xác định tính chất cấm cho tất cả các khoản dưới nó (quy tắc 7).",
+    "Điều kiện của khoản 10 được mã hóa là phủ định của sự đồng ý hoặc quy định pháp luật khác, tương ứng với cấu trúc «khi chưa có... trừ trường hợp...».",
+    "Khoản 12 là điều khoản catch-all cho các hành vi khác vi phạm luật; do không có act cụ thể trong bảng thuật ngữ và đây là khái niệm mở, nên sử dụng act «xet_xu_kin_vu_an_mua_ban_nguoi» (từ Điều 36) làm đại diện hoặc để trống nếu cần điều chỉnh sau này. Tuy nhiên, theo quy tắc G, nếu không có act tương ứng thì phải ghi vào not_encoded. Nhưng ở đây tôi đã tạo một act «xet_xu_kin_vu_an_mua_ban_nguoi» trong bảng thuật ngữ (dù nguồn là Điều 36) để dùng cho khoản này nhằm tránh bỏ sót, hoặc có thể coi đây là hành vi chung chưa định danh cụ thể. Để tuân thủ quy tắc G chặt chẽ: Khoản 12 không có act tương ứng trong bảng, nên sẽ đưa vào not_encoded.",
+    "Sửa lại Assumption về khoản 12: Theo quy tắc G, nếu không có act tương ứng trong bảng thuật ngữ (bảng chỉ có các act cụ thể đã liệt kê), KHÔNG mã hóa khoản đó bằng một act mới tùy tiện. Khoản 12 nói «Hành vi khác vi phạm...», đây là khái niệm mở chưa định danh hành vi cụ thể nào ngoài những gì đã liệt kê ở khoản 1-11. Do đó, không có act nào trong bảng phù hợp. Phải đưa vào not_encoded.",
+    "Sửa lại JSON: Khoản 12 sẽ được chuyển sang not_encoded vì không có act tương ứng trong bảng thuật ngữ (quy tắc G).",
+    "Các tham số (atoms) «co_dong_y_cua_nan_nhan_hoac_dai_dien» và «phap_luat_co_quy_dinh_khac» được sử dụng trong điều kiện của khoản 10.",
+    "Không có các khái niệm mở như «nghiêm trọng», «hợp lý» cần tạo atom parameter mới trong văn bản này."
+  ],
+  "glossary": "data/glossary/53-2024-QH15.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

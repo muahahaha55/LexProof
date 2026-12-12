@@ -1,0 +1,75 @@
+{
+  "doc_id": "09/2012/QH13",
+  "doc_type": "law",
+  "effective": "2013-05-01",
+  "article": 25,
+  "norms_by_clause": {
+    "Điều 25 khoản 1": [
+      {
+        "id": "25.1.a",
+        "modality": "requirement",
+        "act": "ban_thuoc_la",
+        "context": "true",
+        "requirement": {
+          "and": [
+            {"sit": "co_giay_phep_ban_thuoc_la"},
+            {"sit": "loai_nguoi_ban", "value": "doanh nghiệp, đại lý bán buôn, đại lý bán lẻ"}
+          ]
+        },
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 25 khoản 1 điểm a",
+        "quote": "Doanh nghiệp, đại lý bán buôn, đại lý bán lẻ thuốc lá phải có giấy phép bán thuốc lá theo quy định của Chính phủ;",
+        "references": ["Điều 25 khoản 1"]
+      },
+      {
+        "id": "25.1.b",
+        "modality": "requirement",
+        "act": "ban_thuoc_la",
+        "context": "true",
+        "requirement": {
+          "and": [
+            {"sit": "loai_nguoi_ban", "value": "doanh nghiệp, đại lý bán buôn, đại lý bán lẻ"},
+            {"sit": "trung_bay_qua_mot_bao_tut_hop_moi_nhan_hieu"}
+          ]
+        },
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 25 khoản 1 điểm b",
+        "quote": "Người chịu trách nhiệm tại điểm bán của đại lý bán buôn, đại lý bán lẻ thuốc lá phải treo biển thông báo không bán thuốc lá cho người chưa đủ 18 tuổi; đại lý bán lẻ, điểm bán lẻ thuốc lá không được trưng bày quá một bao, một tút hoặc một hộp của một nhãn hiệu thuốc lá.",
+        "references": ["Điều 25 khoản 1"]
+      }
+    ],
+    "Điều 25 khoản 2": [
+      {
+        "id": "25.2",
+        "modality": "prohibition",
+        "act": "to_chuc_cho_phep_ban_thuoc_la",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 25 khoản 2",
+        "quote": "Cơ quan, tổ chức, cá nhân không được tổ chức, cho phép hoặc bán thuốc lá tại các địa điểm quy định tại Điều 11, Điều 12, trừ điểm a khoản 1 Điều 12 của Luật này; không được bán thuốc lá phía ngoài cổng nhà trẻ, trường mẫu giáo, trường tiểu học, trung học cơ sở, phổ thông trung học, viện nghiên cứu y học, bệnh viện, nhà hộ sinh, trung tâm y tế dự phòng, trạm y tế xã, phường, thị trấn trong phạm vi 100 mét (m) tính từ ranh giới khuôn viên gần nhất của cơ sở đó.",
+        "references": ["Điều 11", "Điều 12"]
+      }
+    ]
+  },
+  "not_encoded": [],
+  "assumptions": [
+    "Tiêu đề Điều 25 'Bán thuốc lá' xác định phạm vi điều chỉnh là các hành vi liên quan đến việc bán thuốc lá.",
+    "Điều 25 khoản 1 liệt kê các yêu cầu bắt buộc đối với việc bán thuốc lá. Việc đáp ứng đầy đủ các điểm a và b mới được coi là tuân thủ, nên dùng 'requirement' với điều kiện 'and'.",
+    "Trong khoản 1 điểm b, mệnh đề về treo biển và hạn chế trưng bày đều là nghĩa vụ của người bán (doanh nghiệp, đại lý), nên gộp chung vào một norm cho hành vi 'ban_thuoc_la' với các điều kiện ràng buộc.",
+    "Điều 25 khoản 2 cấm tổ chức, cho phép hoặc bán thuốc lá tại các địa điểm cụ thể. Hành vi bị cấm là 'to_chuc_cho_phep_ban_thuoc_la'.",
+    "Khoản 2 có ngoại lệ ('trừ điểm a khoản 1 Điều 12') nhưng do không có act tương ứng cho việc được phép bán trong trường hợp ngoại lệ đó trong bảng thuật ngữ, nên chỉ mã hóa phần cấm chung. Việc ngoại lệ sẽ được xử lý nếu có act cụ thể hoặc để người duyệt quyết định.",
+    "Các tham chiếu đến 'Điều 11', 'Điều 12' trong khoản 2 không đưa vào 'references' dưới dạng điều kiện logic vì chúng là đối tượng địa điểm được mã hóa bằng atom 'dia_diem' nhưng ngữ cảnh cấm chung đã bao hàm việc không được bán tại đó; nếu cần chi tiết hơn về loại địa điểm cụ thể, có thể tách ra thành các norm riêng với 'sit' tương ứng.",
+    "Không đề xuất thuật ngữ mới vì tất cả các khái niệm (bán thuốc lá, giấy phép, trưng bày, treo biển, tổ chức/cho phép bán) đều đã có trong bảng thuật ngữ."
+  ],
+  "glossary": "data/glossary/09-2012-QH13.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

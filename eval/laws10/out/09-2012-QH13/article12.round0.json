@@ -1,0 +1,160 @@
+{
+  "doc_id": "09/2012/QH13",
+  "doc_type": "law",
+  "effective": "2013-05-01",
+  "article": 12,
+  "norms_by_clause": {
+    "Điều 12 khoản 1": [
+      {
+        "id": "12.1.a",
+        "modality": "permission",
+        "act": "bo_tri_noi_danh_rieng_cho_nguoi_hut_thuoc_la",
+        "condition": "true",
+        "exceptions": [
+          {
+            "sit": "dia_diem",
+            "value": "khu vực cách ly của sân bay"
+          },
+          {
+            "sit": "dia_diem",
+            "value": "quán bar, karaoke, vũ trường, khách sạn, cơ sở lưu trú du lịch"
+          },
+          {
+            "sit": "dia_diem",
+            "value": "tàu thủy, tàu hỏa (giao thông công cộng)"
+          }
+        ],
+        "source": "Điều 12 khoản 1 điểm a",
+        "quote": "Khu vực cách ly của sân bay;",
+        "references": []
+      },
+      {
+        "id": "12.1.b",
+        "modality": "permission",
+        "act": "bo_tri_noi_danh_rieng_cho_nguoi_hut_thuoc_la",
+        "condition": "true",
+        "exceptions": [
+          {
+            "sit": "dia_diem",
+            "value": "quán bar, karaoke, vũ trường, khách sạn, cơ sở lưu trú du lịch"
+          }
+        ],
+        "source": "Điều 12 khoản 1 điểm b",
+        "quote": "Quán bar, karaoke, vũ trường, khách sạn và cơ sở lưu trú du lịch;",
+        "references": []
+      },
+      {
+        "id": "12.1.c",
+        "modality": "permission",
+        "act": "bo_tri_noi_danh_rieng_cho_nguoi_hut_thuoc_la",
+        "condition": "true",
+        "exceptions": [
+          {
+            "sit": "dia_diem",
+            "value": "tàu thủy, tàu hỏa (giao thông công cộng)"
+          }
+        ],
+        "source": "Điều 12 khoản 1 điểm c",
+        "quote": "Phương tiện giao thông công cộng là tàu thủy, tàu hỏa.",
+        "references": []
+      }
+    ],
+    "Điều 12 khoản 2": [
+      {
+        "id": "12.2.a",
+        "modality": "requirement",
+        "act": "bo_tri_noi_danh_rieng_cho_nguoi_hut_thuoc_la",
+        "context": "true",
+        "requirement": {
+          "and": [
+            {
+              "sit": "noi_danh_rieng_co_phong_thong_khi_tach_biet"
+            },
+            {
+              "sit": "noi_danh_rieng_co_dung_cu_chua_tan_va_bien_bao"
+            },
+            {
+              "sit": "noi_danh_rieng_co_thiet_bi_phong_chay"
+            }
+          ]
+        },
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 12 khoản 2 điểm a",
+        "quote": "Có phòng và hệ thống thông khí tách biệt với khu vực không hút thuốc lá;",
+        "references": []
+      },
+      {
+        "id": "12.2.b",
+        "modality": "requirement",
+        "act": "bo_tri_noi_danh_rieng_cho_nguoi_hut_thuoc_la",
+        "context": "true",
+        "requirement": {
+          "and": [
+            {
+              "sit": "noi_danh_rieng_co_dung_cu_chua_tan_va_bien_bao"
+            },
+            {
+              "sit": "noi_danh_rieng_co_thiet_bi_phong_chay"
+            }
+          ]
+        },
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 12 khoản 2 điểm b",
+        "quote": "Có dụng cụ chứa các mẩu, tàn thuốc lá; có biển báo tại các vị trí phù hợp, dễ quan sát;",
+        "references": []
+      },
+      {
+        "id": "12.2.c",
+        "modality": "requirement",
+        "act": "bo_tri_noi_danh_rieng_cho_nguoi_hut_thuoc_la",
+        "context": "true",
+        "requirement": {
+          "and": [
+            {
+              "sit": "noi_danh_rieng_co_thiet_bi_phong_chay"
+            },
+            {
+              "sit": "noi_danh_rieng_co_dung_cu_chua_tan_va_bien_bao"
+            },
+            {
+              "sit": "noi_danh_rieng_co_phong_thong_khi_tach_biet"
+            }
+          ]
+        },
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 12 khoản 2 điểm c",
+        "quote": "Có thiết bị phòng cháy, chữa cháy.",
+        "references": []
+      }
+    ]
+  },
+  "not_encoded": [
+    {
+      "clause": "Điều 12 khoản 3",
+      "reason": "Khoản này là khuyến khích ('Khuyến khích người đứng đầu...'), không phải lệnh cấm hay bắt buộc cụ thể có thể mã hóa thành norm với modality rõ ràng trong ngữ cảnh kiểm tra tự động; để lại cho người duyệt xem xét mức độ ưu tiên hoặc chuyển thành mục tiêu."
+    },
+    {
+      "clause": "Điều 12 khoản 4",
+      "reason": "Khoản này giao quyền cho Chính phủ quy định chuyển đổi địa điểm cấm hoàn toàn, là một hành động lập pháp/hành chính tương lai, không phải điều kiện áp dụng ngay trong luật hiện hành để kiểm tra."
+    }
+  ],
+  "assumptions": [
+    "Điều 12 khoản 1 liệt kê các địa điểm được phép có nơi dành riêng cho người hút thuốc lá. Tôi mã hóa mỗi điểm (a, b, c) thành một mục 'permission' với act là 'bo_tri_noi_danh_rieng_cho_nguoi_hut_thuoc_la', và điều kiện áp dụng là khi địa điểm thuộc loại đó.",
+    "Điều 12 khoản 2 quy định các điều kiện bắt buộc cho nơi dành riêng. Tôi mã hóa mỗi điểm (a, b, c) thành một mục 'requirement'. Vì luật yêu cầu đồng thời đủ các điều kiện (có phòng thông khí tách biệt VÀ có dụng cụ chứa tàn VÀ có thiết bị PCCC), tôi sử dụng toán tử 'and' kết hợp các atoms tương ứng trong requirement. Tuy nhiên, do mỗi điểm chỉ trích dẫn một phần của danh sách điều kiện, tôi tạo ra 3 mục riêng lẻ để phản ánh từng yêu cầu được nêu tại từng điểm, nhưng logic thực tế là sự giao nhau của chúng.",
+    "Tôi sử dụng 'dia_diem' với các nhãn cụ thể từ bảng thuật ngữ cho các địa điểm trong khoản 1. Đối với tàu thủy/tàu hỏa, tôi dùng nhãn đầy đủ bao gồm '(giao thông công cộng)' để khớp với bảng.",
+    "Đối với các điều kiện trong khoản 2, tôi sử dụng các atoms 'noi_danh_rieng_co_phong_thong_khi_tach_biet', 'noi_danh_rieng_co_dung_cu_chua_tan_va_bien_bao', 'noi_danh_rieng_co_thiet_bi_phong_chay' đã có sẵn trong bảng thuật ngữ.",
+    "Khoản 3 và 4 không được mã hóa vào 'norms' vì chúng là khuyến khích và quy định tương lai, phù hợp với quy tắc về việc chỉ mã hóa các lệnh cấm/bắt buộc/được phép cụ thể."
+  ],
+  "glossary": "data/glossary/09-2012-QH13.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

@@ -1,0 +1,168 @@
+{
+ "doc_id": "19/2023/QH15",
+ "doc_type": "law",
+ "effective": "2024-07-01",
+ "article": 18,
+ "not_encoded": [
+  {
+   "clause": "Điều 18 khoản 2",
+   "reason": "Khoản này định nghĩa phạm vi sử dụng thông tin (bao gồm chia sẻ, tiết lộ, chuyển giao) nhưng không đặt ra điều kiện bắt buộc hay cấm đoán cụ thể nào đối với hành vi đó ngoài việc quy định tại các khoản khác. Đây là định nghĩa khái niệm hơn là một chuẩn mực pháp lý có tính ràng buộc trực tiếp cần mã hóa thành norm riêng biệt trong ngữ cảnh kiểm tra điều kiện."
+  },
+  {
+   "clause": "Điều 18 khoản 2",
+   "reason": "Việc liệt kê các hành vi chia sẻ, tiết lộ, chuyển giao tại khoản 2 là cơ sở để xác định nội dung của các điểm a và b trong khoản 4. Do đó, khoản này được xử lý gián tiếp thông qua việc mã hóa các điều kiện cụ thể ở khoản 4."
+  }
+ ],
+ "assumptions": [
+  "Điều 18 khoản 1 quy định nghĩa vụ thông báo lại khi thay đổi mục đích sử dụng thông tin. Mã hóa thành obligation với act là thong_bao_lai_khi_doi_muc_dich_su_dung.",
+  "Điều 18 khoản 3 quy định điều kiện sử dụng thông tin phải chính xác, phù hợp và được đồng ý, trừ các trường hợp miễn. Do bảng thuật ngữ có sẵn các nhãn cho các trường hợp miễn (truong_hop_mien_dong_y), nên mã hóa thành requirement với act là su_dung_thong_tin_nguoi_tieu_dung và exceptions là các nhãn tương ứng.",
+  "Điều 18 khoản 4 quy định tổ chức kinh doanh phải có cơ chế lựa chọn cho người tiêu dùng đối với việc chia sẻ, tiết lộ, chuyển giao thông tin (điểm a) và sử dụng để quảng cáo (điểm b). Tuy nhiên, trong bảng thuật ngữ chỉ có act là cung_cap_co_che_lua_chon_cho_ntd. Điểm b về quảng cáo không có act tương ứng trong bảng, nên cả hai điểm đều được gộp chung vào một norm với act là cung_cap_co_che_lua_chon_cho_ntd và context là co_thu_thap_su_dung_thong_tin_ntd.",
+  "Điều 18 khoản 2 chỉ mang tính định nghĩa phạm vi sử dụng thông tin, không đặt ra điều kiện ràng buộc trực tiếp (như 'phải', 'cấm') nên không mã hóa thành norm riêng mà đưa vào not_encoded để giải thích vai trò của nó trong việc xác định nội dung các khoản sau.",
+  "Trong Điều 18 khoản 4 điểm a, phần trừ về việc chuyển giao thông tin cho bên thứ ba lưu trữ/phân tích có thỏa thuận văn bản là một ngoại lệ đối với nghĩa vụ phải có cơ chế lựa chọn. Tuy nhiên, do không có act cụ thể cho hành vi 'chuyển giao cho bên thứ ba lưu trữ' trong bảng thuật ngữ và quy tắc G (không đề xuất thuật ngữ mới), nên phần này chưa được mã hóa thành exception riêng mà để người duyệt xem xét thêm nếu cần."
+ ],
+ "glossary": "data/glossary/19-2023-QH15.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "18.1",
+   "modality": "obligation",
+   "act": "thong_bao_lai_khi_doi_muc_dich_su_dung",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 18 khoản 1",
+   "quote": "Trước khi tổ chức, cá nhân kinh doanh thay đổi mục đích, phạm vi sử dụng thông tin đã thông báo cho người tiêu dùng thì phải thông báo lại và được người tiêu dùng đồng ý về việc thay đổi.",
+   "references": []
+  },
+  {
+   "act": "su_dung_thong_tin_nguoi_tieu_dung",
+   "source": "Điều 18 khoản 3 điểm a",
+   "quote": "Có thỏa thuận riêng với người tiêu dùng về mục đích, phạm vi sử dụng ngoài những mục đích, phạm vi đã thông báo;",
+   "references": [
+    "Điều 18 khoản 3"
+   ],
+   "id": "18.3",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "and": [
+      {
+       "sit": "dung_dung_muc_dich_pham_vi_da_thong_bao"
+      },
+      {
+       "sit": "nguoi_tieu_dung_dong_y"
+      }
+     ]
+    }
+   },
+   "exceptions": [
+    {
+     "sit": "truong_hop_mien_dong_y",
+     "value": "có thỏa thuận riêng về mục đích, phạm vi khác"
+    },
+    {
+     "sit": "truong_hop_mien_dong_y",
+     "value": "để bán, cung cấp theo yêu cầu của người tiêu dùng, trong phạm vi đã đồng ý"
+    },
+    {
+     "sit": "truong_hop_mien_dong_y",
+     "value": "để thực hiện nghĩa vụ theo pháp luật"
+    }
+   ]
+  },
+  {
+   "act": "su_dung_thong_tin_nguoi_tieu_dung",
+   "source": "Điều 18 khoản 3 điểm b",
+   "quote": "Để bán, cung cấp sản phẩm, hàng hóa, dịch vụ theo yêu cầu của người tiêu dùng và chỉ trong phạm vi thông tin do người tiêu dùng đã đồng ý;",
+   "references": [
+    "Điều 18 khoản 3"
+   ],
+   "id": "18.3.b",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "and": [
+      {
+       "sit": "dung_dung_muc_dich_pham_vi_da_thong_bao"
+      },
+      {
+       "sit": "nguoi_tieu_dung_dong_y"
+      }
+     ]
+    }
+   },
+   "exceptions": [
+    {
+     "sit": "truong_hop_mien_dong_y",
+     "value": "để bán, cung cấp theo yêu cầu của người tiêu dùng, trong phạm vi đã đồng ý"
+    },
+    {
+     "sit": "truong_hop_mien_dong_y",
+     "value": "để thực hiện nghĩa vụ theo pháp luật"
+    }
+   ]
+  },
+  {
+   "act": "su_dung_thong_tin_nguoi_tieu_dung",
+   "source": "Điều 18 khoản 3 điểm c",
+   "quote": "Để thực hiện nghĩa vụ theo quy định của pháp luật.",
+   "references": [
+    "Điều 18 khoản 3"
+   ],
+   "id": "18.3.c",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "and": [
+      {
+       "sit": "dung_dung_muc_dich_pham_vi_da_thong_bao"
+      },
+      {
+       "sit": "nguoi_tieu_dung_dong_y"
+      }
+     ]
+    }
+   },
+   "exceptions": [
+    {
+     "sit": "truong_hop_mien_dong_y",
+     "value": "để thực hiện nghĩa vụ theo pháp luật"
+    }
+   ]
+  },
+  {
+   "act": "cung_cap_co_che_lua_chon_cho_ntd",
+   "source": "Điều 18 khoản 4 điểm a",
+   "quote": "Chia sẻ, tiết lộ, chuyển giao thông tin cho bên thứ ba, trừ trường hợp tổ chức, cá nhân kinh doanh chuyển giao thông tin đã được thu thập phù hợp quy định của Luật này và quy định khác của pháp luật có liên quan cho bên thứ ba lưu trữ hoặc phân tích phục vụ hoạt động kinh doanh của bên chuyển giao và hai bên đã có thỏa thuận bằng văn bản về việc bên thứ ba có trách nhiệm bảo vệ thông tin người tiêu dùng theo quy định tại Luật này;",
+   "references": [],
+   "id": "18.4",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "sit": "co_thu_thap_su_dung_thong_tin_ntd"
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cung_cap_co_che_lua_chon_cho_ntd",
+   "source": "Điều 18 khoản 4 điểm a",
+   "quote": "Chia sẻ, tiết lộ, chuyển giao thông tin cho bên thứ ba, trừ trường hợp tổ chức, cá nhân kinh doanh chuyển giao thông tin đã được thu thập phù hợp quy định của Luật này và quy định khác của pháp luật có liên quan cho bên thứ ba lưu trữ hoặc phân tích phục vụ hoạt động kinh doanh của bên chuyển giao và hai bên đã có thỏa thuận bằng văn bản về việc bên thứ ba có trách nhiệm bảo vệ thông tin người tiêu dùng theo quy định tại Luật này;",
+   "references": [],
+   "id": "18.4.b",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "sit": "co_thu_thap_su_dung_thong_tin_ntd"
+    }
+   },
+   "exceptions": []
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "doc_id": "60/2024/QH15",
+ "doc_type": "law",
+ "effective": "2025-07-01",
+ "article": 10,
+ "not_encoded": [
+  {
+   "clause": "Điều 10",
+   "reason": "Tiêu đề điều xác định tính chất cấm cho các khoản dưới nó (quy tắc 7). Các khoản đã được mã hóa thành các lệnh cấm riêng biệt."
+  }
+ ],
+ "assumptions": [
+  "«effective» = 2025-07-01 theo yêu cầu của đề bài.",
+  "Điều 10 khoản 3: Điều kiện «cố ý» và chủ thể «cơ quan Đảng, Nhà nước...» được mã hóa thành các nguyên tử tình huống để làm rõ phạm vi cấm.",
+  "Điều 10 khoản 4: Cụm «hoặc không cung cấp dữ liệu theo quy định của pháp luật» được diễn giải là hành vi cố ý nhưng không phải là dữ liệu sai lệch (vì nếu là sai lệch thì đã bị cấm ở khoản 3 hoặc đây là lỗi khác). Tuy nhiên, do thiếu act cho «không cung cấp», và để tuân thủ quy tắc chỉ dùng id có sẵn, tôi mã hóa phần «cố ý cung cấp dữ liệu sai lệch» thành một lệnh cấm. Phần «không cung cấp» được coi là nằm trong phạm vi của hành vi bị nghiêm cấm chung hoặc cần thuật ngữ mới (quy tắc G), nên không tách riêng để tránh đoán sai.",
+  "Các nguyên tử tình huống (atoms) được lấy từ danh sách đề xuất trong phần Act và Atom tình huống của đề bài, không tạo mới trong JSON này."
+ ],
+ "glossary": "data/glossary/60-2024-QH15.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "10.1",
+   "modality": "prohibition",
+   "act": "loi_dung_xu_ly_du_lieu_xam_pham",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 1",
+   "quote": "Lợi dụng việc xử lý dữ liệu, quản trị dữ liệu, phát triển, kinh doanh, lưu hành sản phẩm, dịch vụ về dữ liệu để xâm phạm đến lợi ích quốc gia, dân tộc, quốc phòng, an ninh, trật tự, an toàn xã hội, lợi ích công cộng, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân.",
+   "references": []
+  },
+  {
+   "id": "10.2",
+   "modality": "prohibition",
+   "act": "can_tro_tan_cong_he_thong_du_lieu",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 2",
+   "quote": "Cản trở hoặc ngăn chặn trái pháp luật quá trình xử lý dữ liệu, quản trị dữ liệu hoặc tấn công, chiếm đoạt, phá hoại cơ sở dữ liệu, hệ thống thông tin phục vụ quản lý, xử lý, quản trị, bảo vệ dữ liệu.",
+   "references": []
+  },
+  {
+   "id": "10.3",
+   "modality": "prohibition",
+   "act": "gia_mao_lam_sai_lech_du_lieu_co_quan_nha_nuoc",
+   "condition": {
+    "and": [
+     {
+      "sit": "chu_the",
+      "value": "cơ quan Đảng, Nhà nước, Mặt trận, tổ chức chính trị - xã hội"
+     },
+     {
+      "sit": "co_y"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 3",
+   "quote": "Giả mạo, cố ý làm sai lệch, làm mất, làm hư hỏng dữ liệu trong cơ sở dữ liệu của cơ quan Đảng, Nhà nước, Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội.",
+   "references": []
+  },
+  {
+   "id": "10.4",
+   "modality": "prohibition",
+   "act": "cung_cap_du_lieu",
+   "condition": {
+    "and": [
+     {
+      "sit": "co_y"
+     },
+     {
+      "not": {
+       "sit": "du_lieu_sai_lech"
+      }
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 4",
+   "quote": "Cố ý cung cấp dữ liệu sai lệch hoặc không cung cấp dữ liệu theo quy định của pháp luật.",
+   "references": []
+  }
+ ]
+}

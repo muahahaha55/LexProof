@@ -1,0 +1,81 @@
+{
+ "doc_id": "20/2023/QH15",
+ "doc_type": "law",
+ "effective": "2024-07-01",
+ "article": 36,
+ "not_encoded": [],
+ "assumptions": [
+  "Điều 36 khoản 1: Sử dụng 'permission' cho hành vi thỏa thuận sử dụng phương tiện điện tử, vì văn bản dùng từ 'có quyền'.",
+  "Điều 36 khoản 2: Mặc dù có từ 'có quyền', nội dung là về việc thỏa thuận các yêu cầu kỹ thuật và điều kiện bảo đảm (toàn vẹn, bảo mật) liên quan đến hợp đồng. Để mã hóa chính xác nghĩa vụ tuân thủ các điều kiện này, sử dụng 'requirement' với act là 'giao_ket_thuc_hien_hop_dong_dien_tu'.",
+  "Điều 36 khoản 3: Sử dụng 'requirement' cho mệnh đề bắt buộc 'phải tuân thủ'. Act là 'giao_ket_thuc_hien_hop_dong_dien_tu'.",
+  "Không có các khái niệm mở (parameter) trong văn bản này.",
+  "Không có các hành vi bị cấm cụ thể (act mới) cần đề xuất trong khoản 36 này."
+ ],
+ "glossary": "data/glossary/20-2023-QH15.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "36.1",
+   "modality": "permission",
+   "act": "thoa_thuan_su_dung_phuong_tien_dien_tu_trong_hop_dong",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 36 khoản 1",
+   "quote": "Các bên có quyền thỏa thuận sử dụng thông điệp dữ liệu, phương tiện điện tử một phần hoặc toàn bộ trong giao kết và thực hiện hợp đồng điện tử.",
+   "references": []
+  },
+  {
+   "act": "giao_ket_thuc_hien_hop_dong_dien_tu",
+   "source": "Điều 36 khoản 2",
+   "quote": "Khi giao kết và thực hiện hợp đồng điện tử, các bên có quyền thỏa thuận về yêu cầu kỹ thuật, điều kiện bảo đảm tính toàn vẹn, bảo mật có liên quan đến hợp đồng điện tử đó.",
+   "references": [],
+   "id": "36.2",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "and": [
+      {
+       "sit": "tuan_thu_luat_va_phap_luat_hop_dong"
+      },
+      {
+       "not": {
+        "sit": "trai_phap_luat"
+       }
+      }
+     ]
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "giao_ket_thuc_hien_hop_dong_dien_tu",
+   "source": "Điều 36 khoản 3",
+   "quote": "Việc giao kết và thực hiện hợp đồng điện tử phải tuân thủ quy định của Luật này, quy định của pháp luật về hợp đồng và quy định khác của pháp luật có liên quan.",
+   "references": [],
+   "id": "36.3",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "and": [
+      {
+       "sit": "tuan_thu_luat_va_phap_luat_hop_dong"
+      },
+      {
+       "not": {
+        "sit": "trai_phap_luat"
+       }
+      }
+     ]
+    }
+   },
+   "exceptions": []
+  }
+ ]
+}

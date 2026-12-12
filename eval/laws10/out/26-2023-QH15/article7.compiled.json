@@ -1,0 +1,114 @@
+{
+ "doc_id": "26/2023/QH15",
+ "doc_type": "law",
+ "effective": "2024-07-01",
+ "article": 7,
+ "not_encoded": [],
+ "assumptions": [
+  "Tiêu đề Điều 7 «Các hành vi bị nghiêm cấm» cho biết tính chất của tất cả các khoản dưới nó là lệnh cấm (prohibition) theo quy tắc 7.",
+  "Tất cả các khoản trong Điều 7 đều có điều kiện áp dụng là 'true' vì chúng định nghĩa các hành vi bị cấm một cách tuyệt đối trừ khi có ngoại lệ cụ thể (không có ngoại lệ nào được nêu trong văn bản)."
+ ],
+ "glossary": "data/glossary/26-2023-QH15.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "7.1",
+   "modality": "prohibition",
+   "act": "cap_thu_hoi_the_can_cuoc",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 7 khoản 1",
+   "quote": "Cấp, cấp đổi, cấp lại, thu hồi thẻ căn cước, giấy chứng nhận căn cước trái quy định của pháp luật.",
+   "references": []
+  },
+  {
+   "id": "7.2",
+   "modality": "prohibition",
+   "act": "giu_the_can_cuoc",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 7 khoản 2",
+   "quote": "Giữ thẻ căn cước, giấy chứng nhận căn cước trái quy định của pháp luật.",
+   "references": []
+  },
+  {
+   "id": "7.3",
+   "modality": "prohibition",
+   "act": "nhung_nhieu_phan_biet_doi_xu_khi_giai_quyet_thu_tuc",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 7 khoản 3",
+   "quote": "Nhũng nhiễu, gây phiền hà, phân biệt đối xử khi giải quyết thủ tục hành chính liên quan đến căn cước, Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước.",
+   "references": []
+  },
+  {
+   "id": "7.4",
+   "modality": "prohibition",
+   "act": "lam_sai_lech_ho_so_cung_cap_sai_thong_tin",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 7 khoản 4",
+   "quote": "Làm sai lệch sổ sách, hồ sơ về căn cước, thông tin trong Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước; không cung cấp, cung cấp không đầy đủ, cung cấp không chính xác, cung cấp trái quy định của pháp luật các thông tin, tài liệu về căn cước hoặc thông tin trong Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước.",
+   "references": []
+  },
+  {
+   "id": "7.5",
+   "modality": "prohibition",
+   "act": "lam_thu_tuc_cap_the_can_cuoc",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 7 khoản 5",
+   "quote": "Không thực hiện thủ tục cấp thẻ căn cước theo quy định tại khoản 2 Điều 19 của Luật này.",
+   "references": [
+    "Điều 19 khoản 2"
+   ]
+  },
+  {
+   "id": "7.6",
+   "modality": "prohibition",
+   "act": "gay_can_tro_ha_tang_co_so_du_lieu",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 7 khoản 6",
+   "quote": "Sản xuất, đưa vào sử dụng công cụ, phương tiện, phần mềm hoặc có hành vi khác gây cản trở, rối loạn hoạt động của cơ sở hạ tầng thông tin Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước, hệ thống định danh và xác thực điện tử.",
+   "references": []
+  },
+  {
+   "id": "7.7",
+   "modality": "prohibition",
+   "act": "lam_gia_chiem_doat_thue_cam_co_the_can_cuoc",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 7 khoản 7",
+   "quote": "Làm giả, sửa chữa, cố ý làm sai lệch nội dung thẻ căn cước, căn cước điện tử, giấy chứng nhận căn cước; chiếm đoạt, sử dụng trái phép thẻ căn cước, căn cước điện tử, giấy chứng nhận căn cước của người khác; thuê, cho thuê, cầm cố, nhận cầm cố, hủy hoại thẻ căn cước, giấy chứng nhận căn cước; sử dụng thẻ căn cước giả, căn cước điện tử giả, giấy chứng nhận căn cước giả.",
+   "references": []
+  },
+  {
+   "id": "7.8",
+   "modality": "prohibition",
+   "act": "xu_ly_du_lieu_ca_nhan_trong_csdl",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 7 khoản 8",
+   "quote": "Truy nhập, làm thay đổi, xóa, hủy, phát tán hoặc thực hiện các hoạt động khác liên quan đến xử lý dữ liệu cá nhân trong Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước, hệ thống định danh và xác thực điện tử trái quy định của pháp luật.",
+   "references": []
+  },
+  {
+   "id": "7.9",
+   "modality": "prohibition",
+   "act": "khai_thac_mua_ban_thong_tin_csdl",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 7 khoản 9",
+   "quote": "Khai thác, chia sẻ, mua, bán, trao đổi, chiếm đoạt, sử dụng trái phép thông tin, dữ liệu trong Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước, hệ thống định danh và xác thực điện tử.",
+   "references": []
+  }
+ ]
+}

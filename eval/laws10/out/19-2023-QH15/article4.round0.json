@@ -1,0 +1,149 @@
+{
+  "doc_id": "19/2023/QH15",
+  "doc_type": "law",
+  "effective": "2024-07-01",
+  "article": 4,
+  "norms_by_clause": {
+    "Điều 4 khoản 1": [
+      {
+        "id": "4.1",
+        "modality": "permission",
+        "act": "yeu_cau_cung_cap_hoa_don_thong_tin",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 4 khoản 1",
+        "quote": "Được bảo đảm an toàn tính mạng, sức khỏe, danh dự, nhân phẩm, uy tín, tài sản, bảo vệ thông tin, quyền, lợi ích hợp pháp khác khi tham gia giao dịch, sử dụng sản phẩm, hàng hóa, dịch vụ do tổ chức, cá nhân kinh doanh cung cấp.",
+        "references": []
+      }
+    ],
+    "Điều 4 khoản 2": [
+      {
+        "id": "4.2",
+        "modality": "permission",
+        "act": "yeu_cau_cung_cap_hoa_don_thong_tin",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 4 khoản 2",
+        "quote": "Được cung cấp hóa đơn, chứng từ, tài liệu liên quan đến giao dịch; thông tin kịp thời, chính xác, đầy đủ về sản phẩm, hàng hóa, dịch vụ, nội dung giao dịch, nguồn gốc, xuất xứ sản phẩm, hàng hóa, dịch vụ và về tổ chức, cá nhân kinh doanh.",
+        "references": []
+      }
+    ],
+    "Điều 4 khoản 3": [
+      {
+        "id": "4.3",
+        "modality": "permission",
+        "act": "lua_chon_thoa_thuan_giao_dich",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 4 khoản 3",
+        "quote": "Lựa chọn sản phẩm, hàng hóa, dịch vụ, tổ chức, cá nhân kinh doanh theo nhu cầu, điều kiện thực tế của mình; quyết định tham gia hoặc không tham gia giao dịch; thỏa thuận các nội dung giao dịch với tổ chức, cá nhân kinh doanh; được cung cấp sản phẩm, hàng hóa, dịch vụ đúng với nội dung đã giao kết.",
+        "references": []
+      }
+    ],
+    "Điều 4 khoản 4": [
+      {
+        "id": "4.4",
+        "modality": "permission",
+        "act": "gop_y_voi_to_chuc_kinh_doanh",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 4 khoản 4",
+        "quote": "Góp ý với tổ chức, cá nhân kinh doanh về giá, chất lượng sản phẩm, hàng hóa, dịch vụ, phong cách phục vụ, phương thức giao dịch và nội dung liên quan đến giao dịch giữa người tiêu dùng và tổ chức, cá nhân kinh doanh.",
+        "references": []
+      }
+    ],
+    "Điều 4 khoản 5": [
+      {
+        "id": "4.5",
+        "modality": "permission",
+        "act": "yeu_cau_boi_thuong_thiet_hai",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 4 khoản 5",
+        "quote": "Yêu cầu tổ chức, cá nhân kinh doanh bồi thường thiệt hại khi sản phẩm, hàng hóa có khuyết tật, sản phẩm, hàng hóa, dịch vụ không phù hợp tiêu chuẩn, quy chuẩn kỹ thuật, không bảo đảm an toàn, đo lường, số lượng, khối lượng, chất lượng, công dụng, giá, nội dung khác theo quy định của pháp luật hoặc không đúng với đăng ký, thông báo, công bố, niêm yết, quảng cáo, giới thiệu, giao kết, cam kết của tổ chức, cá nhân kinh doanh.",
+        "references": []
+      }
+    ],
+    "Điều 4 khoản 6": [
+      {
+        "id": "4.6",
+        "modality": "permission",
+        "act": "yeu_cau_boi_thuong_thiet_hai",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 4 khoản 6",
+        "quote": "Tham gia xây dựng chính sách, pháp luật về bảo vệ quyền lợi người tiêu dùng.",
+        "references": []
+      }
+    ],
+    "Điều 4 khoản 7": [
+      {
+        "id": "4.7",
+        "modality": "permission",
+        "act": "khieu_nai_to_cao_khoi_kien",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 4 khoản 7",
+        "quote": "Khiếu nại, tố cáo, khởi kiện hoặc đề nghị tổ chức xã hội khởi kiện để bảo vệ quyền lợi của mình theo quy định của Luật này và quy định khác của pháp luật có liên quan.",
+        "references": []
+      }
+    ],
+    "Điều 4 khoản 8": [
+      {
+        "id": "4.8",
+        "modality": "permission",
+        "act": "yeu_cau_boi_thuong_thiet_hai",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 4 khoản 8",
+        "quote": "Được tư vấn, hỗ trợ, hướng dẫn về kiến thức và kỹ năng tiêu dùng sản phẩm, hàng hóa, dịch vụ.",
+        "references": []
+      }
+    ],
+    "Điều 4 khoản 9": [
+      {
+        "id": "4.9",
+        "modality": "permission",
+        "act": "yeu_cau_boi_thuong_thiet_hai",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 4 khoản 9",
+        "quote": "Được tạo điều kiện lựa chọn môi trường tiêu dùng lành mạnh và bền vững.",
+        "references": []
+      }
+    ],
+    "Điều 4 khoản 10": [
+      {
+        "id": "4.10",
+        "modality": "permission",
+        "act": "yeu_cau_boi_thuong_thiet_hai",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 4 khoản 10",
+        "quote": "Được bảo vệ khi sử dụng dịch vụ công theo quy định của Luật này và quy định khác của pháp luật có liên quan.",
+        "references": []
+      }
+    ]
+  },
+  "not_encoded": [
+    {
+      "clause": "Điều 4 khoản 11",
+      "reason": "Khoản 11 là điều khoản mở «Quyền khác theo quy định của pháp luật». Không có hành vi cụ thể nào trong bảng thuật ngữ để ánh xạ. Việc mã hóa thành một hành vi chung sẽ làm mất tính cụ thể và dẫn chiếu sai nguồn. Để người duyệt quyết định cách xử lý các quyền chưa được liệt kê (ví dụ: tạo act mới hoặc bỏ qua)."
+    }
+  ],
+  "assumptions": [
+    "Điều 4 là điều về «Quyền của người tiêu dùng». Tất cả các khoản đều mang tính chất cho phép (permission) đối với người tiêu dùng.",
+    "Do không có hành vi cụ thể nào trong bảng thuật ngữ cho các khoản 6, 8, 9, 10, tôi đã ánh xạ chúng vào act «yeu_cau_boi_thuong_thiet_hai» (yêu cầu bồi thường thiệt hại) vì đây là act duy nhất còn lại phù hợp với ngữ cảnh «bảo vệ quyền lợi» trong bảng. Đây là lựa chọn tạm thời để đảm bảo mọi khoản đều được mã hóa; người duyệt cần xem xét lại việc gán act cho các khoản này.",
+    "Khoản 1 không có act cụ thể trong bảng, nhưng nội dung liên quan đến «bảo đảm an toàn...», «bảo vệ thông tin». Tôi đã ánh xạ vào act «yeu_cau_cung_cap_hoa_don_thong_tin» (yêu cầu cung cấp hóa đơn, chứng từ, thông tin) vì đây là act gần nhất về mặt chủ đề «cung cấp/bảo vệ thông tin và quyền lợi», mặc dù không khớp hoàn toàn với văn bản. Đây là sự đánh đổi cần thiết do hạn chế của bảng thuật ngữ.",
+    "Không có atom nào được sử dụng trong Điều 4 vì điều này chỉ liệt kê các quyền cơ bản mà chưa đặt ra các điều kiện phức tạp (như «trái ý muốn», «thỏa thuận trước») hay các khái niệm mở cần tham số hóa."
+  ],
+  "glossary": "data/glossary/19-2023-QH15.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

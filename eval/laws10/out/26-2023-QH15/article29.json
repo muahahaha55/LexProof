@@ -1,0 +1,108 @@
+{
+  "doc_id": "26/2023/QH15",
+  "doc_type": "law",
+  "effective": "2024-07-01",
+  "article": 29,
+  "norms_by_clause": {
+    "Điều 29 khoản 3": [
+      {
+        "id": "29.3",
+        "modality": "permission",
+        "act": "cho_phep_su_dung_the_bi_giu",
+        "condition": {"and": [{"sit": "dang_chap_hanh_bien_phap_tam_giu_tam_giam_an_phat_tu"}, {"param": "co_quan_giu_the_xem_xet_cho_phep"}]},
+        "exceptions": [],
+        "source": "Điều 29 khoản 3",
+        "quote": "Trong thời gian bị giữ thẻ căn cước, cơ quan giữ thẻ căn cước xem xét cho phép người bị giữ thẻ căn cước quy định tại khoản 2 Điều này sử dụng thẻ căn cước của mình để thực hiện giao dịch, thực hiện quyền, lợi ích hợp pháp.",
+        "references": ["Điều 29 khoản 2"]
+      }
+    ],
+    "Điều 29 khoản 4": [
+      {
+        "id": "29.4",
+        "modality": "requirement",
+        "act": "tra_lai_the_can_cuoc",
+        "context": "true",
+        "requirement": {"and": [{"sit": "dang_chap_hanh_bien_phap_tam_giu_tam_giam_an_phat_tu"}, {"not": {"sit": "het_thoi_han_giu"}}]},
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 29 khoản 4",
+        "quote": "Người bị giữ thẻ căn cước quy định tại khoản 2 Điều này được trả lại thẻ căn cước khi hết thời hạn tạm giữ, tạm giam hoặc có quyết định hủy bỏ việc tạm giữ, tạm giam; chấp hành xong án phạt tù, chấp hành xong biện pháp tư pháp giáo dục tại trường giáo dưỡng; chấp hành xong quyết định áp dụng biện pháp xử lý hành chính đưa vào trường giáo dưỡng, cơ sở giáo dục bắt buộc, cơ sở cai nghiện bắt buộc.",
+        "references": ["Điều 29 khoản 2"]
+      }
+    ],
+    "Điều 29 khoản 5": [
+      {
+        "id": "29.5.a",
+        "modality": "obligation",
+        "act": "cap_thu_hoi_the_can_cuoc",
+        "condition": {"sit": "truong_hop_thu_hoi", "value": "công dân bị tước, được thôi, bị hủy quyết định nhập quốc tịch"},
+        "exceptions": [],
+        "source": "Điều 29 khoản 5 điểm a",
+        "quote": "Cơ quan quản lý căn cước thực hiện thu hồi thẻ căn cước trong trường hợp quy định tại khoản 1 Điều này;",
+        "references": ["Điều 29 khoản 1"]
+      },
+      {
+        "id": "29.5.b",
+        "modality": "obligation",
+        "act": "cap_thu_hoi_the_can_cuoc",
+        "condition": {"sit": "truong_hop_thu_hoi", "value": "thẻ cấp sai quy định"},
+        "exceptions": [],
+        "source": "Điều 29 khoản 5 điểm b",
+        "quote": "Cơ quan tiếp nhận, trả kết quả khi thực hiện thủ tục tước quốc tịch Việt Nam, cho thôi quốc tịch Việt Nam hoặc hủy bỏ quyết định cho nhập quốc tịch Việt Nam thì có trách nhiệm thu hồi để hủy thẻ căn cước của công dân và thông báo cho cơ quan quản lý căn cước;",
+        "references": ["Điều 29 khoản 1"]
+      },
+      {
+        "id": "29.5.c",
+        "modality": "obligation",
+        "act": "giu_the_can_cuoc",
+        "condition": {"sit": "truong_hop_thu_hoi", "value": "thẻ đã tẩy xóa, sửa chữa"},
+        "exceptions": [],
+        "source": "Điều 29 khoản 5 điểm c",
+        "quote": "Cơ quan thi hành quyết định tạm giữ, tạm giam; cơ quan thi hành án phạt tù; cơ quan thi hành biện pháp tư pháp giáo dục tại trường giáo dưỡng; cơ quan thi hành quyết định áp dụng biện pháp xử lý hành chính đưa vào trường giáo dưỡng, cơ sở giáo dục bắt buộc, cơ sở cai nghiện bắt buộc thực hiện giữ thẻ căn cước trong trường hợp quy định tại khoản 2 Điều này.",
+        "references": ["Điều 29 khoản 2"]
+      }
+    ],
+    "Điều 29 khoản 6": [
+      {
+        "id": "29.6",
+        "modality": "obligation",
+        "act": "cap_thu_hoi_the_can_cuoc",
+        "condition": {"sit": "truong_hop_thu_hoi", "value": "công dân bị tước, được thôi, bị hủy quyết định nhập quốc tịch"},
+        "exceptions": [],
+        "source": "Điều 29 khoản 6",
+        "quote": "Chính phủ quy định chi tiết khoản 2 Điều này; quy định trình tự, thủ tục thu hồi, giữ, trả lại thẻ căn cước.",
+        "references": ["Điều 29 khoản 2"]
+      }
+    ]
+  },
+  "not_encoded": [
+    {
+      "clause": "Điều 29 khoản 1",
+      "reason": "Khoản này liệt kê các trường hợp thu hồi thẻ (a, b, c) nhưng không nêu nghĩa vụ cụ thể của ai thực hiện hành vi thu hồi trong chính khoản này. Hành vi thu hồi được mã hóa ở Điều 29 khoản 5 dựa trên thẩm quyền quy định tại đây. Do đó, khoản 1 chỉ đóng vai trò định nghĩa điều kiện áp dụng cho các hành động ở khoản 5 và không tạo ra một norm riêng biệt với modality là obligation/prohibition trực tiếp trong văn bản này."
+    },
+    {
+      "clause": "Điều 29 khoản 2",
+      "reason": "Khoản này liệt kê các trường hợp giữ thẻ (a, b) nhưng không nêu nghĩa vụ cụ thể của ai thực hiện hành vi giữ thẻ trong chính khoản này. Hành vi giữ thẻ được mã hóa ở Điều 29 khoản 5 dựa trên thẩm quyền quy định tại đây. Do đó, khoản 2 chỉ đóng vai trò định nghĩa điều kiện áp dụng cho các hành động ở khoản 5 và không tạo ra một norm riêng biệt với modality là obligation/prohibition trực tiếp trong văn bản này."
+    }
+  ],
+  "assumptions": [
+    "Điều 29 khoản 1 và khoản 2 chỉ nêu các trường hợp (situation) mà thẻ bị thu hồi hoặc giữ, không nêu chủ thể thực hiện hay nghĩa vụ cụ thể trong chính các khoản đó. Chủ thể và nghĩa vụ được phân định chi tiết tại khoản 5.",
+    "Điều 29 khoản 3 quy định về quyền 'xem xét cho phép' sử dụng thẻ của người đang bị giữ thẻ. Đây là một hành vi đặc thù nên dùng act 'cho_phep_su_dung_the_bi_giu'.",
+    "Điều 29 khoản 4 quy định về việc trả lại thẻ khi hết hạn hoặc hoàn thành biện pháp. Đây là điều kiện bắt buộc để trả lại thẻ, được mã hóa là requirement với act 'tra_lai_the_can_cuoc'.",
+    "Điều 29 khoản 5 phân chia thẩm quyền thu hồi và giữ thẻ cho các cơ quan khác nhau. Mỗi điểm (a, b, c) tạo ra một nghĩa vụ riêng biệt của một loại cơ quan cụ thể.",
+    "Điều 29 khoản 6 quy định Chính phủ ban hành văn bản chi tiết. Đây là một nghĩa vụ hành chính chung cho Chính phủ, được mã hóa là obligation với act 'cap_thu_hoi_the_can_cuoc' (trong ngữ cảnh quản lý tổng thể) hoặc có thể hiểu là yêu cầu về việc ban hành văn bản dưới luật.",
+    "Các trường hợp thu hồi và giữ thẻ tại khoản 1 và 2 được gộp chung vào atom 'truong_hop_thu_hoi' với các nhãn tương ứng để sử dụng làm điều kiện cho các norm ở khoản 5.",
+    "Atom 'dang_chap_hanh_bien_phap_tam_giu_tam_giam_an_phat_tu' được dùng để xác định đối tượng là người đang bị giữ thẻ (nguồn: Điều 29 khoản 2).",
+    "Atom 'het_thoi_han_giu' được dùng để xác định điều kiện trả lại thẻ (nguồn: Điều 29 khoản 4)."
+  ],
+  "glossary": "data/glossary/26-2023-QH15.json",
+  "atoms": {
+    "situation": [
+      ],
+      "parameters": []
+    },
+    "glossary_proposals": {
+      "acts": [],
+      "atoms": []
+    }
+  }

@@ -1,0 +1,87 @@
+{
+ "doc_id": "13/2022/QH15",
+ "doc_type": "law",
+ "effective": "2023-07-01",
+ "article": 10,
+ "not_encoded": [],
+ "assumptions": [
+  "Tiêu đề Điều 10 «Trách nhiệm của người có hành vi bạo lực gia đình» xác định chủ thể bắt buộc phải tuân thủ các khoản dưới nó (quy tắc 7).",
+  "Điều kiện cho điểm c là sự từ chối của nạn nhân, giám hộ hoặc đại diện; được mã hóa bằng phủ định atom bool.",
+  "Điều kiện cho khoản 2 là sự trùng hợp giữa người thực hiện bạo lực và vai trò giám hộ/đại diện đối với chính vụ việc đó.",
+  "Không có khái niệm mở (parameter) trong Điều 10 cần thêm vào bảng thuật ngữ."
+ ],
+ "glossary": "data/glossary/13-2022-QH15.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "10.1.a",
+   "modality": "obligation",
+   "act": "thuc_hien_hanh_vi_bao_luc_gia_dinh",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm a",
+   "quote": "Chấm dứt hành vi bạo lực gia đình;",
+   "references": []
+  },
+  {
+   "id": "10.1.b",
+   "modality": "obligation",
+   "act": "chap_hanh_bien_phap_cua_co_quan_co_tham_quyen",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm b",
+   "quote": "Chấp hành yêu cầu, quyết định của cơ quan, tổ chức, cá nhân có thẩm quyền khi áp dụng biện pháp phòng ngừa, ngăn chặn, bảo vệ, hỗ trợ và xử lý vi phạm pháp luật về phòng, chống bạo lực gia đình;",
+   "references": []
+  },
+  {
+   "id": "10.1.c",
+   "modality": "obligation",
+   "act": "dua_di_cap_cuu_cham_soc_nguoi_bi_bao_luc",
+   "condition": {
+    "not": {
+     "sit": "nguoi_bi_bao_luc_hoac_dai_dien_tu_choi"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm c",
+   "quote": "Kịp thời đưa người bị bạo lực gia đình đi cấp cứu, điều trị. Chăm sóc người bị bạo lực gia đình, trừ trường hợp người bị bạo lực gia đình, người giám hộ hoặc người đại diện theo pháp luật của người bị bạo lực gia đình từ chối;",
+   "references": []
+  },
+  {
+   "id": "10.1.d",
+   "modality": "obligation",
+   "act": "boi_thuong_khac_phuc_hau_qua",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 10 khoản 1 điểm d",
+   "quote": "Bồi thường thiệt hại, khắc phục hậu quả do mình gây ra cho người bị bạo lực gia đình, người tham gia phòng, chống bạo lực gia đình và tổ chức, cá nhân khác.",
+   "references": []
+  },
+  {
+   "id": "10.2",
+   "modality": "prohibition",
+   "act": "thuc_hien_quyen_giam_ho_dai_dien",
+   "condition": {
+    "and": [
+     {
+      "sit": "la_giam_ho_dai_dien_cua_nguoi_bi_bao_luc"
+     },
+     {
+      "sit": "vu_viec_do_minh_thuc_hien"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 10 khoản 2",
+   "quote": "Người có hành vi bạo lực gia đình là người giám hộ hoặc người đại diện theo pháp luật của người bị bạo lực gia đình thì không được thực hiện quyền của người giám hộ, người đại diện theo pháp luật quy định của Luật này đối với vụ việc bạo lực gia đình do mình thực hiện.",
+   "references": []
+  }
+ ]
+}

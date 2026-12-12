@@ -1,0 +1,181 @@
+{
+ "doc_id": "09/2012/QH13",
+ "doc_type": "law",
+ "effective": "2013-05-01",
+ "article": 9,
+ "not_encoded": [
+  {
+   "clause": "Điều 9",
+   "reason": "Tiêu đề điều 'Các hành vi bị nghiêm cấm' xác định tính chất của toàn bộ các khoản (quy tắc 7). Việc này được phản ánh qua modality 'prohibition' trong tất cả các norms."
+  }
+ ],
+ "assumptions": [
+  "Điều 9 khoản 4 liệt kê ba hành vi: sử dụng, mua, bán. Vì bảng thuật ngữ chỉ có 'mua_thuoc_la' và 'ban_thuoc_la', tôi đã tách ra hai norms riêng biệt cho việc mua và bán của người dưới 18 tuổi. Hành vi 'sử dụng' của người dưới 18 tuổi không được mã hóa vì thiếu act tương ứng trong bảng thuật ngữ (quy tắc G), trừ khi có act mới.",
+  "Điều 9 khoản 6 liệt kê hai hành vi: bán và cung cấp. Tôi đã tách ra hai norms riêng biệt cho việc bán và cung cấp cho người dưới 18 tuổi.",
+  "Điều 9 khoản 7 liệt kê ba hành vi: bán bằng máy tự động, hút tại địa điểm cấm, bán tại địa điểm cấm. Tôi đã tách ra ba norms riêng biệt. Lưu ý rằng 'hút' cũng bị cấm tại địa điểm cấm, nên tôi thêm một norm cho hành vi 'hut_thuoc_la' với điều kiện tương ứng.",
+  "Điều 9 khoản 3 có ngoại lệ 'trừ trường hợp quy định tại Điều 16'. Tôi đã mã hóa ngoại lệ này bằng atom 'thuoc_truong_hop_tai_tro_dieu_16' (quy tắc 8).",
+  "Các hành vi 'sử dụng', 'hút' của người dưới 18 tuổi trong khoản 4 không được mã hóa thành norm riêng vì thiếu act tương ứng trong bảng thuật ngữ. Nếu cần, phải thêm act mới hoặc để vào not_encoded.",
+  "Điều kiện 'tai_dia_diem_co_quy_dinh_cam' (nguồn: Điều 9 khoản 7) là một khái niệm mở về địa điểm cấm, không được định nghĩa cụ thể trong văn bản này mà sẽ được xác định bởi các điều khác (như Điều 11, 12). Do đó, tôi dùng nó như một atom tình huống bool để biểu diễn điều kiện 'tại địa điểm có quy định cấm'."
+ ],
+ "glossary": "data/glossary/09-2012-QH13.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "9.1.a",
+   "modality": "prohibition",
+   "act": "kinh_doanh_thuoc_la_gia_nhap_lau",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 9 khoản 1",
+   "quote": "Sản xuất, mua bán, nhập khẩu, tàng trữ, vận chuyển thuốc lá giả, sản phẩm được thiết kế có hình thức hoặc kiểu dáng như bao, gói hoặc điếu thuốc lá; mua bán, tàng trữ, vận chuyển nguyên liệu thuốc lá, thuốc lá nhập lậu.",
+   "references": []
+  },
+  {
+   "id": "9.2.a",
+   "modality": "prohibition",
+   "act": "quang_cao_khuyen_mai_tiep_thi_thuoc_la",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 9 khoản 2",
+   "quote": "Quảng cáo, khuyến mại thuốc lá; tiếp thị thuốc lá trực tiếp tới người tiêu dùng dưới mọi hình thức.",
+   "references": []
+  },
+  {
+   "id": "9.3.a",
+   "modality": "prohibition",
+   "act": "tai_tro_cua_to_chuc_kinh_doanh_thuoc_la",
+   "condition": "true",
+   "exceptions": [
+    {
+     "sit": "thuoc_truong_hop_tai_tro_dieu_16"
+    }
+   ],
+   "source": "Điều 9 khoản 3",
+   "quote": "Tài trợ của tổ chức, cá nhân kinh doanh thuốc lá, trừ trường hợp quy định tại Điều 16 của Luật này.",
+   "references": [
+    "Điều 16"
+   ]
+  },
+  {
+   "id": "9.4.a",
+   "modality": "prohibition",
+   "act": "mua_thuoc_la",
+   "condition": {
+    "sit": "chu_the_chua_du_18_tuoi"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 4",
+   "quote": "Người chưa đủ 18 tuổi sử dụng, mua, bán thuốc lá.",
+   "references": []
+  },
+  {
+   "id": "9.4.b",
+   "modality": "prohibition",
+   "act": "ban_thuoc_la",
+   "condition": {
+    "sit": "chu_the_chua_du_18_tuoi"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 4",
+   "quote": "Người chưa đủ 18 tuổi sử dụng, mua, bán thuốc lá.",
+   "references": []
+  },
+  {
+   "id": "9.5.a",
+   "modality": "prohibition",
+   "act": "su_dung_nguoi_chua_du_18_tuoi_mua_ban_thuoc_la",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 9 khoản 5",
+   "quote": "Sử dụng người chưa đủ 18 tuổi mua, bán thuốc lá.",
+   "references": []
+  },
+  {
+   "id": "9.6.a",
+   "modality": "prohibition",
+   "act": "ban_thuoc_la",
+   "condition": {
+    "sit": "nguoi_nhan_chua_du_18_tuoi"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 6",
+   "quote": "Bán, cung cấp thuốc lá cho người chưa đủ 18 tuổi.",
+   "references": []
+  },
+  {
+   "id": "9.6.b",
+   "modality": "prohibition",
+   "act": "cung_cap_thuoc_la",
+   "condition": {
+    "sit": "nguoi_nhan_chua_du_18_tuoi"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 6",
+   "quote": "Bán, cung cấp thuốc lá cho người chưa đủ 18 tuổi.",
+   "references": []
+  },
+  {
+   "id": "9.7.a",
+   "modality": "prohibition",
+   "act": "ban_thuoc_la",
+   "condition": {
+    "sit": "ban_bang_may_tu_dong"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 7",
+   "quote": "Bán thuốc lá bằng máy bán thuốc lá tự động; hút, bán thuốc lá tại địa điểm có quy định cấm.",
+   "references": []
+  },
+  {
+   "id": "9.7.b",
+   "modality": "prohibition",
+   "act": "ban_thuoc_la",
+   "condition": {
+    "sit": "tai_dia_diem_co_quy_dinh_cam"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 7",
+   "quote": "Bán thuốc lá bằng máy bán thuốc lá tự động; hút, bán thuốc lá tại địa điểm có quy định cấm.",
+   "references": []
+  },
+  {
+   "id": "9.7.c",
+   "modality": "prohibition",
+   "act": "hut_thuoc_la",
+   "condition": {
+    "sit": "tai_dia_diem_co_quy_dinh_cam"
+   },
+   "exceptions": [],
+   "source": "Điều 9 khoản 7",
+   "quote": "Bán thuốc lá bằng máy bán thuốc lá tự động; hút, bán thuốc lá tại địa điểm có quy định cấm.",
+   "references": []
+  },
+  {
+   "id": "9.8.a",
+   "modality": "prohibition",
+   "act": "su_dung_hinh_anh_thuoc_la_tren_an_pham_tre_em",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 9 khoản 8",
+   "quote": "Sử dụng hình ảnh thuốc lá trên báo chí, xuất bản phẩm dành riêng cho trẻ em.",
+   "references": []
+  },
+  {
+   "id": "9.9.a",
+   "modality": "prohibition",
+   "act": "van_dong_ep_buoc_nguoi_khac_hut_thuoc_la",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 9 khoản 9",
+   "quote": "Vận động, ép buộc người khác sử dụng thuốc lá.",
+   "references": []
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "doc_id": "13/2022/QH15",
+ "doc_type": "law",
+ "effective": "2023-07-01",
+ "article": 5,
+ "not_encoded": [],
+ "assumptions": [
+  "Tiêu đề Điều 5 «Các hành vi bị nghiêm cấm» xác định tính chất cấm cho tất cả các khoản dưới nó (quy tắc 7).",
+  "Mỗi khoản của Điều 5 là một lệnh cấm độc lập, không có điều kiện phụ thuộc vào nhau nên «condition» luôn là «true».",
+  "Không có ngoại lệ («exceptions») được nêu trong văn bản Điều 5.",
+  "Các hành vi bị cấm trùng khớp hoàn toàn với các mục trong bảng thuật ngữ đã cung cấp, do đó sử dụng trực tiếp các id từ bảng mà không cần đề xuất mới (quy tắc 12).",
+  "Không có khái niệm mở («parameter») nào trong Điều 5; tất cả đều là hành vi cụ thể.",
+  "Các tham chiếu «Điều 3» trong khoản 1 được ghi vào trường «references»."
+ ],
+ "glossary": "data/glossary/13-2022-QH15.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "5.1",
+   "modality": "prohibition",
+   "act": "thuc_hien_hanh_vi_bao_luc_gia_dinh",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 1",
+   "quote": "Hành vi bạo lực gia đình quy định tại Điều 3 của Luật này.",
+   "references": [
+    "Điều 3"
+   ]
+  },
+  {
+   "id": "5.2",
+   "modality": "prohibition",
+   "act": "kich_dong_giup_suc_cuong_ep_bao_luc_gia_dinh",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 2",
+   "quote": "Kích động, xúi giục, lôi kéo, dụ dỗ, giúp sức, cưỡng ép người khác thực hiện hành vi bạo lực gia đình.",
+   "references": []
+  },
+  {
+   "id": "5.3",
+   "modality": "prohibition",
+   "act": "truyen_ba_thong_tin_kich_dong_bao_luc_gia_dinh",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 3",
+   "quote": "Sử dụng, truyền bá thông tin, tài liệu, hình ảnh, âm thanh nhằm kích động bạo lực gia đình.",
+   "references": []
+  },
+  {
+   "id": "5.4",
+   "modality": "prohibition",
+   "act": "tra_thu_nguoi_giup_do_bao_tin",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 4",
+   "quote": "Trả thù, đe dọa trả thù người giúp đỡ người bị bạo lực gia đình, người phát hiện, báo tin, tố giác, ngăn chặn hành vi bạo lực gia đình.",
+   "references": []
+  },
+  {
+   "id": "5.5",
+   "modality": "prohibition",
+   "act": "can_tro_phat_hien_bao_tin_xu_ly_bao_luc",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 5",
+   "quote": "Cản trở việc phát hiện, báo tin, tố giác, ngăn chặn và xử lý hành vi bạo lực gia đình.",
+   "references": []
+  },
+  {
+   "id": "5.6",
+   "modality": "prohibition",
+   "act": "loi_dung_hoat_dong_phong_chong_bao_luc",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 6",
+   "quote": "Lợi dụng hoạt động phòng, chống bạo lực gia đình để thực hiện hành vi trái pháp luật.",
+   "references": []
+  },
+  {
+   "id": "5.7",
+   "modality": "prohibition",
+   "act": "dung_tung_bao_che_khong_xu_ly_bao_luc",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 7",
+   "quote": "Dung túng, bao che, không xử lý, xử lý không đúng quy định của pháp luật đối với hành vi bạo lực gia đình.",
+   "references": []
+  }
+ ]
+}

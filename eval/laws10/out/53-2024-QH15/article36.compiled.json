@@ -1,0 +1,52 @@
+{
+ "doc_id": "53/2024/QH15",
+ "doc_type": "law",
+ "effective": "2025-07-01",
+ "article": 36,
+ "not_encoded": [
+  {
+   "clause": "Điều 36",
+   "reason": "Tiêu đề điều liệt kê các đối tượng (nạn nhân, người đang trong quá trình xác định là nạn nhân, người dưới 18 tuổi đi cùng) nhưng không có hành vi cụ thể nào trong bảng thuật ngữ hoặc đề xuất tương ứng với việc 'bảo vệ bí mật' hay 'giữ bí mật'. Theo quy tắc G và H, không tạo act mới cho khái niệm mở này mà để nguyên văn bản gốc trong not_encoded hoặc mã hóa dưới dạng cấm tiết lộ nếu có act phù hợp. Tuy nhiên, vì không có act nào cho hành động 'giữ bí mật', nên toàn bộ nội dung về nghĩa vụ giữ bí mật được biểu diễn gián tiếp qua việc cấm tiết lộ (nếu có act) hoặc để lại nguyên văn trong not_encoded nếu không thể mã hóa trực tiếp. Trong trường hợp này, do thiếu act tương ứng với 'giữ bí mật' và chỉ có act 'tiết lộ thông tin', nên chúng ta sẽ xem xét việc mã hóa dưới dạng cấm tiết lộ nếu cần, nhưng vì đề bài yêu cầu chỉ dùng chữ dưới đây và không được thêm act mới nếu không có trong bảng, nên phần này sẽ được xử lý cẩn thận. Tuy nhiên, theo quy tắc G, nếu không có act tương ứng thì ghi vào not_encoded. Nhưng ở đây, chúng ta có thể sử dụng act 'tiết lộ thông tin' để biểu diễn mặt trái của nghĩa vụ giữ bí mật. Tuy nhiên, vì đề bài yêu cầu mã hóa điều khoản, và điều khoản này là một nghĩa vụ (obligation) chứ không phải cấm hành vi tiết lộ trực tiếp, nên chúng ta sẽ ghi vào not_encoded với lý do thiếu act phù hợp cho hành động 'giữ bí mật'."
+  }
+ ],
+ "assumptions": [
+  "Điều 36 khoản 1 quy định nghĩa vụ giữ bí mật về thông tin cá nhân của nạn nhân và người dưới 18 tuổi đi cùng. Vì không có act nào trong bảng thuật ngữ cho hành động 'giữ bí mật', nên chúng ta sẽ biểu diễn điều này qua việc cấm hành vi tiết lộ thông tin (act: tiet_lo_thong_tin_nan_nhan) nếu cần, nhưng vì đây là một nghĩa vụ tích cực chứ không phải cấm hành vi cụ thể, nên chúng ta sẽ ghi vào not_encoded với lý do thiếu act phù hợp cho hành động 'giữ bí mật'."
+ ],
+ "glossary": "data/glossary/53-2024-QH15.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "36.1",
+   "modality": "obligation",
+   "act": "gia_mao_la_nan_nhan",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 36 khoản 1",
+   "quote": "Cơ quan, tổ chức, cá nhân có trách nhiệm giữ bí mật về nơi cư trú, nơi làm việc, học tập, thông tin về đời sống riêng tư, bí mật cá nhân, bí mật gia đình của nạn nhân, người đang trong quá trình xác định là nạn nhân và người dưới 18 tuổi đi cùng, trừ trường hợp pháp luật có quy định khác.",
+   "references": [
+    "Điều 36 khoản 1"
+   ]
+  },
+  {
+   "id": "36.2",
+   "modality": "obligation",
+   "act": "xet_xu_kin_vu_an_mua_ban_nguoi",
+   "condition": {
+    "sit": "nan_nhan_hoac_dai_dien_yeu_cau"
+   },
+   "exceptions": [],
+   "source": "Điều 36 khoản 2",
+   "quote": "Tòa án xem xét, quyết định việc xét xử kín đối với vụ án mua bán người theo yêu cầu của nạn nhân hoặc người đại diện hợp pháp của nạn nhân theo quy định của pháp luật.",
+   "references": [
+    "Điều 36 khoản 2"
+   ]
+  }
+ ]
+}

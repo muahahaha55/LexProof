@@ -1,0 +1,202 @@
+{
+ "doc_id": "73/2021/QH14",
+ "doc_type": "law",
+ "effective": "2022-01-01",
+ "article": 5,
+ "not_encoded": [
+  {
+   "clause": "Điều 5 khoản 12",
+   "reason": "Khoản này quy định hành vi bị nghiêm cấm khác do luật định liên quan đến ma túy. Đây là điều khoản mở, không liệt kê cụ thể các hành vi nên không thể mã hóa thành một norm cố định mà phải để người duyệt đối chiếu với các văn bản pháp luật khác."
+  }
+ ],
+ "assumptions": [
+  "Tiêu đề Điều 5 «Các hành vi bị nghiêm cấm» xác định tính chất của toàn bộ điều là lệnh cấm (prohibition).",
+  "Điều 5 khoản 4 và khoản 5 sử dụng cụm từ «trái quy định của pháp luật». Theo quy tắc, điều kiện cho các hành vi này được biểu diễn bằng atom «trai_quy_dinh_phap_luat».",
+  "Điều 5 khoản 6 cấm sản xuất, tàng trữ... phương tiện, dụng cụ dùng vào việc sản xuất hoặc sử dụng trái phép chất ma túy. Act được chọn là «kinh_doanh_dung_cu_san_xuat_su_dung_ma_tuy» để bao phủ các hành vi kinh doanh/dụng cụ này.",
+  "Điều 5 khoản 7 cấm chống lại hoặc cản trở nhiều hoạt động (xét nghiệm, quản lý...). Act được chọn là «can_tro_xet_nghiem_quan_ly_cai_nghien» để bao phủ tổng thể các hành vi bị cấm trong khoản này.",
+  "Điều 5 khoản 12 không được mã hóa thành norm cụ thể vì nó chỉ dẫn chiếu đến các quy định khác, phù hợp với nguyên tắc không đoán nội dung."
+ ],
+ "glossary": "data/glossary/73-2021-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "5.1.1",
+   "modality": "prohibition",
+   "act": "trong_cay_co_chat_ma_tuy",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 1",
+   "quote": "Trồng cây có chứa chất ma túy, hướng dẫn trồng cây có chứa chất ma túy.",
+   "references": []
+  },
+  {
+   "id": "5.1.2",
+   "modality": "prohibition",
+   "act": "huong_dan_trong_cay_co_chat_ma_tuy",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 1",
+   "quote": "Trồng cây có chứa chất ma túy, hướng dẫn trồng cây có chứa chất ma túy.",
+   "references": []
+  },
+  {
+   "id": "5.2",
+   "modality": "prohibition",
+   "act": "hoat_dong_voi_chat_ma_tuy_tien_chat",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 2",
+   "quote": "Nghiên cứu, giám định, kiểm nghiệm, kiểm định, sản xuất, tàng trữ, vận chuyển, bảo quản, tồn trữ, mua bán, phân phối, xử lý, trao đổi, xuất khẩu, nhập khẩu, tạm nhập, tái xuất, tạm xuất, tái nhập, quá cảnh trái phép chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất, nguyên liệu làm thuốc là dược chất gây nghiện, dược chất hướng thần, tiền chất dùng làm thuốc, thuốc thú y có chứa chất ma túy, tiền chất.",
+   "references": []
+  },
+  {
+   "id": "5.3",
+   "modality": "prohibition",
+   "act": "chiem_doat_chat_ma_tuy_tien_chat",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 3",
+   "quote": "Chiếm đoạt chất ma túy, tiền chất, thuốc gây nghiện, thuốc hướng thần, thuốc tiền chất, nguyên liệu làm thuốc là dược chất gây nghiện, dược chất hướng thần, tiền chất dùng làm thuốc, thuốc thú y có chứa chất ma túy, tiền chất.",
+   "references": []
+  },
+  {
+   "id": "5.4.1",
+   "modality": "prohibition",
+   "act": "quan_ly_cap_phat_chat_ma_tuy_tien_chat",
+   "condition": {
+    "sit": "trai_quy_dinh_phap_luat"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 4",
+   "quote": "Giao nhận, quản lý, kiểm soát, lưu giữ, cấp phát, bảo quản chất ma túy, tiền chất trái quy định của pháp luật; cho phép người sử dụng chất ma túy, thuốc gây nghiện hoặc thuốc hướng thần trái quy định của pháp luật.",
+   "references": []
+  },
+  {
+   "id": "5.4.2",
+   "modality": "prohibition",
+   "act": "cho_phep_nguoi_khac_su_dung_thuoc_gay_nghien",
+   "condition": {
+    "sit": "trai_quy_dinh_phap_luat"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 4",
+   "quote": "Giao nhận, quản lý, kiểm soát, lưu giữ, cấp phát, bảo quản chất ma túy, tiền chất trái quy định của pháp luật; cho phép người sử dụng chất ma túy, thuốc gây nghiện hoặc thuốc hướng thần trái quy định của pháp luật.",
+   "references": []
+  },
+  {
+   "id": "5.5.1",
+   "modality": "prohibition",
+   "act": "su_dung_chat_ma_tuy",
+   "condition": {
+    "sit": "trai_quy_dinh_phap_luat"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 5",
+   "quote": "Sử dụng, tổ chức sử dụng trái phép chất ma túy; cưỡng bức, lôi kéo người khác sử dụng trái phép chất ma túy; chứa chấp, hỗ trợ việc sử dụng trái phép chất ma túy.",
+   "references": []
+  },
+  {
+   "id": "5.5.2",
+   "modality": "prohibition",
+   "act": "to_chuc_su_dung_chat_ma_tuy",
+   "condition": {
+    "sit": "trai_quy_dinh_phap_luat"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 5",
+   "quote": "Sử dụng, tổ chức sử dụng trái phép chất ma túy; cưỡng bức, lôi kéo người khác sử dụng trái phép chất ma túy; chứa chấp, hỗ trợ việc sử dụng trái phép chất ma túy.",
+   "references": []
+  },
+  {
+   "id": "5.5.3",
+   "modality": "prohibition",
+   "act": "cuong_buc_loi_keo_nguoi_khac_su_dung_ma_tuy",
+   "condition": {
+    "sit": "trai_quy_dinh_phap_luat"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 5",
+   "quote": "Sử dụng, tổ chức sử dụng trái phép chất ma túy; cưỡng bức, lôi kéo người khác sử dụng trái phép chất ma túy; chứa chấp, hỗ trợ việc sử dụng trái phép chất ma túy.",
+   "references": []
+  },
+  {
+   "id": "5.5.4",
+   "modality": "prohibition",
+   "act": "chua_chap_ho_tro_su_dung_ma_tuy",
+   "condition": {
+    "sit": "trai_quy_dinh_phap_luat"
+   },
+   "exceptions": [],
+   "source": "Điều 5 khoản 5",
+   "quote": "Sử dụng, tổ chức sử dụng trái phép chất ma túy; cưỡng bức, lôi kéo người khác sử dụng trái phép chất ma túy; chứa chấp, hỗ trợ việc sử dụng trái phép chất ma túy.",
+   "references": []
+  },
+  {
+   "id": "5.6",
+   "modality": "prohibition",
+   "act": "kinh_doanh_dung_cu_san_xuat_su_dung_ma_tuy",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 6",
+   "quote": "Sản xuất, tàng trữ, vận chuyển, mua bán phương tiện, dụng cụ dùng vào việc sản xuất hoặc sử dụng trái phép chất ma túy.",
+   "references": []
+  },
+  {
+   "id": "5.7",
+   "modality": "prohibition",
+   "act": "can_tro_xet_nghiem_quan_ly_cai_nghien",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 7",
+   "quote": "Chống lại hoặc cản trở việc xét nghiệm chất ma túy trong cơ thể, xác định tình trạng nghiện ma túy, quản lý người sử dụng trái phép chất ma túy, cai nghiện ma túy, quản lý sau cai nghiện ma túy.",
+   "references": []
+  },
+  {
+   "id": "5.8",
+   "modality": "prohibition",
+   "act": "tra_thu_can_tro_nguoi_phong_chong_ma_tuy",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 8",
+   "quote": "Trả thù hoặc cản trở người thực thi nhiệm vụ phòng, chống ma túy, người tham gia phòng, chống ma túy.",
+   "references": []
+  },
+  {
+   "id": "5.9",
+   "modality": "prohibition",
+   "act": "loi_dung_chuc_vu_vi_pham_phap_luat_ma_tuy",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 9",
+   "quote": "Lợi dụng chức vụ, quyền hạn, nghề nghiệp để vi phạm pháp luật về phòng, chống ma túy.",
+   "references": []
+  },
+  {
+   "id": "5.10",
+   "modality": "prohibition",
+   "act": "huong_dan_quang_cao_tiep_thi_ma_tuy",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 10",
+   "quote": "Hướng dẫn sản xuất, hướng dẫn sử dụng trái phép chất ma túy; quảng cáo, tiếp thị chất ma túy.",
+   "references": []
+  },
+  {
+   "id": "5.11",
+   "modality": "prohibition",
+   "act": "ky_thi_nguoi_su_dung_cai_nghien_ma_tuy",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 5 khoản 11",
+   "quote": "Kỳ thị người sử dụng trái phép chất ma túy, người cai nghiện ma túy, người sau cai nghiện ma túy.",
+   "references": []
+  }
+ ]
+}

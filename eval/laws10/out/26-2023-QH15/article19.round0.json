@@ -1,0 +1,66 @@
+{
+  "doc_id": "26/2023/QH15",
+  "doc_type": "law",
+  "effective": "2024-07-01",
+  "article": 19,
+  "norms_by_clause": {
+    "Điều 19 khoản 1": [
+      {
+        "id": "19.1",
+        "modality": "permission",
+        "act": "lam_thu_tuc_cap_the_can_cuoc",
+        "condition": {"and": [{"sit": "la_cong_dan_viet_nam"}, {"not": {"sit": "do_tuoi", "value": "dưới 14 tuổi"}}]},
+        "exceptions": [],
+        "source": "Điều 19 khoản 1",
+        "quote": "Người được cấp thẻ căn cước là công dân Việt Nam.",
+        "references": []
+      }
+    ],
+    "Điều 19 khoản 2": [
+      {
+        "id": "19.2",
+        "modality": "obligation",
+        "act": "lam_thu_tuc_cap_the_can_cuoc",
+        "condition": {"sit": "do_tuoi", "value": "từ đủ 14 tuổi trở lên"},
+        "exceptions": [],
+        "source": "Điều 19 khoản 2",
+        "quote": "Công dân Việt Nam từ đủ 14 tuổi trở lên phải thực hiện thủ tục cấp thẻ căn cước.",
+        "references": []
+      }
+    ],
+    "Điều 19 khoản 3": [
+      {
+        "id": "19.3",
+        "modality": "permission",
+        "act": "lam_thu_tuc_cap_the_can_cuoc",
+        "condition": {"and": [{"sit": "do_tuoi", "value": "dưới 14 tuổi"}, {"param": "co_quan_giu_the_xem_xet_cho_phep"}]},
+        "exceptions": [],
+        "source": "Điều 19 khoản 3",
+        "quote": "Công dân Việt Nam dưới 14 tuổi được cấp thẻ căn cước theo nhu cầu.",
+        "references": []
+      }
+    ]
+  },
+  "not_encoded": [
+    {
+      "clause": "Điều 19",
+      "reason": "Tiêu đề điều chỉ định phạm vi (ai được cấp), không chứa mệnh lệnh cụ thể; các mệnh lệnh nằm ở các khoản. Không có quy tắc nào cho phép mã hóa tiêu đề làm một norm riêng biệt nếu nó không chứa hành động hay điều kiện."
+    }
+  ],
+  "assumptions": [
+    "Điều 19 khoản 1: Quy định ai 'được' cấp (công dân VN). Vì đây là điều kiện tiên quyết để thực hiện hành vi 'làm thủ tục', nên mã hóa dưới dạng 'permission' với act là 'lam_thu_tuc_cap_the_can_cuoc'.",
+    "Điều 19 khoản 2: Sử dụng từ 'phải' -> 'obligation'. Điều kiện là độ tuổi >= 14.",
+    "Điều 19 khoản 3: Sử dụng từ 'được' nhưng có điều kiện 'theo nhu cầu'. Trong bảng thuật ngữ, khái niệm 'nhu cầu' không có id riêng biệt. Tuy nhiên, dựa trên quy tắc 6 và 12, tôi sẽ sử dụng tham số mở 'co_quan_giu_the_xem_xet_cho_phep' (cơ quan xem xét cho phép) để đại diện cho việc 'theo nhu cầu' được phê duyệt, vì đây là khái niệm duy nhất trong bảng liên quan đến sự cho phép có điều kiện. Nếu không dùng tham số này, khoản này sẽ bị bỏ qua hoặc phải tạo atom mới vi phạm quy tắc 12.",
+    "Quyết định về 'co_quan_giu_the_xem_xet_cho_phep' cho khoản 3: Từ ngữ 'theo nhu cầu' trong luật thường hàm ý một cơ quan có thẩm quyền (thường là cơ quan quản lý căn cước) phải xem xét và phê duyệt. Vì bảng thuật ngữ chỉ có tham số liên quan đến việc 'xem xét cho phép' ở Điều 29, tôi áp dụng nó vào đây để đảm bảo tính nhất quán với dữ liệu có sẵn, thay vì tạo atom mới.",
+    "Không sử dụng các act khác như 'cap_thu_hoi_the_can_cuoc' hay 'giu_the_can_cuoc' vì chúng không xuất hiện trong Điều 19."
+  ],
+  "glossary": "data/glossary/26-2023-QH15.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

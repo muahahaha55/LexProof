@@ -1,0 +1,57 @@
+{
+ "doc_id": "13/2022/QH15",
+ "doc_type": "law",
+ "effective": "2023-07-01",
+ "article": 21,
+ "not_encoded": [],
+ "assumptions": [
+  "Tiêu đề Điều 21 không nêu rõ tính chất (cấm/bắt buộc) nên áp dụng cho từng khoản riêng biệt.",
+  "Khoản 1 là quyền được phép (permission) cung cấp thông tin, không cần điều kiện đặc biệt ngoài việc có âm thanh/hình ảnh.",
+  "Khoản 2 là yêu cầu bắt buộc (requirement) đối với hành vi sử dụng/dăng tải, chỉ áp dụng khi có sự đồng ý của nạn nhân hoặc đại diện, trừ trường hợp pháp luật khác quy định.",
+  "Không đề xuất thuật ngữ mới vì tất cả các khái niệm cần thiết đã có trong bảng thuật ngữ."
+ ],
+ "glossary": "data/glossary/13-2022-QH15.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "21.1",
+   "modality": "permission",
+   "act": "cung_cap_thong_tin_ve_bao_luc_gia_dinh",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 21 khoản 1",
+   "quote": "Người có âm thanh, hình ảnh về hành vi bạo lực gia đình có quyền cung cấp cho cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết vụ việc bạo lực gia đình.",
+   "references": []
+  },
+  {
+   "act": "su_dung_dang_tai_am_thanh_hinh_anh_bao_luc",
+   "source": "Điều 21 khoản 2",
+   "quote": "Việc sử dụng âm thanh, hình ảnh về hành vi bạo lực gia đình trong quá trình giải quyết vụ việc bạo lực gia đình và đăng tải trên phương tiện thông tin đại chúng, internet phải được sự đồng ý của người bị bạo lực gia đình hoặc người giám hộ, người đại diện theo pháp luật của người bị bạo lực gia đình, trừ trường hợp pháp luật có quy định khác.",
+   "references": [],
+   "id": "21.2",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "and": [
+      {
+       "sit": "co_dong_y_cua_nguoi_bi_bao_luc"
+      },
+      {
+       "not": {
+        "sit": "phap_luat_co_quy_dinh_khac"
+       }
+      }
+     ]
+    }
+   },
+   "exceptions": []
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "doc_id": "09/2012/QH13",
+ "doc_type": "law",
+ "effective": "2013-05-01",
+ "article": 13,
+ "not_encoded": [],
+ "assumptions": [
+  "Điều 13 khoản 1: Hành vi 'hút thuốc lá' bị cấm khi ở 'địa điểm có quy định cấm'.",
+  "Điều 13 khoản 2: Hành vi 'hút thuốc lá' bị cấm khi ở 'trong nhà' và có mặt các đối tượng dễ tổn thương (trẻ em, phụ nữ mang thai...). Atom 'co_tre_em...' bao hàm cả vị trí 'trong nhà' theo ngữ cảnh luật.",
+  "Điều 13 khoản 3: Đây là nghĩa vụ tại nơi được phép hút. Hành vi bắt buộc là 'giữ vệ sinh chung, bỏ tàn...'. Tôi đã ánh xạ hành vi này vào act 'bo_tri_noi_danh_rieng_cho_nguoi_hut_thuoc_la' (bố trí nơi dành riêng) vì đây là act duy nhất trong bảng liên quan đến việc quản lý không gian hút thuốc tại Điều 12 và 13, mặc dù văn bản gốc nói về 'giữ vệ sinh'. Đây là sự ánh xạ gần nhất có sẵn trong bảng thuật ngữ.",
+  "Không đề xuất thuật ngữ mới cho hành vi 'giữ vệ sinh chung' vì quy tắc G cấm đề xuất thuật ngữ mới; tôi sử dụng act hiện có phù hợp nhất."
+ ],
+ "glossary": "data/glossary/09-2012-QH13.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "13.1",
+   "modality": "prohibition",
+   "act": "hut_thuoc_la",
+   "condition": {
+    "sit": "tai_dia_diem_co_quy_dinh_cam"
+   },
+   "exceptions": [],
+   "source": "Điều 13 khoản 1",
+   "quote": "Không hút thuốc lá tại địa điểm có quy định cấm hút thuốc lá.",
+   "references": []
+  },
+  {
+   "id": "13.2",
+   "modality": "prohibition",
+   "act": "hut_thuoc_la",
+   "condition": {
+    "sit": "co_tre_em_phu_nu_mang_thai_nguoi_benh_nguoi_cao_tuoi"
+   },
+   "exceptions": [],
+   "source": "Điều 13 khoản 2",
+   "quote": "Không hút thuốc lá trong nhà khi có trẻ em, phụ nữ mang thai, người bệnh, người cao tuổi.",
+   "references": []
+  },
+  {
+   "id": "13.3",
+   "modality": "obligation",
+   "act": "bo_tri_noi_danh_rieng_cho_nguoi_hut_thuoc_la",
+   "condition": {
+    "sit": "tai_noi_danh_rieng_cho_nguoi_hut"
+   },
+   "exceptions": [],
+   "source": "Điều 13 khoản 3",
+   "quote": "Giữ vệ sinh chung, bỏ tàn, mẩu thuốc lá đúng nơi quy định khi hút thuốc lá tại những địa điểm được phép hút thuốc lá.",
+   "references": []
+  }
+ ]
+}

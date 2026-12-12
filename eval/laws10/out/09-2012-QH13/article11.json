@@ -1,0 +1,112 @@
+{
+  "doc_id": "09/2012/QH13",
+  "doc_type": "law",
+  "effective": "2013-05-01",
+  "article": 11,
+  "norms_by_clause": {
+    "Điều 11 khoản 1": [
+      {
+        "id": "11.1.a",
+        "modality": "prohibition",
+        "act": "hut_thuoc_la",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 11 khoản 1 điểm a",
+        "quote": "Cơ sở y tế;",
+        "references": []
+      },
+      {
+        "id": "11.1.b",
+        "modality": "prohibition",
+        "act": "hut_thuoc_la",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 11 khoản 1 điểm b",
+        "quote": "Cơ sở giáo dục, trừ các cơ sở quy định tại điểm b khoản 2 Điều này;",
+        "references": ["Điều 11 khoản 2"]
+      },
+      {
+        "id": "11.1.c",
+        "modality": "prohibition",
+        "act": "hut_thuoc_la",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 11 khoản 1 điểm c",
+        "quote": "Cơ sở chăm sóc, nuôi dưỡng, vui chơi, giải trí dành riêng cho trẻ em;",
+        "references": []
+      },
+      {
+        "id": "11.1.d",
+        "modality": "prohibition",
+        "act": "hut_thuoc_la",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 11 khoản 1 điểm d",
+        "quote": "Cơ sở hoặc khu vực có nguy cơ cháy, nổ cao.",
+        "references": []
+      }
+    ],
+    "Điều 11 khoản 2": [
+      {
+        "id": "11.2.a",
+        "modality": "prohibition",
+        "act": "hut_thuoc_la",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 11 khoản 2 điểm a",
+        "quote": "Nơi làm việc;",
+        "references": []
+      },
+      {
+        "id": "11.2.b",
+        "modality": "prohibition",
+        "act": "hut_thuoc_la",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 11 khoản 2 điểm b",
+        "quote": "Trường cao đẳng, đại học, học viện;",
+        "references": []
+      },
+      {
+        "id": "11.2.c",
+        "modality": "prohibition",
+        "act": "hut_thuoc_la",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 11 khoản 2 điểm c",
+        "quote": "Địa điểm công cộng, trừ các trường hợp quy định tại khoản 1 Điều này và khoản 1 Điều 12 của Luật này.",
+        "references": ["Điều 11 khoản 1", "Điều 12"]
+      }
+    ],
+    "Điều 11 khoản 3": [
+      {
+        "id": "11.3",
+        "modality": "prohibition",
+        "act": "hut_thuoc_la",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 11 khoản 3",
+        "quote": "Phương tiện giao thông công cộng bị cấm hút thuốc lá hoàn toàn bao gồm ôtô, tàu bay, tàu điện.",
+        "references": []
+      }
+    ]
+  },
+  "not_encoded": [],
+  "assumptions": [
+    "Tiêu đề Điều 11 «Địa điểm cấm hút thuốc lá hoàn toàn» xác định tính chất của tất cả các khoản dưới nó là lệnh cấm (prohibition) đối với hành vi hút thuốc lá.",
+    "Điều kiện cho mỗi lệnh cấm là 'true' vì luật không nêu điều kiện tiên quyết nào khác ngoài việc địa điểm thuộc danh sách.",
+    "Khoản 1 và Khoản 2 liệt kê các loại địa điểm cụ thể. Việc mã hóa từng điểm (a, b, c...) thành các mục riêng biệt phản ánh cấu trúc của danh sách cấm.",
+    "Trong Khoản 2 điểm c, cụm «trừ các trường hợp quy định tại khoản 1 Điều này» được xử lý trong trường «exceptions» bằng cách tham chiếu đến source của Khoản 1. Tương tự cho tham chiếu đến Điều 12.",
+    "Khoản 3 áp dụng cho phương tiện giao thông công cộng (ôtô, tàu bay, tàu điện).",
+    "Không đề xuất thuật ngữ mới vì tất cả các hành vi và khái niệm cần thiết đã có trong bảng thuật ngữ được cung cấp."
+  ],
+  "glossary": "data/glossary/09-2012-QH13.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}
