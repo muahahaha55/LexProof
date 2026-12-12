@@ -1,0 +1,140 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 12,
+  "norms_by_clause": {
+    "Điều 12 khoản 1": [
+      {
+        "id": "12.1",
+        "modality": "requirement",
+        "act": "quang_cao_ruou_bia",
+        "context": "true",
+        "requirement": {"and": [{"sit": "quang_cao_trong_chuong_trinh_hoat_dong_van_hoa_san_khau_dien_anh_the_thao"}, {"sit": "quang_cao_tren_phuong_tien_quang_cao_ngoai_troi"}]},
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 12 khoản 1",
+        "quote": "Tổ chức, cá nhân thực hiện quảng cáo rượu, bia phải tuân thủ các quy định của Luật này và quy định khác của pháp luật về quảng cáo.",
+        "references": ["Điều 5 khoản 7"]
+      }
+    ],
+    "Điều 12 khoản 2": [
+      {
+        "id": "12.2.a",
+        "modality": "prohibition",
+        "act": "quang_cao_ruou_bia",
+        "condition": {"sit": "noi_dung_khuyen_khich_uong_ruou_bia"},
+        "exceptions": [],
+        "source": "Điều 12 khoản 2 điểm a",
+        "quote": "Có thông tin, hình ảnh nhằm khuyến khích uống rượu, bia; thông tin rượu, bia có tác dụng tạo sự trưởng thành, thành đạt, thân thiện, hấp dẫn về giới tính; hướng đến trẻ em, học sinh, sinh viên, thanh niên, phụ nữ mang thai;",
+        "references": []
+      },
+      {
+        "id": "12.2.b",
+        "modality": "prohibition",
+        "act": "quang_cao_ruou_bia",
+        "condition": {"sit": "noi_dung_ruou_bia_tao_truong_thanh_thanh_dat_than_thien_hap_dan_gioi_tinh"},
+        "exceptions": [],
+        "source": "Điều 12 khoản 2 điểm a",
+        "quote": "Có thông tin, hình ảnh nhằm khuyến khích uống rượu, bia; thông tin rượu, bia có tác dụng tạo sự trưởng thành, thành đạt, thân thiện, hấp dẫn về giới tính; hướng đến trẻ em, học sinh, sinh viên, thanh niên, phụ nữ mang thai;",
+        "references": []
+      },
+      {
+        "id": "12.2.c",
+        "modality": "prohibition",
+        "act": "quang_cao_ruou_bia",
+        "condition": {"sit": "su_dung_nguoi_chua_du_18_hoac_hinh_anh_trong_quang_cao"},
+        "exceptions": [],
+        "source": "Điều 12 khoản 2 điểm b",
+        "quote": "Sử dụng vật dụng, hình ảnh, biểu tượng, âm nhạc, nhân vật trong phim, nhãn hiệu sản phẩm dành cho trẻ em, học sinh, sinh viên; sử dụng người chưa đủ 18 tuổi hoặc hình ảnh của người chưa đủ 18 tuổi trong quảng cáo rượu, bia.",
+        "references": []
+      }
+    ],
+    "Điều 12 khoản 3": [
+      {
+        "id": "12.3.a",
+        "modality": "prohibition",
+        "act": "quang_cao_ruou_bia",
+        "condition": {"sit": "su_dung_nguoi_chua_du_18_hoac_hinh_anh_trong_quang_cao"},
+        "exceptions": [],
+        "source": "Điều 12 khoản 3 điểm a",
+        "quote": "Sự kiện, phương tiện quảng cáo, sản phẩm dành cho người chưa đủ 18 tuổi, học sinh, sinh viên, thanh niên, phụ nữ mang thai;",
+        "references": []
+      },
+      {
+        "id": "12.3.b",
+        "modality": "prohibition",
+        "act": "quang_cao_ruou_bia",
+        "condition": {"sit": "phuong_tien_quang_cao_la_phuong_tien_giao_thong"},
+        "exceptions": [],
+        "source": "Điều 12 khoản 3 điểm b",
+        "quote": "Phương tiện giao thông;",
+        "references": []
+      },
+      {
+        "id": "12.3.c.i",
+        "modality": "prohibition",
+        "act": "quang_cao_ruou_bia",
+        "condition": {"and": [{"sit": "phuong_tien_quang_cao_la_bao_noi_bao_hinh"}, {"or": [{"sit": "trong_khung_gio_18_den_21_gio"}, {"sit": "quang_cao_co_san_trong_chuong_trinh_the_thao_ban_quyen_tiep_song_truc_tiep_nuoc_ngoai"}]}]},
+        "exceptions": [],
+        "source": "Điều 12 khoản 3 điểm c",
+        "quote": "Báo nói, báo hình ngay trước, trong và ngay sau chương trình dành cho trẻ em; trong thời gian từ 18 giờ đến 21 giờ hằng ngày, trừ trường hợp quảng cáo có sẵn trong các chương trình thể thao mua bản quyền tiếp sóng trực tiếp từ nước ngoài và trường hợp khác theo quy định của Chính phủ;",
+        "references": []
+      },
+      {
+        "id": "12.3.d",
+        "modality": "prohibition",
+        "act": "quang_cao_ruou_bia",
+        "condition": {"sit": "phuong_tien_quang_cao_ngoai_troi"},
+        "exceptions": [],
+        "source": "Điều 12 khoản 3 điểm d",
+        "quote": "Phương tiện quảng cáo ngoài trời vi phạm quy định về kích thước, khoảng cách đặt phương tiện quảng cáo tính từ khuôn viên của cơ sở giáo dục, cơ sở, khu vực chăm sóc, nuôi dưỡng, vui chơi, giải trí dành cho người chưa đủ 18 tuổi.",
+        "references": []
+      }
+    ],
+    "Điều 12 khoản 4": [
+      {
+        "id": "12.4",
+        "modality": "obligation",
+        "act": "quang_cao_ruou_bia",
+        "condition": {"sit": "quang_cao_co_canh_bao_tac_hai_ruou_bia"},
+        "exceptions": [],
+        "source": "Điều 12 khoản 4",
+        "quote": "Quảng cáo phải có cảnh báo để phòng, chống tác hại của rượu, bia.",
+        "references": []
+      }
+    ],
+    "Điều 12 khoản 5": [
+      {
+        "id": "12.5",
+        "modality": "requirement",
+        "act": "quang_cao_ruou_bia",
+        "context": {"sit": "quang_cao_tren_moi_truong_dien_tu"},
+        "requirement": {"and": [{"sit": "co_he_thong_chan_loc_kiem_soat_tuoi_truy_cap"}, {"sit": "quang_cao_co_canh_bao_tac_hai_ruou_bia"}]},
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 12 khoản 5",
+        "quote": "Quảng cáo trên báo điện tử, trang thông tin điện tử, phương tiện điện tử, thiết bị đầu cuối và thiết bị viễn thông khác phải có hệ thống công nghệ chặn lọc, phần mềm kiểm soát tuổi của người truy cập để ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin về rượu, bia.",
+        "references": []
+      }
+    ]
+  },
+  "not_encoded": [
+    {
+      "clause": "Điều 12 khoản 6",
+      "reason": "Khoản này quy định Chính phủ ban hành văn bản chi tiết cho các điểm d khoản 3, khoản 4 và khoản 5. Đây là điều kiện tiên quyết để áp dụng các điều cấm ở trên (đặc biệt là việc xác định kích thước/khoảng cách cụ thể). Do không có act tương ứng trong bảng thuật ngữ cho 'quy định của Chính phủ' và đây là văn bản quy phạm pháp luật cấp dưới, khoản này được ghi vào not_encoded để người duyệt đối chiếu với văn bản chi tiết sau này."
+    }
+  ],
+  "assumptions": [
+    "Điều 12 khoản 1: Quy định chung về tuân thủ. Vì không có act cụ thể cho 'tuân thủ quy định khác', và các điều cấm ở dưới (khoản 2, 3) là nội dung của 'quy định của Luật này', nên khoản 1 được mã hóa như một yêu cầu (requirement) áp dụng cho hành vi quảng cáo, với ngữ cảnh là luôn đúng. Tuy nhiên, việc trích dẫn 'quy định khác' không có act tương ứng trong bảng, nên chỉ mã hóa phần tuân thủ luật này.",
+    "Điều 12 khoản 2: Các điểm a và b đều liệt kê các nội dung cấm. Điểm a bao gồm nhiều loại nội dung (khuyến khích uống, tác dụng trưởng thành..., hướng đến trẻ em...). Để mã hóa chính xác từng trường hợp vi phạm cụ thể, tôi đã tách ra thành các điều kiện riêng biệt dựa trên các atom có sẵn trong bảng thuật ngữ (noi_dung_khuyen_khich_uong_ruou_bia, noi_dung_ruou_bia_tao_truong_thanh..., su_dung_nguoi_chua_du_18...).",
+    "Điều 12 khoản 3: Các điểm a, b, c, d đều là các trường hợp cấm quảng cáo. Điểm c có cấu trúc phức tạp (báo nói/hình + giờ cụ thể + ngoại lệ). Tôi đã mã hóa điều kiện cấm là sự kết hợp của 'phương tiện' và 'thời điểm', với các ngoại lệ được xử lý trong logic điều kiện (trừ khi...).",
+    "Điều 12 khoản 4: Quy định bắt buộc phải có cảnh báo. Đây là một nghĩa vụ (obligation) đối với hành vi quảng cáo.",
+    "Điều 12 khoản 5: Quy định về môi trường điện tử. Đây là yêu cầu (requirement) bổ sung cho hành vi quảng cáo trên môi trường điện tử, bao gồm cả hệ thống chặn lọc và cảnh báo.",
+    "Điều 12 khoản 6: Không mã hóa thành norm vì đây là điều kiện tiên quyết để áp dụng các điều cấm ở điểm d khoản 3 và khoản 4, 5. Việc xác định 'vi phạm quy định về kích thước, khoảng cách' phụ thuộc vào văn bản chi tiết của Chính phủ mà không có trong dữ liệu hiện tại.",
+    "Các atom được sử dụng: quang_cao_ruou_bia (hành vi), noi_dung_khuyen_khich_uong_ruou_bia, noi_dung_ruou_bia_tao_truong_thanh_thanh_dat_than_thien_hap_dan_gioi_tinh, su_dung_nguoi_chua_du_18_hoac_hinh_anh_trong_quang_cao, phuong_tien_quang_cao_la_phuong_tien_giao_thong, phuong_tien_quang_cao_la_bao_noi_bao_hinh, trong_khung_gio_18_den_21_gio, quang_cao_co_san_trong_chuong_trinh_the_thao_ban_quyen_tiep_song_truc_tiep_nuoc_ngoai, phuong_tien_quang_cao_ngoai_troi, quang_cao_co_canh_bao_tac_hai_ruou_bia, quang_cao_tren_moi_truong_dien_tu, co_he_thong_chan_loc_kiem_soat_tuoi_truy_cap."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {"situation": [], "parameters": []},
+  "glossary_proposals": {"acts": [], "atoms": []}
+}

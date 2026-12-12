@@ -1,0 +1,44 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 17,
+ "not_encoded": [],
+ "assumptions": [
+  "Điều 17 khoản 1: Hành vi 'có bản kê khai gửi Ủy ban nhân dân cấp xã' được mã hóa là nghĩa vụ cung cấp thông tin hoạt động kinh doanh cho cơ quan (act: cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan).",
+  "Điều 17 khoản 2: Hành vi 'hướng dẫn... báo cáo...' của Ủy ban nhân dân cũng được mã hóa là nghĩa vụ cung cấp thông tin cho cơ quan.",
+  "Không có hành vi cấm (prohibition) trực tiếp trong Điều 17, chỉ có các nghĩa vụ kê khai và báo cáo.",
+  "Các cụm từ 'cam kết bảo đảm an toàn thực phẩm' và 'không bán rượu ra thị trường' là nội dung của thông tin được cung cấp, không phải là điều kiện độc lập để tạo hành vi mới."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "17.1",
+   "modality": "obligation",
+   "act": "cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 17 khoản 1",
+   "quote": "Hộ gia đình, cá nhân sản xuất rượu thủ công không nhằm mục đích kinh doanh phải có bản kê khai gửi Ủy ban nhân dân cấp xã về lượng rượu được sản xuất, phạm vi sử dụng, cam kết bảo đảm an toàn thực phẩm và không bán rượu ra thị trường theo mẫu do Bộ trưởng Bộ Công Thương quy định. Việc kê khai không phải nộp phí, lệ phí.",
+   "references": []
+  },
+  {
+   "id": "17.2",
+   "modality": "obligation",
+   "act": "cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 17 khoản 2",
+   "quote": "Ủy ban nhân dân các cấp hướng dẫn việc thực hiện các quy định của pháp luật về an toàn thực phẩm; báo cáo sản lượng và tình hình bảo đảm an toàn thực phẩm đối với sản xuất rượu thủ công không nhằm mục đích kinh doanh trên địa bàn.",
+   "references": []
+  }
+ ]
+}

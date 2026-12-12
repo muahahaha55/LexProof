@@ -1,0 +1,97 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 19,
+  "norms_by_clause": {
+    "Điều 19 khoản 1": [
+      {
+        "id": "19.1",
+        "modality": "prohibition",
+        "act": "ban_ruou_bia",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 19 khoản 1",
+        "quote": "Cơ sở y tế.",
+        "references": []
+      }
+    ],
+    "Điều 19 khoản 2": [
+      {
+        "id": "19.2",
+        "modality": "prohibition",
+        "act": "ban_ruou_bia",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 19 khoản 2",
+        "quote": "Cơ sở giáo dục.",
+        "references": []
+      }
+    ],
+    "Điều 19 khoản 3": [
+      {
+        "id": "19.3",
+        "modality": "prohibition",
+        "act": "ban_ruou_bia",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 19 khoản 3",
+        "quote": "Cơ sở, khu vực chăm sóc, nuôi dưỡng, vui chơi, giải trí dành cho người chưa đủ 18 tuổi.",
+        "references": []
+      }
+    ],
+    "Điều 19 khoản 4": [
+      {
+        "id": "19.4",
+        "modality": "prohibition",
+        "act": "ban_ruou_bia",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 19 khoản 4",
+        "quote": "Cơ sở cai nghiện, cơ sở giáo dục bắt buộc, trường giáo dưỡng, cơ sở giam giữ phạm nhân và cơ sở giam giữ khác.",
+        "references": []
+      }
+    ],
+    "Điều 19 khoản 5": [
+      {
+        "id": "19.5",
+        "modality": "prohibition",
+        "act": "ban_ruou_bia",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 19 khoản 5",
+        "quote": "Cơ sở bảo trợ xã hội.",
+        "references": []
+      }
+    ],
+    "Điều 19 khoản 6": [
+      {
+        "id": "19.6",
+        "modality": "prohibition",
+        "act": "ban_ruou_bia",
+        "condition": {"sit": "dia_diem_noi_lam_viec_co_quan"},
+        "exceptions": [{"sit": "dia_diem_duoc_phep_kinh_doanh"}],
+        "source": "Điều 19 khoản 6",
+        "quote": "Nơi làm việc của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, đơn vị sự nghiệp công lập, trừ địa điểm được phép kinh doanh rượu, bia.",
+        "references": []
+      }
+    ]
+  },
+  "not_encoded": [],
+  "assumptions": [
+    "Tiêu đề Điều 19 «Địa điểm không bán rượu, bia» xác định tính chất cấm của các khoản dưới nó (quy tắc 7).",
+    "«ban_ruou_bia» là hành vi được mã hóa trong bảng thuật ngữ; các khoản này cấm hành vi đó tại các địa điểm cụ thể.",
+    "Điều kiện «true» áp dụng cho tất cả các khoản vì luật không nêu điều kiện bổ sung nào khác ngoài việc xác định địa điểm (quy tắc 2).",
+    "Khoản 6 có ngoại lệ «trừ địa điểm được phép kinh doanh rượu, bia», được mã hóa trong trường exceptions.",
+    "Không có khái niệm mở cần tham số hóa trong Điều 19; tất cả các yếu tố đều là danh mục cố định hoặc điều kiện logic rõ ràng."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

@@ -1,0 +1,176 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 13,
+ "not_encoded": [],
+ "assumptions": [
+  "Tiêu đề Điều 13 xác định phạm vi áp dụng cho rượu (5,5 độ đến dưới 15 độ) và bia (từ 5,5 độ trở lên).",
+  "Điều kiện 'phải tuân thủ quy định tại Điều 12' được mã hóa là một yêu cầu (requirement) đối với hành vi quảng cáo trong ngữ cảnh này.",
+  "Các trường hợp cấm ('không quảng cáo trong trường hợp sau đây') được mã hóa là các điều kiện ngoại lệ (exceptions) hoặc các mệnh đề phủ định trong requirement, tùy vào cách biểu diễn logic của hệ thống kiểm tra. Ở đây, tôi sử dụng mô hình 'requirement' với 'also_permits: false' và các điều kiện phủ định để thể hiện sự cấm đoán.",
+  "Khoản 1 và Khoản 2 liệt kê các trường hợp cụ thể bị cấm. Tôi đã tách biệt chúng thành các mục riêng trong 'norms_by_clause' để phản ánh cấu trúc văn bản, mặc dù về mặt logic pháp lý chúng đều là các lệnh cấm đối với cùng một hành vi quảng cáo.",
+  "Khái niệm 'biển hiệu của cơ sở kinh doanh rượu, bia' được xử lý như một ngoại lệ (exception) cho lệnh cấm trên phương tiện quảng cáo ngoài trời.",
+  "Không có thuật ngữ mới nào cần đề xuất vì tất cả các khái niệm về độ cồn và loại hình quảng cáo đều đã có trong bảng thuật ngữ."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "act": "quang_cao_ruou_bia",
+   "source": "Điều 13",
+   "quote": "Tổ chức, cá nhân thực hiện quảng cáo rượu có độ cồn từ 5,5 độ đến dưới 15 độ và bia có độ cồn từ 5,5 độ trở lên phải tuân thủ quy định tại Điều 12 của Luật này và không quảng cáo trong trường hợp sau đây:",
+   "references": [
+    "Điều 13",
+    "Điều 12"
+   ],
+   "id": "13.intro",
+   "modality": "prohibition",
+   "condition": {
+    "or": [
+     {
+      "sit": "do_con_nguong_5_5",
+      "value": "dưới 5,5 độ"
+     },
+     {
+      "sit": "do_con_bia_nguong_5_5",
+      "value": "dưới 5,5 độ"
+     }
+    ]
+   },
+   "exceptions": []
+  },
+  {
+   "act": "quang_cao_ruou_bia",
+   "source": "Điều 13",
+   "quote": "Tổ chức, cá nhân thực hiện quảng cáo rượu có độ cồn từ 5,5 độ đến dưới 15 độ và bia có độ cồn từ 5,5 độ trở lên phải tuân thủ quy định tại Điều 12 của Luật này và không quảng cáo trong trường hợp sau đây:",
+   "references": [
+    "Điều 13",
+    "Điều 12"
+   ],
+   "id": "13.1",
+   "modality": "prohibition",
+   "condition": {
+    "and": [
+     {
+      "sit": "do_con_nguong_5_5",
+      "value": "từ 5,5 độ trở lên"
+     },
+     {
+      "not": {
+       "sit": "do_con_bia_nguong_5_5",
+       "value": "dưới 5,5 độ"
+      }
+     },
+     {
+      "or": [
+       {
+        "sit": "quang_cao_trong_chuong_trinh_hoat_dong_van_hoa_san_khau_dien_anh_the_thao"
+       },
+       {
+        "sit": "quang_cao_tren_phuong_tien_quang_cao_ngoai_troi"
+       }
+      ]
+     }
+    ]
+   },
+   "exceptions": []
+  },
+  {
+   "act": "quang_cao_ruou_bia",
+   "source": "Điều 13",
+   "quote": "Tổ chức, cá nhân thực hiện quảng cáo rượu có độ cồn từ 5,5 độ đến dưới 15 độ và bia có độ cồn từ 5,5 độ trở lên phải tuân thủ quy định tại Điều 12 của Luật này và không quảng cáo trong trường hợp sau đây:",
+   "references": [
+    "Điều 13",
+    "Điều 12"
+   ],
+   "id": "13.2",
+   "modality": "prohibition",
+   "condition": {
+    "and": [
+     {
+      "sit": "do_con_nguong_5_5",
+      "value": "từ 5,5 độ trở lên"
+     },
+     {
+      "not": {
+       "sit": "do_con_bia_nguong_5_5",
+       "value": "dưới 5,5 độ"
+      }
+     },
+     {
+      "or": [
+       {
+        "sit": "quang_cao_trong_chuong_trinh_hoat_dong_van_hoa_san_khau_dien_anh_the_thao"
+       },
+       {
+        "sit": "quang_cao_tren_phuong_tien_quang_cao_ngoai_troi"
+       }
+      ]
+     }
+    ]
+   },
+   "exceptions": [
+    {
+     "sit": "la_bien_hieu_cua_co_so_kinh_doanh_ruou_bia"
+    }
+   ]
+  },
+  {
+   "id": "13.1.1",
+   "modality": "prohibition",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "do_con_nguong_5_5",
+      "value": "từ 5,5 độ trở lên"
+     },
+     {
+      "not": {
+       "sit": "do_con_bia_nguong_5_5",
+       "value": "dưới 5,5 độ"
+      }
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 13 khoản 1",
+   "quote": "Trong các chương trình, hoạt động văn hóa, sân khấu, điện ảnh, thể thao;",
+   "references": [
+    "Điều 13"
+   ]
+  },
+  {
+   "id": "13.2.1",
+   "modality": "prohibition",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "do_con_nguong_5_5",
+      "value": "từ 5,5 độ trở lên"
+     },
+     {
+      "not": {
+       "sit": "do_con_bia_nguong_5_5",
+       "value": "dưới 5,5 độ"
+      }
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 13 khoản 2",
+   "quote": "Trên các phương tiện quảng cáo ngoài trời, trừ biển hiệu của cơ sở kinh doanh rượu, bia.",
+   "references": [
+    "Điều 13"
+   ]
+  }
+ ]
+}

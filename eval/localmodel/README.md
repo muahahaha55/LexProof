@@ -486,3 +486,23 @@ số ghi trước là số đầu, số bỏ Điều 5 đặt ra **sau** khi th�
 Bản mẫu tự nó kém bản nhiệt độ 0: tính chất 38/69 (đích 13/20), hành vi quyết định giống 11/48. Đọc: trên 14 điều có đủ hai câu
 trả lời, chỗ hai lần trả lời quyết định khác nhau đúng là chỗ đáng đọc kỹ (4/5 chỗ bị đánh dấu là sai), và bỏ sót 5 hành vi sai mà
 model sai giống nhau cả hai lần. Một mẫu, khoảng 48 hành vi, cùng bộ điều đã dùng để sửa: chỉ là tín hiệu, chưa phải kết luận.
+
+**Kết quả lần 11** (2026-12-12, lần chạy lại sau khi sửa thứ tự thuộc tính, một đợt, 103 phút):
+
+| Chỉ số | Lần 9 | **Lần 11** | Dự đoán |
+|---|---|---|---|
+| JSON đọc được / qua `check` | 15/15 / 15/15 | **15/15 / 15/15** (mọi điều qua ngay vòng 0) | ≥ 13/15: đúng |
+| Tính chất đúng, tổng | 50/69 | **54/69** | ≥ 55: **sai** (thiếu 1) |
+| Tính chất đúng, sáu điều đích | 7/20 | **15/20** | ≥ 13: đúng |
+| Norm giống bản đã duyệt (chặt / nới) | 24/77 / 25/77 | **20/77 / 23/77** | ≥ 27: **sai** |
+| Hành vi quyết định giống (`semeq`) | 20/48 | **17/48** (đích 0/9) | ≥ 22: **sai** |
+| Thời gian | 103 phút | **103 phút** | 1,5–2,5 giờ: đúng |
+| Đơn vị có norm mà bản duyệt không có | 20 | 25 | |
+
+Lối thoát `not_encoded` đã đóng: Điều 12 từ 1/9 lên 6/9, Điều 15 từ 1/4 lên 4/4 (model không còn tách điểm). 15 đơn vị còn
+sai: 3 sai tính chất, đúng ba chỗ bước 1 gán sai (12.4, 17.1, 32.5(ii)); còn lại gần như toàn là lệch cấp nhánh (model đặt ở khoản,
+bản duyệt tách «nhánh (i)/(ii)»: Điều 12.3c, 32.5, 32.6, 33.1, 33.3a, 34.1), tính chất ở các khoản đó đúng.
+
+Theo điều đã ghi trước: tính chất lên (50 → 54, đích 7 → 15) mà hành vi quyết định giống **không lên** (20 → 17), nên chỗ nghẽn
+đã chuyển hẳn sang **điều kiện** (atom nào, ghép thế nào). Không thêm ràng buộc lược đồ nữa cho model 9B; bước tiếp là đo trên model
+lớn hơn (OpenRouter, chờ key; hoặc GPU lớn trên Kaggle), giữ nguyên bước 1 + `--cover`.

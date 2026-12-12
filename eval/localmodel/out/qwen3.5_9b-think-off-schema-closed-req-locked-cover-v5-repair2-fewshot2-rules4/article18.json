@@ -1,0 +1,40 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 18,
+  "norms_by_clause": {
+    "Điều 18": [
+      {
+        "id": "18.1",
+        "modality": "requirement",
+        "act": "ban_ruou_bia",
+        "context": "true",
+        "requirement": "true",
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 18",
+        "quote": "Rượu, bia được kinh doanh, lưu hành tại Việt Nam phải bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng sản phẩm, hàng hóa và an toàn thực phẩm theo quy định của pháp luật.",
+        "references": []
+      }
+    ]
+  },
+  "not_encoded": [],
+  "assumptions": [
+    "Tiêu đề Điều 18 là 'Bảo đảm chất lượng, an toàn thực phẩm đối với rượu, bia', cho thấy tính chất bắt buộc của các khoản dưới nó (quy tắc 7).",
+    "Khoản duy nhất trong Điều 18 nêu rõ yêu cầu về tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng và an toàn thực phẩm đối với rượu, bia được kinh doanh, lưu hành.",
+    "Hành vi 'ban_ruou_bia' (bán rượu, bia) là ngữ cảnh áp dụng của điều khoản này theo bảng thuật ngữ.",
+    "Điều kiện 'tieu_chuan_quy_chuan_ky_thuat_chat_luong_an_toan_thuc_pham' được mã hóa vào trường 'requirement' với giá trị 'true' vì luật dùng từ 'phải bảo đảm'.",
+    "Không có ngoại lệ cụ thể trong khoản này, nên 'exceptions' là mảng rỗng.",
+    "Không đề xuất thuật ngữ mới vì không có khái niệm mở cần định nghĩa thêm ngoài các act và atoms đã có."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

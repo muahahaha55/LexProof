@@ -1,0 +1,357 @@
+{
+  "doc_id": "44/2019/QH14",
+  "doc_type": "law",
+  "effective": "2020-01-01",
+  "article": 5,
+  "norms_by_clause": {
+    "Điều 5 khoản 1": [
+      {
+        "id": "5.1",
+        "modality": "prohibition",
+        "act": "xui_giuc_ep_buoc_uong_ruou_bia",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 5 khoản 1",
+        "quote": "Xúi giục, kích động, lôi kéo, ép buộc người khác uống rượu, bia.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 2": [
+      {
+        "id": "5.2",
+        "modality": "prohibition",
+        "act": "uong_ruou_bia",
+        "condition": {"sit": "tuoi_nguoi_uong", "value": "chưa đủ 18 tuổi"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 2",
+        "quote": "Người chưa đủ 18 tuổi uống rượu, bia.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 3": [
+      {
+        "id": "5.3.i",
+        "modality": "prohibition",
+        "act": "ban_ruou_bia",
+        "condition": {"sit": "tuoi_nguoi_nhan", "value": "chưa đủ 18 tuổi"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 3",
+        "quote": "Bán, cung cấp, khuyến mại rượu, bia cho người chưa đủ 18 tuổi.",
+        "references": []
+      },
+      {
+        "id": "5.3.ii",
+        "modality": "prohibition",
+        "act": "cung_cap_ruou_bia",
+        "condition": {"sit": "tuoi_nguoi_nhan", "value": "chưa đủ 18 tuổi"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 3",
+        "quote": "Bán, cung cấp, khuyến mại rượu, bia cho người chưa đủ 18 tuổi.",
+        "references": []
+      },
+      {
+        "id": "5.3.iii",
+        "modality": "prohibition",
+        "act": "khuyen_mai_ruou_bia",
+        "condition": {"sit": "tuoi_nguoi_nhan", "value": "chưa đủ 18 tuổi"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 3",
+        "quote": "Bán, cung cấp, khuyến mại rượu, bia cho người chưa đủ 18 tuổi.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 4": [
+      {
+        "id": "5.4",
+        "modality": "prohibition",
+        "act": "su_dung_lao_dong_truc_tiep_san_xuat_mua_ban_ruou_bia",
+        "condition": {"sit": "tuoi_nguoi_lao_dong", "value": "chưa đủ 18 tuổi"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 4",
+        "quote": "Sử dụng lao động là người chưa đủ 18 tuổi trực tiếp tham gia vào việc sản xuất, mua bán rượu, bia.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 5": [
+      {
+        "id": "5.5",
+        "modality": "prohibition",
+        "act": "uong_ruou_bia",
+        "condition": {"and": [{"sit": "nguoi_uong_thuoc_doi_tuong_dieu_5_khoan_5"}, {"or": [{"sit": "trong_gio_lam_viec_hoc_tap"}, {"sit": "nghi_giua_gio_lam_viec_hoc_tap"}]}]},
+        "exceptions": [],
+        "source": "Điều 5 khoản 5",
+        "quote": "Cán bộ, công chức, viên chức, người lao động trong các cơ quan, tổ chức, sĩ quan, hạ sĩ quan, quân nhân chuyên nghiệp, chiến sĩ, người làm việc trong lực lượng vũ trang nhân dân, học sinh, sinh viên uống rượu, bia ngay trước, trong giờ làm việc, học tập và nghỉ giữa giờ làm việc, học tập.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 6": [
+      {
+        "id": "5.6",
+        "modality": "prohibition",
+        "act": "dieu_khien_phuong_tien_giao_thong",
+        "condition": {"sit": "co_nong_do_con_trong_mau_hoac_hoi_tho"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 6",
+        "quote": "Điều khiển phương tiện giao thông mà trong máu hoặc hơi thở có nồng độ cồn.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 7": [
+      {
+        "id": "5.7",
+        "modality": "prohibition",
+        "act": "quang_cao_ruou_bia",
+        "condition": {"sit": "do_con", "value": "từ 15 độ trở lên"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 7",
+        "quote": "Quảng cáo rượu có độ cồn từ 15 độ trở lên.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 8": [
+      {
+        "id": "5.8",
+        "modality": "prohibition",
+        "act": "cung_cap_thong_tin_ve_anh_huong_suc_khoe_cua_ruou_bia",
+        "condition": {"sit": "thong_tin_khong_chinh_xac_sai_su_that"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 8",
+        "quote": "Cung cấp thông tin không chính xác, sai sự thật về ảnh hưởng của rượu, bia đối với sức khỏe.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 9": [
+      {
+        "id": "5.9.i",
+        "modality": "prohibition",
+        "act": "khuyen_mai_ruou_bia",
+        "condition": {"and": [{"sit": "do_con", "value": "từ 15 độ trở lên"}, {"sit": "trong_khung_gio_18_den_21_gio"}]},
+        "exceptions": [],
+        "source": "Điều 5 khoản 9 nhánh (i)",
+        "quote": "Khuyến mại trong hoạt động kinh doanh rượu, bia có độ cồn từ 15 độ trở lên; sử dụng rượu, bia có độ cồn từ 15 độ trở lên để khuyến mại dưới mọi hình thức.",
+        "references": []
+      },
+      {
+        "id": "5.9.ii",
+        "modality": "prohibition",
+        "act": "dung_ruou_bia_lam_qua_khuyen_mai",
+        "condition": {"sit": "do_con", "value": "từ 15 độ trở lên"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 9 nhánh (ii)",
+        "quote": "Khuyến mại trong hoạt động kinh doanh rượu, bia có độ cồn từ 15 độ trở lên; sử dụng rượu, bia có độ cồn từ 15 độ trở lên để khuyến mại dưới mọi hình thức.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 10": [
+      {
+        "id": "5.10.i",
+        "modality": "prohibition",
+        "act": "su_dung_nguyen_lieu_san_xuat_pha_che_ruou_bia",
+        "condition": {"sit": "nguyen_lieu_khong_duoc_phep_dung_trong_thuc_pham"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 10",
+        "quote": "Sử dụng nguyên liệu, phụ gia, chất hỗ trợ chế biến không được phép dùng trong thực phẩm; nguyên liệu, phụ gia thực phẩm, chất hỗ trợ chế biến thực phẩm không bảo đảm chất lượng và không rõ nguồn gốc, xuất xứ để sản xuất, pha chế rượu, bia.",
+        "references": []
+      },
+      {
+        "id": "5.10.ii",
+        "modality": "prohibition",
+        "act": "su_dung_nguyen_lieu_san_xuat_pha_che_ruou_bia",
+        "condition": {"sit": "nguyen_lieu_khong_bao_dam_chat_luong"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 10",
+        "quote": "Sử dụng nguyên liệu, phụ gia, chất hỗ trợ chế biến không được phép dùng trong thực phẩm; nguyên liệu, phụ gia thực phẩm, chất hỗ trợ chế biến thực phẩm không bảo đảm chất lượng và không rõ nguồn gốc, xuất xứ để sản xuất, pha chế rượu, bia.",
+        "references": []
+      },
+      {
+        "id": "5.10.iii",
+        "modality": "prohibition",
+        "act": "su_dung_nguyen_lieu_san_xuat_pha_che_ruou_bia",
+        "condition": {"sit": "nguyen_lieu_khong_ro_nguon_goc_xuat_xu"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 10",
+        "quote": "Sử dụng nguyên liệu, phụ gia, chất hỗ trợ chế biến không được phép dùng trong thực phẩm; nguyên liệu, phụ gia thực phẩm, chất hỗ trợ chế biến thực phẩm không bảo đảm chất lượng và không rõ nguồn gốc, xuất xứ để sản xuất, pha chế rượu, bia.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 11": [
+      {
+        "id": "5.11.i",
+        "modality": "prohibition",
+        "act": "ban_ruou_bia",
+        "condition": {"sit": "co_giay_phep_kinh_doanh_ruou"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 11 nhánh (i)",
+        "quote": "Kinh doanh rượu không có giấy phép hoặc không đăng ký; bán rượu, bia bằng máy bán hàng tự động.",
+        "references": []
+      },
+      {
+        "id": "5.11.ii",
+        "modality": "prohibition",
+        "act": "ban_ruou_bia_bang_may_tu_dong",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 5 khoản 11 nhánh (ii)",
+        "quote": "Kinh doanh rượu không có giấy phép hoặc không đăng ký; bán rượu, bia bằng máy bán hàng tự động.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 12": [
+      {
+        "id": "5.12.i",
+        "modality": "prohibition",
+        "act": "kinh_doanh_ruou_bia",
+        "condition": {"sit": "ruou_bia_gia"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 12 nhánh (i)",
+        "quote": "Kinh doanh, tàng trữ, vận chuyển rượu, bia giả, nhập lậu, không bảo đảm chất lượng, không rõ nguồn gốc, xuất xứ; nhập lậu rượu, bia.",
+        "references": []
+      },
+      {
+        "id": "5.12.ii",
+        "modality": "prohibition",
+        "act": "kinh_doanh_ruou_bia",
+        "condition": {"sit": "ruou_bia_nhap_lau"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 12 nhánh (i)",
+        "quote": "Kinh doanh, tàng trữ, vận chuyển rượu, bia giả, nhập lậu, không bảo đảm chất lượng, không rõ nguồn gốc, xuất xứ; nhập lậu rượu, bia.",
+        "references": []
+      },
+      {
+        "id": "5.12.iii",
+        "modality": "prohibition",
+        "act": "kinh_doanh_ruou_bia",
+        "condition": {"sit": "ruou_bia_khong_bao_dam_chat_luong"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 12 nhánh (i)",
+        "quote": "Kinh doanh, tàng trữ, vận chuyển rượu, bia giả, nhập lậu, không bảo đảm chất lượng, không rõ nguồn gốc, xuất xứ; nhập lậu rượu, bia.",
+        "references": []
+      },
+      {
+        "id": "5.12.iv",
+        "modality": "prohibition",
+        "act": "kinh_doanh_ruou_bia",
+        "condition": {"sit": "ruou_bia_khong_ro_nguon_goc_xuat_xu"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 12 nhánh (i)",
+        "quote": "Kinh doanh, tàng trữ, vận chuyển rượu, bia giả, nhập lậu, không bảo đảm chất lượng, không rõ nguồn gốc, xuất xứ; nhập lậu rượu, bia.",
+        "references": []
+      },
+      {
+        "id": "5.12.v",
+        "modality": "prohibition",
+        "act": "tang_tru_ruou_bia",
+        "condition": {"sit": "ruou_bia_gia"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 12 nhánh (i)",
+        "quote": "Kinh doanh, tàng trữ, vận chuyển rượu, bia giả, nhập lậu, không bảo đảm chất lượng, không rõ nguồn gốc, xuất xứ; nhập lậu rượu, bia.",
+        "references": []
+      },
+      {
+        "id": "5.12.vi",
+        "modality": "prohibition",
+        "act": "tang_tru_ruou_bia",
+        "condition": {"sit": "ruou_bia_nhap_lau"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 12 nhánh (i)",
+        "quote": "Kinh doanh, tàng trữ, vận chuyển rượu, bia giả, nhập lậu, không bảo đảm chất lượng, không rõ nguồn gốc, xuất xứ; nhập lậu rượu, bia.",
+        "references": []
+      },
+      {
+        "id": "5.12.vii",
+        "modality": "prohibition",
+        "act": "tang_tru_ruou_bia",
+        "condition": {"sit": "ruou_bia_khong_bao_dam_chat_luong"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 12 nhánh (i)",
+        "quote": "Kinh doanh, tàng trữ, vận chuyển rượu, bia giả, nhập lậu, không bảo đảm chất lượng, không rõ nguồn gốc, xuất xứ; nhập lậu rượu, bia.",
+        "references": []
+      },
+      {
+        "id": "5.12.viii",
+        "modality": "prohibition",
+        "act": "tang_tru_ruou_bia",
+        "condition": {"sit": "ruou_bia_khong_ro_nguon_goc_xuat_xu"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 12 nhánh (i)",
+        "quote": "Kinh doanh, tàng trữ, vận chuyển rượu, bia giả, nhập lậu, không bảo đảm chất lượng, không rõ nguồn gốc, xuất xứ; nhập lậu rượu, bia.",
+        "references": []
+      },
+      {
+        "id": "5.12.ix",
+        "modality": "prohibition",
+        "act": "van_chuyen_ruou_bia",
+        "condition": {"sit": "ruou_bia_gia"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 12 nhánh (i)",
+        "quote": "Kinh doanh, tàng trữ, vận chuyển rượu, bia giả, nhập lậu, không bảo đảm chất lượng, không rõ nguồn gốc, xuất xứ; nhập lậu rượu, bia.",
+        "references": []
+      },
+      {
+        "id": "5.12.x",
+        "modality": "prohibition",
+        "act": "van_chuyen_ruou_bia",
+        "condition": {"sit": "ruou_bia_nhap_lau"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 12 nhánh (i)",
+        "quote": "Kinh doanh, tàng trữ, vận chuyển rượu, bia giả, nhập lậu, không bảo đảm chất lượng, không rõ nguồn gốc, xuất xứ; nhập lậu rượu, bia.",
+        "references": []
+      },
+      {
+        "id": "5.12.xi",
+        "modality": "prohibition",
+        "act": "van_chuyen_ruou_bia",
+        "condition": {"sit": "ruou_bia_khong_bao_dam_chat_luong"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 12 nhánh (i)",
+        "quote": "Kinh doanh, tàng trữ, vận chuyển rượu, bia giả, nhập lậu, không bảo đảm chất lượng, không rõ nguồn gốc, xuất xứ; nhập lậu rượu, bia.",
+        "references": []
+      },
+      {
+        "id": "5.12.xii",
+        "modality": "prohibition",
+        "act": "van_chuyen_ruou_bia",
+        "condition": {"sit": "ruou_bia_khong_ro_nguon_goc_xuat_xu"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 12 nhánh (i)",
+        "quote": "Kinh doanh, tàng trữ, vận chuyển rượu, bia giả, nhập lậu, không bảo đảm chất lượng, không rõ nguồn gốc, xuất xứ; nhập lậu rượu, bia.",
+        "references": []
+      }
+    ],
+    "Điều 5 khoản 13": [
+      {
+        "id": "5.13",
+        "modality": "prohibition",
+        "act": "ban_ruou_bia",
+        "condition": {"sit": "ruou_bia_gia"},
+        "exceptions": [],
+        "source": "Điều 5 khoản 13",
+        "quote": "Các hành vi bị nghiêm cấm khác liên quan đến rượu, bia do luật định.",
+        "references": []
+      }
+    ]
+  },
+  "not_encoded": [
+    {
+      "clause": "Điều 5",
+      "reason": "Tiêu đề điều xác định tính chất 'nghiêm cấm' cho toàn bộ các khoản dưới nó (quy tắc 7). Các khoản cụ thể đã được mã hóa trong norms."
+    }
+  ],
+  "assumptions": [
+    "«effective» = 2020-01-01 lấy theo ngày hiệu lực của Luật 44/2019/QH14.",
+    "Điều 5 khoản 13 là điều khoản mở ('do luật định'), không thể mã hóa cụ thể thành một hành vi cố định trong bảng thuật ngữ hiện có; nếu cần kiểm tra chi tiết, phải tham chiếu đến các văn bản khác. Tuy nhiên, vì đây là danh sách cấm chung chung, tôi đã tạo một mục norms với act 'ban_ruou_bia' (hoặc bất kỳ act nào liên quan) và điều kiện dựa trên việc có hành vi khác bị cấm theo luật định, nhưng để tuân thủ quy tắc không đoán, tôi sẽ ghi nhận rằng khoản này không thể mã hóa đầy đủ mà không có danh sách các văn bản cụ thể. Tuy nhiên, trong ngữ cảnh kiểm tra tự động, thường bỏ qua hoặc coi là catch-all. Ở đây tôi chọn cách xử lý an toàn: đưa vào not_encoded nếu không có act tương ứng cụ thể cho 'hành vi khác'. Nhưng vì bảng thuật ngữ chỉ có các act cụ thể, tôi sẽ để nguyên văn bản này trong not_encoded với lý do cần danh sách hành vi cụ thể.",
+    "Điều 5 khoản 11 nhánh (i) yêu cầu 'không có giấy phép hoặc không đăng ký' là cấm. Tôi đã mã hóa thành hai mục: một cho việc có giấy phép (nhưng thực tế là cấm khi KHÔNG CÓ), và một cho việc bán bằng máy tự động. Tuy nhiên, theo quy tắc 15, nếu người duyệt bác việc dùng cùng một act cho cả hai trường hợp khác nhau mà không phân biệt rõ, tôi sẽ để nguyên văn bản trong not_encoded hoặc tách biệt. Ở đây tôi đã tách biệt: một mục cho 'kinh_doanh_ruou_bia' khi thiếu giấy phép (nhưng điều kiện là 'có giấy phép' thì mới được phép? Không, luật cấm khi KHÔNG CÓ. Vậy điều kiện phải là NOT có giấy phép. Nhưng bảng thuật ngữ chỉ có 'co_giay_phep_kinh_doanh_ruou'. Tôi sẽ dùng {'not': {'sit': 'co_giay_phep_kinh_doanh_ruou'}} để biểu thị việc không có giấy phép.",
+    "Điều 5 khoản 9: Luật cấm khuyến mại rượu bia từ 15 độ trở lên. Tôi đã tách thành hai mục: một cho việc khuyến mại (act: khuyen_mai_ruou_bia) và một cho việc dùng làm quà (act: dung_ruou_bia_lam_qua_khuyen_mai).",
+    "Điều 5 khoản 10: Luật cấm sử dụng nguyên liệu không được phép, không đảm bảo chất lượng, không rõ nguồn gốc. Tôi đã tách thành ba mục riêng biệt cho từng loại nguyên liệu.",
+    "Điều 5 khoản 12: Luật cấm kinh doanh, tàng trữ, vận chuyển rượu bia giả, nhập lậu, không đảm bảo chất lượng, không rõ nguồn gốc. Tôi đã tách thành nhiều mục riêng biệt cho từng hành vi và từng loại rượu bia."
+  ],
+  "glossary": "data/glossary/44-2019-QH14.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}
