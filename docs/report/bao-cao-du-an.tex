@@ -1,4 +1,4 @@
-% Báo cáo dự án LexProof, bản ngắn (khoảng 10 trang), cập nhật 2026-12-11.
+% Báo cáo dự án LexProof, bản ngắn (khoảng 11 trang), cập nhật 2026-12-12.
 % Biên dịch: lualatex bao-cao-du-an.tex (hai lần).
 % Bản chi tiết tháng 11/2026 (thuật toán, thiết kế lõi, nghiên cứu trường hợp): bao-cao-du-an-2026-11.tex.
 % Số liệu trong hình lấy từ: LexProof/Laws/Article*.lean (norm theo điều), eval/mutation/summary.json (đột biến),
@@ -114,7 +114,7 @@
 
 % ================================================================ Trang bìa thu gọn
 {\headfont
-{\footnotesize\color{muted}BÁO CÁO DỰ ÁN \quad·\quad CẬP NHẬT 11/12/2026\par}
+{\footnotesize\color{muted}BÁO CÁO DỰ ÁN \quad·\quad CẬP NHẬT 12/12/2026\par}
 \vspace{10pt}
 {\fontsize{30}{34}\selectfont\bfseries\color{accent}LexProof\par}
 \vspace{6pt}
@@ -590,68 +590,118 @@ Ba phép đo khác bổ sung cho Hình~\ref{fig:mut}.
 \subsection{Model AI chạy trên máy dùng được đến đâu}
 
 Model Qwen3.5-9B chạy trên GPU 6\,GB được đo trên chính 15 điều đã duyệt của Luật 44, mỗi lần đo đều ghi dự đoán trước khi chạy.
-Hình~\ref{fig:qwen} cho thấy ràng buộc đầu ra chặt dần đã xóa hết lỗi hình thức, nhưng độ giống bản đã duyệt chỉ lên khoảng một
-phần ba.
+Hình~\ref{fig:qwen} cho thấy ràng buộc đầu ra chặt dần đã xóa hết lỗi hình thức từ lần 7, nhưng độ giống bản đã duyệt dừng ở
+khoảng một phần ba rồi giảm nhẹ.
 
 \begin{figure}[!htbp]
 \centering
 \begin{tikzpicture}
 \begin{axis}[lexaxis,
-  width=0.60\textwidth, height=5.4cm,
+  width=0.54\textwidth, height=5.4cm,
   ymin=0, ymax=105, ytick={0,25,50,75,100}, yticklabel={\pgfmathprintnumber{\tick}\%}, ymajorgrids,
-  xmin=0.7, xmax=6.3, xtick={1,...,6},
-  xticklabels={{1\\gốc},{2\\JSON},{3\\JSON v2},{4\\+ sửa},{5\\+ ví dụ},{7\\đóng}},
+  xmin=0.7, xmax=9.3, xtick={1,...,9},
+  xticklabels={{1\\gốc},{2\\JSON},{3\\v2},{4\\sửa},{5\\ví dụ},{7\\đóng},{8\\điều\\kiện},{9\\khóa},{11\\phủ}},
   xticklabel style={align=center,font=\sffamily\scriptsize},
   title={\sffamily\footnotesize\color{ink}Tỉ lệ đạt qua các lần đo},
   clip=false]
 \addplot[cForbid,line width=2pt,mark=*,mark size=2.4pt,mark options={draw=white,line width=0.8pt}]
-  coordinates {(1,26.7) (2,20.0) (3,20.0) (4,53.3) (5,60.0) (6,100)};
+  coordinates {(1,26.7) (2,20.0) (3,20.0) (4,53.3) (5,60.0) (6,100) (7,100) (8,100) (9,100)};
 \addplot[cOblig,line width=2pt,mark=*,mark size=2.4pt,mark options={draw=white,line width=0.8pt}]
-  coordinates {(1,2.6) (2,13.0) (3,13.0) (4,16.9) (5,31.2) (6,33.8)};
-\node[anchor=west,font=\sffamily\footnotesize,text=ink,align=left] at (axis cs:6.15,100) {điều qua kiểm\\tự động\\15/15};
-\node[anchor=west,font=\sffamily\footnotesize,text=ink,align=left] at (axis cs:6.15,33.8) {quy định giống\\bản đã duyệt\\26/77};
+  coordinates {(1,2.6) (2,13.0) (3,13.0) (4,16.9) (5,31.2) (6,33.8) (7,33.8) (8,31.2) (9,26.0)};
+\node[anchor=west,font=\sffamily\footnotesize,text=ink,align=left] at (axis cs:9.15,100) {điều qua kiểm\\tự động\\15/15};
+\node[anchor=west,font=\sffamily\footnotesize,text=ink,align=left] at (axis cs:9.15,26.0) {quy định giống\\bản đã duyệt\\20/77};
 \end{axis}
 \end{tikzpicture}\hfill
 \begin{tikzpicture}
 \begin{axis}[lexaxis,
-  width=0.34\textwidth, height=5.4cm,
-  ybar, bar width=8pt, ymin=0, ymax=250, ymajorgrids, ytick={0,60,120,180,240},
-  xmin=0.4, xmax=6.6, xtick={1,...,6}, xticklabels={1,2,3,4,5,7},
+  width=0.36\textwidth, height=5.4cm,
+  ybar, bar width=6pt, ymin=0, ymax=250, ymajorgrids, ytick={0,60,120,180,240},
+  xmin=0.4, xmax=9.6, xtick={1,...,9}, xticklabels={1,2,3,4,5,7,8,9,11},
   xticklabel style={font=\sffamily\scriptsize},
   title={\sffamily\footnotesize\color{ink}Thời gian (phút)},
-  nodes near coords, every node near coord/.append style={font=\sffamily\scriptsize,text=muted}]
-\addplot[fill=aiLine,draw=none] coordinates {(1,58) (2,88) (3,67) (4,196) (5,219) (6,103)};
+  nodes near coords, every node near coord/.append style={font=\sffamily\tiny,text=muted}]
+\addplot[fill=aiLine,draw=none] coordinates {(1,58) (2,88) (3,67) (4,196) (5,219) (6,103) (7,80) (8,103) (9,103)};
 \end{axis}
 \end{tikzpicture}
-\caption{Sáu lần đo dịch 15 điều Luật 44 trên máy (lần 6 dành cho API, chưa chạy). Lần 2–3 thêm lược đồ JSON, lần 4 thêm vòng sửa theo
-phát hiện của bộ kiểm, lần 5 thêm ví dụ mẫu, lần 7 dùng lược đồ «đóng» chỉ cho dùng tên trong bảng thuật ngữ. Ngưỡng đặt trước:
-12/15 điều qua kiểm và 40/77 quy định giống.}
+\caption{Chín lần đo dịch 15 điều Luật 44 trên máy (lần 6 dành cho API, chưa chạy; lần 10 là phép đo khác, xem dưới). Lần 2–3
+thêm lược đồ JSON, lần 4 thêm vòng sửa theo phát hiện của bộ kiểm, lần 5 thêm ví dụ mẫu, lần 7 dùng lược đồ «đóng» chỉ cho dùng tên
+trong bảng thuật ngữ, lần 8 thêm dạng «X cần điều kiện Y», lần 9 cho model chọn loại quy định trước rồi khóa, lần 11 bắt mỗi khoản có
+nhãn phải có quy định. Ngưỡng đặt trước: 12/15 điều qua kiểm và 40/77 quy định giống.}
 \label{fig:qwen}
 \end{figure}
 
-Lỗi còn lại ở lần 7 là lỗi \emph{cách đọc}: khoảng một nửa số điều bị đổi tính chất, ví dụ lệnh cấm thành nghĩa vụ. Ở việc đọc câu
-hỏi (Bảng~\ref{tab:askwords}), hành vi đúng luôn nằm trong 3 đề xuất, nên người dùng chỉ cần chọn lại bằng một cú bấm.
+Từ lần 7, lỗi còn lại là lỗi \emph{cách đọc}. Bảng~\ref{tab:qwen2} đo nó bằng hai thước: tính chất của từng đơn vị (cấm, bắt buộc,
+cho phép có đúng như bản duyệt không) và số hành vi mà bản dịch \emph{quyết định} giống bản duyệt trong mọi tình huống (so chính
+xác, không cần AI chấm). Tách việc chọn loại quy định thành một câu hỏi riêng cho model rồi khóa lại đã sửa được phần tính chất
+(sáu điều khó nhất từ 5/20 lên 15/20), nhưng số hành vi quyết định giống không lên. Chỗ nghẽn đã chuyển sang \emph{điều kiện}:
+model chọn sai sự kiện hoặc ghép sai. Với model 9B, thêm ràng buộc lược đồ không còn giúp được nữa.
+
+\begin{table}[H]
+\centering\small
+\caption{Cách đọc của Qwen3.5-9B trên 15 điều Luật 44, lần 7 đến 11 (đều qua bộ kiểm 15/15).}
+\label{tab:qwen2}
+\begin{tabular}{lcccc}
+\toprule
+\thead \textbf{Chỉ số} & \textbf{Lần 7} & \textbf{Lần 8} & \textbf{Lần 9} & \textbf{Lần 11} \\
+\midrule
+Tính chất đúng, 69 đơn vị & 48 & 51 & 50 & \textbf{54}\\
+Tính chất đúng, sáu điều khó nhất (20 đơn vị) & 5 & 7 & 7 & \textbf{15}\\
+Hành vi quyết định giống bản duyệt (48) & 23 & 21 & 20 & 17\\
+Quy định giống bản duyệt (77) & 26 & 26 & 24 & 20\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Tự biết chỗ dễ sai.} Với văn bản mới chưa có bản duyệt để so, có thể cho model trả lời thêm một lần (lần 10) rồi so hai câu
+trả lời theo cùng cách trên. Trên 14 điều có đủ hai câu trả lời, chỗ hai lần quyết định khác nhau đúng là chỗ sai ở 16/20 hành vi bị
+đánh dấu, và bắt được 16/21 hành vi sai; phần sót là chỗ model sai giống nhau cả hai lần. Đây là cách xếp thứ tự đọc cho người
+duyệt, không thay người duyệt.
+
+Ở việc đọc câu hỏi (Bảng~\ref{tab:askwords}), lần 3 cho model nói lại câu hỏi bằng từ của luật trước khi chọn hành vi: đề xuất đầu
+tiên đúng nhiều hơn, nhưng có một câu mà hành vi đúng không còn trong 3 đề xuất. Trang web vẫn dùng cách của lần 2, nơi người
+dùng chọn lại bằng một cú bấm.
 
 \begin{table}[H]
 \centering\small
 \caption{Qwen3.5-9B đọc 20 câu hỏi về Luật 44 thành hành vi và sự kiện.}
 \label{tab:askwords}
-\begin{tabular}{lcc}
+\begin{tabular}{lccc}
 \toprule
-\thead \textbf{Chỉ số} & \textbf{Lần 1} & \textbf{Lần 2 (3 đề xuất)}\\
+\thead \textbf{Chỉ số} & \textbf{Lần 1} & \textbf{Lần 2 (3 đề xuất)} & \textbf{Lần 3 (nói lại trước)}\\
 \midrule
-Hành vi đúng ở đề xuất đầu tiên & 14/20 & 12/20\\
-Hành vi đúng nằm trong 3 đề xuất & — & 20/20\\
-Sự kiện câu hỏi nói rõ, đọc đúng & 15/25 & 16/25\\
-Sự kiện đọc sai giá trị & 1 & 1\\
-Sự kiện tự thêm (câu hỏi không nói) & 16 & 5\\
+Hành vi đúng ở đề xuất đầu tiên & 14/20 & 12/20 & 15/20\\
+Hành vi đúng nằm trong 3 đề xuất & — & 20/20 & 19/20\\
+Sự kiện câu hỏi nói rõ, đọc đúng & 15/25 & 16/25 & 18/25\\
+Sự kiện đọc sai giá trị & 1 & 1 & 1\\
+Sự kiện tự thêm (câu hỏi không nói) & 16 & 5 & 3\\
 \bottomrule
 \end{tabular}
 \end{table}
 
 Model nhỏ chạy trên máy cho bản nháp đúng hình thức nhưng còn sai nghĩa nhiều. Điều đó không làm sai kết luận của LexProof, vì
-không có gì của model vào thư viện mà chưa qua người duyệt; nó chỉ quyết định người duyệt phải sửa bao nhiêu. Bước tiếp theo là đo
-model lớn hơn qua API với cùng cách làm.
+không có gì của model vào thư viện mà chưa qua người duyệt; nó chỉ quyết định người duyệt phải sửa bao nhiêu. Bước tiếp theo là chạy đúng cách làm của
+lần 11 trên một model lớn hơn (GPU lớn trên Kaggle), để biết giới hạn ở điều kiện là do cỡ model hay do cách làm. Mọi bộ câu đo
+trên đây do AI soạn và đã dùng để sửa, nên các con số là lạc quan; phép đo thật là trên văn bản thứ hai.
+
+% ================================================================ 6b
+\section{Dùng thử}\label{sec:try}
+
+Mọi thứ chạy trên một máy Windows, không có máy chủ chung. Cài một lần: Git, Python 3.12, Lean (qua \code{elan}), rồi
+\code{git clone} repo và \code{lake build}; muốn hỏi bằng lời thì cài thêm Ollama và \code{ollama pull qwen3.5:9b}. Hướng dẫn
+từng bước và cách xử lý lỗi ở \code{docs/conventions.md}, mục «Cài LexProof trên một máy khác». Sau đó:
+
+\begin{keybox}
+\code{python pipeline/web.py}, rồi mở \code{http://127.0.0.1:8765} (chỉ mở được trên chính máy đó).
+\begin{itemize}
+  \item \textbf{Đọc kết quả}: văn bản đã duyệt, kernel đã chứng minh gì, từng điều nói gì. Không cần model.
+  \item \textbf{Hỏi tình huống}: gõ câu hỏi, bấm «Đọc câu hỏi», kiểm và sửa các sự kiện model đọc ra, rồi bấm «Hỏi». Có thể bỏ qua
+    model và chọn hành vi, sự kiện trực tiếp. Câu trả lời do bộ chạy ca có định lý tính; đánh dấu «Kèm chứng minh» để Lean kernel kiểm
+    lại chính câu trả lời đó.
+  \item \textbf{Cách đọc kết quả}: ý nghĩa của từng loại câu trả lời, gồm cả «ngoài phạm vi» (khoản chưa mã hóa, không phải «được phép»).
+\end{itemize}
+\end{keybox}
+
+Mọi câu trả lời là của \emph{bản mã hóa} đã duyệt (trang ghi rõ người duyệt và trạng thái), không phải ý kiến pháp lý.
 
 % ================================================================ 7
 \section{Giới hạn và hướng tiếp theo}\label{sec:limits}
@@ -673,6 +723,7 @@ model lớn hơn qua API với cùng cách làm.
 \end{itemize}
 
 % ================================================================ Phụ lục
+\clearpage
 \section*{Thuật ngữ}
 
 \begin{table}[H]
@@ -696,7 +747,7 @@ Cạnh kéo theo & Cách đọc «làm A thì nhất thiết làm B» giữa hai
 {\color{rule}\rule{\linewidth}{0.4pt}}\par
 {\sffamily\footnotesize\color{muted}
 Mã nguồn: \code{LexProof/} (Lean, 61 tệp, khoảng 16\,000 dòng, 405 định lý, không \code{sorry}, không tiên đề lạ);
-\code{pipeline/} (Python, 189 kiểm thử); 40 quyết định thiết kế ở \code{docs/decisions.md}. Bản chi tiết (thuật toán, thiết kế lõi,
+\code{pipeline/} và \code{eval/} (Python, 209 kiểm thử); 40 quyết định thiết kế ở \code{docs/decisions.md}. Bản chi tiết (thuật toán, thiết kế lõi,
 nghiên cứu trường hợp): \code{docs/report/bao-cao-du-an-2026-11.pdf}.\par}
 
 \end{document}
