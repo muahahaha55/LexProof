@@ -29,6 +29,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import translate as T   # noqa: E402
 import derived as D     # noqa: E402
+import polarity as P    # noqa: E402
 
 ROOT = T.ROOT
 TOOL = "run.py 1.0"
@@ -344,6 +345,17 @@ def render(doc, seg, extracted_ok, accepted, refused, info, merged, lean, lean_p
     for a in (merged["assumptions"] if merged else []):
         w("- " + a)
     if not merged or not merged["assumptions"]:
+        w("- (không có)")
+    w("")
+    neg = [(d["article"], x) for d in accepted for x in P.warnings(d, seg)]
+    w("## 4b. Cảnh báo phủ định (heuristic, không chặn gì)")
+    w("")
+    w("Câu bắt đầu bằng «Không…» trong danh sách cấm, hoặc «Chấm dứt…» trong danh sách nghĩa vụ, đổi chiều quy định. Norm dưới "
+      "đây giữ nguyên chiều của danh sách: đọc lại xem có mất phủ định không. Không có cảnh báo KHÔNG có nghĩa là không mất phủ định.")
+    w("")
+    for art, (nid, src, msg) in neg:
+        w("- Điều %d, norm %s (%s): %s" % (art, nid, src, msg))
+    if not neg:
         w("- (không có)")
     w("")
     w("## 5. Lean")

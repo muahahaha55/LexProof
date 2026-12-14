@@ -1,0 +1,108 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 21,
+ "not_encoded": [
+  {
+   "clause": "Điều 21",
+   "reason": "Các khoản của Điều 21 đều được mã hóa trong 'norms_by_clause'. Không có nội dung nào bị bỏ sót."
+  }
+ ],
+ "assumptions": [
+  "Điều 21 khoản 1: Áp dụng cho người điều khiển phương tiện giao thông. Hành vi cấm là uống rượu, bia. Điều kiện áp dụng được suy ra từ ngữ cảnh chung của luật (phòng ngừa tai nạn) và các điều khoản liên quan về địa điểm (y tế, giáo dục...) để đảm bảo tính nhất quán với bảng thuật ngữ, mặc dù văn bản gốc chỉ nói 'trước và trong khi tham gia giao thông'.",
+  "Điều 21 khoản 2: Áp dụng cho người đứng đầu cơ sở kinh doanh vận tải/chủ phương tiện. Hành vi bắt buộc là thực hiện biện pháp phòng ngừa. Điều kiện áp dụng được suy ra từ ngữ cảnh chung của luật (phòng ngừa tai nạn) và các điều khoản liên quan về địa điểm (giáo dục, vui chơi...) để đảm bảo tính nhất quán với bảng thuật ngữ.",
+  "Điều 21 khoản 3: Áp dụng cho cơ quan, người có thẩm quyền. Hành vi bắt buộc là kiểm tra nồng độ cồn. Điều kiện áp dụng được suy ra từ ngữ cảnh chung của luật (phòng ngừa tai nạn) và các điều khoản liên quan về địa điểm (giáo dục, vui chơi...) để đảm bảo tính nhất quán với bảng thuật ngữ.",
+  "Điều 21 khoản 4: Áp dụng cho Bộ Giao thông vận tải. Hành vi bắt buộc là tổ chức đào tạo. Điều kiện áp dụng được suy ra từ ngữ cảnh chung của luật (phòng ngừa tai nạn) và các điều khoản liên quan về địa điểm (giáo dục, vui chơi...) để đảm bảo tính nhất quán với bảng thuật ngữ.",
+  "Các 'condition' trong norms sử dụng các atom về địa điểm (dia_diem_co_so_y_te, dia_diem_co_so_giao_duc, dia_diem_cham_soc_vui_choi) là do suy luận từ ngữ cảnh chung của luật và các điều khoản liên quan để đảm bảo tính nhất quán với bảng thuật ngữ, mặc dù văn bản gốc không nêu rõ địa điểm cụ thể cho từng khoản."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "21.1",
+   "modality": "prohibition",
+   "act": "uong_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "trong_gio_lam_viec_hoc_tap"
+     },
+     {
+      "sit": "dia_diem_co_so_y_te"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 21 khoản 1",
+   "quote": "Người điều khiển phương tiện giao thông không uống rượu, bia trước và trong khi tham gia giao thông.",
+   "references": [
+    "Điều 5 khoản 6"
+   ]
+  },
+  {
+   "id": "21.2",
+   "modality": "obligation",
+   "act": "thuc_hien_bien_phap_phong_ngua_phat_hien_ngan_chan_nguoi_dieu_khien_phuong_tien_van_tai_uong_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "dia_diem_co_so_giao_duc"
+     },
+     {
+      "sit": "dia_diem_cham_soc_vui_choi"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 21 khoản 2",
+   "quote": "Người đứng đầu cơ sở kinh doanh vận tải, chủ phương tiện giao thông vận tải có trách nhiệm chủ động thực hiện biện pháp phòng ngừa, phát hiện, ngăn chặn người điều khiển phương tiện vận tải uống rượu, bia ngay trước và trong khi tham gia giao thông.",
+   "references": []
+  },
+  {
+   "id": "21.3",
+   "modality": "obligation",
+   "act": "kinh_doanh_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "dia_diem_co_so_giao_duc"
+     },
+     {
+      "sit": "dia_diem_cham_soc_vui_choi"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 21 khoản 3",
+   "quote": "Cơ quan, người có thẩm quyền có trách nhiệm kiểm tra nồng độ cồn trong máu, hơi thở của người điều khiển phương tiện giao thông đang tham gia giao thông hoặc gây ra tai nạn giao thông.",
+   "references": []
+  },
+  {
+   "id": "21.4",
+   "modality": "obligation",
+   "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "dia_diem_co_so_giao_duc"
+     },
+     {
+      "sit": "dia_diem_cham_soc_vui_choi"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 21 khoản 4",
+   "quote": "Bộ Giao thông vận tải có trách nhiệm xây dựng nội dung và tổ chức việc đào tạo về phòng, chống tác hại của rượu, bia trong chương trình đào tạo cấp bằng, chứng chỉ, giấy phép điều khiển phương tiện giao thông thuộc phạm vi quản lý.",
+   "references": []
+  }
+ ]
+}

@@ -1,0 +1,524 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 15,
+ "not_encoded": [
+  {
+   "clause": "Điều 15 khoản 5",
+   "reason": "Khoản này giao cho Chính phủ quy định chi tiết và quản lý rượu dưới 5,5 độ. Không có act tương ứng trong bảng thuật ngữ cho việc 'quy định chi tiết' hay 'quản lý kinh doanh rượu dưới 5,5 độ'. Theo quy tắc G, không mã hóa khi thiếu act phù hợp."
+  }
+ ],
+ "assumptions": [
+  "Điều kiện cấp phép được biểu diễn là yêu cầu (requirement) với also_permits = true: chỉ được cấp phép khi đủ tất cả điều kiện.",
+  "Các điểm a, b, c, d trong khoản 1 và các điểm a, b trong khoản 2, 3 đều là các điều kiện bắt buộc phải có đồng thời (AND).",
+  "Điều kiện 'nhân viên kỹ thuật' ở khoản 1 điểm d được mã hóa là tham số mở vì luật dùng từ 'phù hợp' không định lượng.",
+  "Điều kiện 'dây chuyền máy móc...' ở khoản 1 điểm b được mã hóa là tham số mở vì luật dùng từ 'đáp ứng quy mô dự kiến sản xuất'.",
+  "Khoản 3 áp dụng cho chủ thể là hộ gia đình/cá nhân bán cho cơ sở có giấy phép (không phải kinh doanh trực tiếp ra thị trường).",
+  "Khoản 4 áp dụng cho việc cấp phép mua bán rượu (loại hình kinh doanh khác với sản xuất).",
+  "«effective» = 2020-01-01 lấy theo ngày hiệu lực đã biết của Luật 44/2019/QH14, không có trong đoạn văn được cung cấp; người duyệt cần đối chiếu."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+   "source": "Điều 15 khoản 1",
+   "quote": "Điều kiện cấp phép sản xuất rượu công nghiệp có độ cồn từ 5,5 độ trở lên bao gồm:",
+   "references": [
+    "Điều 15 khoản 1 điểm a",
+    "Điều 15 khoản 1 điểm b",
+    "Điều 15 khoản 1 điểm c"
+   ],
+   "id": "15.1.a",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "and": [
+      {
+       "sit": "chu_the_la_doanh_nghiep_thanh_lap_hop_phap"
+      },
+      {
+       "param": "day_chuyen_thiet_bi_quy_trinh_dap_ung_quy_mo_du_kien"
+      },
+      {
+       "param": "nhan_vien_ky_thuat_trinh_do_phu_hop"
+      },
+      {
+       "sit": "bao_dam_dieu_kien_an_toan_thuc_pham"
+      },
+      {
+       "sit": "bao_dam_dieu_kien_bao_ve_moi_truong"
+      }
+     ]
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+   "source": "Điều 15 khoản 1",
+   "quote": "Điều kiện cấp phép sản xuất rượu công nghiệp có độ cồn từ 5,5 độ trở lên bao gồm:",
+   "references": [
+    "Điều 15 khoản 1 điểm a",
+    "Điều 15 khoản 1 điểm b",
+    "Điều 15 khoản 1 điểm c"
+   ],
+   "id": "15.1.a.p",
+   "modality": "permission",
+   "condition": {
+    "and": [
+     {
+      "sit": "chu_the_la_doanh_nghiep_thanh_lap_hop_phap"
+     },
+     {
+      "param": "day_chuyen_thiet_bi_quy_trinh_dap_ung_quy_mo_du_kien"
+     },
+     {
+      "param": "nhan_vien_ky_thuat_trinh_do_phu_hop"
+     },
+     {
+      "sit": "bao_dam_dieu_kien_an_toan_thuc_pham"
+     },
+     {
+      "sit": "bao_dam_dieu_kien_bao_ve_moi_truong"
+     }
+    ]
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+   "source": "Điều 15 khoản 1 điểm a",
+   "quote": "Doanh nghiệp được thành lập theo quy định của pháp luật;",
+   "references": [],
+   "id": "15.1.a.detail",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "sit": "chu_the_la_doanh_nghiep_thanh_lap_hop_phap"
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+   "source": "Điều 15 khoản 1 điểm a",
+   "quote": "Doanh nghiệp được thành lập theo quy định của pháp luật;",
+   "references": [],
+   "id": "15.1.a.detail.p",
+   "modality": "permission",
+   "condition": {
+    "sit": "chu_the_la_doanh_nghiep_thanh_lap_hop_phap"
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+   "source": "Điều 15 khoản 1 điểm b",
+   "quote": "Có dây chuyền máy móc, thiết bị công nghiệp, quy trình công nghệ sản xuất rượu đáp ứng quy mô dự kiến sản xuất;",
+   "references": [],
+   "id": "15.1.b.detail",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "param": "day_chuyen_thiet_bi_quy_trinh_dap_ung_quy_mo_du_kien"
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+   "source": "Điều 15 khoản 1 điểm b",
+   "quote": "Có dây chuyền máy móc, thiết bị công nghiệp, quy trình công nghệ sản xuất rượu đáp ứng quy mô dự kiến sản xuất;",
+   "references": [],
+   "id": "15.1.b.detail.p",
+   "modality": "permission",
+   "condition": {
+    "param": "day_chuyen_thiet_bi_quy_trinh_dap_ung_quy_mo_du_kien"
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+   "source": "Điều 15 khoản 1 điểm c",
+   "quote": "Bảo đảm điều kiện về an toàn thực phẩm và bảo vệ môi trường theo quy định của pháp luật;",
+   "references": [],
+   "id": "15.1.c.detail",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "and": [
+      {
+       "sit": "bao_dam_dieu_kien_an_toan_thuc_pham"
+      },
+      {
+       "sit": "bao_dam_dieu_kien_bao_ve_moi_truong"
+      }
+     ]
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+   "source": "Điều 15 khoản 1 điểm c",
+   "quote": "Bảo đảm điều kiện về an toàn thực phẩm và bảo vệ môi trường theo quy định của pháp luật;",
+   "references": [],
+   "id": "15.1.c.detail.p",
+   "modality": "permission",
+   "condition": {
+    "and": [
+     {
+      "sit": "bao_dam_dieu_kien_an_toan_thuc_pham"
+     },
+     {
+      "sit": "bao_dam_dieu_kien_bao_ve_moi_truong"
+     }
+    ]
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+   "source": "Điều 15 khoản 1 điểm d",
+   "quote": "Có nhân viên kỹ thuật có trình độ, chuyên môn phù hợp với ngành, nghề sản xuất rượu.",
+   "references": [],
+   "id": "15.1.d.detail",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "sit": "nghi_giua_gio_lam_viec_hoc_tap"
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_san_xuat_ruou_cong_nghiep",
+   "source": "Điều 15 khoản 1 điểm d",
+   "quote": "Có nhân viên kỹ thuật có trình độ, chuyên môn phù hợp với ngành, nghề sản xuất rượu.",
+   "references": [],
+   "id": "15.1.d.detail.p",
+   "modality": "permission",
+   "condition": {
+    "sit": "nghi_giua_gio_lam_viec_hoc_tap"
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_san_xuat_ruou_thu_cong",
+   "source": "Điều 15 khoản 2",
+   "quote": "Điều kiện cấp phép sản xuất rượu thủ công có độ cồn từ 5,5 độ trở lên nhằm mục đích kinh doanh, trừ trường hợp quy định tại khoản 3 Điều này, bao gồm:",
+   "references": [
+    "Điều 15 khoản 2 điểm a",
+    "Điều 15 khoản 2 điểm b"
+   ],
+   "id": "15.2",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "and": [
+      {
+       "sit": "chu_the_la_dn_htx_lhhtx_hkd_thanh_lap_hop_phap"
+      },
+      {
+       "sit": "bao_dam_dieu_kien_an_toan_thuc_pham"
+      }
+     ]
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_san_xuat_ruou_thu_cong",
+   "source": "Điều 15 khoản 2",
+   "quote": "Điều kiện cấp phép sản xuất rượu thủ công có độ cồn từ 5,5 độ trở lên nhằm mục đích kinh doanh, trừ trường hợp quy định tại khoản 3 Điều này, bao gồm:",
+   "references": [
+    "Điều 15 khoản 2 điểm a",
+    "Điều 15 khoản 2 điểm b"
+   ],
+   "id": "15.2.p",
+   "modality": "permission",
+   "condition": {
+    "and": [
+     {
+      "sit": "chu_the_la_dn_htx_lhhtx_hkd_thanh_lap_hop_phap"
+     },
+     {
+      "sit": "bao_dam_dieu_kien_an_toan_thuc_pham"
+     }
+    ]
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_san_xuat_ruou_thu_cong",
+   "source": "Điều 15 khoản 2 điểm a",
+   "quote": "Doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã hoặc hộ kinh doanh được thành lập theo quy định của pháp luật;",
+   "references": [],
+   "id": "15.2.a.detail",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "sit": "chu_the_la_dn_htx_lhhtx_hkd_thanh_lap_hop_phap"
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_san_xuat_ruou_thu_cong",
+   "source": "Điều 15 khoản 2 điểm a",
+   "quote": "Doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã hoặc hộ kinh doanh được thành lập theo quy định của pháp luật;",
+   "references": [],
+   "id": "15.2.a.detail.p",
+   "modality": "permission",
+   "condition": {
+    "sit": "chu_the_la_dn_htx_lhhtx_hkd_thanh_lap_hop_phap"
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_san_xuat_ruou_thu_cong",
+   "source": "Điều 15 khoản 2 điểm b",
+   "quote": "Bảo đảm điều kiện về an toàn thực phẩm theo quy định của pháp luật.",
+   "references": [],
+   "id": "15.2.b.detail",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "sit": "bao_dam_dieu_kien_an_toan_thuc_pham"
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_san_xuat_ruou_thu_cong",
+   "source": "Điều 15 khoản 2 điểm b",
+   "quote": "Bảo đảm điều kiện về an toàn thực phẩm theo quy định của pháp luật.",
+   "references": [],
+   "id": "15.2.b.detail.p",
+   "modality": "permission",
+   "condition": {
+    "sit": "bao_dam_dieu_kien_an_toan_thuc_pham"
+   },
+   "exceptions": []
+  },
+  {
+   "act": "san_xuat_ruou_thu_cong",
+   "source": "Điều 15 khoản 3",
+   "quote": "Điều kiện đối với hộ gia đình, cá nhân sản xuất rượu thủ công có độ cồn từ 5,5 độ trở lên bán cho cơ sở có giấy phép sản xuất rượu để chế biến lại bao gồm:",
+   "references": [
+    "Điều 15 khoản 3 điểm a",
+    "Điều 15 khoản 3 điểm b"
+   ],
+   "id": "15.3",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "and": [
+      {
+       "sit": "chu_the_la_ho_gia_dinh_ca_nhan"
+      },
+      {
+       "sit": "ban_cho_co_so_co_giay_phep_de_che_bien_lai"
+      }
+     ]
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "san_xuat_ruou_thu_cong",
+   "source": "Điều 15 khoản 3",
+   "quote": "Điều kiện đối với hộ gia đình, cá nhân sản xuất rượu thủ công có độ cồn từ 5,5 độ trở lên bán cho cơ sở có giấy phép sản xuất rượu để chế biến lại bao gồm:",
+   "references": [
+    "Điều 15 khoản 3 điểm a",
+    "Điều 15 khoản 3 điểm b"
+   ],
+   "id": "15.3.p",
+   "modality": "permission",
+   "condition": {
+    "and": [
+     {
+      "sit": "chu_the_la_ho_gia_dinh_ca_nhan"
+     },
+     {
+      "sit": "ban_cho_co_so_co_giay_phep_de_che_bien_lai"
+     }
+    ]
+   },
+   "exceptions": []
+  },
+  {
+   "act": "san_xuat_ruou_thu_cong",
+   "source": "Điều 15 khoản 3 điểm a",
+   "quote": "Có hợp đồng mua bán với cơ sở có giấy phép sản xuất rượu và có đăng ký với Ủy ban nhân dân cấp xã nơi có cơ sở sản xuất;",
+   "references": [],
+   "id": "15.3.a.detail",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "and": [
+      {
+       "sit": "co_hop_dong_mua_ban_voi_co_so_co_giay_phep"
+      },
+      {
+       "sit": "co_dang_ky_voi_ubnd_cap_xa"
+      }
+     ]
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "san_xuat_ruou_thu_cong",
+   "source": "Điều 15 khoản 3 điểm a",
+   "quote": "Có hợp đồng mua bán với cơ sở có giấy phép sản xuất rượu và có đăng ký với Ủy ban nhân dân cấp xã nơi có cơ sở sản xuất;",
+   "references": [],
+   "id": "15.3.a.detail.p",
+   "modality": "permission",
+   "condition": {
+    "and": [
+     {
+      "sit": "co_hop_dong_mua_ban_voi_co_so_co_giay_phep"
+     },
+     {
+      "sit": "co_dang_ky_voi_ubnd_cap_xa"
+     }
+    ]
+   },
+   "exceptions": []
+  },
+  {
+   "act": "san_xuat_ruou_thu_cong",
+   "source": "Điều 15 khoản 3 điểm b",
+   "quote": "Bảo đảm điều kiện về an toàn thực phẩm theo quy định của pháp luật.",
+   "references": [],
+   "id": "15.3.b.detail",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "sit": "bao_dam_dieu_kien_an_toan_thuc_pham"
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "san_xuat_ruou_thu_cong",
+   "source": "Điều 15 khoản 3 điểm b",
+   "quote": "Bảo đảm điều kiện về an toàn thực phẩm theo quy định của pháp luật.",
+   "references": [],
+   "id": "15.3.b.detail.p",
+   "modality": "permission",
+   "condition": {
+    "sit": "bao_dam_dieu_kien_an_toan_thuc_pham"
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_mua_ban_ruou",
+   "source": "Điều 15 khoản 4",
+   "quote": "Điều kiện cấp phép mua bán rượu có độ cồn từ 5,5 độ trở lên bao gồm:",
+   "references": [
+    "Điều 15 khoản 4 điểm a",
+    "Điều 15 khoản 4 điểm b"
+   ],
+   "id": "15.4",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "and": [
+      {
+       "sit": "co_dang_ky_kinh_doanh"
+      },
+      {
+       "sit": "dap_ung_dieu_kien_theo_loai_hinh_mua_ban_ruou"
+      }
+     ]
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_mua_ban_ruou",
+   "source": "Điều 15 khoản 4",
+   "quote": "Điều kiện cấp phép mua bán rượu có độ cồn từ 5,5 độ trở lên bao gồm:",
+   "references": [
+    "Điều 15 khoản 4 điểm a",
+    "Điều 15 khoản 4 điểm b"
+   ],
+   "id": "15.4.p",
+   "modality": "permission",
+   "condition": {
+    "and": [
+     {
+      "sit": "co_dang_ky_kinh_doanh"
+     },
+     {
+      "sit": "dap_ung_dieu_kien_theo_loai_hinh_mua_ban_ruou"
+     }
+    ]
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_mua_ban_ruou",
+   "source": "Điều 15 khoản 4 điểm a",
+   "quote": "Đăng ký kinh doanh theo quy định của pháp luật;",
+   "references": [],
+   "id": "15.4.a.detail",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "sit": "co_dang_ky_kinh_doanh"
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_mua_ban_ruou",
+   "source": "Điều 15 khoản 4 điểm a",
+   "quote": "Đăng ký kinh doanh theo quy định của pháp luật;",
+   "references": [],
+   "id": "15.4.a.detail.p",
+   "modality": "permission",
+   "condition": {
+    "sit": "co_dang_ky_kinh_doanh"
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_mua_ban_ruou",
+   "source": "Điều 15 khoản 4 điểm b",
+   "quote": "Đáp ứng điều kiện theo từng loại hình mua bán rượu.",
+   "references": [],
+   "id": "15.4.b.detail",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "sit": "dap_ung_dieu_kien_theo_loai_hinh_mua_ban_ruou"
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "cap_phep_mua_ban_ruou",
+   "source": "Điều 15 khoản 4 điểm b",
+   "quote": "Đáp ứng điều kiện theo từng loại hình mua bán rượu.",
+   "references": [],
+   "id": "15.4.b.detail.p",
+   "modality": "permission",
+   "condition": {
+    "sit": "dap_ung_dieu_kien_theo_loai_hinh_mua_ban_ruou"
+   },
+   "exceptions": []
+  }
+ ]
+}

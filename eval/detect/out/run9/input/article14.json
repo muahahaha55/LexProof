@@ -1,0 +1,38 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 14,
+ "norms": [
+  {
+   "id": "14.1",
+   "modality": "prohibition",
+   "act": "tai_tro_bang_san_pham_ruou_bia",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 14",
+   "quote": "Tổ chức, cá nhân kinh doanh rượu, bia thực hiện tài trợ phải tuân thủ các quy định của pháp luật có liên quan đến việc tài trợ và không được tài trợ bằng sản phẩm rượu, bia.",
+   "references": []
+  }
+ ],
+ "not_encoded": [],
+ "assumptions": [
+  "Tiêu đề Điều 14 xác định chủ thể là 'Tổ chức, cá nhân kinh doanh rượu, bia'.",
+  "Khoản duy nhất của Điều 14 chứa hai mệnh lệnh: (1) tuân thủ quy định pháp luật liên quan; (2) cấm tài trợ bằng sản phẩm rượu, bia.",
+  "Mệnh lệnh (1) là một yêu cầu chung ('tuân thủ') không có hành vi cụ thể nào trong bảng thuật ngữ để mã hóa trực tiếp. Theo quy tắc 6 và G, nếu không có act tương ứng cho 'tuân thủ các quy định pháp luật liên quan', khoản này sẽ được ghi vào 'not_encoded' hoặc bỏ qua nếu chỉ tập trung vào hành vi cấm rõ ràng.",
+  "Tuy nhiên, mệnh lệnh (2) là một lệnh cấm rõ ràng ('không được tài trợ bằng sản phẩm rượu, bia').",
+  "Hành vi bị cấm là 'tai_tro_bang_san_pham_ruou_bia' (tài trợ bằng sản phẩm rượu, bia), có sẵn trong bảng thuật ngữ.",
+  "Vì không có act cụ thể nào cho việc 'tuân thủ các quy định pháp luật có liên quan đến việc tài trợ' (chỉ là một yêu cầu chung chung), nên chỉ mã hóa phần cấm rõ ràng. Phần tuân thủ chung được coi là điều kiện nền tảng hoặc không cần mã hóa thành norm riêng nếu không có hành vi cụ thể.",
+  "Điều kiện 'true' áp dụng cho tất cả các tổ chức, cá nhân kinh doanh rượu, bia thực hiện tài trợ.",
+  "Không có ngoại lệ nào được nêu trong khoản này."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ }
+}

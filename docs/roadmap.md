@@ -228,6 +228,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 
 ### Nhật ký
 
+- 2026-12-14: Kiểm nhất quán bắt được lỗi dịch nào (`eval/detect/`, đăng ký trước): trên Luật 44, xung đột Lean bắt 27% hành vi dịch sai, đúng 91% khi báo; 71% hành vi sai nằm trong vùng mù (hành vi không có hai tính chất khắc nhau, định lý `not_conflict_of_noClashAct`), ngoài vùng mù bắt 30/32. Thêm cảnh báo phủ định (`pipeline/polarity.py`, in trong báo cáo nháp và phiếu duyệt): mười luật thử 5/5 đúng, Luật 44 và các bản đã duyệt 0 cảnh báo.
 - 2026-12-12: B9 mười luật thử: 31/32 điều qua `check`, 310 norm. Lean báo 35 cặp ở 5 luật, AI đối chiếu chữ luật và cho là cả 35 do bản dịch. Kiểu lỗi mới là mất phủ định («không thực hiện», «chấm dứt»). Điều 11 của 60/2024 bị dừng tay vì model lặp quá 60 phút. Mười luật đã nạp lên web; phiếu cho Phong `docs/review/duyet-xung-dot-laws10.md`.
 - 2026-12-12: W2 lần 11 (`--cover`: mỗi khoản có nhãn phải có norm, `not_encoded` chỉ cho «không mã hóa»): tính chất 50 → 54/69, sáu điều đích 7 → 15/20, nhưng hành vi quyết định giống 20 → 17/48, norm giống 24 → 20/77. Chỗ nghẽn đã sang điều kiện; bước tiếp là model lớn hơn, không thêm ràng buộc lược đồ.
 - 2026-12-12: W2 lần 10 (một mẫu nhiệt độ 0,7): chỗ hai lần trả lời quyết định khác nhau bắt được 16/21 hành vi sai, 16/20 chỗ bị đánh dấu là sai (bỏ Điều 5: mẫu hỏng JSON khi máy ngủ; tính cả Điều 5 theo cách ghi trước: 22/35 = 63%, dưới dự đoán 70%).

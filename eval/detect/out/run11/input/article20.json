@@ -1,0 +1,58 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 20,
+ "not_encoded": [
+  {
+   "clause": "Điều 20 khoản 1",
+   "reason": "Khoản này quy định về việc tịch thu và xử lý rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu. Hành vi 'tịch thu' là biện pháp xử lý hành chính sau khi phát hiện vi phạm, không phải là một 'act' (hành vi kinh doanh) trong bảng thuật ngữ. Việc 'xử lý theo quy định của pháp luật' dẫn chiếu văn bản khác. Do thiếu act tương ứng cho hành động 'tịch thu' hoặc 'xử lý' và không có act nào mô tả việc sở hữu hàng giả/hàng lậu, khoản này được ghi vào not_encoded để người duyệt quyết định cách mã hóa (ví dụ: thêm act mới hoặc bỏ qua)."
+  }
+ ],
+ "assumptions": [
+  "Điều 20 khoản 1 không được mã hóa thành norm vì thiếu act tương ứng cho hành động 'tịch thu' và 'xử lý' trong bảng thuật ngữ; đây là biện pháp xử lý sau vi phạm.",
+  "Điều 20 khoản 3 được mã hóa với modality 'obligation' cho Bộ Công Thương và Bộ Y tế thực hiện nhiệm vụ hướng dẫn và phòng ngừa. Do không có act cụ thể cho 'bổ sung chất chỉ thị màu', tôi sử dụng act chung 'to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia'.",
+  "Trong Điều 20 khoản 3, cụm 'sản phẩm cồn không dùng trong thực phẩm' và 'cồn thực phẩm' là các khái niệm kỹ thuật. Tôi sử dụng tham số mở 'co_so_lan_can_danh_cho_nguoi_chua_du_18' (hoặc tương tự) để đại diện cho điều kiện về loại sản phẩm nếu cần, nhưng vì luật không định nghĩa rõ ràng nên tôi để nguyên văn trong quote và bỏ qua việc tạo atom mới theo quy tắc G.",
+  "Ngày hiệu lực '2020-01-01' được lấy từ thông tin bên ngoài (Luật 44/2019/QH14 có hiệu lực từ ngày 01/01/2020), không nằm trong đoạn văn bản được cung cấp."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "20.2",
+   "modality": "obligation",
+   "act": "phoi_hop_tham_gia_voi_co_quan_phong_chong_ruou_bia_gia_nhap_lau",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 20 khoản 2",
+   "quote": "Tổ chức, cá nhân có trách nhiệm phối hợp, tham gia với cơ quan có thẩm quyền trong phòng, chống rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và rượu, bia nhập lậu, không rõ nguồn gốc, xuất xứ.",
+   "references": []
+  },
+  {
+   "id": "20.3",
+   "modality": "obligation",
+   "act": "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia",
+   "condition": {
+    "and": [
+     {
+      "sit": "chu_the_la_dn_htx_lhhtx_hkd_thanh_lap_hop_phap"
+     },
+     {
+      "param": "co_so_lan_can_danh_cho_nguoi_chua_du_18"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 20 khoản 3",
+   "quote": "Bộ Công Thương, Bộ Y tế, trong phạm vi nhiệm vụ, quyền hạn của mình, hướng dẫn việc bổ sung chất chỉ thị màu vào các sản phẩm cồn không dùng trong thực phẩm để phân biệt với cồn thực phẩm và phòng ngừa pha chế rượu từ sản phẩm cồn không được phép dùng trong thực phẩm.",
+   "references": []
+  }
+ ]
+}

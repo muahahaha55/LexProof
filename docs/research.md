@@ -686,6 +686,9 @@ nghĩa là chưa ai làm.
   chưa phải đóng góp lý thuyết tầm A*.
 - **Bỏ khi:** tìm thấy bài đã đo recall của kiểm nhất quán trên lỗi autoformalization; hoặc trên đáp án thật, xung đột bắt dưới 10% lỗi
   và không có gì để nói ngoài con số đó.
+- **Đã đo (2026-12-14, `eval/detect/README.md`):** trên 4 lần chạy × 15 điều Luật 44, xung đột bắt 27% đơn vị sai, đúng 91% khi báo;
+  71% đơn vị sai nằm trong vùng mù; ngoài vùng mù xung đột bắt 30/32. Phần định lý không mới (Singh và cs. 2026,
+  [arXiv:2609.11085](https://arxiv.org/abs/2609.11085)). Còn giữ: phép đo, và vùng mù tính trước được theo từng hành vi.
 
 #### 6.3. Ý tưởng B (dự bị): hỏi người đúng ràng buộc còn thiếu, từ phản ví dụ
 

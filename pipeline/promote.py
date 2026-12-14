@@ -143,11 +143,15 @@ def make_sheet(path, data):
     if "glossary" in data:
         import acts as AC   # noqa: E402 - B3: an act used in a clause no reviewer has seen it used in
         first = {nid: where for nid, _, _, where in AC.first_uses(data)}
+    import polarity as PO   # noqa: E402 - heuristic: a «Không…»/«Chấm dứt…» unit whose norm kept the list's polarity
+    neg = {nid: msg for nid, _, msg in PO.warnings(data)}
     for n in data["norms"]:
         line = "- **%s** (%s): %s" % (n["id"], n["source"], sentence(n, gl))
         if n["id"] in first:
             line += (" ⚠ **Lần đầu** hành vi `%s` được dùng ở khoản này (đã duyệt cho: %s): kiểm kỹ đây đúng là hành vi "
                      "khoản này nói tới." % (n["act"], "; ".join(first[n["id"]]) or "chưa khoản nào"))
+        if n["id"] in neg:
+            line += " ⚠ **Phủ định**: " + neg[n["id"]]
         L.append(line)
     L += ["", "## 1. Norm", "",
          "| Mã | Nguồn | Trích dẫn | Tính chất | Hành vi | Áp dụng khi | Ngoại lệ | Quyết định | Lý do (bắt buộc nếu bác) |",

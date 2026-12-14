@@ -1,0 +1,32 @@
+Lần 7: Lean «tìm thấy xung đột» (15 điều nhận, 0 bị từ chối); 25/48 hành vi sai; 8 hành vi thừa (C đánh dấu 2, N 0)
+  C: bắt 5/25 (20%) đơn vị sai; trong 6 đơn vị bị đánh dấu có 5/6 (83%) sai
+  N: bắt 0/25 (0%) đơn vị sai; trong 0 đơn vị bị đánh dấu có 0/0 sai
+  R: bắt 1/25 (4%) đơn vị sai; trong 1 đơn vị bị đánh dấu có 1/1 (100%) sai
+  M (C không thể báo): 20/25 (80%) đơn vị sai nằm trong vùng mù; 42/48 (88%) mọi đơn vị
+  C ∪ N ∪ R: bắt 5/25 (20%) đơn vị sai
+Lần 8: Lean «tìm thấy xung đột» (15 điều nhận, 0 bị từ chối); 27/48 hành vi sai; 11 hành vi thừa (C đánh dấu 5, N 0)
+  C: bắt 9/27 (33%) đơn vị sai; trong 10 đơn vị bị đánh dấu có 9/10 (90%) sai
+  N: bắt 0/27 (0%) đơn vị sai; trong 0 đơn vị bị đánh dấu có 0/0 sai
+  R: bắt 1/27 (4%) đơn vị sai; trong 1 đơn vị bị đánh dấu có 1/1 (100%) sai
+  M (C không thể báo): 18/27 (67%) đơn vị sai nằm trong vùng mù; 38/48 (79%) mọi đơn vị
+  C ∪ N ∪ R: bắt 9/27 (33%) đơn vị sai
+Lần 9: Lean «tìm thấy xung đột» (15 điều nhận, 0 bị từ chối); 28/48 hành vi sai; 9 hành vi thừa (C đánh dấu 3, N 0)
+  C: bắt 9/28 (32%) đơn vị sai; trong 10 đơn vị bị đánh dấu có 9/10 (90%) sai
+  N: bắt 0/28 (0%) đơn vị sai; trong 0 đơn vị bị đánh dấu có 0/0 sai
+  R: bắt 5/28 (18%) đơn vị sai; trong 10 đơn vị bị đánh dấu có 5/10 (50%) sai
+  D: bắt 16/21 (76%) đơn vị sai; trong 20 đơn vị bị đánh dấu có 16/20 (80%) sai (chỉ 14 điều có mẫu lần 10)
+  M (C không thể báo): 19/28 (68%) đơn vị sai nằm trong vùng mù; 38/48 (79%) mọi đơn vị
+  C ∪ N ∪ R: bắt 13/28 (46%) đơn vị sai
+Lần 11: Lean «tìm thấy xung đột» (15 điều nhận, 0 bị từ chối); 31/48 hành vi sai; 14 hành vi thừa (C đánh dấu 4, N 0)
+  C: bắt 7/31 (23%) đơn vị sai; trong 7 đơn vị bị đánh dấu có 7/7 (100%) sai
+  N: bắt 0/31 (0%) đơn vị sai; trong 0 đơn vị bị đánh dấu có 0/0 sai
+  R: bắt 0/31 (0%) đơn vị sai; trong 0 đơn vị bị đánh dấu có 0/0 sai
+  M (C không thể báo): 22/31 (71%) đơn vị sai nằm trong vùng mù; 39/48 (81%) mọi đơn vị
+  C ∪ N ∪ R: bắt 7/31 (23%) đơn vị sai
+
+Cộng bốn lần chạy (không độc lập): 111 đơn vị sai / 192
+  C: bắt 30/111 (27%); đúng trong số đánh dấu 30/33 (91%)
+  N: bắt 0/111 (0%); đúng trong số đánh dấu 0/0
+  R: bắt 7/111 (6%); đúng trong số đánh dấu 7/12 (58%)
+  M: 79/111 (71%) đơn vị sai nằm trong vùng mù
+  C ∪ N ∪ R: 34/111 (31%)

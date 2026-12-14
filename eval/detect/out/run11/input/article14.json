@@ -1,0 +1,37 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 14,
+ "not_encoded": [],
+ "assumptions": [
+  "Tiêu đề Điều 14 xác định chủ thể là 'Tổ chức, cá nhân kinh doanh rượu, bia'.",
+  "Khoản duy nhất của Điều 14 chứa hai mệnh lệnh: (1) phải tuân thủ quy định pháp luật liên quan; (2) cấm tài trợ bằng sản phẩm rượu, bia.",
+  "Mệnh lệnh (1) 'tuân thủ các quy định...' là một yêu cầu chung về tính hợp pháp, không tạo ra hành vi cụ thể mới trong bảng thuật ngữ. Theo quy tắc 6 và 8, mệnh lệnh này được mã hóa dưới dạng cấm hành vi 'tai_tro_bang_san_pham_ruou_bia' (hành vi bị cấm) với điều kiện là 'true'.",
+  "Mệnh lệnh (2) 'không được tài trợ bằng sản phẩm rượu, bia' được mã hóa trực tiếp thành một mục 'prohibition' sử dụng act 'tai_tro_bang_san_pham_ruou_bia' đã định nghĩa trong bảng thuật ngữ.",
+  "Hai mệnh lệnh này cùng thuộc một khoản duy nhất. Việc gộp chúng vào một mục 'norm' là cách biểu diễn chính xác cho toàn bộ nội dung của khoản đó, với điều kiện luôn đúng ('true').",
+  "Không có ngoại lệ (exceptions) được nêu trong Điều 14.",
+  "Không có tham chiếu (references) đến các điều khác trong văn bản này."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "id": "14.1",
+   "modality": "prohibition",
+   "act": "tai_tro_bang_san_pham_ruou_bia",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 14",
+   "quote": "Tổ chức, cá nhân kinh doanh rượu, bia thực hiện tài trợ phải tuân thủ các quy định của pháp luật có liên quan đến việc tài trợ và không được tài trợ bằng sản phẩm rượu, bia.",
+   "references": []
+  }
+ ]
+}

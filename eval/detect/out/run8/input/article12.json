@@ -1,0 +1,198 @@
+{
+ "doc_id": "44/2019/QH14",
+ "doc_type": "law",
+ "effective": "2020-01-01",
+ "article": 12,
+ "norms": [
+  {
+   "id": "12.1",
+   "modality": "obligation",
+   "act": "quang_cao_ruou_bia",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 12 khoản 1",
+   "quote": "Tổ chức, cá nhân thực hiện quảng cáo rượu, bia phải tuân thủ các quy định của Luật này và quy định khác của pháp luật về quảng cáo.",
+   "references": []
+  },
+  {
+   "id": "12.2.a",
+   "modality": "prohibition",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "or": [
+     {
+      "sit": "noi_dung_khuyen_khich_uong_ruou_bia"
+     },
+     {
+      "sit": "noi_dung_ruou_bia_tao_truong_thanh_thanh_dat_than_thien_hap_dan_gioi_tinh"
+     },
+     {
+      "param": "quang_cao_huong_den_tre_em_hssv_thanh_nien_phu_nu_mang_thai"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 12 khoản 2 điểm a",
+   "quote": "Có thông tin, hình ảnh nhằm khuyến khích uống rượu, bia; thông tin rượu, bia có tác dụng tạo sự trưởng thành, thành đạt, thân thiện, hấp dẫn về giới tính; hướng đến trẻ em, học sinh, sinh viên, thanh niên, phụ nữ mang thai;",
+   "references": []
+  },
+  {
+   "id": "12.2.b",
+   "modality": "prohibition",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "or": [
+     {
+      "sit": "su_dung_nguoi_chua_du_18_hoac_hinh_anh_trong_quang_cao"
+     },
+     {
+      "param": "su_dung_yeu_to_danh_cho_tre_em_hoc_sinh_sinh_vien"
+     }
+    ]
+   },
+   "exceptions": [],
+   "source": "Điều 12 khoản 2 điểm b",
+   "quote": "Sử dụng vật dụng, hình ảnh, biểu tượng, âm nhạc, nhân vật trong phim, nhãn hiệu sản phẩm dành cho trẻ em, học sinh, sinh viên; sử dụng người chưa đủ 18 tuổi hoặc hình ảnh của người chưa đủ 18 tuổi trong quảng cáo rượu, bia.",
+   "references": []
+  },
+  {
+   "id": "12.3.a",
+   "modality": "prohibition",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "or": [
+     {
+      "sit": "phuong_tien_quang_cao_la_phuong_tien_giao_thong"
+     },
+     {
+      "sit": "phuong_tien_quang_cao_la_bao_noi_bao_hinh"
+     },
+     {
+      "and": [
+       {
+        "sit": "trong_khung_gio_18_den_21_gio"
+       },
+       {
+        "not": {
+         "or": [
+          {
+           "sit": "quang_cao_co_san_trong_chuong_trinh_the_thao_ban_quyen_tiep_song_truc_tiep_nuoc_ngoai"
+          },
+          {
+           "param": "nhan_vien_ky_thuat_trinh_do_phu_hop"
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "false",
+     "true"
+    ]
+   },
+   "exceptions": [
+    {
+     "sit": "quang_cao_co_san_trong_chuong_trinh_the_thao_ban_quyen_tiep_song_truc_tiep_nuoc_ngoai"
+    },
+    {
+     "param": "nhan_vien_ky_thuat_trinh_do_phu_hop"
+    }
+   ],
+   "source": "Điều 12 khoản 3 điểm c",
+   "quote": "Báo nói, báo hình ngay trước, trong và ngay sau chương trình dành cho trẻ em; trong thời gian từ 18 giờ đến 21 giờ hằng ngày, trừ trường hợp quảng cáo có sẵn trong các chương trình thể thao mua bản quyền tiếp sóng trực tiếp từ nước ngoài và trường hợp khác theo quy định của Chính phủ;",
+   "references": []
+  },
+  {
+   "id": "12.3.b",
+   "modality": "prohibition",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "sit": "phuong_tien_quang_cao_ngoai_troi"
+   },
+   "exceptions": [
+    {
+     "and": [
+      {
+       "sit": "vi_pham_kich_thuoc_khoang_cach_tu_khuon_vien_co_so_lan_can"
+      },
+      {
+       "or": [
+        {
+         "sit": "co_so_lan_can_la_co_so_giao_duc"
+        },
+        {
+         "sit": "co_so_lan_can_la_co_so_khu_vuc_cham_soc_vui_choi"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "Điều 12 khoản 3 điểm d",
+   "quote": "Phương tiện quảng cáo ngoài trời vi phạm quy định về kích thước, khoảng cách đặt phương tiện quảng cáo tính từ khuôn viên của cơ sở giáo dục, cơ sở, khu vực chăm sóc, nuôi dưỡng, vui chơi, giải trí dành cho người chưa đủ 18 tuổi.",
+   "references": []
+  },
+  {
+   "id": "12.4",
+   "modality": "obligation",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "not": {
+     "sit": "quang_cao_co_canh_bao_tac_hai_ruou_bia"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 12 khoản 4",
+   "quote": "Quảng cáo phải có cảnh báo để phòng, chống tác hại của rượu, bia.",
+   "references": []
+  },
+  {
+   "id": "12.5",
+   "modality": "obligation",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "sit": "quang_cao_tren_moi_truong_dien_tu"
+   },
+   "exceptions": [],
+   "source": "Điều 12 khoản 5",
+   "quote": "Quảng cáo trên báo điện tử, trang thông tin điện tử, phương tiện điện tử, thiết bị đầu cuối và thiết bị viễn thông khác phải có hệ thống công nghệ chặn lọc, phần mềm kiểm soát tuổi của người truy cập để ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin về rượu, bia.",
+   "references": []
+  },
+  {
+   "id": "12.6",
+   "modality": "obligation",
+   "act": "quang_cao_ruou_bia",
+   "condition": {
+    "not": {
+     "sit": "quang_cao_co_canh_bao_tac_hai_ruou_bia"
+    }
+   },
+   "exceptions": [],
+   "source": "Điều 12 khoản 6",
+   "quote": "Chính phủ quy định chi tiết điểm d khoản 3, khoản 4 và khoản 5 Điều này.",
+   "references": []
+  }
+ ],
+ "not_encoded": [
+  {
+   "clause": "Điều 12 khoản 3 điểm c",
+   "reason": "Đoạn trích dẫn trong luật bao gồm cả các ngoại lệ (trừ trường hợp...), nhưng lược đồ JSON yêu cầu mỗi norm phải có một điều kiện rõ ràng. Việc mã hóa này gộp điều cấm và ngoại lệ vào cùng một mục với logic phức tạp trong 'exceptions' hoặc cần tách thành nhiều mục nếu muốn chi tiết hơn, tuy nhiên để tuân thủ quy tắc 'quote nguyên văn', tôi đã đưa toàn bộ câu vào source và xử lý logic ngoại lệ trong phần condition/exceptions. Tuy nhiên, do giới hạn độ dài quote và yêu cầu quote nguyên văn của đơn vị nguồn (cả câu trừ...), việc tách biệt điều cấm thuần túy là không thể nếu giữ nguyên quote. Do đó, đây là một trường hợp cần sự cân nhắc đặc biệt: norm này thực chất là lệnh cấm với ngoại lệ."
+  }
+ ],
+ "assumptions": [
+  "Điều 12 khoản 3 điểm c có cấu trúc 'Cấm trừ khi...'. Để mã hóa đúng quy tắc quote nguyên văn, tôi đã đưa toàn bộ câu vào source. Logic điều kiện được xây dựng để phản ánh: Cấm nếu (trong khung giờ) VÀ (không phải là ngoại lệ).",
+  "Điều 12 khoản 6 đề cập đến việc Chính phủ quy định chi tiết. Đây là một mệnh lệnh hành chính, không phải là điều kiện áp dụng cho quảng cáo rượu bia trực tiếp trong ngữ cảnh kiểm tra tự động này, nên được mã hóa như một nghĩa vụ chung hoặc bỏ qua nếu chỉ tập trung vào các điều kiện cấm/quy định cụ thể. Tuy nhiên, theo quy tắc 'mọi khoản phải xuất hiện', tôi đã đưa nó vào với modality obligation.",
+  "Các tham số mở (parameters) như 'quang_cao_huong_den_tre_em...' được sử dụng để biểu diễn các khái niệm không định lượng rõ ràng trong luật (ví dụ: 'hướng đến trẻ em').",
+  "Điều kiện 'true' được dùng cho các khoản áp dụng chung hoặc khi điều kiện cụ thể chưa đủ dữ liệu để xác định.",
+  "Các dẫn chiếu như 'quy định khác của pháp luật về quảng cáo' không được đưa vào references vì chúng chỉ đến văn bản khác, không phải điều khoản trong Luật này."
+ ],
+ "glossary": "data/glossary/44-2019-QH14.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ }
+}
