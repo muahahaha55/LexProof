@@ -1,8 +1,8 @@
-% Báo cáo dự án LexProof, bản ngắn (khoảng 11 trang), cập nhật 2026-12-12.
+% Báo cáo dự án LexProof, bản ngắn (khoảng 12 trang), cập nhật 2026-12-15.
 % Biên dịch: lualatex bao-cao-du-an.tex (hai lần).
 % Bản chi tiết tháng 11/2026 (thuật toán, thiết kế lõi, nghiên cứu trường hợp): bao-cao-du-an-2026-11.tex.
 % Số liệu trong hình lấy từ: LexProof/Laws/Article*.lean (norm theo điều), eval/mutation/summary.json (đột biến),
-% eval/localmodel/README.md (các lần đo Qwen), eval/askwords/README.md (đọc câu hỏi).
+% eval/localmodel/README.md (các lần đo Qwen), eval/askwords/README.md (đọc câu hỏi), eval/detect/README.md (lỗi dịch Lean bắt được).
 \documentclass[11pt,a4paper]{article}
 
 % ---------------------------------------------------------------- Phông chữ
@@ -114,7 +114,7 @@
 
 % ================================================================ Trang bìa thu gọn
 {\headfont
-{\footnotesize\color{muted}BÁO CÁO DỰ ÁN \quad·\quad CẬP NHẬT 12/12/2026\par}
+{\footnotesize\color{muted}BÁO CÁO DỰ ÁN \quad·\quad CẬP NHẬT 15/12/2026\par}
 \vspace{10pt}
 {\fontsize{30}{34}\selectfont\bfseries\color{accent}LexProof\par}
 \vspace{6pt}
@@ -382,6 +382,7 @@ Thêm chứng minh dở hoặc tiên đề lạ & Biên dịch thất bại.\\
   \item \emph{Duyệt.} Phiếu duyệt hiện mỗi quy định thành một câu tiếng Việt do máy ghép theo khuôn (không dùng AI), đặt cạnh chữ
     luật, chẳng hạn \emph{«CẤM bán rượu, bia, khi việc bán được thực hiện theo hình thức thương mại điện tử VÀ KHÔNG đáp ứng quy định
     tại khoản 4, khoản 5 Điều 15 và Điều 18»}. Khi một hành vi xuất hiện lần đầu ở một khoản, phiếu đánh dấu để người duyệt chú ý.
+    Câu bắt đầu bằng «Không…» trong danh sách cấm mà bản dịch vẫn để là cấm cũng được đánh dấu (mục~\ref{sec:detect}).
     Người duyệt chấp nhận hoặc bác từng dòng, và phiếu gắn với đúng bản được duyệt.
   \item \emph{Đưa vào thư viện.} Bản đã duyệt được đưa vào thư viện luật viết bằng Lean. Kernel phải kiểm xong mọi định lý;
     nếu không, thay đổi bị hoàn tác.
@@ -691,6 +692,53 @@ sai hoặc bị bỏ, 7 do sai tính chất, 7 do mất chữ «không» (ví d�
 gán nhầm hành vi. Người duyệt chưa xác nhận ý kiến này. Kết quả «0 xung đột» cũng chưa cho biết bản dịch đúng, vì
 ở vài luật có rất ít cặp để so (luật dữ liệu không có cặp nào). Các bản nháp này đã xem thử được trên trang web.
 
+% ================================================================ 6b
+\subsection{Kiểm nhất quán bắt được lỗi dịch nào}\label{sec:detect}
+
+Ở mười luật, AI cho rằng mọi xung đột Lean tìm thấy đều do bản dịch sai (chưa ai duyệt). Vậy câu hỏi ngược lại là: khi Lean \emph{không} thấy xung đột thì bản
+dịch đúng tới đâu? Chúng tôi đo trên bốn lần dịch Luật 44 (lần 7, 8, 9, 11), so từng hành vi của mỗi điều với bản đã duyệt: mỗi lần có
+48 hành vi, tổng cộng 192, trong đó 111 bị dịch sai. Dự đoán và điều kiện bỏ hướng này được ghi lại trước khi chạy.
+
+Kết quả chính nằm ở \term{vùng mù}: các hành vi chỉ có lệnh cấm, hoặc chỉ có bắt buộc và được phép, nên không thể có hai quy định
+trái nhau. Một định lý trong thư viện chứng minh bộ kiểm không bao giờ báo gì ở đó, dù điều kiện sai thế nào. Vùng mù tính được ngay
+trên bản nháp, không cần đáp án.
+
+\begin{table}[H]
+\centering\small
+\caption{Lean bắt được bao nhiêu hành vi dịch sai (bốn lần dịch Luật 44, cộng lại; các lần không độc lập với nhau).}
+\label{tab:detect}
+\begin{tabular}{lc}
+\toprule
+\thead \textbf{Chỉ số} & \textbf{Kết quả}\\
+\midrule
+Hành vi dịch sai được Lean báo xung đột & 30/111 (27\%)\\
+Trong các hành vi Lean báo, số thật sự sai & 30/33 (91\%)\\
+Hành vi dịch sai nằm trong vùng mù & 79/111 (71\%)\\
+Hành vi dịch sai ngoài vùng mù, Lean bắt được & 30/32\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Nghĩa là trên Luật 44, giới hạn của bộ kiểm gần như trùng với vùng mù. Vùng mù chiếm 79--88\% hành vi của mỗi bản nháp; ở đó «nhất
+quán» không nói gì về điều kiện, và người duyệt phải đọc kỹ. Dự đoán Lean bắt không quá 15\% đã sai (thực tế 27\%); các dự đoán còn
+lại đúng. Kết luận dạng tổng quát «chỉ nhìn kết luận của bộ giải thì không thấy được lỗi giữ nguyên kết luận» đã có người chứng
+minh năm 2026, nên phần mới ở đây là phép đo trên văn bản pháp luật và việc chỉ ra trước, cho từng hành vi, chỗ nào bộ kiểm không
+nhìn thấy.
+
+\paragraph{Cảnh báo câu phủ định.} Lỗi mất chữ «không» ở mười luật gợi ý một phép kiểm riêng. Trong danh sách «nghiêm cấm», một điểm
+bắt đầu bằng «Không…» là một \emph{nghĩa vụ}; trong danh sách nghĩa vụ, một điểm bắt đầu bằng «Chấm dứt…» là một \emph{lệnh cấm}.
+Nếu bản dịch vẫn giữ tính chất của danh sách, phiếu duyệt và báo cáo nháp hiện cảnh báo. Cảnh báo không chặn gì và không thay
+người duyệt.
+\begin{itemize}
+  \item Mười luật: 5 cảnh báo, cả 5 đúng là mất phủ định, không cảnh báo nhầm. Lean chỉ bắt 2 trong 5 lỗi này; 3 lỗi của Luật Bảo vệ
+    quyền lợi người tiêu dùng (19/2023, Điều 10) nằm trong vùng mù, nên luật này được báo «nhất quán» dù bản dịch sai.
+  \item Luật 44: không cảnh báo nào, cả trên bản đã duyệt lẫn bốn lần dịch. Luật này chỉ có một câu như vậy và model dịch đúng cả bốn lần.
+  \item Cảnh báo chỉ xét chữ đầu câu nên có lúc bỏ sót, ví dụ Luật Trật tự, an toàn giao thông đường bộ (36/2024), Điều 9 khoản 25.
+    Không có cảnh báo không có nghĩa là không mất phủ định.
+\end{itemize}
+Giới hạn của cả phép đo: đáp án do một người duyệt, chỉ một văn bản, và Luật 44 rất ít hành vi có thể xung đột. Bước tiếp theo là đo
+lại trên Luật 91/2025, nơi vùng mù dự kiến nhỏ hơn.
+
 % ================================================================ 7
 \section{Giới hạn và hướng tiếp theo}\label{sec:limits}
 
@@ -702,6 +750,8 @@ gán nhầm hành vi. Người duyệt chưa xác nhận ý kiến này. Kết q
     luật, báo cáo giải trình dự thảo) để đo khả năng tìm lại. Lượt tìm đầu cho thấy phần lớn các «mâu thuẫn» được nhắc tới nằm ngoài
     mô hình cấm, bắt buộc, cho phép (định nghĩa, thang chế tài); điều này sẽ được báo cáo như một kết quả.
   \item Độ trung thực mới do một người duyệt, và người đó đã xem bản nháp AI. Cần thêm người gán nhãn độc lập.
+  \item Kiểm nhất quán không thay được người duyệt: trên Luật 44, 71\% hành vi dịch sai nằm trong vùng mù của nó
+    (mục~\ref{sec:detect}).
   \item Tình huống được mô tả bằng các sự kiện có hữu hạn giá trị; số lượng, thời hạn và ngày tháng hiện
     được mã hóa thành dải.
   \item Level 2, tức mâu thuẫn giữa các văn bản theo thời gian và thứ bậc hiệu lực, đã có lõi và định lý trên cụm văn bản
