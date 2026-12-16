@@ -1,0 +1,15 @@
+pfindings: 0
+TRẠNG THÁI DUYỆT: DRAFT, NOT HUMAN REVIEWED
+KẾT QUẢ: XUNG ĐỘT hình thức — 1 cặp (đã kiểm 3 cặp cùng act)
+  · 252.5.ngoai × 451.1
+ACT:
+  · toa_an_tu_trung_cau_giam_dinh: 3 norm; modality: nghĩa vụ, cấm, cho phép; có cặp khắc nhau: có
+ƯU TIÊN (mức cặp, KHÔNG xét đồng áp dụng tại một điểm): 0 cặp
+ACT CHỈ DÙNG MỘT LẦN: 
+ACT TRONG DANH MỤC NHƯNG KHÔNG DÙNG: 
+PHẢN VÍ DỤ (mỗi cặp một tình huống; cả hai norm cùng áp dụng và trái nhau):
+  ▸ 252.5.ngoai (cấm; Điều 252 khoản 5) × 451.1 (bắt buộc; Điều 451 khoản 1)
+      Tình huống:
+        - thuoc_truong_hop_bat_buoc_o_dieu_206 = đúng (nguồn: Điều 206)
+        - co_can_cu_cho_rang_bi_cao_khong_co_nang_luc_trach_nhiem_hinh_su = đúng (nguồn: Điều 451 khoản 1)
+      Mọi atom khác: giá trị bất kỳ (hai norm này không đọc chúng).

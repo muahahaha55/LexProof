@@ -9,8 +9,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
-sys.path.insert(0, os.path.join(ROOT, "pipeline"))
 sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(ROOT, "pipeline"))   # trước HERE: cả hai có run.py
 import run as RUN          # noqa: E402
 import translate as T      # noqa: E402
 from cases import CASES    # noqa: E402

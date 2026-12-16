@@ -1,0 +1,10 @@
+pfindings: 0
+TRẠNG THÁI DUYỆT: DRAFT, NOT HUMAN REVIEWED
+KẾT QUẢ: consistentOn trên phần ĐÃ MÃ HÓA — 0 cặp đã kiểm, 0 cặp bỏ qua do khác act
+CẢNH BÁO: không act nào có hai modality khắc nhau, nên consistentOn đúng với MỌI nội dung điều kiện (rỗng về xung đột modality)
+Không dùng ràng buộc toàn vẹn; không nói gì về việc bản mã hóa có khớp luật.
+ACT:
+  · nhap_khau_khong_co_giay_phep: 1 norm; modality: cấm; có cặp khắc nhau: KHÔNG
+ƯU TIÊN (mức cặp, KHÔNG xét đồng áp dụng tại một điểm): 0 cặp
+ACT CHỈ DÙNG MỘT LẦN: nhap_khau_khong_co_giay_phep
+ACT TRONG DANH MỤC NHƯNG KHÔNG DÙNG: 

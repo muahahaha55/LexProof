@@ -1,0 +1,9 @@
+pfindings: 0
+TRẠNG THÁI DUYỆT: DRAFT, NOT HUMAN REVIEWED
+KẾT QUẢ: consistentOn trên phần ĐÃ MÃ HÓA — 1 cặp đã kiểm, 0 cặp bỏ qua do khác act
+Không dùng ràng buộc toàn vẹn; không nói gì về việc bản mã hóa có khớp luật.
+ACT:
+  · ky_hop_dong_lam_cho_don_vi_khac: 2 norm; modality: cấm, cho phép; có cặp khắc nhau: có
+ƯU TIÊN (mức cặp, KHÔNG xét đồng áp dụng tại một điểm): 0 cặp
+ACT CHỈ DÙNG MỘT LẦN: 
+ACT TRONG DANH MỤC NHƯNG KHÔNG DÙNG: 

@@ -1,0 +1,18 @@
+pfindings: 0
+TRẠNG THÁI DUYỆT: DRAFT, NOT HUMAN REVIEWED
+KẾT QUẢ: XUNG ĐỘT hình thức — 1 cặp (đã kiểm 1 cặp cùng act)
+  · 8.5 × 13.1
+ACT:
+  · ky_hop_dong_lam_cho_don_vi_khac: 2 norm; modality: cấm, cho phép; có cặp khắc nhau: có
+ƯU TIÊN (mức cặp, KHÔNG xét đồng áp dụng tại một điểm): 0 cặp
+ACT CHỈ DÙNG MỘT LẦN: 
+ACT TRONG DANH MỤC NHƯNG KHÔNG DÙNG: 
+PHẢN VÍ DỤ (mỗi cặp một tình huống; cả hai norm cùng áp dụng và trái nhau):
+  ▸ 8.5 (cấm; Điều 8 khoản 5) × 13.1 (được phép; Điều 13 khoản 1)
+      Tình huống:
+        - phap_luat_nganh_khong_cam = đúng (nguồn: Điều 13 khoản 1)
+        - khong_xung_dot_loi_ich = đúng (nguồn: Điều 13 khoản 1)
+        - khong_vi_pham_dao_duc_nghe_nghiep = đúng (nguồn: Điều 13 khoản 1)
+        - thoa_thuan_trong_hop_dong_lam_viec = có, và không trái (nguồn: Điều 13 khoản 1)
+        - duoc_dong_y_bang_van_ban = sai (nguồn: Điều 13 khoản 1)
+      Mọi atom khác: giá trị bất kỳ (hai norm này không đọc chúng).

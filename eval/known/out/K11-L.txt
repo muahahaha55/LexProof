@@ -1,0 +1,23 @@
+pfindings: 0
+TRẠNG THÁI DUYỆT: DRAFT, NOT HUMAN REVIEWED
+KẾT QUẢ: XUNG ĐỘT hình thức — 2 cặp (đã kiểm 6 cặp cùng act)
+  · 8.3 × 51.1
+  · 8.3 × 51.2.b
+ACT:
+  · cho_van_ban_chi_tiet_co_hieu_luc_cung_thoi_diem_voi_noi_dung_duoc_giao: 4 norm; modality: nghĩa vụ, cấm, cho phép; có cặp khắc nhau: có
+ƯU TIÊN (mức cặp, KHÔNG xét đồng áp dụng tại một điểm): 0 cặp
+ACT CHỈ DÙNG MỘT LẦN: 
+ACT TRONG DANH MỤC NHƯNG KHÔNG DÙNG: 
+PHẢN VÍ DỤ (mỗi cặp một tình huống; cả hai norm cùng áp dụng và trái nhau):
+  ▸ 8.3 (bắt buộc; Điều 8 khoản 3) × 51.1 (cấm; Điều 51 khoản 1)
+      Tình huống:
+        - thu_tuc_ban_hanh_van_ban_chi_tiet = thông thường (nguồn: Điều 51 khoản 2)
+        - co_quan_ban_hanh_van_ban_chi_tiet = trung ương (nguồn: Điều 51 khoản 1)
+        - so_ngay_tu_khi_ky_den_thoi_diem_co_hieu_luc_cua_noi_dung_duoc_giao = dưới 5 ngày (nguồn: Điều 51 khoản 1)
+      Mọi atom khác: giá trị bất kỳ (hai norm này không đọc chúng).
+  ▸ 8.3 (bắt buộc; Điều 8 khoản 3) × 51.2.b (cấm; Điều 51 khoản 2 điểm b)
+      Tình huống:
+        - thu_tuc_ban_hanh_van_ban_chi_tiet = rút gọn hoặc đặc biệt, còn văn bản chi tiết hoặc hướng dẫn (nguồn: Điều 51 khoản 2)
+        - co_quan_ban_hanh_van_ban_chi_tiet = trung ương (nguồn: Điều 51 khoản 1)
+        - so_ngay_tu_khi_ky_den_thoi_diem_co_hieu_luc_cua_noi_dung_duoc_giao = dưới 5 ngày (nguồn: Điều 51 khoản 1)
+      Mọi atom khác: giá trị bất kỳ (hai norm này không đọc chúng).

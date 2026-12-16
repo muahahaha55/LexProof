@@ -1,0 +1,13 @@
+pfindings: 0
+TRẠNG THÁI DUYỆT: DRAFT, NOT HUMAN REVIEWED
+KẾT QUẢ: XUNG ĐỘT hình thức — 1 cặp (đã kiểm 1 cặp cùng act)
+  · 4.3.b × 37.1
+ACT:
+  · uy_ban_nhan_dan_tu_ban_hanh_danh_muc: 2 norm; modality: nghĩa vụ, cấm; có cặp khắc nhau: có
+ƯU TIÊN (mức cặp, KHÔNG xét đồng áp dụng tại một điểm): 0 cặp
+ACT CHỈ DÙNG MỘT LẦN: 
+ACT TRONG DANH MỤC NHƯNG KHÔNG DÙNG: 
+PHẢN VÍ DỤ (mỗi cặp một tình huống; cả hai norm cùng áp dụng và trái nhau):
+  ▸ 4.3.b (cấm; Điều 4 khoản 3 điểm b) × 37.1 (bắt buộc; Điều 37 khoản 1)
+      Tình huống:
+      Mọi atom khác: giá trị bất kỳ (hai norm này không đọc chúng).

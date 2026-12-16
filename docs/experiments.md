@@ -1839,6 +1839,14 @@ tìm được đều thuộc loại N. Mâu thuẫn loại D có ghi điều kho
 Tòa án nhân dân, Tạp chí Dân chủ và Pháp luật, báo cáo rà soát theo Nghị quyết 206/2025/QH15, và chính các nghị quyết 66.x
 (nêu «vướng mắc» của từng điều luật). Việc này cần một người học luật; AI chỉ làm lượt lọc đầu.
 
+### Lượt tìm có hệ thống và lần chạy đầu (2026-12-16)
+
+Thêm 16 ứng viên K4–K19, có nguồn và số điều khoản; 9 ca loại D đã mã hóa và chạy: [eval/known/README.md](../eval/known/README.md) (quy
+tắc mã hóa và dự đoán commit trước khi chạy; AI mã hóa, **chưa ai duyệt**, và không phải phép đo mù). Theo đúng chữ luật, Lean tìm lại
+**1/8** ca (ca thứ chín không có đủ chữ luật). Sáu ca cần thêm một cách đọc mà luật không viết ra, và cả sáu đều bị đánh dấu «rỗng về xung
+đột modality»; một ca (K6) chữ luật không mâu thuẫn vì có sẵn ngoại lệ mà người nêu không nhắc tới. K4 là ca mạnh nhất: báo nêu năm 2023,
+Nghị định 111/2025 sửa đúng khoản đó.
+
 ### Nguồn nên tìm tiếp (lượt tìm thứ hai, 2026-12-11)
 
 - **Báo cáo giải trình, tiếp thu, chỉnh lý dự thảo luật** (Ủy ban thường vụ Quốc hội, đoàn đại biểu Quốc hội, cơ quan soạn thảo):
