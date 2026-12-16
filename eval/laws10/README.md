@@ -3,6 +3,7 @@
 **Đây là bản nháp, không phải kết luận về luật.**
 - Bảng thuật ngữ (`data/glossary/<luật>.json`) do AI soạn, trạng thái `proposed`, chưa ai duyệt.
 - Bản dịch các điều do Qwen3.5-9B chạy trên máy làm, chưa ai duyệt.
+- Phân loại 35 cặp xung đột: người duyệt (Vũ Đức Phong, 2026-12-16) xác nhận cả 35 là lỗi bản dịch, không phải luật mâu thuẫn.
 - Kết quả là của đường nháp `pipeline/run.py` («Evaluated»), không phải định lý do kernel Lean chứng minh, và không đi vào `Laws`.
 
 «Nhất quán» chỉ nói về các norm đã dịch của các điều đã chọn. «Xung đột» chỉ là ứng viên, và mọi ứng viên dưới đây đã được đối chiếu với văn bản.
