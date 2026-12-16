@@ -12,9 +12,9 @@ Tệp cạnh: `data/edges/91-2025-QH15.json`
 
 sha256 tệp cạnh: 7aca403a44abf8d03a2fb42ad6dc6fffcc05ef345cccaaa7cdea551519f12392
 
-Người duyệt: 
+Người duyệt: Vũ Đức Phong
 
-Ngày duyệt (YYYY-MM-DD): 
+Ngày duyệt (YYYY-MM-DD): 2026-12-16
 
 | Mã | A (làm việc này) | B (thì cũng làm việc này) | Nguồn | Cách đọc | Quyết định | Lý do (bắt buộc nếu bác) |
 |---|---|---|---|---|---|---|
