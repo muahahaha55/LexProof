@@ -945,6 +945,12 @@ danh sách bộ đọc, danh mục tham chiếu và danh sách norm, rồi theo 
 **Chưa có**: ràng buộc toàn vẹn trong bộ kiểm; ưu tiên nâng cao (`Audit.resolutions`, D23); `Scope` mới cho `analyze`; một bảng thật của một văn bản.
 Phép đo B5 dùng các atom thừa **nhân tạo**: lợi ích thật của việc chiếu theo cặp chưa đo được cho đến khi có một bảng thật.
 
+**Đường chứng minh tắt, `Verify/ClashPairs.lean`** (2026-12-16; cộng thêm, `analyzeP` không đổi). `analyzeP` liệt kê điểm của mọi cặp cùng act, kể cả
+cặp mà tính chất tương thích hoặc đã có ưu tiên: các cặp đó không thể xung đột ở điểm nào. `clashHits` chỉ duyệt các cặp có thể xung đột
+(`mayClash`). `projHits_eq_clashHits`: hai cách cho cùng danh sách; `consistentOn_of_clashHits`: không finding và `clashHits = []` ⇒ đúng phát biểu
+`analyzeP … = .consistentOn …`. `promote.py` sinh `consistent` theo đường này. Đo trên bản 86 norm: `Article12` từ 810 giây còn 16 giây; `Law44` từ
+hơn 30 GB bộ nhớ, không chạy xong sau 2 giờ 40 phút, còn 101 giây.
+
 ---
 
 ### 13. `Core/Render.lean` và `Laws/AlcoholSale.lean` — bản nháp đầu tiên của một mô-đun `Laws`
@@ -1150,7 +1156,7 @@ bản dưới) là bước S2b; không kiểm thẩm quyền chung của cơ qua
 | `Norm.applies_substAll`, `conflict_substAll_iff` | ở điểm mà mọi liên kết đúng: norm đã điền áp dụng như norm gốc; hai norm đã điền xung đột khi và chỉ khi hai norm gốc xung đột |
 
 Module `Laws/Level2Fill.lean` (**bản nháp, chưa duyệt**): bảng `Law44.tS ++ tD2` (14 atom của Nghị định 24/2020), 5 lần điền cho 5 atom
-mở; `changed` (đúng 5 norm đổi), `changed_never_conflict` (norm đã điền không xung đột với norm nào, vì mọi norm cùng hành vi là lệnh
+mở; `changed` (đúng 9 norm đổi), `changed_never_conflict` (norm đã điền không xung đột với norm nào, vì mọi norm cùng hành vi là lệnh
 cấm), `cases_pass`, `law44_alone_open` (4 tình huống: Luật 44 một mình thiếu dữ liệu, có nghị định thì quyết được). **Không có**:
 `analyzeP` trên toàn module đã điền (quá chậm: các điều kiện điền làm mỗi cặp đọc thêm nhiều atom); định lý nói các norm không đổi
 trên bảng ghép hành xử như trên bảng `Law44`. Phiếu: `data/level2/alcohol-s2b.md`.

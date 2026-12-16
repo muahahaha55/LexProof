@@ -343,7 +343,7 @@ def module_text(name, merged, seg, reviews, consistent, covers=None):
     reviewer, rdate = reviews[0][4], max(r[5] for r in reviews)   # several sheets: the status carries the latest date
     ry, rm, rd = (int(x) for x in rdate.split("-"))
     q = T.lq
-    L = ["import LexProof.Verify.AnalyzeReport", "import LexProof.Core.Render", "import LexProof.Core.ClauseRef"] + \
+    L = ["import LexProof.Verify.AnalyzeReport", "import LexProof.Verify.ClashPairs", "import LexProof.Core.Render", "import LexProof.Core.ClauseRef"] + \
         ["import LexProof.Laws.%s" % c for c, _ in (covers or [])] + ["",
          "/-!", "# %s — %s (%s), norms from an AI translation accepted on a review sheet" % (name, merged["label"], merged["doc_id"]), "",
          "Written by `pipeline/%s`. **Reviewed** here means only: a person ticked every row of the sheet(s) below, and" % TOOL,
@@ -402,8 +402,8 @@ def module_text(name, merged, seg, reviews, consistent, covers=None):
           "theorem refs_parse : unparsable = [] := by decide +kernel", "",
           "theorem silent : pfindings tS tP rS rP catalog norms = [] := by decide +kernel", ""]
     if consistent:
-        L += ["theorem consistent :", "    analyzeP tS tP rS rP catalog norms = .consistentOn (projScope tS tP rS rP norms) := by",
-              "  decide +kernel", "",
+        L += ["theorem consistent :", "    analyzeP tS tP rS rP catalog norms = .consistentOn (projScope tS tP rS rP norms) :=",
+              "  consistentOn_of_clashHits silent (by decide +kernel)", "",
               "theorem no_conflict :", "    ∀ n₁ ∈ norms, ∀ n₂ ∈ norms, ∀ (π : Valuation tP) (s : Valuation tS),",
               "      ¬ Conflict (atomsOf tS tP rS rP) n₁ n₂ π s :=", "  not_conflict_of_consistentOnP consistent", ""]
     else:

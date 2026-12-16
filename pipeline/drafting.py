@@ -116,6 +116,9 @@ def scan(m):
     return M, live, notsub, exc, unknown
 
 
+CHUNK = 150   # rows of `notSubsumedCert` per Lean definition
+
+
 def module_text(name, base, M, live, notsub, exc, unknown):
     q = T.lq
     ns = "LexProof.Laws.%s" % base
@@ -128,9 +131,15 @@ def module_text(name, base, M, live, notsub, exc, unknown):
          "namespace LexProof.Laws.%s" % name, "", "open LexProof %s" % ns, "",
          "def liveCert : List (String × List Nat × List Nat) :="]
     L.append(("  [ " + "\n  , ".join("(%s, %s)" % (q(i), M.lean_point(v)[1:-1]) for i, v in live) + " ]") if live else "  []")
-    L += ["", "def notSubsumedCert : List (String × String × List Nat × List Nat) :="]
-    L.append(("  [ " + "\n  , ".join("(%s, %s, %s)" % (q(a), q(b), M.lean_point(v)[1:-1]) for a, b, v in notsub) + " ]")
-             if notsub else "  []")
+    ty = "List (String × String × List Nat × List Nat)"
+    rows = ["(%s, %s, %s)" % (q(a), q(b), M.lean_point(v)[1:-1]) for a, b, v in notsub]
+    parts = [rows[i:i + CHUNK] for i in range(0, len(rows), CHUNK)]
+    if len(parts) > 1:   # one long list literal runs out of heartbeats (610 rows did)
+        for i, part in enumerate(parts):
+            L += ["", "def notSubsumedCert%d : %s :=" % (i, ty), "  [ " + "\n  , ".join(part) + " ]"]
+        L += ["", "def notSubsumedCert : %s :=" % ty, "  " + " ++ ".join("notSubsumedCert%d" % i for i in range(len(parts)))]
+    else:
+        L += ["", "def notSubsumedCert : %s :=" % ty, ("  [ " + "\n  , ".join(rows) + " ]") if rows else "  []"]
     L += ["", "def excCert : List (String × Nat × List Nat × List Nat) :="]
     L.append(("  [ " + "\n  , ".join("(%s, %d, %s)" % (q(i), k, M.lean_point(v)[1:-1]) for i, k, v in exc) + " ]")
              if exc else "  []")

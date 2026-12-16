@@ -2139,6 +2139,8 @@ nên đây là mở rộng phạm vi.
   - **Kết quả sau lần 3** (cả hai phiếu được chấp nhận đủ, 2026-11-25): `Law44` có 77 norm; `Law44Drafting`: 77/77 norm
     sống, 322 cặp không bao trùm, 6/6 ngoại lệ kích hoạt, **0 «không biết»**. `Law44.consistent` không còn rỗng: 4 act của
     Điều 15 có cả lệnh cấm lẫn quyền.
+  - **Sau bản sửa Q20** (Điều 12, 13 dịch lần 2, được duyệt 2026-12-16): `Law44` có 86 norm; `Law44Drafting`: 86/86 norm sống,
+    610 cặp không bao trùm, 8/8 ngoại lệ kích hoạt, 0 «không biết».
 - So với thử nghiệm E8 (Python, chỉ 14 bản dịch theo bảng thuật ngữ, không có Điều 15): E8 báo 0. Mục này chỉ hiện khi gộp
   cả Điều 15.
 

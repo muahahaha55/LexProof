@@ -40,7 +40,7 @@ R	L38	inScope	forbidden	Điều 12:12.2.a
 R	L39	inScope	forbidden	Điều 13:13.1
 R	L40	inScope	forbidden	Điều 13:13.2
 R	L41	inScope	noNormApplies	
-R	L42	outOfScope:Điều 13	noNormApplies	
+R	L42	inScope	forbidden	Điều 13:13.dan.12.2.a
 R	L43	outOfScope:Điều 14	forbidden	Điều 14:14.1
 R	L44	inScope	explicitlyPermitted	Điều 15:15.1.p
 R	L45	inScope	forbidden	Điều 15:15.1

@@ -223,6 +223,8 @@ Bảng thuật ngữ: 21 thuật ngữ mới đã được Phong chấp nhận (
 
 Module gộp `LexProof/Laws/Law44.lean` (15 điều, mọi điều theo bảng thuật ngữ, 2026-11-25): 77 norm; kernel chứng minh `consistent` và `no_conflict`, cùng `covers_articles` (norm gộp đúng bằng norm của 15 module từng điều). Kết quả **không còn rỗng**: 4 act của Điều 15 có cả cấm lẫn được phép. Kiểm lỗi soạn thảo (`Law44Drafting`): 77/77 norm sống, 322 cặp không bao trùm, 6/6 ngoại lệ kích hoạt, 0 «không biết». Báo cáo: `reports/law44-2026-11-25.md`.
 
+**2026-12-16, bản sửa Q20:** Điều 12 và 13 dịch lại lần 2 (phiếu của Phong cùng ngày, 9/9 và 11/11 norm). Điều 13 kéo 9 lệnh cấm của Điều 12 sang rượu 5,5–15 độ và bia từ 5,5 độ. `Law44`: **86 norm**, vẫn `consistent`; `Law44Drafting`: 86/86 norm sống, 610 cặp không bao trùm, 8/8 ngoại lệ kích hoạt, 0 «không biết». Chứng minh về bản sửa: `eval/patches/q20/`. Báo cáo: `reports/law44-2026-12-16.md`.
+
 Tổng 36. 15/36 điều đã qua người duyệt (một người duyệt); 21 điều chưa có bản mã hóa (AI đề xuất, Phong đồng ý để ngoài phạm vi; không phải kết luận rằng chúng không có chuẩn mực).
 
 ### Từng điều

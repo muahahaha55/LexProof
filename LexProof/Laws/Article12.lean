@@ -1,4 +1,5 @@
 import LexProof.Verify.AnalyzeReport
+import LexProof.Verify.ClashPairs
 import LexProof.Core.Render
 import LexProof.Core.ClauseRef
 
@@ -14,12 +15,12 @@ Atoms of the glossary keep their id and are shared by every article that uses th
 A wrong merge (two different concepts under one id) is stopped only by the glossary reviewer.
 
 Review sheets:
-* `eval/translate/article12.glossary.llm.json` (sha256 `c77afeeb4a0e7a40187daf64ce5fd91ef5e9592a7971c43a513d6d3704cf417e`), sheet `docs/review/duyet-ban-dich-dieu-12.md` (sha256 `cb8c857f354c7b7aeff4e714630e58d27b46a26f4923a552f5f6bef8d24bf0b3`), Vũ Đức Phong, 2026-11-23: accepted 9, rejected 0
+* `eval/translate/article12.glossary-2.llm.json` (sha256 `cf51fab3971310f925716f97b10e7ee6aefaad0a3e2ae480010ac05c2371ff9d`), sheet `docs/review/duyet-ban-dich-dieu-12-lan-2.md` (sha256 `7ceeab348a9ddd5fe992b72d606ec6a854ccbb184621e3c1218d2657d272acd1`), Vũ Đức Phong, 2026-12-16: accepted 9, rejected 0
 
 Assumptions accepted on the sheets:
 * Điều 12: effective 2020-01-01 là ngày hiệu lực của Luật 44/2019/QH14, lấy ngoài đoạn chữ được cung cấp vì đoạn chữ không nêu ngày hiệu lực; người duyệt cần xác nhận.
-* Điều 12: Tiêu đề Điều 12 («rượu, bia có độ cồn dưới 5,5 độ») được đọc là phạm vi áp dụng của mọi khoản, nên mỗi norm có thêm điều kiện do_con_nguong_5_5 = «dưới 5,5 độ»; tiêu đề không nêu tính chất cấm hay bắt buộc nên quy tắc 7 không dùng tới.
-* Điều 12: Dùng lại do_con_nguong_5_5 (bảng ghi «độ cồn của rượu», nguồn Điều 15) cho cả rượu và bia vì miền giá trị và ngưỡng 5,5 độ giống hệt nhau; nếu người duyệt coi mục đó chỉ dành cho rượu thì cần một atom mới có cùng ngưỡng cho «rượu, bia».
+* Điều 12: Tiêu đề Điều 12 («rượu, bia có độ cồn dưới 5,5 độ») được đọc là phạm vi áp dụng của mọi khoản. Lần 2: với rượu dùng do_con_nguong_5_5 (độ cồn của rượu), với bia dùng do_con_bia_nguong_5_5 (độ cồn của bia), giống cách Điều 13 đã dùng.
+* Điều 12: Lần 2: không còn dùng do_con_nguong_5_5 cho bia, vì bảng thuật ngữ ghi đó là độ cồn của rượu và đã có mục riêng cho bia. Ở lần 1 cùng một loại bia có độ cồn ghi ở hai mục rời nhau.
 * Điều 12: Câu dẫn khoản 2 («Quảng cáo không thể hiện các nội dung sau đây») và câu dẫn khoản 3 («Không thực hiện quảng cáo ... trong trường hợp sau đây») được đọc là lệnh cấm; mỗi điểm được mã hóa thành một norm cấm quang_cao_ruou_bia, chữ dẫn chiếu lấy từ điểm.
 * Điều 12: Trong mỗi điểm a, b của khoản 2, các nội dung cách nhau bằng dấu «;» được đọc là các trường hợp thay thế nhau (or): chỉ cần một trường hợp là đủ để bị cấm.
 * Điều 12: «nhằm khuyến khích uống rượu, bia» (khoản 2 điểm a) được mã hóa là atom tình huống, coi như thuộc tính có thể xác định của nội dung quảng cáo; ngược lại «hướng đến» và «dành cho» được mã hóa là tham số vì là khái niệm mở.
@@ -34,8 +35,9 @@ Assumptions accepted on the sheets:
 * Điều 12: Ở khoản 5, «hệ thống công nghệ chặn lọc, phần mềm kiểm soát tuổi của người truy cập» được gộp thành một yêu cầu duy nhất (atom co_he_thong_chan_loc_kiem_soat_tuoi_truy_cap); chữ luật không rõ cần cả hai hay chỉ cần một, người duyệt cần xác nhận.
 * Điều 12: Act quang_cao_ruou_bia của bảng được dùng cho mọi norm vì Điều 12 điều chỉnh chính hành vi quảng cáo rượu, bia; không đề xuất act mới.
 
-Glossary terms used (`data/glossary/44-2019-QH14.json`, sha256 `c4d8dcbea47080c86e97ba4e42219d80e0f68f6102ac61fcec9eb85796a06758`); an id shared by two articles is ONE atom:
+Glossary terms used (`data/glossary/44-2019-QH14.json`, sha256 `f9f9510bf455995d59675c46a2f3cba8a0777bd5daf646e2eefa3537813750dd`); an id shared by two articles is ONE atom:
 * act quang_cao_ruou_bia [approved]: quảng cáo rượu, bia (nguồn: Điều 5 khoản 7)
+* atom loai_do_uong [approved]: đồ uống là rượu hay bia (nguồn: Điều 5 khoản 7; Điều 5 khoản 11 nhánh (i))
 * atom do_con_nguong_5_5 [approved]: độ cồn của rượu so với ngưỡng 5,5 độ (nguồn: Điều 15 khoản 1; Điều 15 khoản 5)
 * atom noi_dung_khuyen_khich_uong_ruou_bia [approved]: quảng cáo có thông tin, hình ảnh nhằm khuyến khích uống rượu, bia (nguồn: Điều 12 khoản 2 điểm a)
 * atom noi_dung_ruou_bia_tao_truong_thanh_thanh_dat_than_thien_hap_dan_gioi_tinh [approved]: quảng cáo có thông tin rằng rượu, bia có tác dụng tạo sự trưởng thành, thành đạt, thân thiện, hấp dẫn về giới tính (nguồn: Điều 12 khoản 2 điểm a)
@@ -57,6 +59,8 @@ Glossary terms used (`data/glossary/44-2019-QH14.json`, sha256 `c4d8dcbea47080c8
 * atom quang_cao_co_canh_bao_tac_hai_ruou_bia [approved]: quảng cáo có cảnh báo để phòng, chống tác hại của rượu, bia (nguồn: Điều 12 khoản 4)
 * atom quang_cao_tren_moi_truong_dien_tu [approved]: quảng cáo được thực hiện trên báo điện tử, trang thông tin điện tử, phương tiện điện tử, thiết bị đầu cuối hoặc thiết bị viễn thông khác (nguồn: Điều 12 khoản 5)
 * atom co_he_thong_chan_loc_kiem_soat_tuoi_truy_cap [approved]: có hệ thống công nghệ chặn lọc, phần mềm kiểm soát tuổi của người truy cập để ngăn ngừa người chưa đủ 18 tuổi tiếp cận, truy cập, tìm kiếm thông tin về rượu, bia (nguồn: Điều 12 khoản 5)
+* atom do_con_bia_nguong_5_5 [approved]: độ cồn của bia so với ngưỡng 5,5 độ (tương ứng với do_con_nguong_5_5 nhưng dành cho bia, vì mục đó chỉ nói về rượu) (nguồn: Điều 13)
+*   nhãn «dưới 5,5 độ» không có khoản nào nêu; nguồn ghi trong Lean là «Điều 13». Ghi chú: Điều 13 chỉ nêu bia «có độ cồn từ 5,5 độ trở lên»; nhãn này là phần bù để miền giá trị đầy đủ
 -/
 
 namespace LexProof.Laws.Article12
@@ -64,7 +68,8 @@ namespace LexProof.Laws.Article12
 open LexProof
 
 def tS : AtomTable :=
-  [ { name := "do_con_nguong_5_5", source := "Điều 15 khoản 1", domain := .enum [⟨"dưới 5,5 độ", "Điều 15 khoản 5"⟩, ⟨"từ 5,5 độ trở lên", "Điều 15 khoản 1"⟩] }
+  [ { name := "loai_do_uong", source := "Điều 5 khoản 7", domain := .enum [⟨"rượu", "Điều 5 khoản 7"⟩, ⟨"bia", "Điều 5 khoản 12 nhánh (ii)"⟩] }
+  , { name := "do_con_nguong_5_5", source := "Điều 15 khoản 1", domain := .enum [⟨"dưới 5,5 độ", "Điều 15 khoản 5"⟩, ⟨"từ 5,5 độ trở lên", "Điều 15 khoản 1"⟩] }
   , { name := "noi_dung_khuyen_khich_uong_ruou_bia", source := "Điều 12 khoản 2 điểm a", domain := .bool }
   , { name := "noi_dung_ruou_bia_tao_truong_thanh_thanh_dat_than_thien_hap_dan_gioi_tinh", source := "Điều 12 khoản 2 điểm a", domain := .bool }
   , { name := "su_dung_nguoi_chua_du_18_hoac_hinh_anh_trong_quang_cao", source := "Điều 12 khoản 2 điểm b", domain := .bool }
@@ -79,7 +84,8 @@ def tS : AtomTable :=
   , { name := "co_so_lan_can_la_co_so_khu_vuc_cham_soc_vui_choi", source := "Điều 12 khoản 3 điểm d", domain := .bool }
   , { name := "quang_cao_co_canh_bao_tac_hai_ruou_bia", source := "Điều 12 khoản 4", domain := .bool }
   , { name := "quang_cao_tren_moi_truong_dien_tu", source := "Điều 12 khoản 5", domain := .bool }
-  , { name := "co_he_thong_chan_loc_kiem_soat_tuoi_truy_cap", source := "Điều 12 khoản 5", domain := .bool } ]
+  , { name := "co_he_thong_chan_loc_kiem_soat_tuoi_truy_cap", source := "Điều 12 khoản 5", domain := .bool }
+  , { name := "do_con_bia_nguong_5_5", source := "Điều 13", domain := .enum [⟨"dưới 5,5 độ", "Điều 13"⟩, ⟨"từ 5,5 độ trở lên", "Điều 13"⟩] } ]
 
 def tP : AtomTable :=
   [ { name := "quang_cao_huong_den_tre_em_hssv_thanh_nien_phu_nu_mang_thai", source := "Điều 12 khoản 2 điểm a", domain := .bool }
@@ -89,23 +95,27 @@ def tP : AtomTable :=
   , { name := "co_so_lan_can_danh_cho_nguoi_chua_du_18", source := "Điều 12 khoản 3 điểm d", domain := .bool } ]
 
 def rS : List ReaderSpec :=
-  [ ("do_con_nguong_5_5 = dưới 5,5 độ", 0, 0)
-  , ("do_con_nguong_5_5 = từ 5,5 độ trở lên", 0, 1)
-  , ("noi_dung_khuyen_khich_uong_ruou_bia", 1, 1)
-  , ("noi_dung_ruou_bia_tao_truong_thanh_thanh_dat_than_thien_hap_dan_gioi_tinh", 2, 1)
-  , ("su_dung_nguoi_chua_du_18_hoac_hinh_anh_trong_quang_cao", 3, 1)
-  , ("phuong_tien_quang_cao_la_phuong_tien_giao_thong", 4, 1)
-  , ("phuong_tien_quang_cao_la_bao_noi_bao_hinh", 5, 1)
-  , ("trong_khung_gio_18_den_21_gio", 6, 1)
-  , ("quang_cao_co_san_trong_chuong_trinh_the_thao_ban_quyen_tiep_song_truc_tiep_nuoc_ngoai", 7, 1)
-  , ("thuoc_truong_hop_ngoai_le_khac_theo_quy_dinh_chinh_phu_khung_gio_18_21", 8, 1)
-  , ("phuong_tien_quang_cao_ngoai_troi", 9, 1)
-  , ("vi_pham_kich_thuoc_khoang_cach_tu_khuon_vien_co_so_lan_can", 10, 1)
-  , ("co_so_lan_can_la_co_so_giao_duc", 11, 1)
-  , ("co_so_lan_can_la_co_so_khu_vuc_cham_soc_vui_choi", 12, 1)
-  , ("quang_cao_co_canh_bao_tac_hai_ruou_bia", 13, 1)
-  , ("quang_cao_tren_moi_truong_dien_tu", 14, 1)
-  , ("co_he_thong_chan_loc_kiem_soat_tuoi_truy_cap", 15, 1) ]
+  [ ("loai_do_uong = rượu", 0, 0)
+  , ("loai_do_uong = bia", 0, 1)
+  , ("do_con_nguong_5_5 = dưới 5,5 độ", 1, 0)
+  , ("do_con_nguong_5_5 = từ 5,5 độ trở lên", 1, 1)
+  , ("noi_dung_khuyen_khich_uong_ruou_bia", 2, 1)
+  , ("noi_dung_ruou_bia_tao_truong_thanh_thanh_dat_than_thien_hap_dan_gioi_tinh", 3, 1)
+  , ("su_dung_nguoi_chua_du_18_hoac_hinh_anh_trong_quang_cao", 4, 1)
+  , ("phuong_tien_quang_cao_la_phuong_tien_giao_thong", 5, 1)
+  , ("phuong_tien_quang_cao_la_bao_noi_bao_hinh", 6, 1)
+  , ("trong_khung_gio_18_den_21_gio", 7, 1)
+  , ("quang_cao_co_san_trong_chuong_trinh_the_thao_ban_quyen_tiep_song_truc_tiep_nuoc_ngoai", 8, 1)
+  , ("thuoc_truong_hop_ngoai_le_khac_theo_quy_dinh_chinh_phu_khung_gio_18_21", 9, 1)
+  , ("phuong_tien_quang_cao_ngoai_troi", 10, 1)
+  , ("vi_pham_kich_thuoc_khoang_cach_tu_khuon_vien_co_so_lan_can", 11, 1)
+  , ("co_so_lan_can_la_co_so_giao_duc", 12, 1)
+  , ("co_so_lan_can_la_co_so_khu_vuc_cham_soc_vui_choi", 13, 1)
+  , ("quang_cao_co_canh_bao_tac_hai_ruou_bia", 14, 1)
+  , ("quang_cao_tren_moi_truong_dien_tu", 15, 1)
+  , ("co_he_thong_chan_loc_kiem_soat_tuoi_truy_cap", 16, 1)
+  , ("do_con_bia_nguong_5_5 = dưới 5,5 độ", 17, 0)
+  , ("do_con_bia_nguong_5_5 = từ 5,5 độ trở lên", 17, 1) ]
 
 def rP : List ReaderSpec :=
   [ ("quang_cao_huong_den_tre_em_hssv_thanh_nien_phu_nu_mang_thai", 0, 1)
@@ -346,15 +356,15 @@ private def nrm (id : String) (mo : Modality) (act : String) (c : Cond) (ex : Li
   , references := refs }
 
 def norms : List Norm :=
-  [ nrm "Điều 12:12.2.a" .prohibition "quang_cao_ruou_bia" (.and (.sit 0) (.or (.sit 2) (.or (.sit 3) (.param 0)))) [] "Điều 12 khoản 2 điểm a" []
-  , nrm "Điều 12:12.2.b" .prohibition "quang_cao_ruou_bia" (.and (.sit 0) (.or (.param 1) (.sit 4))) [] "Điều 12 khoản 2 điểm b" []
-  , nrm "Điều 12:12.3.a" .prohibition "quang_cao_ruou_bia" (.and (.sit 0) (.param 2)) [] "Điều 12 khoản 3 điểm a" []
-  , nrm "Điều 12:12.3.b" .prohibition "quang_cao_ruou_bia" (.and (.sit 0) (.sit 5)) [] "Điều 12 khoản 3 điểm b" []
-  , nrm "Điều 12:12.3.c.i" .prohibition "quang_cao_ruou_bia" (.and (.sit 0) (.and (.sit 6) (.param 3))) [] "Điều 12 khoản 3 điểm c nhánh (i)" []
-  , nrm "Điều 12:12.3.c.ii" .prohibition "quang_cao_ruou_bia" (.and (.sit 0) (.and (.sit 6) (.sit 7))) [(.sit 8), (.sit 9)] "Điều 12 khoản 3 điểm c nhánh (ii)" []
-  , nrm "Điều 12:12.3.d" .prohibition "quang_cao_ruou_bia" (.and (.sit 0) (.and (.sit 10) (.and (.sit 11) (.or (.sit 12) (.and (.sit 13) (.param 4)))))) [] "Điều 12 khoản 3 điểm d" []
-  , nrm "Điều 12:12.4" .prohibition "quang_cao_ruou_bia" (.and (.sit 0) (.not (.sit 14))) [] "Điều 12 khoản 4" []
-  , nrm "Điều 12:12.5" .prohibition "quang_cao_ruou_bia" (.and (.sit 0) (.and (.sit 15) (.not (.sit 16)))) [] "Điều 12 khoản 5" [] ]
+  [ nrm "Điều 12:12.2.a" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 0) (.sit 2)) (.and (.sit 1) (.sit 19))) (.or (.sit 4) (.or (.sit 5) (.param 0)))) [] "Điều 12 khoản 2 điểm a" []
+  , nrm "Điều 12:12.2.b" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 0) (.sit 2)) (.and (.sit 1) (.sit 19))) (.or (.param 1) (.sit 6))) [] "Điều 12 khoản 2 điểm b" []
+  , nrm "Điều 12:12.3.a" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 0) (.sit 2)) (.and (.sit 1) (.sit 19))) (.param 2)) [] "Điều 12 khoản 3 điểm a" []
+  , nrm "Điều 12:12.3.b" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 0) (.sit 2)) (.and (.sit 1) (.sit 19))) (.sit 7)) [] "Điều 12 khoản 3 điểm b" []
+  , nrm "Điều 12:12.3.c.i" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 0) (.sit 2)) (.and (.sit 1) (.sit 19))) (.and (.sit 8) (.param 3))) [] "Điều 12 khoản 3 điểm c nhánh (i)" []
+  , nrm "Điều 12:12.3.c.ii" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 0) (.sit 2)) (.and (.sit 1) (.sit 19))) (.and (.sit 8) (.sit 9))) [(.sit 10), (.sit 11)] "Điều 12 khoản 3 điểm c nhánh (ii)" []
+  , nrm "Điều 12:12.3.d" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 0) (.sit 2)) (.and (.sit 1) (.sit 19))) (.and (.sit 12) (.and (.sit 13) (.or (.sit 14) (.and (.sit 15) (.param 4)))))) [] "Điều 12 khoản 3 điểm d" []
+  , nrm "Điều 12:12.4" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 0) (.sit 2)) (.and (.sit 1) (.sit 19))) (.not (.sit 16))) [] "Điều 12 khoản 4" []
+  , nrm "Điều 12:12.5" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 0) (.sit 2)) (.and (.sit 1) (.sit 19))) (.and (.sit 17) (.not (.sit 18)))) [] "Điều 12 khoản 5" [] ]
 
 /-- Clauses not encoded, with the reason (from the translation or from the reviewer). Never a silent skip. -/
 def notEncoded : List (String × String) :=
@@ -363,7 +373,7 @@ def notEncoded : List (String × String) :=
 
 def acts : List Act := ["quang_cao_ruou_bia"]
 
-def status : ReviewStatus := .reviewed "Vũ Đức Phong" ⟨2026, 11, 23⟩
+def status : ReviewStatus := .reviewed "Vũ Đức Phong" ⟨2026, 12, 16⟩
 
 /-- Every clause reference of the module, as written. -/
 def usedRefs : List String :=
@@ -381,8 +391,8 @@ theorem refs_parse : unparsable = [] := by decide +kernel
 theorem silent : pfindings tS tP rS rP catalog norms = [] := by decide +kernel
 
 theorem consistent :
-    analyzeP tS tP rS rP catalog norms = .consistentOn (projScope tS tP rS rP norms) := by
-  decide +kernel
+    analyzeP tS tP rS rP catalog norms = .consistentOn (projScope tS tP rS rP norms) :=
+  consistentOn_of_clashHits silent (by decide +kernel)
 
 theorem no_conflict :
     ∀ n₁ ∈ norms, ∀ n₂ ∈ norms, ∀ (π : Valuation tP) (s : Valuation tS),
@@ -390,6 +400,7 @@ theorem no_conflict :
   not_conflict_of_consistentOnP consistent
 
 /-- What `analyzeReport` prints for this module (always print this, not only the core result). -/
-def report : List String := (analyzeReport status acts tS tP rS rP catalog norms).render
+def report : List String := (analyzeReport status acts tS tP rS rP catalog norms).render ++
+  counterexampleLines tS tP (analyzeP tS tP rS rP catalog norms)
 
 end LexProof.Laws.Article12

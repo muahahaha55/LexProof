@@ -4,16 +4,16 @@
 >
 > Tệp do `python eval/law44-cases/build.py run` sinh ra; không sửa tay. Cột «AI» là nhãn của AI soạn ca, đọc từ chữ của luật, **không** phải đáp án chuẩn. Đáp án chuẩn là nhãn của người gán nhãn, thu sau. Cột «Mã hóa» là câu trả lời của module `LexProof/Laws/Law44.lean`, tính bằng `runCaseScoped` (`LexProof/Verify/CasesScoped.lean`); **«noNormApplies» chỉ có nghĩa là không norm nào của module áp dụng, không có nghĩa là hợp pháp**, và luôn đi kèm trạng thái phạm vi.
 
-Nguồn: `eval/law44-cases/cases_draft.py`, sha256 `784339573fa48c6fcf410aca109ad72418f9bc8d02d51c08e5722f97e79e0419`; module `LexProof/Laws/Law44.lean`, sha256 `d9ee47fc6ca58310f317f2a97c4befd38272f5c54de330dd76a143b4b26f7634`.
+Nguồn: `eval/law44-cases/cases_draft.py`, sha256 `784339573fa48c6fcf410aca109ad72418f9bc8d02d51c08e5722f97e79e0419`; module `LexProof/Laws/Law44.lean`, sha256 `5a49c83541b7fec13a6f1dee82efb817a6604ccb8d69a473f39665343e5cf2bb`.
 
 ## Tóm tắt
 
 | | Số ca |
 |---|---|
 | Tổng | 70 |
-| Ngoài phạm vi (`outOfScope`: khoản không mã hóa hoặc điều ngoài module) | 7 |
+| Ngoài phạm vi (`outOfScope`: khoản không mã hóa hoặc điều ngoài module) | 6 |
 | Không chạy được (thiếu atom hoặc sai khóa) | 0 |
-| Trong phạm vi, mã hóa trả lời **giống** nhãn AI | 63 |
+| Trong phạm vi, mã hóa trả lời **giống** nhãn AI | 64 |
 | Trong phạm vi, mã hóa trả lời **khác** nhãn AI | 0 |
 
 Khóa không có trong module (`unmentionedKeys`): không có.
@@ -65,7 +65,7 @@ Giống hay khác nhãn AI **không** nói mã hóa đúng hay sai: cả hai đ�
 | L39 | Q57 | Điều 13 khoản 1 | positive | trong phạm vi | forbidden (high) | forbidden | Điều 13:13.1 | do_con = dưới 15 độ; do_con_bia_nguong_5_5 = từ 5,5 độ trở lên; do_con_nguong_5_5 = từ 5,5 độ trở lên; loai_do_uong = rượu; quang_cao_co_canh_bao_tac_hai_ruou_bia = đúng; quang_cao_trong_chuong_trinh_hoat_dong_van_hoa_san_khau_dien_anh_the_thao = đúng |  |
 | L40 | Q40 | Điều 13 khoản 2 | positive | trong phạm vi | forbidden (high) | forbidden | Điều 13:13.2 | do_con = dưới 15 độ; do_con_bia_nguong_5_5 = từ 5,5 độ trở lên; do_con_nguong_5_5 = từ 5,5 độ trở lên; loai_do_uong = bia; phuong_tien_quang_cao_ngoai_troi = đúng; quang_cao_co_canh_bao_tac_hai_ruou_bia = đúng; quang_cao_tren_phuong_tien_quang_cao_ngoai_troi = đúng |  |
 | L41 | Q19 | Điều 13 khoản 2 | exception | trong phạm vi | noNormApplies (medium) | noNormApplies | — | do_con = dưới 15 độ; do_con_bia_nguong_5_5 = từ 5,5 độ trở lên; do_con_nguong_5_5 = từ 5,5 độ trở lên; la_bien_hieu_cua_co_so_kinh_doanh_ruou_bia = đúng; loai_do_uong = bia; phuong_tien_quang_cao_ngoai_troi = đúng; quang_cao_co_canh_bao_tac_hai_ruou_bia = đúng; quang_cao_tren_phuong_tien_quang_cao_ngoai_troi = đúng |  |
-| L42 | Q22 | Điều 13 | positive | **NGOÀI PHẠM VI** (Điều 13) | forbidden (medium) | noNormApplies | — | do_con = dưới 15 độ; do_con_bia_nguong_5_5 = từ 5,5 độ trở lên; do_con_nguong_5_5 = từ 5,5 độ trở lên; loai_do_uong = rượu; noi_dung_khuyen_khich_uong_ruou_bia = đúng; quang_cao_co_canh_bao_tac_hai_ruou_bia = đúng | Rượu 5,5–dưới 15 độ phải tuân thủ cả quy định chung về nội dung quảng cáo, qua dẫn chiếu. |
+| L42 | Q22 | Điều 13 | positive | trong phạm vi | forbidden (medium) | forbidden | Điều 13:13.dan.12.2.a | do_con = dưới 15 độ; do_con_bia_nguong_5_5 = từ 5,5 độ trở lên; do_con_nguong_5_5 = từ 5,5 độ trở lên; loai_do_uong = rượu; noi_dung_khuyen_khich_uong_ruou_bia = đúng; quang_cao_co_canh_bao_tac_hai_ruou_bia = đúng | Rượu 5,5–dưới 15 độ phải tuân thủ cả quy định chung về nội dung quảng cáo, qua dẫn chiếu. |
 | L43 | Q05 | Điều 14 | positive | **NGOÀI PHẠM VI** (Điều 14) | forbidden (high) | forbidden | Điều 14:14.1 | chu_the_la_to_chuc_ca_nhan_kinh_doanh_ruou_bia = đúng |  |
 | L44 | Q69 | Điều 15 khoản 1 | positive | trong phạm vi | explicitlyPermitted (medium) | explicitlyPermitted | Điều 15:15.1.p | bao_dam_dieu_kien_an_toan_thuc_pham = đúng; bao_dam_dieu_kien_bao_ve_moi_truong = đúng; chu_the_la_doanh_nghiep_thanh_lap_hop_phap = đúng; day_chuyen_thiet_bi_quy_trinh_dap_ung_quy_mo_du_kien = đúng; do_con_nguong_5_5 = từ 5,5 độ trở lên; nhan_vien_ky_thuat_trinh_do_phu_hop = đúng |  |
 | L45 | Q21 | Điều 15 khoản 1 | boundary | trong phạm vi | forbidden (medium) | forbidden | Điều 15:15.1 | bao_dam_dieu_kien_an_toan_thuc_pham = đúng; bao_dam_dieu_kien_bao_ve_moi_truong = đúng; chu_the_la_doanh_nghiep_thanh_lap_hop_phap = đúng; day_chuyen_thiet_bi_quy_trinh_dap_ung_quy_mo_du_kien = đúng; do_con_nguong_5_5 = từ 5,5 độ trở lên; nhan_vien_ky_thuat_trinh_do_phu_hop = sai |  |

@@ -23,13 +23,13 @@ Khái niệm mở («dành cho», «hợp lý», …) là tham số: hệ thốn
 
 | | |
 |---|---|
-| Phạm vi | 15 điều mã hóa và được một người duyệt (77 norm); 21 điều ngoài phạm vi mã hóa, người duyệt đồng ý; 36/36 điều có trạng thái |
-| Nhất quán (kernel) | `consistent` trên cả 77 norm. Có nội dung ở 4 hành vi của Điều 15 (mang cả cấm lẫn cho phép); ở 37 hành vi còn lại chỉ có một tính chất nên «nhất quán» là hiển nhiên |
+| Phạm vi | 15 điều mã hóa và được một người duyệt (86 norm); 21 điều ngoài phạm vi mã hóa, người duyệt đồng ý; 36/36 điều có trạng thái |
+| Nhất quán (kernel) | `consistent` trên cả 86 norm. Có nội dung ở 4 hành vi của Điều 15 (mang cả cấm lẫn cho phép); ở 37 hành vi còn lại chỉ có một tính chất nên «nhất quán» là hiển nhiên |
 | Xung đột qua quan hệ giữa hành vi | Ứng viên Điều 32 khoản 4 (bắt buộc thu hồi) × Điều 5 khoản 12 (cấm tàng trữ, vận chuyển rượu, bia không bảo đảm chất lượng) cần 2 cạnh «thu hồi ⇒ vận chuyển / tàng trữ»; người duyệt **bác** cả hai (2026-11-25), nên ứng viên bị loại. 11 cạnh khác chưa duyệt, không nằm trên đường xung đột nào |
-| Dấu hiệu lỗi soạn thảo (kernel) | 77/77 norm sống, 322 cặp không bao trùm, 6/6 ngoại lệ có kích hoạt; 0 «không biết» (dấu hiệu 15.2 trước đây là lỗi của bản mã hóa, đã dịch lại Điều 15) |
+| Dấu hiệu lỗi soạn thảo (kernel) | 86/86 norm sống, 610 cặp không bao trùm, 8/8 ngoại lệ có kích hoạt; 0 «không biết» (dấu hiệu 15.2 trước đây là lỗi của bản mã hóa, đã dịch lại Điều 15) |
 | Gieo lỗi | Bộ kiểm bắt 23/23 xung đột gieo cùng hành vi, 0/23 báo nhầm (`eval/entailment/`) |
 
-Báo cáo chính: [`reports/law44-2026-11-25.md`](reports/law44-2026-11-25.md). Giới hạn: một người duyệt; chưa có bộ ca của
+Báo cáo chính: [`reports/law44-2026-12-16.md`](reports/law44-2026-12-16.md). Giới hạn: một người duyệt; chưa có bộ ca của
 người học luật (FR12); Level 2 (nhiều văn bản, thứ bậc hiệu lực) chưa làm.
 
 ## Cài đặt

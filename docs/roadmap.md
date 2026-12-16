@@ -39,7 +39,7 @@ nhất quán chính không còn rỗng (2026-11-25), nhưng chỉ có nghĩa ở
 
 Việc kỹ thuật trước đóng gói: xong (FR9, 2026-11-25). Còn lại: N10 (thử với một người không biết Lean ngoài Phong), N4 (người duyệt thứ hai, FR12), và viết báo cáo dự án (bản giấy và slide).
 
-**Tiến độ dữ liệu (2026-11-25, chi tiết ở `docs/corpus.md#coverage`)**: 15/36 điều đã qua người duyệt và vào `LexProof/Laws/` (Điều 5, 10, 12–21, 32–34); 21/36 là phân loại «không mã hóa» của AI, Phong đồng ý để ngoài (21/21). Module gộp `Law44`: 77 norm, kernel chứng minh `consistent`, không còn rỗng (4 act của Điều 15 có cả cấm lẫn được phép); `Law44Drafting`: 0 «không biết». Con số % ở trên **chưa tính lại**: các điều mới là dữ liệu, không thêm chức năng.
+**Tiến độ dữ liệu (2026-11-25, chi tiết ở `docs/corpus.md#coverage`)**: 15/36 điều đã qua người duyệt và vào `LexProof/Laws/` (Điều 5, 10, 12–21, 32–34); 21/36 là phân loại «không mã hóa» của AI, Phong đồng ý để ngoài (21/21). Module gộp `Law44`: 86 norm (77 trước bản sửa Q20, 2026-12-16), kernel chứng minh `consistent`, không còn rỗng (4 act của Điều 15 có cả cấm lẫn được phép); `Law44Drafting`: 0 «không biết». Con số % ở trên **chưa tính lại**: các điều mới là dữ liệu, không thêm chức năng.
 
 ### Lộ trình
 
@@ -229,6 +229,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 ### Nhật ký
 
 - 2026-12-16: phép đo mù (`eval/known/blind/`): Qwen3.5-9B nêu đúng cách đọc còn thiếu ở 1/6 ca, báo nhầm 2/30 đối chứng. Điều kiện bỏ đã ghi trước xảy ra: không dùng model 9B (không suy nghĩ) làm bộ phát hiện.
+- 2026-12-16: **áp bản sửa Q20**: Phong chấp nhận đủ hai phiếu Điều 12, 13 lần 2; `Law44` có 86 norm, vẫn `consistent`; `Law44Drafting` 86/86, 610, 8/8, 0 «không biết»; `Level2Fill` theo bản mới (9 norm đổi; ngưỡng 5,5 độ của bia đọc đúng mục). Báo cáo `reports/law44-2026-12-16.md`. Thêm `Verify/ClashPairs.lean`: kernel bỏ qua các cặp không thể xung đột (có chứng minh), `Article12` 810 → 16 giây.
 - 2026-12-16: soạn bản sửa Q20 cho `Law44` (`eval/patches/q20/`): Điều 12 đọc đúng độ cồn của bia, Điều 13 kéo 9 lệnh cấm của Điều 12 (77 → 86 norm). Kernel kiểm hợp lệ, không xung đột, cục bộ, không mất lệnh cấm cũ. **Chưa áp**, chờ Phong duyệt hai phiếu `docs/review/duyet-ban-dich-dieu-12-lan-2.md`, `-13-lan-2.md`.
 - 2026-12-16: nhận và áp phiếu của Phong: bảng thuật ngữ 91/2025 và 105/2017, cạnh 91/2025, xung đột mười luật; trả lời Q1 (giữ nguyên, khớp bản mã hóa) và Q20 (**có**: Điều 13 kéo Điều 12 sang rượu 5,5–15 độ và bia từ 5,5 độ). Q20 nghĩa là `Law44` đang mã hóa thiếu; cần bản vá và phiếu duyệt mới, kết luận «nhất quán» phải chạy lại sau đó.
 - 2026-12-16: B8, lượt tìm có hệ thống: thêm 16 ứng viên có nguồn, mã hóa và chạy 9 ca (`eval/known/`, đăng ký trước, AI mã hóa, chưa duyệt). Theo chữ tìm lại 1/8; các ca khác chỉ xung đột khi thêm cách đọc (cạnh kéo theo). K4 (Nghị định 60/2021) đã được Nghị định 111/2025 sửa đúng chỗ. K11 còn một ứng viên trên Luật 32/2026, chờ người học luật.

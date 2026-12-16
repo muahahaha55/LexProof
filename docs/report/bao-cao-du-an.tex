@@ -1,8 +1,9 @@
-% Báo cáo dự án LexProof, bản ngắn (khoảng 12 trang), cập nhật 2026-12-15.
+% Báo cáo dự án LexProof, bản ngắn (khoảng 16 trang), cập nhật 2026-12-16.
 % Biên dịch: lualatex bao-cao-du-an.tex (hai lần).
 % Bản chi tiết tháng 11/2026 (thuật toán, thiết kế lõi, nghiên cứu trường hợp): bao-cao-du-an-2026-11.tex.
 % Số liệu trong hình lấy từ: LexProof/Laws/Article*.lean (norm theo điều), eval/mutation/summary.json (đột biến),
-% eval/localmodel/README.md (các lần đo Qwen), eval/askwords/README.md (đọc câu hỏi), eval/detect/README.md (lỗi dịch Lean bắt được).
+% eval/localmodel/README.md (các lần đo Qwen), eval/askwords/README.md (đọc câu hỏi), eval/detect/README.md (lỗi dịch Lean bắt được),
+% eval/patches/q20 (bản sửa Điều 12, 13), eval/known (mâu thuẫn đã công bố, phép đo mù). Số dòng mã, số định lý: đếm trên repo ngày 2026-12-16.
 \documentclass[11pt,a4paper]{article}
 
 % ---------------------------------------------------------------- Phông chữ
@@ -46,7 +47,8 @@
 \color{ink}
 
 % ---------------------------------------------------------------- Tiêu đề mục
-\usepackage{titlesec}
+\usepackage[nobottomtitles*]{titlesec}
+\renewcommand{\bottomtitlespace}{.14\textheight}
 \titleformat{\section}{\headfont\Large\bfseries\color{accent}}{\thesection}{0.7em}{}[\vspace{-0.35em}{\color{rule}\titlerule[0.6pt]}]
 \titleformat{\subsection}{\headfont\large\bfseries\color{ink}}{\thesubsection}{0.6em}{}
 \titlespacing*{\section}{0pt}{1.5em}{0.8em}
@@ -61,6 +63,7 @@
 \usepackage{enumitem}\setlist{itemsep=2pt,topsep=2pt,parsep=0pt,leftmargin=1.4em}
 \usepackage{float}
 \usepackage[section]{placeins}
+\renewcommand{\topfraction}{.9}\renewcommand{\textfraction}{.07}\renewcommand{\floatpagefraction}{.88}
 \usepackage{caption}
 \captionsetup{font={small,color=muted},labelfont={sf,bf,color=accent},labelsep=period,skip=6pt}
 \captionsetup[figure]{name=Hình}
@@ -114,7 +117,7 @@
 
 % ================================================================ Trang bìa thu gọn
 {\headfont
-{\footnotesize\color{muted}BÁO CÁO DỰ ÁN \quad·\quad CẬP NHẬT 15/12/2026\par}
+{\footnotesize\color{muted}BÁO CÁO DỰ ÁN \quad·\quad CẬP NHẬT 16/12/2026\par}
 \vspace{10pt}
 {\fontsize{30}{34}\selectfont\bfseries\color{accent}LexProof\par}
 \vspace{6pt}
@@ -129,8 +132,16 @@
 để kiểm xem trong phần đã chuyển có hai quy định nào trái nhau không. Khi có, hệ thống đưa ra một tình huống cụ thể làm chúng trái
 nhau. Khi không, kết luận là một định lý mà máy kiểm lại được, ghi rõ phần nào đã mã hóa và ai đã duyệt. AI chỉ soạn bản nháp, và
 bản nháp phải qua người duyệt mới được đưa vào thư viện luật. Văn bản đầu tiên đã xong là Luật Phòng, chống tác hại của rượu, bia
-(44/2019/QH14): 77 quy định trên 15 điều, nhất quán trên phần đã mã hóa.
+(44/2019/QH14): 86 quy định trên 15 điều, nhất quán trên phần đã mã hóa.
 \end{keybox}
+
+\begin{tcbraster}[raster columns=5,raster equal height,raster column skip=6pt,raster before skip=6pt,raster after skip=6pt]
+\kpi{86}{quy định của Luật 44 đã duyệt}
+\kpi{309}{cặp cùng hành vi kernel đã kiểm}
+\kpi{433}{định lý trong thư viện Lean}
+\kpi{13}{văn bản đã tách điều khoản}
+\kpi{219}{kiểm thử phần Python}
+\end{tcbraster}
 
 % ================================================================ 1
 \section{Bài toán và sản phẩm}
@@ -158,8 +169,8 @@ hai điều đòi hỏi trái nhau, và văn bản không nói điều nào đư
   \node[align=center,text=ink] at (3.0,0) {Điều B áp dụng:\\cửa hàng có giấy phép};
   \node[align=center,text=ink] at (0,0.35) {\textbf{vùng xung đột}};
   \fill[stBad] (0,-0.3) circle (2.6pt);
-  \draw[stBad,line width=0.6pt] (0,-0.3) -- (0.55,-1.72);
-  \node[anchor=west,text=ink,inner sep=2pt] at (0.55,-1.72) {tình huống chứng nhân: khách 17 tuổi, cửa hàng có giấy phép};
+  \draw[stBad,line width=0.6pt] (0,-0.3) -- (0,-1.58);
+  \node[anchor=north,text=ink,inner sep=2pt] at (0,-1.6) {tình huống chứng nhân: khách 17 tuổi, cửa hàng có giấy phép};
 \end{tikzpicture}
 \caption{Hai quy định giả định trên cùng hành vi «bán rượu, bia». Phần giao là các tình huống mà cả hai cùng áp dụng với tính chất
 trái nhau. Chỉ cần một tình huống nằm trong phần giao là có xung đột. Hai quy định thì nhìn là thấy, còn vài chục điều với điều
@@ -210,7 +221,7 @@ luật với nghị định hay văn bản cũ với văn bản mới, thuộc L
 
 Bảng~\ref{tab:value} so sánh ba cách tìm mâu thuẫn trong một văn bản: người rà bằng tay, hỏi chatbot, và dùng LexProof.
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering\small
 \caption{Ba cách trả lời câu hỏi «văn bản có tự mâu thuẫn không».}
 \label{tab:value}
@@ -252,7 +263,7 @@ mã hóa sai nghĩa, nhưng không thể khiến kernel chấp nhận một ch�
 
 \subsection{Năm việc kernel đảm nhận}
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering\small
 \caption{Năm việc của Lean và kernel trong LexProof.}
 \label{tab:roles}
@@ -263,7 +274,7 @@ mã hóa sai nghĩa, nhưng không thể khiến kernel chấp nhận một ch�
 1. Định nghĩa & «Quy định», «áp dụng», «trái nhau», «xung đột» là các định nghĩa Lean ngắn, đọc được, độc lập với cách cài đặt bộ kiểm.\\
 2. Chứng minh bộ kiểm, một lần cho mọi văn bản & Bộ kiểm có tối ưu (chỉ xét cặp cùng hành vi, chỉ xét sự kiện liên quan). Đã có định lý
 rằng khi bộ kiểm báo «nhất quán» thì không có xung đột nào.\\
-3. Kiểm từng văn bản & Kernel chạy bộ kiểm trên 77 quy định của Luật 44 và chấp nhận định lý riêng cho văn bản đó.\\
+3. Kiểm từng văn bản & Kernel chạy bộ kiểm trên 86 quy định của Luật 44 và chấp nhận định lý riêng cho văn bản đó.\\
 4. Kiểm từng câu trả lời & Với một tình huống người dùng hỏi, hệ thống sinh định lý «với đúng các sự kiện này, kết quả là \emph{bị cấm}», và
 kernel kiểm định lý đó.\\
 5. Gác cổng & Chỉ cho phép 3 tiên đề chuẩn của toán học. Chứng minh dở dang hoặc bỏ qua kernel thì hệ thống không biên dịch được.\\
@@ -292,7 +303,7 @@ ghi vào thư viện, và mọi trang kết quả đều in trạng thái duyệ
 
 Hình~\ref{fig:trust} xếp các thành phần theo mức độ người đọc phải tin chúng.
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \begin{tikzpicture}[font=\sffamily\scriptsize,
   layer/.style={rounded corners=5pt,line width=0.8pt}]
@@ -308,7 +319,7 @@ Hình~\ref{fig:trust} xếp các thành phần theo mức độ người đọc 
   \node[align=center,text=ink] at (0,2.07) {\textbf{Không phải tin}: AI dịch, model đọc câu hỏi, công cụ hỗ trợ, trang web,
      phần tìm kiếm tối ưu};
   \node[align=center,text=muted] at (0,-2.07) {lỗi ở đây chỉ làm mất kết luận hoặc làm biên dịch thất bại};
-  \node[anchor=west,text=muted,align=left] at (3.15,0.2) {tin, vì nhỏ\\và được kiểm\\mỗi lần biên dịch};
+  \node[anchor=west,text=muted,align=left] at (3.15,0.2) {tin, vì nhỏ\\và được kiểm\\mỗi lần\\biên dịch};
   \node[anchor=east,text=muted,align=right] at (-3.15,0.2) {phải tin\\con người\\(nghĩa luật)};
 \end{tikzpicture}
 \caption{Các lớp tin cậy, từ trong ra ngoài. Chỉ hai lớp trong cùng liên quan tới tính đúng logic; lớp thứ ba quyết định độ trung
@@ -318,7 +329,7 @@ thực với luật; lớp ngoài cùng không cần tin.}
 
 Bảng~\ref{tab:fail} cho biết điều gì xảy ra khi từng thành phần có lỗi.
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering\small
 \caption{Hậu quả khi từng thành phần có lỗi.}
 \label{tab:fail}
@@ -337,8 +348,78 @@ Thêm chứng minh dở hoặc tiên đề lạ & Biên dịch thất bại.\\
 \end{table}
 
 % ================================================================ 4
-\clearpage
-\section{Quy trình xử lý một văn bản}
+\section{Cấu trúc hệ thống và quy trình}
+
+\subsection{Các thành phần}
+
+Hệ thống có bốn tầng (Hình~\ref{fig:arch}). Dữ liệu đi từ trên xuống: chữ luật, qua công cụ và người duyệt, vào thư viện Lean, rồi mới ra
+trang web và báo cáo. Riêng tầng Lean gồm hơn 16.000 dòng với 433 định lý, trong đó phần lớn nằm ở bộ kiểm.
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[font=\sffamily\scriptsize,
+  band/.style={rounded corners=5pt,line width=0.7pt},
+  c/.style={box,text width=2.75cm,minimum height=1.12cm},
+  lab/.style={anchor=west,align=left,text width=2.2cm,font=\sffamily\scriptsize}]
+  \draw[band,draw=humLine!60,fill=humFill!45] (0,0) rectangle (15.4,-1.6);
+  \draw[band,draw=aiLine,fill=aiFill!55]      (0,-1.95) rectangle (15.4,-3.55);
+  \draw[band,draw=accent!60,fill=leanFill!55] (0,-3.9) rectangle (15.4,-5.5);
+  \draw[band,draw=rule,fill=white]            (0,-5.85) rectangle (15.4,-7.45);
+  \node[lab] at (0.15,-0.8)  {\textbf{Dữ liệu}\\người duyệt chịu trách nhiệm};
+  \node[lab] at (0.15,-2.75) {\textbf{Công cụ Python}\\không cần tin\\7.900 dòng};
+  \node[lab] at (0.15,-4.7)  {\textbf{Thư viện Lean}\\kernel kiểm\\16.500 dòng};
+  \node[lab] at (0.15,-6.65) {\textbf{Đầu ra}};
+  \node[c]     (d1) at (4.1,-0.8)  {\textbf{Văn bản đã tách}\\13 văn bản, 694 điều};
+  \node[c,hum] (d2) at (7.2,-0.8)  {\textbf{Bảng thuật ngữ}\\3 bảng đã duyệt, 10 bảng nháp};
+  \node[c,hum] (d3) at (10.3,-0.8) {\textbf{Phiếu duyệt}\\mỗi dòng một quyết định};
+  \node[c,hum] (d4) at (13.4,-0.8) {\textbf{Cạnh kéo theo}\\làm A thì cũng làm B};
+  \node[c,ai]  (p1) at (4.1,-2.75)  {\textbf{Tách và dịch}\\model trên máy soạn nháp};
+  \node[c,ai]  (p2) at (7.2,-2.75)  {\textbf{Kiểm bản dịch}\\trích dẫn, lược đồ, phủ định};
+  \node[c,ai]  (p3) at (10.3,-2.75) {\textbf{Cổng duyệt}\\từ chối phiếu thiếu hoặc lệch bản};
+  \node[c,ai]  (p4) at (13.4,-2.75) {\textbf{Tìm chứng nhân}\\lỗi soạn thảo};
+  \node[c,lean] (l1) at (4.1,-4.7)  {\textbf{Core}: định nghĩa\\7 tệp, 29 định lý};
+  \node[c,lean] (l2) at (7.2,-4.7)  {\textbf{Verify}: bộ kiểm\\27 tệp, 273 định lý};
+  \node[c,lean] (l3) at (10.3,-4.7) {\textbf{Laws}: luật đã duyệt\\27 tệp, 131 định lý};
+  \node[c,lean] (l4) at (13.4,-4.7) {\textbf{Cert}: kiểm tiên đề\\chỉ cho 3 tiên đề chuẩn};
+  \node[c] (o1) at (4.1,-6.65)  {\textbf{Trang web}\\đọc kết quả, hỏi tình huống};
+  \node[c] (o2) at (7.2,-6.65)  {\textbf{Báo cáo}\\phạm vi, trạng thái duyệt};
+  \node[c] (o3) at (10.3,-6.65) {\textbf{Chứng minh}\\cho từng câu trả lời};
+  \node[c] (o4) at (13.4,-6.65) {\textbf{Phản ví dụ}\\tình huống trái nhau};
+  \foreach \x in {4.1,7.2,10.3,13.4}{
+    \draw[arr] (\x,-1.6) -- (\x,-1.95); \draw[arr] (\x,-3.55) -- (\x,-3.9); \draw[arr] (\x,-5.5) -- (\x,-5.85);}
+\end{tikzpicture}
+\caption{Bốn tầng của LexProof. Chỉ tầng Lean sinh ra kết luận; tầng Python hỏng thì mất kết luận, không làm sai kết luận.}
+\label{fig:arch}
+\end{figure}
+
+\subsection{Một quy định trông như thế nào}
+
+Hình~\ref{fig:norm} tách một lệnh cấm của Luật 44 thành các trường dữ liệu. Câu «phải có cảnh báo» được ghi thành «cấm quảng cáo khi không
+có cảnh báo». Nếu ghi là «bắt buộc quảng cáo» thì sai nghĩa.
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[font=\sffamily\scriptsize,
+  f/.style={box,text width=7.6cm,align=left,minimum height=0.62cm,inner sep=4pt},
+  k/.style={anchor=east,text=muted,font=\sffamily\scriptsize}]
+  \node[box,text width=4.3cm,align=left,fill=aiFill,draw=aiLine] (t1) at (0,0.35) {\textbf{Điều 13 (đoạn dẫn)}\\Quảng cáo rượu có độ cồn từ 5,5 độ đến
+    dưới 15 độ và bia có độ cồn từ 5,5 độ trở lên phải tuân thủ quy định tại Điều 12};
+  \node[box,text width=4.3cm,align=left,fill=aiFill,draw=aiLine] (t2) at (0,-1.95) {\textbf{Điều 12 khoản 4}\\Quảng cáo phải có cảnh báo để phòng, chống
+    tác hại của rượu, bia};
+  \node[f,lean] (f1) at (9.6,1.2)   {cấm};
+  \node[f,lean] (f2) at (9.6,0.45)  {quảng cáo rượu, bia};
+  \node[f,lean] (f3) at (9.6,-0.55) {(rượu VÀ từ 5,5 độ VÀ dưới 15 độ, HOẶC bia VÀ từ 5,5 độ)\\VÀ quảng cáo không có cảnh báo};
+  \node[f,lean] (f4) at (9.6,-1.55) {không có};
+  \node[f,lean] (f5) at (9.6,-2.3)  {Điều 13, dẫn chiếu Điều 12 khoản 4};
+  \node[f,hum]  (f6) at (9.6,-3.05) {Vũ Đức Phong, 16/12/2026};
+  \foreach \n/\t in {f1/Tính chất,f2/Hành vi,f3/Điều kiện,f4/Ngoại lệ,f5/Nguồn,f6/Người duyệt}{\node[k] at ($(\n.west)+(-0.12,0)$) {\t};}
+  \draw[arr] (t1.east) -- ($(t1.east)+(0.75,0)$); \draw[arr] (t2.east) -- ($(t2.east)+(0.75,0)$);
+\end{tikzpicture}
+\caption{Từ chữ luật sang dữ liệu. Luật 44 có 86 bản ghi như vậy, dùng chung 41 hành vi, 78 sự kiện và 9 khái niệm mở.}
+\label{fig:norm}
+\end{figure}
+
+\subsection{Các bước}
 
 \begin{figure}[H]
 \centering
@@ -394,7 +475,7 @@ Thêm chứng minh dở hoặc tiên đề lạ & Biên dịch thất bại.\\
 \end{enumerate}
 
 % ================================================================ 5
-\section{Hai ví dụ trên Luật 44}
+\section{Ba ví dụ trên Luật 44}
 
 \subsection{Một lỗi trong bản mã hóa Điều 15}
 
@@ -450,6 +531,56 @@ chất lượng do mình sản xuất, mua bán) và Điều 5 khoản 12 (\emph
 Hệ thống chạy thêm ba cách đọc, báo kết luận dưới từng cách và để người duyệt chọn. Người duyệt bác cả hai cạnh: rượu chưa bán ra có thể
 xử lý tại chỗ, còn «tàng trữ» là giữ để bán. Ứng viên bị loại và quyết định này được ghi lại.
 
+\subsection{Một dẫn chiếu bị bỏ sót ở Điều 13}\label{sec:q20}
+
+Điều 12 đặt 9 lệnh cấm cho quảng cáo rượu, bia dưới 5,5 độ. Điều 13 nói về đồ uống mạnh hơn và viết rằng quảng cáo loại này «phải tuân thủ quy
+định tại Điều 12». Bản mã hóa duyệt lần đầu bỏ qua câu đó, nên quảng cáo rượu vang 10 độ không có cảnh báo tác hại được trả lời là «không quy
+định nào áp dụng». Bản sửa ngày 16/12 thêm 9 lệnh cấm vào Điều 13 (Hình~\ref{fig:q20}) và đưa tổng số quy định từ 77 lên 86.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[font=\sffamily\scriptsize]
+  \foreach \px/\ttl/\mid/\fa in {0/Trước khi sửa/{2 lệnh cấm}/white,8.1/Sau khi sửa/{11 lệnh cấm}/cForbid}{
+    \begin{scope}[shift={(\px,0)}]
+      \node[anchor=west,font=\sffamily\small\bfseries,text=ink] at (0,1.5) {\ttl};
+      \foreach \y/\lab in {0.75/rượu,0/bia}{\node[anchor=east,text=muted] at (0.75,\y) {\lab};}
+      \fill[cForbid!22] (0.85,0.5) rectangle (2.75,1.0);  \node at (1.8,0.75) {9 lệnh cấm};
+      \fill[cForbid!22] (0.85,-0.25) rectangle (2.75,0.25); \node at (1.8,0) {9 lệnh cấm};
+      \fill[\fa!35] (2.79,0.5) rectangle (5.2,1.0); \draw[stWarn,line width=1.1pt] (2.79,0.5) rectangle (5.2,1.0); \node at (4.0,0.75) {\mid};
+      \fill[\fa!35] (2.79,-0.25) rectangle (7.0,0.25); \draw[stWarn,line width=1.1pt] (2.79,-0.25) rectangle (7.0,0.25); \node at (4.9,0) {\mid};
+      \fill[muted!28] (5.24,0.5) rectangle (7.0,1.0); \node at (6.12,0.75) {cấm hẳn};
+      \draw[rule,line width=0.7pt] (0.85,-0.45) -- (7.0,-0.45);
+      \foreach \x/\v in {2.77/{5,5},5.22/15}{\draw[rule,line width=0.7pt] (\x,-0.39) -- (\x,-0.51); \node[text=muted] at (\x,-0.72) {\v};}
+      \node[text=muted,anchor=east] at (7.0,-1.05) {độ cồn};
+    \end{scope}}
+\end{tikzpicture}
+\caption{Số lệnh cấm quảng cáo theo loại đồ uống và độ cồn. Ô viền vàng là phạm vi của Điều 13: trước chỉ có 2 lệnh cấm riêng, sau có thêm 9
+lệnh của Điều 12. Rượu từ 15 độ bị cấm quảng cáo hẳn theo Điều 5 khoản 7.}
+\label{fig:q20}
+\end{figure}
+
+Trước khi gửi người duyệt, kernel kiểm bốn điều về bản sửa (Bảng~\ref{tab:q20}). Việc đọc lại chữ luật vẫn do người duyệt làm, và cả 20 quy định
+của hai điều được chấp nhận.
+
+\begin{table}[H]
+\centering\small
+\caption{Bốn điều kernel chứng minh về bản sửa Điều 12 và Điều 13.}
+\label{tab:q20}
+\begin{tabularx}{\textwidth}{P{3.6cm}L}
+\toprule
+\thead \textbf{Điều cần chứng minh} & \textbf{Nội dung}\\
+\midrule
+Hợp lệ & Không có lỗi cấu trúc, không cặp quy định nào xung đột ở bất kỳ tình huống nào.\\
+Sửa đúng ca & Quảng cáo rượu 10 độ không có cảnh báo: trước không có quy định nào áp dụng, sau thì bị cấm.\\
+Cục bộ & Ngoài 18 quy định quảng cáo được sửa hoặc thêm, mọi quy định khác cho kết quả như cũ.\\
+Không mất lệnh cấm & Tình huống nào trước đây bị Điều 12 cấm thì nay vẫn bị cấm.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Bộ kiểm nhất quán không phát hiện được lỗi này. Hành vi quảng cáo chỉ có lệnh cấm, nên không có hai quy định nào trái nhau để báo. Lỗi lộ ra khi
+đối chiếu với Nghị định 24/2020, và mục~\ref{sec:detect} đo xem loại lỗi như vậy phổ biến tới đâu.
+
 % ================================================================ 6
 \section{Kết quả đến nay}
 
@@ -457,16 +588,16 @@ xử lý tại chỗ, còn «tàng trữ» là giữ để bán. Ứng viên b�
 
 \begin{tcbraster}[raster columns=5,raster equal height,raster column skip=6pt,raster before skip=4pt,raster after skip=8pt]
 \kpi{15/36}{điều đã mã hóa và duyệt}
-\kpi{77}{quy định (norm)}
-\kpi{165}{cặp cùng hành vi đã kiểm}
+\kpi{86}{quy định (norm)}
+\kpi{309}{cặp cùng hành vi đã kiểm}
 \kpi{0}{khoản bị bỏ qua im lặng}
 \kpi{4/41}{hành vi có thể xung đột}
 \end{tcbraster}
 
 21 điều còn lại là định nghĩa, chính sách hoặc việc của cơ quan nhà nước; người duyệt đồng ý để ngoài, và mỗi khoản để ngoài có lý
-do. Kết luận là nhất quán trên phần đã mã hóa. Về lỗi soạn thảo, cả 77
-quy định đều có tình huống áp dụng, không quy định nào bị che hết, 6/6 ngoại lệ có tác dụng. Bản mã hóa được duyệt qua 28 phiếu với
-gần 500 dòng quyết định. Hình~\ref{fig:norms} cho thấy các quy định phân bố theo điều và theo tính chất.
+do. Kết luận là nhất quán trên phần đã mã hóa. Về lỗi soạn thảo, cả 86
+quy định đều có tình huống áp dụng, không quy định nào bị che hết, 8/8 ngoại lệ có tác dụng. Bản mã hóa được duyệt qua 30 phiếu với
+hơn 500 dòng quyết định. Hình~\ref{fig:norms} cho thấy các quy định phân bố theo điều và theo tính chất.
 
 \begin{figure}[H]
 \centering
@@ -479,10 +610,10 @@ gần 500 dòng quyết định. Hình~\ref{fig:norms} cho thấy các quy đị
   ytick=data, yticklabel={Điều \tick}, y dir=normal, enlarge y limits=0.05,
   legend columns=3, legend style={at={(0.5,1.02)},anchor=south},
   every axis plot/.append style={draw=white,line width=0.8pt}]
-\addplot[fill=cForbid] coordinates {(0,34) (0,33) (2,32) (1,21) (0,20) (6,19) (1,18) (1,17) (4,16) (4,15) (1,14) (2,13) (9,12) (6,10) (19,5)};
+\addplot[fill=cForbid] coordinates {(0,34) (0,33) (2,32) (1,21) (0,20) (6,19) (1,18) (1,17) (4,16) (4,15) (1,14) (11,13) (9,12) (6,10) (19,5)};
 \addplot[fill=cOblig]  coordinates {(3,34) (6,33) (5,32) (1,21) (1,20) (0,19) (0,18) (0,17) (0,16) (0,15) (0,14) (0,13) (0,12) (0,10) (0,5)};
 \addplot[fill=cPerm]   coordinates {(0,34) (0,33) (1,32) (0,21) (0,20) (0,19) (0,18) (0,17) (0,16) (4,15) (0,14) (0,13) (0,12) (0,10) (0,5)};
-\legend{cấm (56),bắt buộc (16),được phép (5)}
+\legend{cấm (65),bắt buộc (16),được phép (5)}
 \node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:3,34) {3};
 \node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:6,33) {6};
 \node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:8,32) {8};
@@ -494,13 +625,13 @@ gần 500 dòng quyết định. Hình~\ref{fig:norms} cho thấy các quy đị
 \node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:4,16) {4};
 \node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:8,15) {8};
 \node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:1,14) {1};
-\node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:2,13) {2};
+\node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:11,13) {11};
 \node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:9,12) {9};
 \node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:6,10) {6};
 \node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:19,5) {19};
 \end{axis}
 \end{tikzpicture}
-\caption{Số quy định theo điều và theo tính chất (77 quy định, 15 điều). Luật 44 chủ yếu là lệnh cấm; chỉ Điều 15 và Điều 32
+\caption{Số quy định theo điều và theo tính chất (86 quy định, 15 điều). Luật 44 chủ yếu là lệnh cấm; chỉ Điều 15 và Điều 32
 có quy định «được phép».}
 \label{fig:norms}
 \end{figure}
@@ -514,7 +645,7 @@ xen hơn (mục~\ref{sec:limits}).
 
 \subsection{Thí nghiệm gieo lỗi}
 
-Để đo khả năng bắt lỗi, chúng tôi gieo lỗi có chủ đích vào bản mã hóa Luật 44: 407 đột biến thuộc 25 loại, chia bốn nhóm theo kỳ vọng (Hình~\ref{fig:mut}).
+Để đo khả năng bắt lỗi, chúng tôi gieo lỗi có chủ đích vào bản mã hóa Luật 44 (bản 77 quy định, trước khi sửa Điều 12 và 13): 407 đột biến thuộc 25 loại, chia bốn nhóm theo kỳ vọng (Hình~\ref{fig:mut}).
 Ba cách tính độc lập cho cùng kết quả ở cả 407 đột biến và 3 bản gốc.
 
 \begin{figure}[H]
@@ -561,7 +692,7 @@ Ba phép đo khác bổ sung cho Hình~\ref{fig:mut}.
 
 \subsection{Thử model chạy trên máy}
 
-Model Qwen3.5-9B chạy trên GPU 6\,GB được đo trên chính 15 điều đã duyệt của Luật 44, mỗi lần đo đều ghi dự đoán trước khi chạy.
+Model Qwen3.5-9B chạy trên GPU 6\,GB được đo trên chính 15 điều đã duyệt của Luật 44 (bản 77 quy định), mỗi lần đo đều ghi dự đoán trước khi chạy.
 Theo Hình~\ref{fig:qwen}, từ lần 7 ràng buộc đầu ra đã xóa hết lỗi hình thức, còn độ giống bản đã duyệt dừng ở
 khoảng một phần ba rồi giảm nhẹ.
 
@@ -666,7 +797,7 @@ viện và không nói gì chắc chắn về luật.
 
 \begin{table}[H]
 \centering\small
-\caption{Kết quả nháp trên mười luật. «Cặp» là hai quy định cùng hành vi, Lean đã kiểm; «xung đột» là số cặp Lean dựng được tình
+\caption{Kết quả nháp trên mười luật (bảng thuật ngữ và bản dịch chưa duyệt). «Cặp» là hai quy định cùng hành vi, Lean đã kiểm; «xung đột» là số cặp Lean dựng được tình
 huống trái nhau.}
 \label{tab:ten}
 \begin{tabular}{llrrr}
@@ -687,15 +818,30 @@ huống trái nhau.}
 \end{tabular}
 \end{table}
 
-AI đã đối chiếu 35 cặp xung đột với chữ luật và cho rằng cả 35 đều do bản dịch sai: 16 cặp do điều kiện
-sai hoặc bị bỏ, 7 do sai tính chất, 7 do mất chữ «không» (ví dụ «\emph{không} thực hiện thủ tục» bị cấm thành cấm làm thủ tục), 5 do
-gán nhầm hành vi. Người duyệt chưa xác nhận ý kiến này. Kết quả «0 xung đột» cũng chưa cho biết bản dịch đúng, vì
-ở vài luật có rất ít cặp để so (luật dữ liệu không có cặp nào). Các bản nháp này đã xem thử được trên trang web.
+Người duyệt đã đối chiếu cả 35 cặp xung đột với chữ luật (16/12/2026) và xác nhận tất cả do bản dịch sai, không cặp nào là mâu thuẫn của luật.
+Hình~\ref{fig:cause} chia chúng theo nguyên nhân. Nhóm mất chữ «không» là loại dễ bỏ qua nhất: cấm «\emph{không} thực hiện thủ tục» bị dịch
+thành cấm làm thủ tục.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[lexaxis,xbar,bar width=12pt,width=0.66\textwidth,height=4.2cm,xmin=0,xmax=19,xmajorgrids,xtick={0,5,10,15},
+  ymin=0.5,ymax=4.5,ytick={1,2,3,4},yticklabels={Gán nhầm hành vi,Mất chữ «không»,Sai tính chất,Điều kiện sai hoặc bị bỏ},
+  nodes near coords,every node near coord/.append style={font=\sffamily\footnotesize,text=ink},xlabel={số cặp}]
+\addplot[fill=cForbid,draw=none] coordinates {(16,4) (7,3) (7,2) (5,1)};
+\end{axis}
+\end{tikzpicture}
+\caption{Nguyên nhân của 35 cặp xung đột nháp.}
+\label{fig:cause}
+\end{figure}
+
+Kết quả «0 xung đột» cũng chưa cho biết bản dịch đúng, vì ở vài luật có rất ít cặp để so (luật dữ liệu không có cặp nào). Các bản nháp này đã
+xem thử được trên trang web.
 
 % ================================================================ 6b
 \subsection{Kiểm nhất quán bắt được lỗi dịch nào}\label{sec:detect}
 
-Ở mười luật, AI cho rằng mọi xung đột Lean tìm thấy đều do bản dịch sai (chưa ai duyệt). Vậy câu hỏi ngược lại là: khi Lean \emph{không} thấy xung đột thì bản
+Ở mười luật, mọi xung đột Lean tìm thấy đều do bản dịch sai. Câu hỏi ngược lại: khi Lean \emph{không} thấy xung đột thì bản
 dịch đúng tới đâu? Chúng tôi đo trên bốn lần dịch Luật 44 (lần 7, 8, 9, 11), so từng hành vi của mỗi điều với bản đã duyệt: mỗi lần có
 48 hành vi, tổng cộng 192, trong đó 111 bị dịch sai. Dự đoán và điều kiện bỏ hướng này được ghi lại trước khi chạy.
 
@@ -703,52 +849,136 @@ Kết quả chính nằm ở \term{vùng mù}: các hành vi chỉ có lệnh c�
 trái nhau. Một định lý trong thư viện chứng minh bộ kiểm không bao giờ báo gì ở đó, dù điều kiện sai thế nào. Vùng mù tính được ngay
 trên bản nháp, không cần đáp án.
 
-\begin{table}[H]
-\centering\small
-\caption{Lean bắt được bao nhiêu hành vi dịch sai (bốn lần dịch Luật 44, cộng lại; các lần không độc lập với nhau).}
-\label{tab:detect}
-\begin{tabular}{lc}
-\toprule
-\thead \textbf{Chỉ số} & \textbf{Kết quả}\\
-\midrule
-Hành vi dịch sai được Lean báo xung đột & 30/111 (27\%)\\
-Trong các hành vi Lean báo, số thật sự sai & 30/33 (91\%)\\
-Hành vi dịch sai nằm trong vùng mù & 79/111 (71\%)\\
-Hành vi dịch sai ngoài vùng mù, Lean bắt được & 30/32\\
-\bottomrule
-\end{tabular}
-\end{table}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[font=\sffamily\scriptsize,n/.style={box,text width=2.7cm,minimum height=1.0cm},e/.style={line width=0.8pt,draw=muted}]
+  \node[n] (a) at (0,0) {\textbf{\large 192}\\hành vi đem so};
+  \node[n] (b) at (4.1,0.95) {\textbf{\large 81}\\dịch đúng};
+  \node[n,draw=stBad] (c) at (4.1,-0.95) {\textbf{\large 111}\\dịch sai};
+  \node[n,draw=humLine,fill=humFill] (d) at (8.2,0.05) {\textbf{\large 79} (71\%)\\trong vùng mù};
+  \node[n] (f) at (8.2,-1.95) {\textbf{\large 32}\\ngoài vùng mù};
+  \node[n,draw=humLine,fill=humFill] (d2) at (12.3,0.05) {Lean \textbf{không thể} báo\\(có định lý)};
+  \node[n,lean] (g) at (12.3,-1.4) {\textbf{\large 30}\\Lean báo xung đột};
+  \node[n,minimum height=0.7cm] (h) at (12.3,-2.65) {\textbf{\large 2}\ \ Lean bỏ sót};
+  \draw[e] (a.east) -- ++(0.5,0) |- (b.west); \draw[e] (a.east) -- ++(0.5,0) |- (c.west);
+  \draw[e] (c.east) -- ++(0.5,0) |- (d.west); \draw[e] (c.east) -- ++(0.5,0) |- (f.west);
+  \draw[e] (d.east) -- (d2.west);
+  \draw[e] (f.east) -- ++(0.5,0) |- (g.west); \draw[e] (f.east) -- ++(0.5,0) |- (h.west);
+\end{tikzpicture}
+\caption{Hành vi dịch sai đi đâu (bốn lần dịch Luật 44 cộng lại, đáp án là bản 77 quy định; các lần không độc lập với nhau). Lean còn báo thêm 3
+hành vi dịch đúng, nên khi báo thì đúng 30/33 lần.}
+\label{fig:detect}
+\end{figure}
 
-Nghĩa là trên Luật 44, giới hạn của bộ kiểm gần như trùng với vùng mù. Vùng mù chiếm 79--88\% hành vi của mỗi bản nháp; ở đó «nhất
-quán» không nói gì về điều kiện, và người duyệt phải đọc kỹ. Dự đoán Lean bắt không quá 15\% đã sai (thực tế 27\%); các dự đoán còn
-lại đúng. Kết luận dạng tổng quát «chỉ nhìn kết luận của bộ giải thì không thấy được lỗi giữ nguyên kết luận» đã có người chứng
-minh năm 2026, nên phần mới ở đây là phép đo trên văn bản pháp luật và việc chỉ ra trước, cho từng hành vi, chỗ nào bộ kiểm không
-nhìn thấy.
+Lean bắt được 27\% số hành vi dịch sai (30/111). Dự đoán ghi trước là không quá 15\%, tức dự đoán này sai; các dự đoán còn lại đúng. Ngoài vùng
+mù thì Lean bắt gần hết. Vùng mù chiếm 79--88\% hành vi của mỗi bản nháp, và ở đó «nhất quán» không nói gì về điều kiện, nên người duyệt phải đọc
+kỹ chính những chỗ này. Lỗi ở Điều 13 (mục~\ref{sec:q20}) là một ca thật thuộc loại đó.
+
+Singh và cộng sự (2026) đã chứng minh dạng tổng quát của giới hạn này: chỉ nhìn kết luận của bộ giải thì không thấy được lỗi giữ nguyên kết luận.
+Phần mới ở đây là phép đo trên văn bản pháp luật và việc chỉ ra trước, cho từng hành vi, chỗ bộ kiểm không nhìn thấy.
 
 \paragraph{Cảnh báo câu phủ định.} Lỗi mất chữ «không» ở mười luật gợi ý một phép kiểm riêng. Trong danh sách «nghiêm cấm», một điểm
 bắt đầu bằng «Không…» là một \emph{nghĩa vụ}; trong danh sách nghĩa vụ, một điểm bắt đầu bằng «Chấm dứt…» là một \emph{lệnh cấm}.
 Nếu bản dịch vẫn giữ tính chất của danh sách, phiếu duyệt và báo cáo nháp hiện cảnh báo. Cảnh báo không chặn gì và không thay
 người duyệt.
 \begin{itemize}
-  \item Mười luật: 5 cảnh báo, cả 5 đúng là mất phủ định, không cảnh báo nhầm. Lean chỉ bắt 2 trong 5 lỗi này; 3 lỗi của Luật Bảo vệ
+  \item Mười luật: 5 cảnh báo, cả 5 đúng là mất phủ định. Lean chỉ bắt 2 trong 5 lỗi này; 3 lỗi của Luật Bảo vệ
     quyền lợi người tiêu dùng (19/2023, Điều 10) nằm trong vùng mù, nên luật này được báo «nhất quán» dù bản dịch sai.
   \item Luật 44: không cảnh báo nào, cả trên bản đã duyệt lẫn bốn lần dịch. Luật này chỉ có một câu như vậy và model dịch đúng cả bốn lần.
   \item Cảnh báo chỉ xét chữ đầu câu nên có lúc bỏ sót, ví dụ Luật Trật tự, an toàn giao thông đường bộ (36/2024), Điều 9 khoản 25.
     Không có cảnh báo không có nghĩa là không mất phủ định.
 \end{itemize}
-Giới hạn của cả phép đo: đáp án do một người duyệt, chỉ một văn bản, và Luật 44 rất ít hành vi có thể xung đột. Bước tiếp theo là đo
-lại trên Luật 91/2025, nơi vùng mù dự kiến nhỏ hơn.
+Phép đo này dùng đáp án của một người duyệt, trên một văn bản có rất ít hành vi có thể xung đột. Luật 91/2025 sẽ được đo lại theo cùng cách.
+
+% ================================================================ 6c
+\subsection{Tìm lại mâu thuẫn người khác đã công bố}\label{sec:known}
+
+Luật 44 chưa có mâu thuẫn thật để thử, nên chúng tôi tìm những chỗ mà báo chí, đại biểu Quốc hội, VCCI hoặc chuyên gia đã nói là mâu thuẫn trong
+cùng một văn bản. Có 19 chỗ; 9 chỗ thuộc mô hình cấm, bắt buộc, cho phép và có chữ luật để mã hóa (Hình~\ref{fig:known}).
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[font=\sffamily\scriptsize,n/.style={box,text width=3.0cm,minimum height=1.05cm},e/.style={line width=0.8pt,draw=muted}]
+  \node[n] (a) at (0,0) {\textbf{\large 19}\\chỗ được nêu là mâu thuẫn};
+  \node[n] (b) at (4.5,1.3) {\textbf{\large 10}\\không mã hóa};
+  \node[n,lean] (c) at (4.5,-1.3) {\textbf{\large 9}\\đã mã hóa và chạy};
+  \node[n,text width=5.0cm] (b1) at (10.3,1.95) {\textbf{\large 8}\ \ ngoài mô hình (định nghĩa, thẩm quyền, chế tài)};
+  \node[n,text width=5.0cm,minimum height=0.8cm] (b2) at (10.3,0.8) {\textbf{\large 2}\ \ nguồn không nêu nội dung};
+  \node[n,text width=5.0cm,draw=stBad,minimum height=0.8cm] (c1) at (10.3,-0.25) {\textbf{\large 1}\ \ xung đột ngay theo chữ luật};
+  \node[n,text width=5.0cm,draw=humLine,fill=humFill] (c2) at (10.3,-1.35) {\textbf{\large 6}\ \ chỉ xung đột khi thêm một cách đọc luật không viết ra};
+  \node[n,text width=5.0cm,draw=stGood] (c3) at (10.3,-2.55) {\textbf{\large 1}\ \ chữ luật không mâu thuẫn, người nêu bỏ sót ngoại lệ};
+  \node[n,text width=5.0cm,minimum height=0.8cm] (c4) at (10.3,-3.6) {\textbf{\large 1}\ \ không biết: thiếu bản dự thảo};
+  \draw[e] (a.east) -- ++(0.6,0) |- (b.west); \draw[e] (a.east) -- ++(0.6,0) |- (c.west);
+  \foreach \t in {b1,b2}{\draw[e] (b.east) -- ++(0.6,0) |- (\t.west);}
+  \foreach \t in {c1,c2,c3,c4}{\draw[e] (c.east) -- ++(0.6,0) |- (\t.west);}
+\end{tikzpicture}
+\caption{19 mâu thuẫn được nêu công khai. Trong 8 ca đủ chữ luật, Lean tìm lại 1 ca theo đúng chữ.}
+\label{fig:known}
+\end{figure}
+
+Sáu ca ở giữa cho thấy mâu thuẫn mà người đọc nhận ra thường đến từ điều họ hiểu thêm ngoài chữ luật (Bảng~\ref{tab:known}). Ở cả sáu ca, bộ kiểm
+báo kết quả «rỗng», tức là chưa có gì để kiểm, chứ không khẳng định là ổn.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Tám ca đủ chữ luật. Cột cuối là câu phải hiểu thêm thì hai quy định mới trái nhau.}
+\label{tab:known}
+\begin{tabularx}{\textwidth}{P{4.2cm}P{3.0cm}L}
+\toprule
+\thead \textbf{Văn bản, điều khoản} & \textbf{Theo chữ luật} & \textbf{Cách đọc cần thêm}\\
+\midrule
+Nghị định 60/2021, Đ4 và Đ37 & không thấy & phải trình Hội đồng nhân dân thì Ủy ban không được tự ban hành\\
+Dự thảo Luật Viên chức, Đ8 và Đ13 & không thấy & hợp đồng làm việc và hợp đồng lao động, dịch vụ là cùng một việc\\
+Bộ luật Tố tụng hình sự, Đ90 và Đ206 & không thấy & danh sách ở Điều 206 là đầy đủ\\
+Bộ luật Tố tụng hình sự, Đ252 và Đ451 & không thấy & «ngoài các trường hợp…» nghĩa là cấm trong các trường hợp đó\\
+Nghị định 98/2021, Đ1 và Đ48 & không thấy & phạm vi áp dụng không phải ngoại lệ chung\\
+Dự thảo Luật Kiến trúc, Đ21 và Đ22 & không thấy & được miễn đăng ký thì được làm chủ trì thiết kế\\
+Dự thảo Luật Đầu tư, Đ25 và Đ26 & không mâu thuẫn & (người nêu bỏ qua câu «trừ trường hợp…»)\\
+Dự thảo Luật văn bản quy phạm pháp luật, Đ8 và Đ51 & \textbf{xung đột} & không cần\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Ca Nghị định 60/2021 có đáp án từ chính nhà làm luật: báo Đại biểu Nhân dân nêu chỗ này năm 2023, và Nghị định 111/2025 sửa đúng khoản đó. Với bản đã
+sửa, xung đột hết. Các mã hóa trên do AI soạn khi đã biết hai khoản nào bị nêu và chưa ai duyệt, nên đây không phải phép đo độc lập.
+
+\subsection{Model có tự nêu được cách đọc còn thiếu không}\label{sec:blind}
+
+Phép đo tiếp theo giấu đáp án. Qwen3.5-9B đọc 41 cặp khoản và trả lời có cách đọc nào khiến chúng trái nhau không; nó không biết 6 trong số đó từng bị nêu
+là mâu thuẫn. 30 cặp đối chứng lấy từ chính các văn bản ấy.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[lexaxis,xbar,bar width=12pt,width=0.62\textwidth,height=4.4cm,xmin=0,xmax=50,xmajorgrids,xtick={0,10,20,30,40},
+  xticklabel={\pgfmathprintnumber{\tick}\%},ymin=0.5,ymax=4.5,ytick={1,2,3,4},
+  yticklabels={Đối chứng ngẫu nhiên,Đối chứng cùng chủ đề,Cặp đã được luật sửa,Cặp thật},clip=false]
+\addplot[fill=cForbid,draw=none] coordinates {(33.3,4) (33.3,3) (13.3,2) (0,1)};
+\node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:33.8,4) {2/6, đúng loại 1/6};
+\node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:33.8,3) {1/3};
+\node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:13.8,2) {2/15};
+\node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:0.5,1) {0/15};
+\end{axis}
+\end{tikzpicture}
+\caption{Tỉ lệ cặp mà model báo có thể mâu thuẫn. Cỡ mẫu nhỏ, nhất là hai nhóm trên.}
+\label{fig:blind}
+\end{figure}
+
+Model nêu đúng cách đọc ở 1/6 cặp thật. Tỉ lệ báo ở cặp thật chỉ hơn đối chứng 27 điểm phần trăm, dưới mốc 30 điểm đã ghi trước khi chạy, nên chúng tôi
+không dùng model này để tự tìm cách đọc còn thiếu. Kết luận chỉ áp dụng cho chế độ trả lời thẳng; chế độ suy nghĩ trước khi trả lời chưa chạy. Hiện tại,
+hệ thống chỉ ra chỗ chưa kiểm được, và tìm cách đọc ở đó là việc của người.
 
 % ================================================================ 7
 \section{Giới hạn và hướng tiếp theo}\label{sec:limits}
 
 \begin{itemize}
-  \item Mới có một văn bản hoàn tất. Hai văn bản đã được tách và có bảng thuật ngữ nháp, đang chờ duyệt: Luật Bảo vệ dữ liệu
-    cá nhân 91/2025/QH15, nhiều quyền, nghĩa vụ và ngoại lệ chéo; Nghị định 105/2017/NĐ-CP về kinh doanh rượu, có điều kiện cấp phép
-    và ngưỡng số. Mười luật khác mới chạy ở mức nháp (mục~\ref{sec:ten}).
-  \item Chưa tìm ra mâu thuẫn thật. Bộ «mâu thuẫn đã biết» đang được lập từ các chỗ mâu thuẫn đã được công bố (bài tạp chí
-    luật, báo cáo giải trình dự thảo) để đo khả năng tìm lại. Lượt tìm đầu cho thấy phần lớn các «mâu thuẫn» được nhắc tới nằm ngoài
-    mô hình cấm, bắt buộc, cho phép (định nghĩa, thang chế tài); điều này sẽ được báo cáo như một kết quả.
+  \item Mới có một văn bản hoàn tất. Hai văn bản tiếp theo đã có bảng thuật ngữ được duyệt (16/12/2026) và sắp được dịch: Luật Bảo vệ dữ liệu
+    cá nhân 91/2025/QH15 (79 mục, kèm 17 cạnh kéo theo) với nhiều quyền, nghĩa vụ và ngoại lệ chéo; Nghị định 105/2017/NĐ-CP về kinh doanh rượu
+    (73 mục) với điều kiện cấp phép và ngưỡng số. Mười luật khác mới chạy ở mức nháp (mục~\ref{sec:ten}).
+  \item Chưa tự tìm ra mâu thuẫn thật nào. Trong các mâu thuẫn đã công bố, phần lớn cần một cách đọc luật không viết ra (mục~\ref{sec:known}). Một
+    ứng viên trên Luật 32/2026/QH16 đang chờ người học luật xem: văn bản quy định chi tiết phải có hiệu lực cùng lúc với luật nhưng không sớm hơn 45
+    ngày từ ngày ký, nên ký muộn thì không làm đúng được cả hai.
+  \item Mô hình chưa có tính chất «được miễn». Cặp «phải làm» với «không phải làm» gặp khá thường và đang phải viết vòng qua hành vi bỏ qua việc đó.
   \item Độ trung thực mới do một người duyệt, và người đó đã xem bản nháp AI. Cần thêm người gán nhãn độc lập.
   \item Kiểm nhất quán không thay được người duyệt: trên Luật 44, 71\% hành vi dịch sai nằm trong vùng mù của nó
     (mục~\ref{sec:detect}).

@@ -1,7 +1,8 @@
 # Bản sửa Q20: Luật 44, Điều 12 và Điều 13 (2026-12-16)
 
-**Chưa áp.** Bản sửa do AI soạn; chờ người duyệt hai phiếu `docs/review/duyet-ban-dich-dieu-12-lan-2.md` và
-`docs/review/duyet-ban-dich-dieu-13-lan-2.md`. Thư viện `LexProof/Laws/` chưa đổi.
+**Đã áp 2026-12-16.** Bản sửa do AI soạn; Vũ Đức Phong chấp nhận đủ hai phiếu `docs/review/duyet-ban-dich-dieu-12-lan-2.md` (9/9 norm) và
+`docs/review/duyet-ban-dich-dieu-13-lan-2.md` (11/11 norm). `Article12`, `Article13`, `Law44` đã promote lại; `Law44.norms` hiện là bản sau sửa.
+`proof.lean` so với `Law44` **trước** khi áp (77 norm), nên chỉ chạy lại được trên commit `ca6145d`.
 
 ## Lỗi
 
@@ -37,8 +38,6 @@ xung đột (vùng mù). Chính vì vậy lỗi này không hiện ra qua kiểm
 Bảng thuật ngữ có hai mục cùng nghĩa «quảng cáo trên phương tiện quảng cáo ngoài trời»: `phuong_tien_quang_cao_ngoai_troi` (Điều 12) và
 `quang_cao_tren_phuong_tien_quang_cao_ngoai_troi` (Điều 13). Có nên gộp không? Bản này chưa gộp.
 
-## Khi đã duyệt
+Phong chấp nhận bản «chưa gộp» (giả định A:13 của Điều 13) nhưng chưa trả lời riêng câu này.
 
-Chạy `promote` cho Điều 12, Điều 13 và `Law44`; dựng lại `Law44Drafting`, `Level2Fill`, báo cáo `reports/`, số liệu trong báo cáo dự án; rồi `lake build`.
-
-Dựng lại: `python eval/patches/q20/build.py`, sau đó `lake env lean eval/patches/q20/proof.lean` (khoảng 2,5 phút).
+Dựng lại (trên commit `ca6145d`): `python eval/patches/q20/build.py`, sau đó `lake env lean eval/patches/q20/proof.lean` (khoảng 2,5 phút).

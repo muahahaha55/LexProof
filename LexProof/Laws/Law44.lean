@@ -1,4 +1,5 @@
 import LexProof.Verify.AnalyzeReport
+import LexProof.Verify.ClashPairs
 import LexProof.Core.Render
 import LexProof.Core.ClauseRef
 import LexProof.Laws.Article5
@@ -35,12 +36,8 @@ Review sheets:
 * `eval/translate/article10.glossary.llm.json` (sha256 `def1c42962edf074ffe3e503f8488d95b553555658babb211b00e518aaecf3a6`), sheet `docs/review/duyet-ban-dich-dieu-10.md` (sha256 `6ddbcd61c3850e350af7d8862a2f84d08256ce030f494b0afa0b4d6902e10499`), Vũ Đức Phong, 2026-11-23: accepted 6, rejected 0
   (sheet made on glossary sha256 `c4d8dcbea47080c86e97ba4e42219d80e0f68f6102ac61fcec9eb85796a06758`; every term this translation uses has the same meaning in the
   current glossary, so the review carries over: see `changed_terms` in promote.py)
-* `eval/translate/article12.glossary.llm.json` (sha256 `c77afeeb4a0e7a40187daf64ce5fd91ef5e9592a7971c43a513d6d3704cf417e`), sheet `docs/review/duyet-ban-dich-dieu-12.md` (sha256 `cb8c857f354c7b7aeff4e714630e58d27b46a26f4923a552f5f6bef8d24bf0b3`), Vũ Đức Phong, 2026-11-23: accepted 9, rejected 0
-  (sheet made on glossary sha256 `c4d8dcbea47080c86e97ba4e42219d80e0f68f6102ac61fcec9eb85796a06758`; every term this translation uses has the same meaning in the
-  current glossary, so the review carries over: see `changed_terms` in promote.py)
-* `eval/translate/article13.glossary.llm.json` (sha256 `cb543b4dec68babb7169e2c8f90189c9a7a14a502b2c97caeafc86995ff51ebf`), sheet `docs/review/duyet-ban-dich-dieu-13.md` (sha256 `9092a79cf9507b77477cf9361d466bb16d5de83a4f1c1b2154120618d47ba160`), Vũ Đức Phong, 2026-11-23: accepted 2, rejected 0
-  (sheet made on glossary sha256 `c4d8dcbea47080c86e97ba4e42219d80e0f68f6102ac61fcec9eb85796a06758`; every term this translation uses has the same meaning in the
-  current glossary, so the review carries over: see `changed_terms` in promote.py)
+* `eval/translate/article12.glossary-2.llm.json` (sha256 `cf51fab3971310f925716f97b10e7ee6aefaad0a3e2ae480010ac05c2371ff9d`), sheet `docs/review/duyet-ban-dich-dieu-12-lan-2.md` (sha256 `7ceeab348a9ddd5fe992b72d606ec6a854ccbb184621e3c1218d2657d272acd1`), Vũ Đức Phong, 2026-12-16: accepted 9, rejected 0
+* `eval/translate/article13.glossary-2.llm.json` (sha256 `289d632f0c349b0eceef2474d9ab51ab5a190dce004acf45e3a2e6d2d9cb596b`), sheet `docs/review/duyet-ban-dich-dieu-13-lan-2.md` (sha256 `a438acf4e4f5376a2c1b9e62cb737b5f21d4db8a8f409b525836658b7bd9b398`), Vũ Đức Phong, 2026-12-16: accepted 11, rejected 0
 * `eval/translate/article14.glossary.llm.json` (sha256 `7c90e63b066614d3211f8cf5ce627f42117568a17f5da009de51d592b0748df4`), sheet `docs/review/duyet-ban-dich-dieu-14.md` (sha256 `a8457ff7f92522ff3c9ea9cf01d44ab1c01463c9a5c5f43655b7e490de30f0d0`), Vũ Đức Phong, 2026-11-23: accepted 1, rejected 0
   (sheet made on glossary sha256 `c4d8dcbea47080c86e97ba4e42219d80e0f68f6102ac61fcec9eb85796a06758`; every term this translation uses has the same meaning in the
   current glossary, so the review carries over: see `changed_terms` in promote.py)
@@ -105,8 +102,8 @@ Assumptions accepted on the sheets:
 * Điều 10: Khoản 7 dẫn chiếu tới quy định của Chính phủ (văn bản khác), nên không ghi vào «references».
 * Điều 10: Ngày hiệu lực 2020-01-01 không có trong đoạn chữ được cung cấp; giá trị này lấy từ hiểu biết bên ngoài về Luật 44/2019/QH14 và cần người duyệt kiểm tra.
 * Điều 12: effective 2020-01-01 là ngày hiệu lực của Luật 44/2019/QH14, lấy ngoài đoạn chữ được cung cấp vì đoạn chữ không nêu ngày hiệu lực; người duyệt cần xác nhận.
-* Điều 12: Tiêu đề Điều 12 («rượu, bia có độ cồn dưới 5,5 độ») được đọc là phạm vi áp dụng của mọi khoản, nên mỗi norm có thêm điều kiện do_con_nguong_5_5 = «dưới 5,5 độ»; tiêu đề không nêu tính chất cấm hay bắt buộc nên quy tắc 7 không dùng tới.
-* Điều 12: Dùng lại do_con_nguong_5_5 (bảng ghi «độ cồn của rượu», nguồn Điều 15) cho cả rượu và bia vì miền giá trị và ngưỡng 5,5 độ giống hệt nhau; nếu người duyệt coi mục đó chỉ dành cho rượu thì cần một atom mới có cùng ngưỡng cho «rượu, bia».
+* Điều 12: Tiêu đề Điều 12 («rượu, bia có độ cồn dưới 5,5 độ») được đọc là phạm vi áp dụng của mọi khoản. Lần 2: với rượu dùng do_con_nguong_5_5 (độ cồn của rượu), với bia dùng do_con_bia_nguong_5_5 (độ cồn của bia), giống cách Điều 13 đã dùng.
+* Điều 12: Lần 2: không còn dùng do_con_nguong_5_5 cho bia, vì bảng thuật ngữ ghi đó là độ cồn của rượu và đã có mục riêng cho bia. Ở lần 1 cùng một loại bia có độ cồn ghi ở hai mục rời nhau.
 * Điều 12: Câu dẫn khoản 2 («Quảng cáo không thể hiện các nội dung sau đây») và câu dẫn khoản 3 («Không thực hiện quảng cáo ... trong trường hợp sau đây») được đọc là lệnh cấm; mỗi điểm được mã hóa thành một norm cấm quang_cao_ruou_bia, chữ dẫn chiếu lấy từ điểm.
 * Điều 12: Trong mỗi điểm a, b của khoản 2, các nội dung cách nhau bằng dấu «;» được đọc là các trường hợp thay thế nhau (or): chỉ cần một trường hợp là đủ để bị cấm.
 * Điều 12: «nhằm khuyến khích uống rượu, bia» (khoản 2 điểm a) được mã hóa là atom tình huống, coi như thuộc tính có thể xác định của nội dung quảng cáo; ngược lại «hướng đến» và «dành cho» được mã hóa là tham số vì là khái niệm mở.
@@ -128,8 +125,11 @@ Assumptions accepted on the sheets:
 * Điều 13: Ở khoản 1, cụm «chương trình, hoạt động văn hóa, sân khấu, điện ảnh, thể thao» được biểu diễn bằng một atom bool duy nhất, không tách riêng từng lĩnh vực hay tách «chương trình» với «hoạt động».
 * Điều 13: Chữ «trừ biển hiệu của cơ sở kinh doanh rượu, bia» ở khoản 2 được mã hóa là exception: nó làm lệnh cấm không áp dụng chứ không tạo ra quyền được phép quảng cáo.
 * Điều 13: Biển hiệu của cơ sở kinh doanh được hiểu là một loại phương tiện quảng cáo ngoài trời, nên exception chỉ có tác dụng khi quang_cao_tren_phuong_tien_quang_cao_ngoai_troi đúng.
-* Điều 13: Đoạn dẫn có dẫn chiếu tới Điều 12, nhưng chữ của chính khoản 1 và khoản 2 không dẫn chiếu tới đơn vị nào khác, nên «references» của hai norm để rỗng.
+* Điều 13: Lần 2 (trả lời Q20 của người duyệt, 2026-12-13): câu «phải tuân thủ quy định tại Điều 12 của Luật này» làm các khoản 2–5 của Điều 12 áp dụng cho quảng cáo thuộc phạm vi Điều 13. Mỗi norm 13.dan.12.x lặp lại nội dung của norm 12.x, chỉ thay phạm vi độ cồn, và ghi dẫn chiếu.
 * Điều 13: Ngày hiệu lực 2020-01-01 không có trong đoạn văn được cung cấp mà lấy từ hiểu biết chung về Luật 44/2019/QH14; người duyệt cần đối chiếu lại.
+* Điều 13: Ngoại lệ của Điều 12 khoản 3 điểm c (chương trình thể thao mua bản quyền; trường hợp khác do Chính phủ quy định) cũng được kéo sang cùng lệnh cấm của nó.
+* Điều 13: Điều 12 khoản 1 (tuân thủ Luật này và pháp luật về quảng cáo) và khoản 6 (giao Chính phủ quy định) không kéo theo norm nào, như ở Điều 12.
+* Điều 13: 13.dan.12.3.d dùng phuong_tien_quang_cao_ngoai_troi của Điều 12, còn 13.2 dùng quang_cao_tren_phuong_tien_quang_cao_ngoai_troi của Điều 13. Hai mục cùng nghĩa nhưng đang là hai mục riêng trong bảng thuật ngữ; bản này chưa gộp.
 * Điều 14: Điều 14 chỉ có một đoạn, không chia khoản, nên «source» của norm là «Điều 14»; không dùng «nhánh» vì đoạn này chỉ có một lệnh cấm (vế còn lại là nghĩa vụ dẫn chiếu).
 * Điều 14: «effective» = 2020-01-01 lấy theo ngày hiệu lực đã biết của Luật 44/2019/QH14, không có trong đoạn văn được cung cấp; người duyệt cần đối chiếu.
 * Điều 14: Không dùng cung_cap_ruou_bia vì mục đó rộng hơn (mọi việc cung cấp đồ uống, kể cả cho không) và gắn với Điều 5 khoản 3; nếu dùng nó thì lệnh cấm sẽ bị mở rộng ra mọi việc cung cấp của doanh nghiệp rượu, bia.
@@ -797,17 +797,26 @@ def norms : List Norm :=
   , nrm "Điều 10:10.4" .prohibition "uong_ruou_bia" (.sit 27) [] "Điều 10 khoản 4" []
   , nrm "Điều 10:10.5" .prohibition "uong_ruou_bia" (.sit 28) [] "Điều 10 khoản 5" []
   , nrm "Điều 10:10.6" .prohibition "uong_ruou_bia" (.and (.sit 29) (.sit 32)) [(.sit 30)] "Điều 10 khoản 6" []
-  , nrm "Điều 12:12.2.a" .prohibition "quang_cao_ruou_bia" (.and (.sit 33) (.or (.sit 35) (.or (.sit 36) (.param 2)))) [] "Điều 12 khoản 2 điểm a" []
-  , nrm "Điều 12:12.2.b" .prohibition "quang_cao_ruou_bia" (.and (.sit 33) (.or (.param 3) (.sit 37))) [] "Điều 12 khoản 2 điểm b" []
-  , nrm "Điều 12:12.3.a" .prohibition "quang_cao_ruou_bia" (.and (.sit 33) (.param 4)) [] "Điều 12 khoản 3 điểm a" []
-  , nrm "Điều 12:12.3.b" .prohibition "quang_cao_ruou_bia" (.and (.sit 33) (.sit 38)) [] "Điều 12 khoản 3 điểm b" []
-  , nrm "Điều 12:12.3.c.i" .prohibition "quang_cao_ruou_bia" (.and (.sit 33) (.and (.sit 39) (.param 5))) [] "Điều 12 khoản 3 điểm c nhánh (i)" []
-  , nrm "Điều 12:12.3.c.ii" .prohibition "quang_cao_ruou_bia" (.and (.sit 33) (.and (.sit 39) (.sit 40))) [(.sit 41), (.sit 42)] "Điều 12 khoản 3 điểm c nhánh (ii)" []
-  , nrm "Điều 12:12.3.d" .prohibition "quang_cao_ruou_bia" (.and (.sit 33) (.and (.sit 43) (.and (.sit 44) (.or (.sit 45) (.and (.sit 46) (.param 6)))))) [] "Điều 12 khoản 3 điểm d" []
-  , nrm "Điều 12:12.4" .prohibition "quang_cao_ruou_bia" (.and (.sit 33) (.not (.sit 47))) [] "Điều 12 khoản 4" []
-  , nrm "Điều 12:12.5" .prohibition "quang_cao_ruou_bia" (.and (.sit 33) (.and (.sit 48) (.not (.sit 49)))) [] "Điều 12 khoản 5" []
+  , nrm "Điều 12:12.2.a" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.sit 33)) (.and (.sit 13) (.sit 50))) (.or (.sit 35) (.or (.sit 36) (.param 2)))) [] "Điều 12 khoản 2 điểm a" []
+  , nrm "Điều 12:12.2.b" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.sit 33)) (.and (.sit 13) (.sit 50))) (.or (.param 3) (.sit 37))) [] "Điều 12 khoản 2 điểm b" []
+  , nrm "Điều 12:12.3.a" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.sit 33)) (.and (.sit 13) (.sit 50))) (.param 4)) [] "Điều 12 khoản 3 điểm a" []
+  , nrm "Điều 12:12.3.b" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.sit 33)) (.and (.sit 13) (.sit 50))) (.sit 38)) [] "Điều 12 khoản 3 điểm b" []
+  , nrm "Điều 12:12.3.c.i" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.sit 33)) (.and (.sit 13) (.sit 50))) (.and (.sit 39) (.param 5))) [] "Điều 12 khoản 3 điểm c nhánh (i)" []
+  , nrm "Điều 12:12.3.c.ii" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.sit 33)) (.and (.sit 13) (.sit 50))) (.and (.sit 39) (.sit 40))) [(.sit 41), (.sit 42)] "Điều 12 khoản 3 điểm c nhánh (ii)" []
+  , nrm "Điều 12:12.3.d" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.sit 33)) (.and (.sit 13) (.sit 50))) (.and (.sit 43) (.and (.sit 44) (.or (.sit 45) (.and (.sit 46) (.param 6)))))) [] "Điều 12 khoản 3 điểm d" []
+  , nrm "Điều 12:12.4" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.sit 33)) (.and (.sit 13) (.sit 50))) (.not (.sit 47))) [] "Điều 12 khoản 4" []
+  , nrm "Điều 12:12.5" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.sit 33)) (.and (.sit 13) (.sit 50))) (.and (.sit 48) (.not (.sit 49)))) [] "Điều 12 khoản 5" []
   , nrm "Điều 13:13.1" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.and (.sit 34) (.sit 2))) (.and (.sit 13) (.sit 51))) (.sit 52)) [] "Điều 13 khoản 1" []
   , nrm "Điều 13:13.2" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.and (.sit 34) (.sit 2))) (.and (.sit 13) (.sit 51))) (.sit 53)) [(.sit 54)] "Điều 13 khoản 2" []
+  , nrm "Điều 13:13.dan.12.2.a" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.and (.sit 34) (.sit 2))) (.and (.sit 13) (.sit 51))) (.or (.sit 35) (.or (.sit 36) (.param 2)))) [] "Điều 13" ["Điều 12 khoản 2 điểm a"]
+  , nrm "Điều 13:13.dan.12.2.b" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.and (.sit 34) (.sit 2))) (.and (.sit 13) (.sit 51))) (.or (.param 3) (.sit 37))) [] "Điều 13" ["Điều 12 khoản 2 điểm b"]
+  , nrm "Điều 13:13.dan.12.3.a" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.and (.sit 34) (.sit 2))) (.and (.sit 13) (.sit 51))) (.param 4)) [] "Điều 13" ["Điều 12 khoản 3 điểm a"]
+  , nrm "Điều 13:13.dan.12.3.b" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.and (.sit 34) (.sit 2))) (.and (.sit 13) (.sit 51))) (.sit 38)) [] "Điều 13" ["Điều 12 khoản 3 điểm b"]
+  , nrm "Điều 13:13.dan.12.3.c.i" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.and (.sit 34) (.sit 2))) (.and (.sit 13) (.sit 51))) (.and (.sit 39) (.param 5))) [] "Điều 13" ["Điều 12 khoản 3 điểm c"]
+  , nrm "Điều 13:13.dan.12.3.c.ii" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.and (.sit 34) (.sit 2))) (.and (.sit 13) (.sit 51))) (.and (.sit 39) (.sit 40))) [(.sit 41), (.sit 42)] "Điều 13" ["Điều 12 khoản 3 điểm c"]
+  , nrm "Điều 13:13.dan.12.3.d" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.and (.sit 34) (.sit 2))) (.and (.sit 13) (.sit 51))) (.and (.sit 43) (.and (.sit 44) (.or (.sit 45) (.and (.sit 46) (.param 6)))))) [] "Điều 13" ["Điều 12 khoản 3 điểm d"]
+  , nrm "Điều 13:13.dan.12.4" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.and (.sit 34) (.sit 2))) (.and (.sit 13) (.sit 51))) (.not (.sit 47))) [] "Điều 13" ["Điều 12 khoản 4"]
+  , nrm "Điều 13:13.dan.12.5" .prohibition "quang_cao_ruou_bia" (.and (.or (.and (.sit 12) (.and (.sit 34) (.sit 2))) (.and (.sit 13) (.sit 51))) (.and (.sit 48) (.not (.sit 49)))) [] "Điều 13" ["Điều 12 khoản 5"]
   , nrm "Điều 14:14.1" .prohibition "tai_tro_bang_san_pham_ruou_bia" (.sit 55) [] "Điều 14" []
   , nrm "Điều 16:16.1" .prohibition "ban_ruou_bia" (.and (.sit 56) (.not (.sit 57))) [] "Điều 16 khoản 1" ["Điều 15 khoản 4", "Điều 15 khoản 5", "Điều 18"]
   , nrm "Điều 16:16.2" .prohibition "ban_ruou_bia" (.and (.sit 56) (.not (.sit 58))) [] "Điều 16 khoản 2" []
@@ -856,7 +865,6 @@ def notEncoded : List (String × String) :=
   , ("Điều 10 khoản 7", "Danh mục «địa điểm công cộng» do Chính phủ quy định trong văn bản khác; chữ của Điều 10 không cho biết địa điểm nào thuộc diện này nên không thể mã hóa điều kiện mà không đoán nội dung văn bản đó.")
   , ("Điều 12 khoản 1", "Nghĩa vụ chung phải tuân thủ Luật này và pháp luật về quảng cáo; không nêu hành vi hay điều kiện cụ thể nào, nội dung nằm ở văn bản khác hoặc đã được mã hóa ở các khoản khác.")
   , ("Điều 12 khoản 6", "Điều khoản giao Chính phủ quy định chi tiết điểm d khoản 3, khoản 4 và khoản 5; không tạo ra norm áp dụng trực tiếp.")
-  , ("Điều 13", "Phần «phải tuân thủ quy định tại Điều 12 của Luật này» trong đoạn dẫn chỉ dẫn chiếu sang Điều 12, không tự đặt ra nội dung nghĩa vụ. Nghĩa vụ đó thuộc phần mã hóa Điều 12, nên ở đây không tạo norm riêng.")
   , ("Điều 14", "Chỉ mã hóa phần cấm tài trợ bằng sản phẩm rượu, bia. Phần «phải tuân thủ các quy định của pháp luật có liên quan đến việc tài trợ» dẫn chiếu sang văn bản khác và không nêu nội dung nghĩa vụ cụ thể, nên không mã hóa thành norm.")
   , ("Điều 17 khoản 1", "Câu sau «Việc kê khai không phải nộp phí, lệ phí» chỉ miễn phí, không đặt nghĩa vụ hay cấm đoán về hành vi nào trong bảng thuật ngữ, nên không mã hóa.")
   , ("Điều 17 khoản 2", "Nghĩa vụ của Ủy ban nhân dân các cấp (hướng dẫn, báo cáo) là việc của cơ quan nhà nước, không có hành vi tương ứng trong bảng thuật ngữ. Quy tắc nhất quán của bản dịch này: nghĩa vụ của cơ quan nhà nước (hướng dẫn, kiểm tra, báo cáo, tịch thu) không được mã hóa, vì bảng thuật ngữ chỉ có hành vi của chủ thể tư nhân; những khoản đó vào «not_encoded» để người duyệt quyết định.")
@@ -872,7 +880,7 @@ def notEncoded : List (String × String) :=
 
 def acts : List Act := ["ban_ruou_bia", "ban_ruou_bia_bang_may_tu_dong", "cap_phep_mua_ban_ruou", "cap_phep_san_xuat_ruou_cong_nghiep", "cap_phep_san_xuat_ruou_thu_cong", "cung_cap_ruou_bia", "cung_cap_thong_tin_hoat_dong_kinh_doanh_cho_co_quan", "cung_cap_thong_tin_ve_anh_huong_suc_khoe_cua_ruou_bia", "dieu_khien_phuong_tien_giao_thong", "dung_ruou_bia_lam_qua_khuyen_mai", "gia_dinh_tham_gia_cung_co_quan_to_chuc_cong_dong_phong_chong_tac_hai_ruou_bia", "giao_duc_giam_sat_nhac_nho_thanh_vien_chua_du_18_khong_uong_ruou_bia", "ho_tro_khach_hang_su_dung_phuong_tien_cong_cong", "huong_dan_thanh_vien_gia_dinh_ky_nang_tu_choi_uong_ung_xu_nguoi_say_nghien", "khuyen_mai_ruou_bia", "kinh_doanh_ruou_bia", "mo_moi_diem_ban_ruou_bia_tieu_dung_tai_cho", "nhac_nho_thong_tin_khach_hang_khong_dieu_khien_phuong_tien", "nhac_nho_yeu_cau_cham_dut_vi_pham_dieu_10_va_19", "nhan_dang_ky_san_xuat_ruou_thu_cong_ban_che_bien_lai", "nhap_lau_ruou_bia", "niem_yet_thong_bao_khong_ban_cho_nguoi_chua_du_18", "phoi_hop_tham_gia_voi_co_quan_phong_chong_ruou_bia_gia_nhap_lau", "quang_cao_ruou_bia", "san_xuat_ruou_thu_cong", "su_dung_lao_dong_truc_tiep_kinh_doanh_quang_cao_ruou_bia", "su_dung_lao_dong_truc_tiep_san_xuat_mua_ban_ruou_bia", "su_dung_nguyen_lieu_san_xuat_pha_che_ruou_bia", "tai_tro_bang_san_pham_ruou_bia", "tang_tru_ruou_bia", "tham_gia_hoat_dong_phong_chong_tac_hai_ruou_bia_tai_cong_dong_theo_dieu_24", "thu_hoi_xu_ly_ruou_bia", "thuc_hien_bien_phap_phong_ngua_phat_hien_ngan_chan_nguoi_dieu_khien_phuong_tien_van_tai_uong_ruou_bia", "to_chuc_huong_dan_kiem_tra_don_doc_khong_uong_khong_ban_ruou_bia_tai_dia_diem", "to_chuc_thuc_hien_bien_phap_phong_chong_tac_hai_ruou_bia", "to_chuc_thuc_hien_nghiem_quy_dinh_khong_uong_ruou_bia_trong_gio_lam_viec_tai_noi_lam_viec", "tu_choi_cung_cap_dich_vu_cho_nguoi_tiep_tuc_vi_pham", "uong_ruou_bia", "van_chuyen_ruou_bia", "xui_giuc_ep_buoc_uong_ruou_bia", "yeu_cau_nguoi_mua_xuat_trinh_giay_to_chung_minh_tuoi"]
 
-def status : ReviewStatus := .reviewed "Vũ Đức Phong" ⟨2026, 11, 25⟩
+def status : ReviewStatus := .reviewed "Vũ Đức Phong" ⟨2026, 12, 16⟩
 
 /-- Every clause reference of the module, as written. -/
 def usedRefs : List String :=
@@ -890,8 +898,8 @@ theorem refs_parse : unparsable = [] := by decide +kernel
 theorem silent : pfindings tS tP rS rP catalog norms = [] := by decide +kernel
 
 theorem consistent :
-    analyzeP tS tP rS rP catalog norms = .consistentOn (projScope tS tP rS rP norms) := by
-  decide +kernel
+    analyzeP tS tP rS rP catalog norms = .consistentOn (projScope tS tP rS rP norms) :=
+  consistentOn_of_clashHits silent (by decide +kernel)
 
 theorem no_conflict :
     ∀ n₁ ∈ norms, ∀ n₂ ∈ norms, ∀ (π : Valuation tP) (s : Valuation tS),

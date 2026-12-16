@@ -53,7 +53,10 @@ private def nd (j : Nat) : Cond := .sit (Law44.rS.length + j)
 def lr (name : String) : Nat := Law44.rS.findIdx (fun r => r.1 == name)
 private def l (name : String) : Cond := .sit (lr name)
 
-private def lt55 : Cond := l "do_con_nguong_5_5 = dưới 5,5 độ"
+/-- Rượu, bia dưới 5,5 độ: the reading `Law44` uses for the scope of Điều 12 (wine and beer have their own threshold atom). -/
+private def lt55 : Cond :=
+  .or (.and (l "loai_do_uong = rượu") (l "do_con_nguong_5_5 = dưới 5,5 độ"))
+    (.and (l "loai_do_uong = bia") (l "do_con_bia_nguong_5_5 = dưới 5,5 độ"))
 private def ruouLt15OrBia : Cond :=
   .or (.and (l "loai_do_uong = rượu") (l "do_con = dưới 15 độ")) (l "loai_do_uong = bia")
 
@@ -68,7 +71,7 @@ def openAtoms : List String :=
 def fills : List (Nat × Cond) :=
   [ -- Điều 5 khoản 1: «bao gồm các quảng cáo … của đơn vị tài trợ tại địa điểm diễn ra … đại hội thể thao, giải thi
     -- đấu thể thao quy mô khu vực, châu lục hoặc thế giới tổ chức tại Việt Nam được phát sóng trực tiếp»; read as
-    -- the whole list (Q19). Rượu, bia dưới 5,5 độ: the same reader `Law44` uses for Điều 12.
+    -- the whole list (Q19). Rượu, bia dưới 5,5 độ: the same readers `Law44` uses for Điều 12.
     (lr (openAtoms[0]!), .and lt55 (.and (nd 0) (nd 1)))
   , -- Điều 5 khoản 2 (only «dưới 5,5 độ»; outside it the atom stays open): violation = size not per the national
     -- technical regulation, or closer than 200 m / 100 m; not a signboard; not an earlier contract still running.
@@ -90,7 +93,7 @@ def norms : List Norm := Law44.norms.map (Norm.substAll fills)
 
 /-- Every name used by a fill is a reader of `Law44`, and the fills target exactly the five open atoms. -/
 theorem readers_found :
-    ([lr "do_con_nguong_5_5 = dưới 5,5 độ", lr "loai_do_uong = rượu", lr "do_con = dưới 15 độ",
+    ([lr "do_con_nguong_5_5 = dưới 5,5 độ", lr "do_con_bia_nguong_5_5 = dưới 5,5 độ", lr "loai_do_uong = rượu", lr "do_con = dưới 15 độ",
       lr "loai_do_uong = bia", lr "la_bien_hieu_cua_co_so_kinh_doanh_ruou_bia"] ++ openAtoms.map lr).all
       (· < Law44.rS.length) = true := by decide +kernel
 theorem fills_target_open_atoms : fills.map (fun f => (rS[f.1]?.map (·.1))) = openAtoms.map some := by
@@ -99,7 +102,8 @@ theorem fills_target_open_atoms : fills.map (fun f => (rS[f.1]?.map (·.1))) = o
 /-- Exactly these norms change: the ones that read an open atom. -/
 theorem changed :
     (Law44.norms.filter fun n => n.substAll fills != n).map (·.id) =
-      ["Điều 12:12.3.c.ii", "Điều 12:12.3.d", "Điều 12:12.4", "Điều 12:12.5", "Điều 16:16.3"] := by decide +kernel
+      ["Điều 12:12.3.c.ii", "Điều 12:12.3.d", "Điều 12:12.4", "Điều 12:12.5", "Điều 13:13.dan.12.3.c.ii",
+       "Điều 13:13.dan.12.3.d", "Điều 13:13.dan.12.4", "Điều 13:13.dan.12.5", "Điều 16:16.3"] := by decide +kernel
 
 /-- **Meaning of the fills.** Wherever the five links hold, the filled norms conflict exactly as Luật 44's do. -/
 theorem conflict_iff_where_linked (π : Valuation Law44.tP) (s : Valuation tS)
@@ -131,7 +135,8 @@ theorem changed_never_conflict :
   simp [hact, hinc] at h2
 
 theorem changed_ids : changedNorms.map (·.id) =
-    ["Điều 12:12.3.c.ii", "Điều 12:12.3.d", "Điều 12:12.4", "Điều 12:12.5", "Điều 16:16.3"] := by decide +kernel
+    ["Điều 12:12.3.c.ii", "Điều 12:12.3.d", "Điều 12:12.4", "Điều 12:12.5", "Điều 13:13.dan.12.3.c.ii",
+       "Điều 13:13.dan.12.3.d", "Điều 13:13.dan.12.4", "Điều 13:13.dan.12.5", "Điều 16:16.3"] := by decide +kernel
 
 /-! ## Cases: outcomes the law leaves open and the decree decides -/
 

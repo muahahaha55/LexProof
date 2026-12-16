@@ -25,6 +25,7 @@ import localmodel as LM    # noqa: E402
 import outschema as OS     # noqa: E402
 
 # the translation of each article that went into LexProof/Laws (named in the module headers)
+# Điều 12, 13 ghim ở lần 1 (77 norm) để các lần đo W2 so được với nhau; bản đang dùng trong Laws là glossary-2 (2026-12-16).
 ACCEPTED = {5: "article5.glossary-3", 10: "article10.glossary", 12: "article12.glossary", 13: "article13.glossary",
             14: "article14.glossary", 15: "article15.glossary-2", 16: "article16.glossary", 17: "article17.glossary",
             18: "article18.glossary", 19: "article19.glossary", 20: "article20.glossary", 21: "article21.glossary",

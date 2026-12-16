@@ -8,7 +8,7 @@ HUMAN-REVIEWED. `expected` holds the AI drafter's label, not ground truth. Run:
 open LexProof LexProof.Laws.Law44
 
 /-- Not-encoded clauses of the module and the articles outside it: a case keyed here is out of scope. -/
-def scopeOut : List String := ["Điều 5 khoản 13", "Điều 10 khoản 7", "Điều 12 khoản 1", "Điều 12 khoản 6", "Điều 13", "Điều 14", "Điều 17 khoản 1", "Điều 17 khoản 2", "Điều 18", "Điều 20 khoản 1", "Điều 20 khoản 3", "Điều 21 khoản 3", "Điều 21 khoản 4", "Điều 33 khoản 3", "Điều 34 khoản 1", "Điều 32 khoản 1", "Điều 15 khoản 5", "Điều 1", "Điều 2", "Điều 3", "Điều 4", "Điều 6", "Điều 7", "Điều 8", "Điều 9", "Điều 11", "Điều 22", "Điều 23", "Điều 24", "Điều 25", "Điều 26", "Điều 27", "Điều 28", "Điều 29", "Điều 30", "Điều 31", "Điều 35", "Điều 36"]
+def scopeOut : List String := ["Điều 5 khoản 13", "Điều 10 khoản 7", "Điều 12 khoản 1", "Điều 12 khoản 6", "Điều 14", "Điều 17 khoản 1", "Điều 17 khoản 2", "Điều 18", "Điều 20 khoản 1", "Điều 20 khoản 3", "Điều 21 khoản 3", "Điều 21 khoản 4", "Điều 33 khoản 3", "Điều 34 khoản 1", "Điều 32 khoản 1", "Điều 15 khoản 5", "Điều 1", "Điều 2", "Điều 3", "Điều 4", "Điều 6", "Điều 7", "Điều 8", "Điều 9", "Điều 11", "Điều 22", "Điều 23", "Điều 24", "Điều 25", "Điều 26", "Điều 27", "Điều 28", "Điều 29", "Điều 30", "Điều 31", "Điều 35", "Điều 36"]
 
 def cases : List Case := [
   { id := "L01", description := "Trong một bữa tiệc, anh A (35 tuổi) nhiều lần ép anh B (30 tuổi) uống thêm rượu dù B đã từ chối.",

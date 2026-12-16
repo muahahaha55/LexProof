@@ -74,7 +74,7 @@ def main(argv=None):
             say(out[-2000:])
             return 1
 
-    step(2, "Báo cáo của module gộp Law44 (15 điều đã duyệt, 73 norm)")
+    step(2, "Báo cáo của module gộp Law44 (15 điều đã duyệt, 86 norm)")
     r = subprocess.run([sys.executable, os.path.join(HERE, "report.py"), "--module", "law44", "--status", "draft",
                         "--no-build", "--out-dir", a.out_dir], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
     if r.returncode != 0:

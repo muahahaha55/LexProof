@@ -212,8 +212,8 @@ Chi tiết thiết kế: [design.md#design-core](design.md#design-core). Ma tr�
 - **AC**: Mỗi mục «sạch» có định lý kernel từ một chứng nhân; mỗi mục không có chứng nhân được báo «không biết», không bao
   giờ «sạch» và không bao giờ «là lỗi»; một chứng nhân sai làm build thất bại.
 - **Kiểm chứng**: Test (`Verify/DraftingTests.lean`, `pipeline/tests/test_drafting.py`) và định lý trên `Laws/Law44Drafting.lean`
-- **Trạng thái**: **Implemented** (2026-11-25, [ADR-0030](decisions.md#adr-0030)). Trên `Law44`: 73 norm sống,
-  322 cặp không bao trùm, 5 ngoại lệ có kích hoạt; 1 mục «không biết» (ngoại lệ của norm 15.2).
+- **Trạng thái**: **Implemented** (2026-11-25, [ADR-0030](decisions.md#adr-0030)). Trên `Law44` (bản 2026-12-16):
+  86 norm sống, 610 cặp không bao trùm, 8 ngoại lệ có kích hoạt; 0 mục «không biết».
 
 ---
 

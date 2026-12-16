@@ -27,7 +27,7 @@ Cột «Kết quả»: **khớp** / **không khớp** (ghi lý do) / **không ch
 | `nd24_kiem_tra_tuoi_nguoi_nhan_hang_khi_nghi_ngo` | «có trách nhiệm kiểm tra tuổi của người nhận hàng trong trường hợp nghi ngờ về độ tuổi … bảo đảm người nhận hàng phải từ đủ 18 tuổi trở lên» | Điều 6 khoản 3 | |
 
 Atom của `Law44` được dùng lại trong điều kiện điền (đồng nhất khái niệm giữa hai văn bản, **cần duyệt**):
-- `do_con_nguong_5_5 = dưới 5,5 độ` (như `Law44` dùng cho Điều 12, cho cả rượu và bia);
+- `do_con_nguong_5_5 = dưới 5,5 độ` cho rượu và `do_con_bia_nguong_5_5 = dưới 5,5 độ` cho bia (như `Law44` dùng cho Điều 12 từ 2026-12-16);
 - `loai_do_uong`, `do_con = dưới 15 độ`;
 - `la_bien_hieu_cua_co_so_kinh_doanh_ruou_bia` (nguồn trong `Law44`: Điều 13 khoản 2).
 
@@ -46,7 +46,8 @@ khái niệm riêng (xem mục 4).
 
 ## 3. Kết quả (định lý trong module)
 
-- `changed`: đúng 5 norm đổi điều kiện: Điều 12 khoản 3 điểm c nhánh (ii), điểm d, khoản 4, khoản 5; Điều 16 khoản 3.
+- `changed`: đúng 9 norm đổi điều kiện: Điều 12 khoản 3 điểm c nhánh (ii), điểm d, khoản 4, khoản 5; bốn norm tương ứng mà Điều 13 kéo
+  sang (`13.dan.12.*`, có từ bản sửa Q20); Điều 16 khoản 3.
 - `conflict_iff_where_linked`: ở mọi tình huống mà 5 liên kết đúng, các norm đã điền xung đột đúng khi Luật 44 xung đột. Tức là bản đã
   điền là Luật 44 **thu hẹp** về các tình huống khớp nghị định; không thêm, không bớt gì khác.
 - `changed_never_conflict`: không norm nào đã điền xung đột với norm nào của module, ở bất kỳ tình huống nào (mọi norm cùng hành vi
@@ -75,8 +76,8 @@ Trong `Law44`, mọi norm Điều 12 có điều kiện «dưới 5,5 độ» (�
 hóa Điều 12» (`notEncoded`). Kết quả: các lệnh cấm của Điều 12 **không áp dụng** cho quảng cáo rượu 5,5–15 độ và bia từ 5,5 độ trong
 bản mã hóa, trái với chữ Điều 13.
 
-Đây là ứng viên **sửa bản mã hóa** (loại (b) của ADR-0034), **chưa sửa**: `Law44` đã được duyệt; muốn sửa phải có người duyệt quyết
-(**Q20**). Vì nghị định đúng phạm vi đó, hai atom điền một phần (khoảng cách, cảnh báo) đã được viết sẵn cho cả phần ngoài 5,5 độ.
+Đây là ứng viên **sửa bản mã hóa** (loại (b) của ADR-0034), **đã sửa 2026-12-16** sau khi người duyệt trả lời
+**Q20** (`eval/patches/q20/`); hai đoạn trên mô tả bản trước khi sửa. Vì nghị định đúng phạm vi đó, hai atom điền một phần (khoảng cách, cảnh báo) đã được viết sẵn cho cả phần ngoài 5,5 độ.
 
 Giới hạn của việc nối atom: atom khoảng cách của nghị định và atom «cơ sở lân cận» của `Law44` là hai khái niệm riêng, không có ràng
 buộc giữa chúng, nên một số tổ hợp không thể xảy ra trong thực tế vẫn được xét. Việc này chỉ có thể làm **thêm** xung đột giả, không che
