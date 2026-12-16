@@ -29,3 +29,33 @@ Không dùng model 9B làm bộ phát hiện nếu tỉ lệ báo ở 6 cặp th
 - Chưa ai đọc 30 cặp đối chứng: có thể có cặp khó dung hòa thật. Báo ở đó được tính là báo nhầm cho tới khi có người đọc.
 - Sáu cặp thật là quá ít để suy ra tỉ lệ. Bộ luật Tố tụng hình sự có thể đã nằm trong dữ liệu huấn luyện, kể cả các bài phê bình.
 - Chữ của K12 là trích dẫn của VCCI; tiêu đề Điều 22 ở cặp này do AI đặt.
+
+## Kết quả (2026-12-16, không suy nghĩ; `answers-nothink.json`)
+
+| Nhóm | Báo | Đúng loại |
+|---|---|---|
+| Cặp thật (6) | 2 (K5, K12) | 1 (K5) |
+| Đối chứng ngẫu nhiên (15) | 0 | |
+| Đối chứng cùng chủ đề (15) | 2 | |
+| Đã sửa (3) | 1 (K12T) | |
+| Đặc biệt (2) | 1 (K6); K11 nêu đúng xung đột nhưng tự chấm 2/10 nên không tính là báo | |
+
+| Dự đoán | Kết quả |
+|---|---|
+| 1. Tìm ra ≥ 3/6 | **Sai**: 1/6 |
+| 2. Báo ≤ 4/15 ngẫu nhiên, ≤ 6/15 cùng chủ đề | Đúng: 0/15 và 2/15 |
+| 3. Báo ≤ 1/3 ở cặp đã sửa | Đúng: 1/3 |
+
+**Điều kiện bỏ đã xảy ra.** Tỉ lệ báo ở cặp thật 33%, ở đối chứng 7%, chênh 27 điểm, dưới mốc 30. Theo quy ước đã ghi trước, **không dùng
+Qwen3.5-9B (không suy nghĩ) làm bộ phát hiện cách đọc còn thiếu.**
+
+**Chưa chạy chế độ có suy nghĩ** dù đã nêu ở phần cách đo: GPU được ưu tiên cho việc dịch Luật 91/2025. Vì vậy kết luận trên chỉ dành cho chế độ
+không suy nghĩ.
+
+**Xem lại sau khi chạy (không đăng ký trước, không dùng để đổi kết luận).**
+
+- Ở K4, phần chữ của model nêu gần đúng cách đọc («nếu hiểu rằng Ủy ban có thể tự mình ban hành danh mục mà không cần trình Hội đồng») nhưng
+  nó tự chấm 0/10. Ở K12, nội dung đúng nhưng chọn nhãn khác. Phần chấm điểm và chọn nhãn của model kém hơn phần nêu ý.
+- Hai báo nhầm ở đối chứng (nd60-g1, nd60-g2) đều để trống tình huống và tự nói hai quy định giống nhau; có thể lọc bằng máy.
+- K7, K8, K9 (danh sách đóng, phạm vi áp dụng): model trả lời «không có» cho cả ba. Hai dạng này nó không thấy.
+- K6: model lặp lại đúng nhầm lẫn của người nêu, dù câu «trừ trường hợp…» nằm ngay trong chữ được đưa.

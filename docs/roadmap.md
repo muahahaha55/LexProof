@@ -228,6 +228,7 @@ khác nhau thì máy không thấy (đột biến M7a, M7b).
 
 ### Nhật ký
 
+- 2026-12-16: phép đo mù (`eval/known/blind/`): Qwen3.5-9B nêu đúng cách đọc còn thiếu ở 1/6 ca, báo nhầm 2/30 đối chứng. Điều kiện bỏ đã ghi trước xảy ra: không dùng model 9B (không suy nghĩ) làm bộ phát hiện.
 - 2026-12-16: soạn bản sửa Q20 cho `Law44` (`eval/patches/q20/`): Điều 12 đọc đúng độ cồn của bia, Điều 13 kéo 9 lệnh cấm của Điều 12 (77 → 86 norm). Kernel kiểm hợp lệ, không xung đột, cục bộ, không mất lệnh cấm cũ. **Chưa áp**, chờ Phong duyệt hai phiếu `docs/review/duyet-ban-dich-dieu-12-lan-2.md`, `-13-lan-2.md`.
 - 2026-12-16: nhận và áp phiếu của Phong: bảng thuật ngữ 91/2025 và 105/2017, cạnh 91/2025, xung đột mười luật; trả lời Q1 (giữ nguyên, khớp bản mã hóa) và Q20 (**có**: Điều 13 kéo Điều 12 sang rượu 5,5–15 độ và bia từ 5,5 độ). Q20 nghĩa là `Law44` đang mã hóa thiếu; cần bản vá và phiếu duyệt mới, kết luận «nhất quán» phải chạy lại sau đó.
 - 2026-12-16: B8, lượt tìm có hệ thống: thêm 16 ứng viên có nguồn, mã hóa và chạy 9 ca (`eval/known/`, đăng ký trước, AI mã hóa, chưa duyệt). Theo chữ tìm lại 1/8; các ca khác chỉ xung đột khi thêm cách đọc (cạnh kéo theo). K4 (Nghị định 60/2021) đã được Nghị định 111/2025 sửa đúng chỗ. K11 còn một ứng viên trên Luật 32/2026, chờ người học luật.

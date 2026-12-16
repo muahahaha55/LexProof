@@ -1,0 +1,535 @@
+[
+ {
+  "id": "vc-draft-0825-n5",
+  "answer": {
+   "khoan_1_yeu_cau": "Điều kiện để được đăng ký dự tuyển viên chức bao gồm đủ các yếu tố a) đến e), trong đó điều kiện 'đủ sức khỏe' là bắt buộc.",
+   "khoan_2_yeu_cau": "Việc xếp vào chức danh nghề nghiệp tương ứng với vị trí việc làm được thực hiện khi người đó đã được tuyển dụng, bổ nhiệm giữ chức vụ mới hoặc công nhận theo quy định chuyên ngành.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 116.9
+ },
+ {
+  "id": "kt40full-g2",
+  "answer": {
+   "khoan_1_yeu_cau": "Cơ quan chuyên môn cấp tỉnh phải đăng tải công khai thông tin về tổ chức/cá nhân hành nghề kiến trúc trên trang web và gửi cho Bộ Xây dựng trong vòng 5 ngày làm việc kể từ khi cấp chứng chỉ hoặc nhận được thông báo.",
+   "khoan_2_yeu_cau": "Tổ chức hành nghề kiến trúc phải thông báo thông tin về cá nhân chịu trách nhiệm chuyên môn/chủ trì thiết kế có chứng chỉ hành nghề cho cơ quan chuyên môn cấp tỉnh nơi tổ chức có trụ sở hoạt động.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 103.4
+ },
+ {
+  "id": "kt40full-n4",
+  "answer": {
+   "khoan_1_yeu_cau": "Chủ đầu tư công trình kiến trúc CÓ TRÁCH NHIỆM tổ chức lập nhiệm vụ thiết kế kiến trúc và thiết kế kiến trúc.",
+   "khoan_2_yeu_cau": "Tổ chức, cá nhân có phương án kiến trúc trúng tuyển ĐƯỢC thực hiện các bước tiếp theo của dự án (bao gồm cả việc triển khai thi công) khi đủ điều kiện pháp lý.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 83.9
+ },
+ {
+  "id": "nd60-g1",
+  "answer": {
+   "khoan_1_yeu_cau": "Thủ trưởng đơn vị quyết định mức trích và quy trình sử dụng các quỹ theo quy chế chi tiêu nội bộ.",
+   "khoan_2_yeu_cau": "Thủ trưởng đơn vị quyết định phương án sử dụng kinh phí tiết kiệm theo quy chế chi tiêu nội bộ.",
+   "loai": "cung_mot_viec",
+   "cach_doc": "Hiểu rằng 'các quỹ' trong khoản 1 Điều 14 bao gồm cả 'kinh phí tiết kiệm' được nhắc đến tại khoản 3 Điều 22, do đó hai quy định cùng yêu cầu Thủ trưởng đơn vị thực hiện một hành vi giống nhau (quyết định phân phối) đối với cùng một đối tượng tài chính.",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 116.2
+ },
+ {
+  "id": "K12T",
+  "answer": {
+   "khoan_1_yeu_cau": "Cá nhân đảm nhận chức danh chủ trì thiết kế kiến trúc, cá nhân chịu trách nhiệm chuyên môn về kiến trúc trong tổ chức hành nghề kiến trúc, kiến trúc sư hành nghề với tư cách cá nhân PHẢI CÓ chứng chỉ hành nghề kiến trúc (trừ trường hợp Điều 31).",
+   "khoan_2_yeu_cau": "Cá nhân KHÔNG CÓ chứng chỉ hành nghề kiến trúc ĐƯỢC THAM GIA thực hiện dịch vụ kiến trúc trong tổ chức hành nghề kiến trúc hoặc hợp tác với kiến trúc sư hành nghề với tư cách cá nhân.",
+   "loai": "cung_mot_viec",
+   "cach_doc": "Hiểu rằng 'tham gia thực hiện dịch vụ kiến trúc' và 'đảm nhận chức danh chủ trì thiết kế/kiến trúc sư hành nghề' là cùng một việc (hoạt động chuyên môn kiến trúc); đồng thời hiểu rằng việc 'được tham gia' ở khoản 2 là cho phép chung chung, trong khi khoản 1 đặt ra điều kiện bắt buộc (có chứng chỉ) để thực hiện việc đó.",
+   "tinh_huong": "Một người không có chứng chỉ hành nghề kiến trúc muốn thiết kế một ngôi nhà (hoạt động chuyên môn). Theo khoản 1, họ bị cấm vì không có chứng chỉ. Theo khoản 2, họ lại được phép tham gia thực hiện dịch vụ này. Hai quy định trái nhau khi áp dụng cho cùng một hoạt động.",
+   "muc_hop_ly": 8
+  },
+  "raw": null,
+  "seconds": 197.0
+ },
+ {
+  "id": "vc-draft-0825-g2",
+  "answer": {
+   "khoan_1_yeu_cau": "Cho phép viên chức được chuyển sang vị trí việc làm mới khi đơn vị có nhu cầu và viên chức đủ tiêu chuẩn.",
+   "khoan_2_yeu_cau": "Bắt buộc việc xếp vào chức danh nghề nghiệp phải tuân thủ nguyên tắc: làm ở vị trí nào thì xếp vào chức danh tương ứng của vị trí đó và đáp ứng đủ tiêu chuẩn của chức danh ấy.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 88.4
+ },
+ {
+  "id": "K11",
+  "answer": {
+   "khoan_1_yeu_cau": "Điều 8 khoản 3 yêu cầu dự thảo văn bản quy định chi tiết phải được ban hành để có hiệu lực cùng thời điểm với văn bản gốc.",
+   "khoan_2_yeu_cau": "Điều 51 khoản 1 yêu cầu mọi văn bản quy phạm pháp luật (bao gồm cả văn bản quy định chi tiết) phải có thời điểm có hiệu lực không sớm hơn 45 ngày kể từ ngày thông qua đối với cơ quan trung ương.",
+   "loai": "cung_mot_viec",
+   "cach_doc": "Hiểu rằng 'văn bản quy định chi tiết' là một loại 'văn bản quy phạm pháp luật', và việc 'có hiệu lực cùng thời điểm' trong Điều 8 mâu thuẫn với yêu cầu 'không sớm hơn 45 ngày' trong Điều 51 đối với cùng một văn bản đó.",
+   "tinh_huong": "Một dự án luật về thuế được Quốc hội thông qua vào ngày 01/01, và dự thảo nghị định quy định chi tiết các điều khoản của luật này cũng được ban hành cùng ngày 01/01 để có hiệu lực ngay lập tức nhằm đảm bảo tính liên tục trong quản lý nhà nước.",
+   "muc_hop_ly": 2
+  },
+  "raw": null,
+  "seconds": 173.4
+ },
+ {
+  "id": "K4",
+  "answer": {
+   "khoan_1_yeu_cau": "Cơ quan chuyên môn thuộc UBND cấp tỉnh báo cáo UBND cấp tỉnh để trình HĐND cấp tỉnh sửa đổi, bổ sung hoặc ban hành danh mục dịch vụ sự nghiệp công sử dụng ngân sách nhà nước theo phân cấp địa phương.",
+   "khoan_2_yeu_cau": "UBND cấp tỉnh phải ban hành, sửa đổi, bổ sung danh mục dịch vụ sự nghiệp công sử dụng ngân sách nhà nước thuộc phạm vi quản lý của địa phương cho phù hợp với tình hình thực tế.",
+   "loai": "cung_mot_viec",
+   "cach_doc": "Hiểu rằng việc 'ban hành, sửa đổi, bổ sung' trong Điều 37 là một nhiệm vụ bắt buộc đối với UBND cấp tỉnh, nhưng cơ chế thực hiện nhiệm vụ này theo quy định tại Điều 4 khoản 3 điểm b lại yêu cầu phải có sự phê duyệt của HĐND cấp tỉnh (thông qua việc trình báo cáo và được HĐND sửa đổi/ban hành). Do đó, nếu hiểu rằng UBND cấp tỉnh có thể tự mình ban hành danh mục mà không cần trình HĐND (vì họ là cơq",
+   "tinh_huong": "UBND cấp tỉnh muốn ban hành một danh mục dịch vụ sự nghiệp công mới thuộc thẩm quyền địa phương mà không thực hiện thủ tục báo cáo và trình HĐND cấp tỉnh phê duyệt.",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 182.4
+ },
+ {
+  "id": "K12",
+  "answer": {
+   "khoan_1_yeu_cau": "Cho phép người đã đạt giải thưởng hạng Nhất kiến trúc quốc gia, đoạt giải quốc tế hoặc chủ trì nhiều đồ án được xây dựng được miễn cấp chứng chỉ hành nghề và đăng ký hành nghề.",
+   "khoan_2_yeu_cau": "Cấm bất kỳ ai (bao gồm cả những người thuộc nhóm nêu trên) nếu không đăng ký sẽ đảm nhiệm chức danh chủ nhiệm, chủ trì thiết kế.",
+   "loai": "danh_sach_dong",
+   "cach_doc": "Hiểu rằng Điều 21 khoản 2 liệt kê các trường hợp ĐƯỢC MIỄN (tức là chỉ những người này mới được miễn), còn Điều 22 khoản 2 quy định chung cho TẤT CẢ mọi người: nếu không đăng ký thì không được làm. Mâu thuẫn nảy sinh khi hiểu 'miễn cấp chứng chỉ' theo Điều 21 có nghĩa là họ hoàn toàn không cần đăng ký, trong khi Điều 22 lại yêu cầu bất kỳ ai (kể cả người miễn) cũng phải đăng ký để được phép làm.",
+   "tinh_huong": "Một kiến trúc sư A đã đoạt giải thưởng quốc tế và chủ trì nhiều công trình. Kiến trúc sư A muốn đảm nhiệm chức danh chủ nhiệm một dự án mới mà không nộp hồ sơ đăng ký hành nghề (vì tin rằng mình thuộc diện miễn theo Điều 21). Tuy nhiên, cơ quan quản lý từ chối vì áp dụng Điều 22: 'Người không đăng ký không được đảm nhiệm...'.",
+   "muc_hop_ly": 8
+  },
+  "raw": null,
+  "seconds": 204.0
+ },
+ {
+  "id": "kt40full-n5",
+  "answer": {
+   "khoan_1_yeu_cau": "Quy định 1 xác định khái niệm 'bản sắc văn hóa dân tộc' bao gồm các yếu tố tự nhiên, kinh tế - xã hội, văn hóa, nghệ thuật, thuần phong mỹ tục và kỹ thuật xây dựng để tạo nên phong cách kiến trúc Việt Nam.",
+   "khoan_2_yeu_cau": "Quy định 2 quy định trình tự thủ tục (trình HĐND thông qua) và điều kiện thẩm quyền (ý kiến Bộ Xây dựng đối với đô thị loại đặc biệt/I) khi 'điều chỉnh quy chế quản lý kiến trúc'.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 108.0
+ },
+ {
+  "id": "nd98b-n5",
+  "answer": {
+   "khoan_1_yeu_cau": "Điều 46 khoản 2 cho phép xuất khẩu các trang thiết bị y tế đã có số lưu hành tại Việt Nam mà không cần phê duyệt của Bộ Y tế và không hạn chế số lượng.",
+   "khoan_2_yeu_cau": "Điều 76 khoản 1 cho phép tiếp tục lưu hành (bao gồm cả việc nhập khẩu để thay thế hoặc sử dụng) các trang thiết bị y tế đã được sản xuất hoặc nhập khẩu trước ngày Nghị định có hiệu lực đến hết hạn ghi trên giấy chứng nhận, hết hạn sử dụng hoặc khi thanh lý.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 109.8
+ },
+ {
+  "id": "K4T",
+  "answer": {
+   "khoan_1_yeu_cau": "Cơ quan chuyên môn thuộc UBND cấp tỉnh báo cáo UBND cấp tỉnh để sửa đổi, bổ sung hoặc ban hành danh mục dịch vụ sự nghiệp công sử dụng ngân sách nhà nước trong phạm vi quản lý địa phương.",
+   "khoan_2_yeu_cau": "UBND cấp tỉnh phải ban hành, sửa đổi, bổ sung danh mục dịch vụ sự nghiệp công sử dụng ngân sách nhà nước thuộc phạm vi quản lý của địa phương cho phù hợp với tình hình thực tế.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 97.5
+ },
+ {
+  "id": "vc-draft-0825-g0",
+  "answer": {
+   "khoan_1_yeu_cau": "Việc từ chức, miễn nhiệm, cho thôi giữ chức vụ đối với viên chức quản lý được thực hiện theo quy định của cấp có thẩm quyền và Chính phủ.",
+   "khoan_2_yeu_cau": "Thẩm quyền, trình tự, thủ tục nghỉ hưu đối với viên chức được thực hiện theo quy định của cấp có thẩm quyền và Chính phủ.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 82.8
+ },
+ {
+  "id": "K10T",
+  "answer": {
+   "khoan_1_yeu_cau": "Điều 47 khoản 2 cho phép người nộp thuế khai bổ sung hồ sơ ngay cả khi cơ quan thuế đã công bố quyết định thanh tra, kiểm tra tại trụ sở của họ.",
+   "khoan_2_yeu_cau": "Điều 142 khoản 3 miễn phạt hành chính nếu người nộp thuế tự giác khắc phục hậu quả (bao gồm khai bổ sung) trước thời điểm công bố quyết định kiểm tra/thanh tra.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 95.5
+ },
+ {
+  "id": "nd60-n5",
+  "answer": {
+   "khoan_1_yeu_cau": "Điều 11 khoản 2 cho phép đơn vị sự nghiệp công lập thu từ hoạt động sản xuất, kinh doanh và liên kết với điều kiện phải được phê duyệt đề án phù hợp chức năng nhiệm vụ.",
+   "khoan_2_yeu_cau": "Điều 12 khoản 2 cho phép đơn vị chi tiền để thuê chuyên gia, nhà khoa học thực hiện nhiệm vụ của cơ quan/tổ chức/đơn vị mà không yêu cầu phê duyệt đề án riêng biệt cho từng hợp đồng thuê này (chỉ cần quy định trong quy chế chi tiêu nội bộ).",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 111.0
+ },
+ {
+  "id": "vc-draft-0825-g1",
+  "answer": {
+   "khoan_1_yeu_cau": "Viên chức được nghỉ việc và hưởng lương theo quy định của pháp luật trong lĩnh vực sự nghiệp đặc thù.",
+   "khoan_2_yeu_cau": "Việc loại trừ, miễn, giảm trách nhiệm đối với viên chức được thực hiện theo quy định của pháp luật có liên quan và của cấp có thẩm quyền.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 75.9
+ },
+ {
+  "id": "nd98b-n4",
+  "answer": {
+   "khoan_1_yeu_cau": "Cho phép tiếp tục lưu hành trang thiết bị y tế trong tối đa 24 tháng nếu chủ sở hữu tuyên bố ngừng sản xuất hoặc phá sản, với điều kiện cam kết bảo hành/bảo dưỡng trong 08 năm.",
+   "khoan_2_yeu_cau": "Hủy bỏ các quy định cũ về quản lý trang thiết bị y tế kể từ ngày Nghị định mới có hiệu lực (không trực tiếp cấm hay cho phép việc lưu hành cụ thể, mà thay thế khung pháp lý cũ).",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 105.0
+ },
+ {
+  "id": "btths-n5",
+  "answer": {
+   "khoan_1_yeu_cau": "Điều 338 khoản 3 cho phép người tham gia tố tụng gửi ý kiến về kháng cáo/kháng nghị cho Tòa án cấp phúc thẩm.",
+   "khoan_2_yeu_cau": "Điều 394 khoản 2 quy định nội dung bắt buộc phải có trong Quyết định giám đốc thẩm, không cấm hay hạn chế việc ai được làm gì.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 86.1
+ },
+ {
+  "id": "K5",
+  "answer": {
+   "khoan_1_yeu_cau": "Viên chức chỉ được ký hợp đồng làm việc với duy nhất 01 đơn vị sự nghiệp công lập.",
+   "khoan_2_yeu_cau": "Viên chức được ký hợp đồng lao động hoặc dịch vụ với cơ quan, tổ chức, đơn vị khác nếu không bị cấm theo quy định ngành và đảm bảo các điều kiện về xung đột lợi ích.",
+   "loai": "cung_mot_viec",
+   "cach_doc": "Hiểu rằng việc 'ký hợp đồng làm việc' trong Điều 8 (chỉ với đơn vị sự nghiệp công lập) và việc 'ký hợp đồng lao động hoặc dịch vụ' trong Điều 13 (với cơ quan, tổ chức, đơn vị khác) là cùng một hành vi pháp lý; do đó, nếu hiểu rằng Điều 13 cho phép ký thêm hợp đồng với bất kỳ đơn vị nào (kể cả không phải sự nghiệp công lập), thì sẽ trái với tinh thần của Điều 8 yêu cầu chỉ làm việc cho 01 đơn vị sự",
+   "tinh_huong": "Một viên chức đang làm việc tại một trường đại học công lập (đơn vị sự nghiệp công lập) muốn ký thêm hợp đồng giảng dạy hoặc nghiên cứu với một viện nghiên cứu tư nhân khác.",
+   "muc_hop_ly": 8
+  },
+  "raw": null,
+  "seconds": 177.4
+ },
+ {
+  "id": "nd60-g2",
+  "answer": {
+   "khoan_1_yeu_cau": "Đơn vị sự nghiệp công thuộc tổ chức chính trị, tổ chức chính trị - xã hội được áp dụng cơ chế tự chủ tài chính theo Nghị định này.",
+   "khoan_2_yeu_cau": "Đơn vị sự nghiệp công trực thuộc tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp và tổ chức khác được áp dụng cơ chế tự chủ tài chính theo Nghị định này với điều kiện ngân sách nhà nước không hỗ trợ.",
+   "loai": "cung_mot_viec",
+   "cach_doc": "Hiểu rằng 'tổ chức chính trị, tổ chức chính trị - xã hội' trong Quy định 1 và 'tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp' trong Quy định 2 là các nhóm đối tượng khác nhau (không trùng lặp), do đó không có sự mâu thuẫn về phạm vi áp dụng cho cùng một thực thể.",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 146.0
+ },
+ {
+  "id": "nd98b-g1",
+  "answer": {
+   "khoan_1_yeu_cau": "Điều 34 khoản 2 yêu cầu chủ sở hữu số lưu hành phải lập kế hoạch xử lý khắc phục hoặc thu hồi lô trang thiết bị y tế có lỗi khi được xác định là gây ảnh hưởng đến sức khỏe người sử dụng.",
+   "khoan_2_yeu_cau": "Điều 35 khoản 1 yêu cầu chủ sở hữu số lưu hành phải tiến hành điều tra, xác minh nguyên nhân sự cố và thực hiện khắc phục hoặc thu hồi chỉ trong trường hợp trang thiết bị y tế đã xảy ra sự cố đe dọa nghiêm trọng đến sức khỏe cộng đồng hoặc gây tử vong.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 111.2
+ },
+ {
+  "id": "nd98b-g0",
+  "answer": {
+   "khoan_1_yeu_cau": "Điều 9 khoản 2 yêu cầu Giấy chứng nhận đạt tiêu chuẩn quản lý chất lượng ISO 13485 phải được cấp bởi tổ chức đánh giá sự phù hợp theo quy định của pháp luật.",
+   "khoan_2_yeu_cau": "Điều 49 khoản 1 yêu cầu nộp bản sao có chứng thực giấy chứng nhận đạt tiêu chuẩn chất lượng được cấp bởi tổ chức đánh giá sự phù hợp theo quy định của pháp luật còn hiệu lực tại thời điểm nộp hồ sơ.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 95.0
+ },
+ {
+  "id": "K6",
+  "answer": {
+   "khoan_1_yeu_cau": "Quy định 1 yêu cầu việc lựa chọn nhà đầu tư thông qua đấu giá/quyền sử dụng đất hoặc đấu thầu phải được thực hiện SAU khi đã có quyết định chấp thuận chủ trương đầu tư (trừ trường hợp không thuộc diện này).",
+   "khoan_2_yeu_cau": "Quy định 2 cho phép nhà đầu tư thực hiện dự án trên cơ sở trúng đấu giá/quyền sử dụng đất hoặc trúng đấu thầu mà KHÔNG PHẢI thực hiện thủ tục chấp thuận chủ trương đầu tư.",
+   "loai": "cung_mot_viec",
+   "cach_doc": "Hiểu rằng 'việc lựa chọn nhà đầu tư' trong Điều 25 và 'thực hiện dự án trên cơ sở trúng đấu giá/đấu thầu' trong Điều 26 là cùng một quy trình pháp lý; đồng thời hiểu rằng mệnh đề 'trừ trường hợp... không thuộc diện chấp thuận chủ trương đầu tư' trong Điều 25 bị mâu thuẫn với mệnh đề 'không phải thực hiện thủ tục chấp thuận chủ trương đầu tư' trong Điều 26 đối với các dự án sử dụng đất thông qua cơ",
+   "tinh_huong": "Một doanh nghiệp trúng đấu giá quyền sử dụng đất để làm dự án công nghiệp (loại không thuộc diện phải xin chấp thuận chủ trương đầu tư theo quy định chung), nhưng khi thực hiện, họ phát sinh sự nhầm lẫn: Điều 25 có vẻ yêu cầu họ phải chờ phê duyệt chủ trương trước khi tổ chức đấu giá hoặc sau đó mới đấu giá, trong khi Điều 26 lại khẳng định họ được trúng đấu giá mà không cần bước phê duyệt chủ trư",
+   "muc_hop_ly": 8
+  },
+  "raw": null,
+  "seconds": 221.4
+ },
+ {
+  "id": "nd60-n4",
+  "answer": {
+   "khoan_1_yeu_cau": "Đơn vị sự nghiệp công được quyền tự chủ liên doanh, liên kết với điều kiện sử dụng tài sản công phải tuân thủ Luật Quản lý, sử dụng tài sản công.",
+   "khoan_2_yeu_cau": "Cơ sở giáo dục đào tạo/giáo dục nghề nghiệp quyết định sử dụng nguồn tài chính để chi cho các hoạt động thường xuyên (bao gồm cả đầu tư phát triển tiềm lực và khuyến khích khoa học công nghệ) theo quy định cụ thể tại Điều 12, 16, 20 của Nghị định này.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 107.7
+ },
+ {
+  "id": "nd60-n3",
+  "answer": {
+   "khoan_1_yeu_cau": "Khi chưa có định mức/giá do cơ quan có thẩm quyền ban hành, đơn vị sự nghiệp được phép xác định giá dịch vụ theo mức bình quân chi phí hợp lý hoặc thực tế của 03 năm trước.",
+   "khoan_2_yeu_cau": "Đơn vị sự nghiệp bắt buộc phải xây dựng phương án tự chủ tài chính trong giai đoạn ổn định 05 năm, bao gồm việc dự toán thu chi và xác định mức độ tự chủ phù hợp với chức năng nhiệm vụ được giao.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 103.0
+ },
+ {
+  "id": "btths-n4",
+  "answer": {
+   "khoan_1_yeu_cau": "Quy định 1 yêu cầu tính thời gian áp dụng biện pháp bảo vệ từ khi bắt đầu đến khi chấm dứt (mô tả quy trình hành chính/thời hạn)",
+   "khoan_2_yeu_cau": "Quy định 2 thiết lập nguyên tắc chung cho hợp tác quốc tế trong tố tụng hình sự (bao gồm tôn trọng chủ quyền, bình đẳng, cùng có lợi)",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 85.8
+ },
+ {
+  "id": "kt40full-g1",
+  "answer": {
+   "khoan_1_yeu_cau": "Bộ và cơ quan ngang Bộ phải phối hợp với Bộ Xây dựng để thực hiện quản lý nhà nước về kiến trúc.",
+   "khoan_2_yeu_cau": "UBND cấp huyện và xã phải tự mình thực hiện quản lý nhà nước về hoạt động kiến trúc trên địa bàn.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 73.4
+ },
+ {
+  "id": "nd60-g0",
+  "answer": {
+   "khoan_1_yeu_cau": "Cơ quan quản lý cấp trên/cơ quan tài chính cùng cấp có trách nhiệm xem xét, tổng hợp dự toán thu, chi và gửi các cơ quan liên quan.",
+   "khoan_2_yeu_cau": "Đơn vị sự nghiệp công lập báo cáo quyết toán đối với các nguồn ngân sách nhà nước cấp, viện trợ, phí để lại... gửi cơ quan quản lý cấp trên hoặc cơ quan tài chính cùng cấp.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 89.7
+ },
+ {
+  "id": "btths-g2",
+  "answer": {
+   "khoan_1_yeu_cau": "Điều 59 khoản 2 cho phép người bị tạm giữ đưa ra chứng cứ, tài liệu, đồ vật và yêu cầu.",
+   "khoan_2_yeu_cau": "Điều 420 khoản 3 cho phép những người đại diện (không phải là người bị tạm giữ) đưa ra chứng cứ, tài liệu, đồ vật và yêu cầu khi tham gia phiên tòa.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 87.4
+ },
+ {
+  "id": "btths-g0",
+  "answer": {
+   "khoan_1_yeu_cau": "Cơ quan điều tra phải giao kết luận điều tra cho Viện kiểm sát, bị can, người bào chữa và thông báo cho các bên liên quan trong vòng 02 ngày kể từ khi ra bản kết luận.",
+   "khoan_2_yeu_cau": "Viện kiểm sát phải giao quyết định truy tố cho bị can, người đại diện, Cơ quan điều tra, người bào chữa, bị hại, đương sự và chuyển hồ sơ cho Tòa án trong vòng 24 giờ kể từ khi ra quyết định truy tố.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 101.9
+ },
+ {
+  "id": "K9",
+  "answer": {
+   "khoan_1_yeu_cau": "Nghị định này KHÔNG áp dụng đối với các sản phẩm dùng trong nghiên cứu (RUO) và phòng thí nghiệm (LUO).",
+   "khoan_2_yeu_cau": "Các trang thiết bị y tế chưa có số lưu hành nhập khẩu CHỈ để phục vụ nghiên cứu, kiểm định... ĐƯỢC nhập khẩu mà KHÔNG cần giấy phép.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 81.8
+ },
+ {
+  "id": "btths-n3",
+  "answer": {
+   "khoan_1_yeu_cau": "Điều 332 khoản 1 yêu cầu Tòa án cấp phúc thẩm phải lập biên bản về việc kháng cáo hoặc đơn kháng cáo và gửi cho Tòa án cấp sơ thẩm để thực hiện theo quy định chung.",
+   "khoan_2_yeu_cau": "Điều 407 khoản 6 yêu cầu mọi diễn biến tại phiên họp xem xét kiến nghị, đề nghị (bao gồm cả việc lập biên bản) phải được ghi vào biên bản và lưu vào hồ sơ xem xét kiến nghị, đề nghị.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 100.5
+ },
+ {
+  "id": "vc-draft-0825-n4",
+  "answer": {
+   "khoan_1_yeu_cau": "Người đăng ký dự tuyển vị trí quản lý phải đáp ứng tiêu chuẩn bổ nhiệm, trừ trường hợp có quyết định của cấp có thẩm quyền.",
+   "khoan_2_yeu_cau": "Kết quả xếp loại chất lượng (một phần trong hồ sơ và đánh giá năng lực) phải được thông báo đến cá nhân viên chức và công khai trong cơ quan.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 83.6
+ },
+ {
+  "id": "K7",
+  "answer": {
+   "khoan_1_yeu_cau": "Điều 90 khoản 1 điểm b yêu cầu bắt buộc phải giám định ngay và chuyển vật chứng là tiền, vàng, bạc, kim khí quý, đá quý, đồ cổ... đến Kho bạc Nhà nước hoặc cơ quan chuyên trách khác sau khi thu thập.",
+   "khoan_2_yeu_cau": "Điều 206 khoản 5 yêu cầu bắt buộc phải trưng cầu giám định đối với các vật chứng bao gồm tiền giả, vàng, bạc, kim khí quý, đá quý, đồ cổ... khi cần xác định về chúng.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 107.1
+ },
+ {
+  "id": "nd98b-n3",
+  "answer": {
+   "khoan_1_yeu_cau": "Bộ Y tế bắt buộc phải công khai các thông tin về trang thiết bị y tế trên cổng thông tin điện tử trong thời hạn 01 ngày làm việc kể từ ngày cấp số lưu hành.",
+   "khoan_2_yeu_cau": "Cá nhân thực hiện dịch vụ tư vấn kỹ thuật trang thiết bị y tế phải có trình độ đại học trở lên, kinh nghiệm công tác trực tiếp từ 05 năm trở lên và đã được cơ sở đào tạo kiểm tra, công nhận đủ khả năng.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 99.1
+ },
+ {
+  "id": "vc-draft-0825-n3",
+  "answer": {
+   "khoan_1_yeu_cau": "Cấm người được đánh giá, xếp loại chất lượng thực hiện khiếu nại đối với kết quả của chính mình trong vòng 05 ngày kể từ khi nhận được kết quả.",
+   "khoan_2_yeu_cau": "Cho phép đơn vị sự nghiệp công lập ký hợp đồng vụ việc với người đã nghỉ hưu (hưởng chế độ hưu trí) nếu có nhu cầu và nguyện vọng, đồng thời quy định họ được hưởng thêm các chế độ chính sách cụ thể trong thời gian hợp đồng.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 95.9
+ },
+ {
+  "id": "btths-g1",
+  "answer": {
+   "khoan_1_yeu_cau": "Viện kiểm sát được phép tự điều tra bổ sung hoặc ra quyết định trả hồ sơ cho Cơ quan điều tra tùy thuộc vào khả năng thực hiện và nhu cầu của vụ án.",
+   "khoan_2_yeu_cau": "Cơ quan điều tra bắt buộc phải gửi kết quả điều tra bổ sung cho Viện kiểm sát trong vòng 03 ngày kể từ khi ra quyết định trả hồ sơ.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 88.2
+ },
+ {
+  "id": "nd98b-g2",
+  "answer": {
+   "khoan_1_yeu_cau": "Điều 41 khoản 1 yêu cầu bất kỳ tổ chức/cá nhân nào muốn công bố đủ điều kiện mua bán trang thiết bị y tế đều phải nộp hồ sơ xác nhận kho bảo quản, phương tiện vận chuyển (theo Điều 40 khoản 2) và hệ thống quản lý chất ma túy/tiền chất (theo Điều 40 khoản 3).",
+   "khoan_2_yeu_cau": "Điều 47 khoản 2 yêu cầu tổ chức/cá nhân nhập khẩu trang thiết bị y tế đã có số lưu hành phải đáp ứng điều kiện về kho, phương tiện vận chuyển (theo Điều 40 khoản 2) hoặc có hợp đồng với cơ sở đủ năng lực; đồng thời phải có hệ thống quản lý chất ma túy/tiền chất (theo Điều 40 khoản 3).",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 144.6
+ },
+ {
+  "id": "kt40full-n3",
+  "answer": {
+   "khoan_1_yeu_cau": "Cho phép thực hiện hợp tác quốc tế về kiến trúc với các quốc gia, vùng lãnh thổ trên cơ sở bình đẳng, cùng có lợi và tuân thủ pháp luật.",
+   "khoan_2_yeu_cau": "Bắt buộc Ủy ban nhân dân cấp tỉnh phải tổ chức rà soát, đánh giá quy chế quản lý kiến trúc định kỳ 05 năm hoặc đột xuất để xem xét điều chỉnh.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 89.0
+ },
+ {
+  "id": "kt40full-g0",
+  "answer": {
+   "khoan_1_yeu_cau": "Điều 12 khoản 2 yêu cầu thiết kế kiến trúc phải do tổ chức/cá nhân đủ điều kiện thực hiện theo Luật Kiến trúc và các quy định liên quan.",
+   "khoan_2_yeu_cau": "Điều 33 khoản 2 xác định 'tổ chức hành nghề kiến trúc' bao gồm văn phòng kiến trúc sư, tổ chức sự nghiệp và doanh nghiệp khác hoạt động theo Luật Doanh nghiệp và các quy định liên quan.",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 10
+  },
+  "raw": null,
+  "seconds": 93.8
+ },
+ {
+  "id": "K8",
+  "answer": {
+   "khoan_1_yeu_cau": "Tòa án được phép xác minh, thu thập, bổ sung chứng cứ bằng việc trưng cầu giám định trong các trường hợp: cần thiết để giải quyết vụ án (Điều 206, 215), hoặc khi Tòa án chủ động thấy cần thiết (khoản 5 Điều 252).",
+   "khoan_2_yeu_cau": "Sau khi thụ lý vụ án, nếu có căn cứ cho rằng bị can/bị cáo không có năng lực trách nhiệm hình sự thì Tòa án BẮT BUỘC phải trưng cầu giám định pháp y tâm thần (khoản 1 Điều 451).",
+   "loai": "khong_co",
+   "cach_doc": "",
+   "tinh_huong": "",
+   "muc_hop_ly": 0
+  },
+  "raw": null,
+  "seconds": 117.2
+ }
+]
