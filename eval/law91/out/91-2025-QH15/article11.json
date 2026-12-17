@@ -1,0 +1,74 @@
+{
+  "doc_id": "91/2025/QH15",
+  "doc_type": "law",
+  "effective": "2026-01-01",
+  "article": 11,
+  "norms_by_clause": {
+    "Điều 11 khoản 1": [
+      {
+        "id": "11.1",
+        "modality": "requirement",
+        "act": "thu_thap_du_lieu_ca_nhan",
+        "context": "true",
+        "requirement": {
+          "and": [
+            {"sit": "co_su_dong_y_cua_chu_the"},
+            {"not": {"sit": "phap_luat_co_quy_dinh_khac"}}
+          ]
+        },
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 11 khoản 1",
+        "quote": "Dữ liệu cá nhân được thu thập phải được sự đồng ý của chủ thể dữ liệu cá nhân trước khi thu thập, trừ trường hợp pháp luật có quy định khác.",
+        "references": []
+      }
+    ],
+    "Điều 11 khoản 2": [
+      {
+        "id": "11.2",
+        "modality": "permission",
+        "act": "phan_tich_tong_hop_du_lieu_ca_nhan",
+        "condition": "true",
+        "exceptions": [],
+        "source": "Điều 11 khoản 2",
+        "quote": "Cơ quan Đảng, Nhà nước có thẩm quyền được phân tích, tổng hợp dữ liệu cá nhân từ nguồn dữ liệu tự thu thập hoặc được chia sẻ, cung cấp, chuyển giao, khai thác, sử dụng để phục vụ công tác lãnh đạo, chỉ đạo, quản lý nhà nước, phát triển kinh tế - xã hội theo quy định của pháp luật.",
+        "references": []
+      }
+    ],
+    "Điều 11 khoản 3": [
+      {
+        "id": "11.3",
+        "modality": "requirement",
+        "act": "phan_tich_tong_hop_du_lieu_ca_nhan",
+        "context": "true",
+        "requirement": {
+          "and": [
+            {"not": {"sit": "la_co_quan_nha_nuoc_co_tham_quyen"}},
+            {"sit": "phap_luat_co_quy_dinh_khac"}
+          ]
+        },
+        "also_permits": false,
+        "exceptions": [],
+        "source": "Điều 11 khoản 3",
+        "quote": "Cơ quan, tổ chức, cá nhân không thuộc quy định tại khoản 2 Điều này được phân tích, tổng hợp dữ liệu cá nhân từ nguồn dữ liệu cá nhân được phép xử lý theo quy định của pháp luật.",
+        "references": []
+      }
+    ]
+  },
+  "not_encoded": [],
+  "assumptions": [
+    "Điều 11 khoản 2 và khoản 3 sử dụng cùng một hành vi 'phan_tich_tong_hop_du_lieu_ca_nhan' nhưng với điều kiện khác nhau (một bên là cơ quan nhà nước được phép, một bên là chủ thể khác phải có căn cứ pháp luật).",
+    "Trong khoản 1, cụm 'trừ trường hợp pháp luật có quy định khác' được mã hóa là phủ định của atom 'phap_luat_co_quy_dinh_khac'.",
+    "Trong khoản 3, cụm 'từ nguồn dữ liệu cá nhân được phép xử lý theo quy định của pháp luật' được hiểu là điều kiện bắt buộc (requirement) phải có căn cứ pháp luật, không phải là sự cho phép tự do.",
+    "Không đề xuất thuật ngữ mới vì tất cả các khái niệm cần thiết đã có trong bảng thuật ngữ."
+  ],
+  "glossary": "data/glossary/91-2025-QH15.json",
+  "atoms": {
+    "situation": [],
+    "parameters": []
+  },
+  "glossary_proposals": {
+    "acts": [],
+    "atoms": []
+  }
+}

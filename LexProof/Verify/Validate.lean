@@ -278,6 +278,75 @@ theorem wf_of_validate_nil {A : Atoms S P} {catalog : List String} {ns : List No
     rw [h] at hmem
     simp at hmem
 
+/-! ## Proved property 1b: dangling references and unknown overrides
+
+Both directions for each finding kind, then the consequence of a silent validator. -/
+
+/-- A dangling-reference finding is reported exactly when some norm with that id
+cites a reference that is not in the catalog. -/
+theorem mem_danglingFindings_iff {catalog : List String} {ns : List Norm}
+    {id : NormId} {r : String} :
+    Finding.danglingReference id r ∈ danglingFindings catalog ns ↔
+      ∃ n ∈ ns, n.id = id ∧ r ∈ n.references ∧ catalog.contains r = false := by
+  simp only [danglingFindings, List.mem_flatMap, List.mem_map, List.mem_filter,
+    Finding.danglingReference.injEq, Bool.not_eq_eq_eq_not, Bool.not_true]
+  constructor
+  · rintro ⟨n, hn, r', ⟨hr', hc⟩, rfl, rfl⟩
+    exact ⟨n, hn, rfl, hr', hc⟩
+  · rintro ⟨n, hn, rfl, hr, hc⟩
+    exact ⟨n, hn, r, ⟨hr, hc⟩, rfl, rfl⟩
+
+/-- An unknown-override finding is reported exactly when some norm with that id
+overrides a target that is not the id of any norm in the list. -/
+theorem mem_unknownOverrideFindings_iff {ns : List Norm} {id t : NormId} :
+    Finding.unknownOverride id t ∈ unknownOverrideFindings ns ↔
+      ∃ n ∈ ns, n.id = id ∧ t ∈ n.overrideIds ∧ t ∉ ns.map (fun m => m.id) := by
+  simp only [unknownOverrideFindings, List.mem_flatMap, List.mem_map, List.mem_filter,
+    Finding.unknownOverride.injEq, Bool.not_eq_eq_eq_not, Bool.not_true]
+  constructor
+  · rintro ⟨n, hn, t', ⟨ht', hc⟩, rfl, rfl⟩
+    exact ⟨n, hn, rfl, ht', by simpa [List.mem_map] using hc⟩
+  · rintro ⟨n, hn, rfl, ht, hc⟩
+    exact ⟨n, hn, t, ⟨ht, by simpa [List.mem_map] using hc⟩, rfl, rfl⟩
+
+/-- A silent validator means every reference of every norm is in the catalog. -/
+theorem references_in_catalog_of_validate_nil {A : Atoms S P} {catalog : List String}
+    {ns : List Norm} (h : validate A catalog ns = []) :
+    ∀ n ∈ ns, ∀ r ∈ n.references, catalog.contains r = true := by
+  intro n hn r hr
+  cases hc : catalog.contains r with
+  | true => rfl
+  | false =>
+    exfalso
+    have hmem : Finding.danglingReference n.id r ∈ validate A catalog ns := by
+      cases ns with
+      | nil => simp at hn
+      | cons n₀ rest =>
+        simp only [validate]
+        refine List.mem_append.mpr (Or.inl (List.mem_append.mpr (Or.inl
+          (List.mem_append.mpr (Or.inr ?_)))))
+        exact mem_danglingFindings_iff.mpr ⟨n, hn, rfl, hr, hc⟩
+    rw [h] at hmem
+    simp at hmem
+
+/-- A silent validator means every override target is the id of a norm in the list. -/
+theorem overrides_known_of_validate_nil {A : Atoms S P} {catalog : List String}
+    {ns : List Norm} (h : validate A catalog ns = []) :
+    ∀ n ∈ ns, ∀ t ∈ n.overrideIds, t ∈ ns.map (fun m => m.id) := by
+  intro n hn t ht
+  by_cases hc : t ∈ ns.map (fun m => m.id)
+  · exact hc
+  · exfalso
+    have hmem : Finding.unknownOverride n.id t ∈ validate A catalog ns := by
+      cases ns with
+      | nil => simp at hn
+      | cons n₀ rest =>
+        simp only [validate]
+        refine List.mem_append.mpr (Or.inl (List.mem_append.mpr (Or.inr ?_)))
+        exact mem_unknownOverrideFindings_iff.mpr ⟨n, hn, rfl, ht, hc⟩
+    rw [h] at hmem
+    simp at hmem
+
 /-! ## Proved property 2: a reported cycle is a real cycle
 
 Only this direction is proved. See `docs/requirements.md#traceability` for why the converse

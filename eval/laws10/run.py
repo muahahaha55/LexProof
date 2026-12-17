@@ -107,12 +107,13 @@ def main(argv=None):
     ap.add_argument("--model", default="qwen3.5:9b")
     ap.add_argument("--only", help="danh sách doc_id, cách nhau bằng dấu phẩy")
     ap.add_argument("--lean-only", action="store_true", help="chỉ chạy Lean trên các bản dịch đã có")
+    ap.add_argument("--laws", default=os.path.join(HERE, "laws.json"), help="danh sách luật; kết quả ghi vào out/ cạnh tệp này")
     a = ap.parse_args(argv)
-    laws = json.load(open(os.path.join(HERE, "laws.json"), encoding="utf-8"))
+    laws = json.load(open(a.laws, encoding="utf-8"))
     if a.only:
         laws = [l for l in laws if l["doc_id"] in a.only.split(",")]
     for law in laws:
-        out = os.path.join(HERE, "out", law["doc_id"].replace("/", "-"))
+        out = os.path.join(os.path.dirname(os.path.abspath(a.laws)), "out", law["doc_id"].replace("/", "-"))
         if not a.lean_only:
             translate_law(law, a.model, out)
         lean_law(law, out)

@@ -132,8 +132,9 @@ Chi tiết thiết kế: [design.md#design-core](design.md#design-core). Ma tr�
   nói về đúng đồ thị mà người đọc nghĩ tới, không phải một đồ thị bị nhập nhằng
   tra cứu id.
   *Ghi chú*: mục Should (norm không bao giờ áp dụng được) **chưa làm**.
-  `danglingFindings` và `unknownOverrideFindings` vẫn ở hạng **Tested** (ca kiểm
-  thử kernel), chưa có định lý. Phép so cạn trên đồ thị 3 và 4 đỉnh ở hạng
+  `danglingFindings` và `unknownOverrideFindings` có định lý hai chiều từ 2026-12-17
+  (`mem_danglingFindings_iff`, `mem_unknownOverrideFindings_iff`) và hệ quả của validate sạch
+  (`references_in_catalog_of_validate_nil`, `overrides_known_of_validate_nil`). Phép so cạn trên đồ thị 3 và 4 đỉnh ở hạng
   **Evaluated** (`#eval`), không phải kernel.
 
 #### FR9 — Phản ví dụ phát lại được
@@ -174,7 +175,7 @@ Chi tiết thiết kế: [design.md#design-core](design.md#design-core). Ma tr�
   `#audit_axioms`, chạy khi `LexProof.lean` import module đó, nên **`lake build`
   trần và CI đều chạy nó**. Audit lấy danh sách khai báo **từ môi trường**
   (mọi module `LexProof.*` cộng file đang elaborate), nên không có danh sách tên
-  viết tay nào để mục ruỗng; lần chạy hiện tại phủ **3118 khai báo**. Nó so
+  viết tay nào để mục ruỗng; lần chạy 2026-12-17 phủ **5464 khai báo**. Nó so
   **tập** axiom với whitelist, không khớp theo tên — điều này thiết yếu vì axiom
   do `native_decide` sinh được đặt tên theo định lý, không theo tiền tố cố định.
   Một `axiom` khai trong module của ta cũng bị từ chối.
@@ -399,15 +400,11 @@ Nhóm theo đặc tính chất lượng **ISO/IEC 25010**.
 - **AC**: `lake build` thất bại nếu bất kỳ file `.lean` nào trong `LexProof/`
   không biên dịch được.
 - **Kiểm chứng**: Test
-- **Trạng thái**: **Implemented**. `LexProof.lean` import cả năm module
-  (`Core.Finite`, `Core.Norm`, `Verify.Validate`, `Verify.Conflict`,
-  `Verify.Smoke`, `Verify.Tests`), và `lake build` trần nay chạy 20 jobs, biên
-  dịch mọi module.
+- **Trạng thái**: **Implemented**. `LexProof.lean` import mọi module; `lake build` trần chạy 132 jobs (2026-12-17).
   *Lưu ý về cách kiểm*: `touch` **không** phải phép thử hợp lệ — Lake băm nội
   dung file, không xem mtime, nên `touch` rồi build sẽ báo `Replayed`. Muốn buộc
   build lại thì xóa artifact trong `.lake/`.
-  *Lưu ý phạm vi*: build xanh nghĩa là "biên dịch được", **không** nghĩa là
-  "axiom sạch" — việc đó là FR11 và vẫn chưa tự động.
+  *Lưu ý phạm vi*: việc kiểm axiom là FR11; nó chạy trong cùng lệnh `lake build`.
   *Lý do có yêu cầu này*: 4 module từng bị loại khỏi build mà không ai biết.
 
 #### 2.6 Security / Legal
@@ -454,47 +451,50 @@ Cột **Lean** ghi khai báo thật trong code; `—` nghĩa là chưa có.
 
 #### 1.1 Yêu cầu chức năng
 
+Cập nhật 2026-12-17. «Trạng thái» theo mục yêu cầu ở trên. Cột test ghi tệp hiện có; bảng này không phải kết quả chạy test.
+
 | YC | Phần tử thiết kế | Khai báo / định lý Lean | Test / eval | Trạng thái |
 |---|---|---|---|---|
-| FR1 | Tier 1 Segmenter | `pipeline/segment.py`; `Core/ClauseRef.lean` (tham chiếu có cấu trúc) | `pipeline/tests/test_segment.py` (S1, S2, S3, S5, bản hỏng); `ClauseRef.render_parse_allRefs` | **Partial** — một văn bản; chưa phân giải tham chiếu giữa các điều |
-| FR2 | Tier 1 Glossary; [ADR-0004](decisions.md#adr-0004) | `Act` (kiểu đích) | — | Planned |
-| FR3 | Tier 2 Translator; lược đồ `Norm` | `Norm`, `Cond`, `SourceId` | `Smoke.normA`, `normB` | Planned *(lược đồ: Implemented)* |
-| FR4 | Tier 2 Loop A | — | — | Planned |
-| FR5 | Tier 2 Back-translator; [ADR-0019](decisions.md#adr-0019) | — | — | **Open** |
+| FR1 | Tách đoạn | `pipeline/segment.py`; `Core/ClauseRef.lean` (`ClauseRef.render_parse_allRefs`) | `test_segment.py` (S1–S5) | Implemented cho từng văn bản; chưa phân giải hết tham chiếu giữa các điều; chưa kiểm độc lập bộ tách |
+| FR2 | Bảng thuật ngữ ([ADR-0004](decisions.md#adr-0004)) | `Act` (kiểu đích); `data/glossary/` | `test_glossary.py` | Implemented (Điều 15 còn dịch kiểu cũ, không theo bảng) |
+| FR3 | Dịch thành dữ liệu; lược đồ `Norm` | `Norm`, `Cond`, `SourceId`; `pipeline/translate.py`, `localmodel.py`, `outschema.py` | `test_translate.py`, `test_outschema.py`, `test_localmodel.py`; `eval/localmodel/` | Tested: dán tay đã dùng; model trên máy chưa đạt ngưỡng W2; API chưa làm |
+| FR4 | Vòng sửa (Loop A) | — | `eval/patches/` (một bản sửa làm tay) | Planned |
+| FR5 | Dịch ngược ([ADR-0019](decisions.md#adr-0019)) | `promote.words`, `promote.sentence` (Python) | `test_promote.py` | Implemented ở mức tối thiểu (tất định, không LLM) |
 | FR6 | `Core` lược đồ chuẩn tắc | `Modality`, `Cond`, `Norm.exceptions`, `Norm.priority`, tham số `P`, `Norm.applies` | `smoke_conflict`, `smoke_consistent` | Implemented |
-| FR7 | `Verify` bộ kiểm; `Result` **5 nhánh**: `conflict`, `conditionalConflict`, `consistentOn`, `unknown`, `invalid` | `Result`, `analyze` (điểm vào duy nhất), `Internal.check`, (a)+(c) `conflict_of_witness`, (b) `not_conflict_of_consistentOn`, (e) `conflict_all_params`, `conditionalConflict_split`, **`no_priority_cycle_of_*`** (mọi kết quả đã quét ⇒ không chu trình ưu tiên) | `Smoke.*` (7), `Tests.conditional_conflict_found`, `Tests.conditional_conflict_splits`, `Tests.fixed_has_no_priority_cycle` | Implemented |
-| FR8 | Tier 2 Validator; [ADR-0017](decisions.md#adr-0017), [ADR-0021](decisions.md#adr-0021) | `Finding` (7 nhánh), `validate`, `inPriorityCycle` (closure tới điểm bất động), `duplicateIds`, `singleDocId?`, (f) `wf_of_validate_nil`, **`cycle_of_validate_finding` + `cycle_finding_of_reaches`** (hai chiều), **`nodup_ids_of_validate_nil`**, **`succsOf_eq_overrideIds_of_validate_nil`**, `singleDocId_isSome_of_validate_nil` | `Tests` ca 1–6, 10, 12 | **Implemented** *(chu trình: đúng và đủ; id trùng: có định lý; dangling và `unknownOverride` vẫn chỉ có test)* |
-| FR9 | Tier 4 Phản ví dụ | `Counterexample` (+ `Repr`), `ceOf`, `Result.witness?`, (c) `counterexample_fields_correct` | `smoke_conflict`, `Tests.conflict_reported_with_bad_norm` | Partial *(báo cáo in id hai norm; chưa diễn đạt tình huống; dữ liệu: Implemented, và (c) chứng minh mọi trường khớp; render tiếng Việt: chưa có)* |
-| FR10 | Tier 4 Báo cáo | `Scope`, `scopeOf`; `pipeline/report.py` + `eval/report/Dump.lean` | `smoke_consistent`; `pipeline/tests/test_report.py` (biểu ngữ, mục 6, quét cụm từ, ca lỗi được liệt kê, từ chối `reviewed`, tất định) | **Partial (công cụ, chưa duyệt)** |
-| FR11 | `Cert` audit axiom | `Cert.allowedAxioms`, `Cert.auditedDecls`, lệnh `#audit_axioms` | Chạy trong `lake build` (3118 khai báo); negative test cố định trong CI: `ci/audit-negative.sh` + `ci/audit-negative/BadAxioms.lean` | **Implemented** (audit) + **Tested** (negative test, không phải kernel) |
-| FR12 | Ca chuyên gia | `Verify/Cases.lean`, `CasesScoped.lean` | `eval/cases/`, `eval/law44-cases/`, `review/phieu-level2-dot1.md` | Partial *(chưa có nhãn độc lập)* |
-| FR13 | Tier 4 Phiên bản | `SourceId.docId`, `.docType`, `.effective` | — | Planned |
-| FR16 | Level 2 ([ADR-0035](decisions.md#adr-0035), [ADR-0036](decisions.md#adr-0036)); bước S1 | `Doc`, `Interval`, `Relation`, `unitInForce`, `sliceAt`, **L2-a**: `sliceAt_congr`, `window_complete`, `checkWindow_sound`; S2: `delegFindings`, `mem_dangling_iff`, `mem_outsideScope_iff`, `delegFindings_congr`; S2b: `Cond.subst`, `eval_subst`, `conflict_substAll_iff`; S3: **L2-b** `crossConflict_iff_slice`, **L2-c** `resolve_m1`, `resolve_m2`, `resolve_winsCond`, `resolve_disagree`, `resolve_unresolved`, `resolve_congr`; cách đọc: `standing`, `sliceAtR_congr`, `unitInForceR_asStated`; báo cáo: `analyzeL2`, `consistentOn_window`; L2-c ngược: `resolve_of_m1/m2/m4a`; tạm ngừng một phần ([ADR-0037](decisions.md#adr-0037)): `sliceAtP_congr`, `applyParts_keeps`, `applyParts_isSome`, `applyParts_of_no_parts`; hết hạn (I2): `sunset_complete`, `change_iff_added/removed/changed`, `Level2Sunset.complete` | `Verify/TimelineTests.lean`, `Verify/DelegationTests.lean`; `Laws/Level2Alcohol.lean` (`c24_*`, `sunset_back`), `Laws/Level2Delegation.lean` (`timeline_eq`), `Laws/Level2Fill.lean` (`cases_pass`, `changed_never_conflict`), `Verify/ResolveTests.lean`, `Laws/Level2C24.lean` (`c24_table`) | Partial *(S1, S2, S2b bản nháp, S3 phần chung, C24 theo cách đọc; L2-b, L2-c chưa; dữ liệu `proposed`)* |
+| FR7 | `Verify` bộ kiểm; `Result` năm nhánh | `analyze`, `analyzeP`, `analyzeReport`; `conflict_of_witness`, `not_conflict_of_consistentOn`, `conflict_all_params`, `conditionalConflict_split`, `no_priority_cycle_of_*` | `Smoke.*`, `Verify/Tests.lean` | Implemented |
+| FR8 | Validator ([ADR-0017](decisions.md#adr-0017), [ADR-0021](decisions.md#adr-0021)) | `validate`; `wf_of_validate_nil`, `cycle_of_validate_finding`, `cycle_finding_of_reaches`, `nodup_ids_of_validate_nil`, `mem_danglingFindings_iff`, `mem_unknownOverrideFindings_iff`, `references_in_catalog_of_validate_nil`, `overrides_known_of_validate_nil` | `Verify/Tests.lean` | Implemented (mục Should «norm không bao giờ áp dụng» là FR14) |
+| FR9 | Phản ví dụ bằng lời | `Counterexample`, `counterexample_fields_correct`; `counterexampleLines` (`Verify/AnalyzeReport.lean`) | test `decide` trong Lean | Implemented (tình huống tìm thấy đầu tiên, chưa phải nhỏ nhất) |
+| FR10 | Báo cáo tiếng Việt | `pipeline/report.py`, `report_promoted.py`; `eval/report/Dump.lean` | `test_report.py`, `test_report_promoted.py` | Implemented; báo cáo `law44` còn là `draft` |
+| FR11 | Audit axiom | `Cert.allowedAxioms`, `#audit_axioms`, `#audit_encapsulation` | mỗi `lake build` (5464 khai báo, 2026-12-17); CI `ci/audit-negative.sh` | Implemented |
+| FR12 | Ca chuyên gia | `Verify/Cases.lean`, `CasesScoped.lean` | `eval/cases/`, `eval/law44-cases/` | Partial (chưa có nhãn độc lập) |
+| FR13 | Phiên bản văn bản | `SourceId.docId`, `.docType`, `.effective`; lát cắt thời gian của FR16 | `Verify/TimelineTests.lean` | Planned cho nhiều phiên bản của một văn bản |
+| FR14 | Lỗi soạn thảo ([ADR-0030](decisions.md#adr-0030)) | `Verify/Drafting.lean`, `Laws/Law44Drafting.lean` | `Verify/DraftingTests.lean`, `test_drafting.py` | Implemented |
+| FR15 | Đề xuất sửa văn bản ([ADR-0034](decisions.md#adr-0034)) | — | — | Planned ([ADR-0038](decisions.md#adr-0038) chờ duyệt) |
+| FR16 | Level 2 ([ADR-0035](decisions.md#adr-0035), [ADR-0036](decisions.md#adr-0036), [ADR-0037](decisions.md#adr-0037)) | L2-a `sliceAt_congr`, `window_complete`, `checkWindow_sound`; L2-b `crossConflict_iff_slice`; L2-c `resolve_m1`, `resolve_m2`, `resolve_winsCond`, `resolve_disagree`, `resolve_unresolved`; `analyzeL2` | `Verify/*Tests.lean` của Level 2, `Laws/Level2*.lean` | Partial: phần chung đã chứng minh; dữ liệu `proposed`, mọi kết quả là ứng viên; chưa có X7, `cites`, bộ ca có nhãn. Tạm dừng tới 2027-01-01 |
+| FR17 | Hỏi một tình huống ([ADR-0040](decisions.md#adr-0040)) | `runCase_pass_sound`, `runCaseScoped`; `pipeline/ask.py`, `askwords.py`, `web.py` | `test_ask.py`, `test_askwords.py`, `test_web.py`; `eval/askwords/` | Implemented; việc đọc câu hỏi mới đo trên câu do AI soạn |
 
 #### 1.2 Yêu cầu phi chức năng
 
 | YC | Phần tử thiết kế | Khai báo / định lý Lean | Test / eval | Trạng thái |
 |---|---|---|---|---|
-| N1 Soundness | [ADR-0010](decisions.md#adr-0010) | `isConflictAt_eq_true_iff`, `conflict_of_witness`, `not_conflict_of_consistentOn` | `#print axioms` (đo: chỉ `propext`, `Quot.sound`) | Implemented *(audit thủ công)* |
-| N2 Honest scope | `Result`, `Scope`; [ADR-0018](decisions.md#adr-0018) | `Result.consistentOn` **bắt buộc** mang `Scope`; `not_conflict_of_consistentOn` chỉ kết luận trên `ns` | `smoke_consistent` | Implemented *(một phần: `Scope` chưa có trạng thái duyệt)* |
-| N3 Fail-closed | [ADR-0002](decisions.md#adr-0002), [ADR-0017](decisions.md#adr-0017) | `Cond.eval : … → Option Bool`, `Norm.applies`, `validate`, `Audit.unevaluable`, `Result.invalid` | `Tests` ca 4, 5, 9 | Implemented *(trừ ngân sách: `outOfBudget` vẫn chưa có — N8)* |
-| N4 Faithfulness | [ADR-0011](decisions.md#adr-0011) | — *(không chứng minh được)* | — | Planned |
-| N5 Evaluability | Tiêm xung đột | — | — | Planned *(không có AC — xem báo cáo)* |
-| N6 Traceability | `SourceId` | `SourceId.article`, `Counterexample.sources`, `Scope.articles` | `smoke_conflict` chứa `srcA`, `srcB` | Implemented *(mức lược đồ)* |
-| N7 Reproducibility | Ghim toolchain | — | `lean-toolchain` = `v4.35.0`; `lake-manifest.json` rỗng | Planned *(log LLM chưa có)* |
-| N8 Scale | Ngân sách liệt kê | `Finite.card`, `Scope.situations`, `Scope.params` | Số đo bằng `analyze` thật: **2,3–3,5 ms mỗi điểm** ([experiments.md#situation-model-experiment](experiments.md#situation-model-experiment)); số cũ 2^12…2^18 là phép đo **đại diện** | Planned *(`outOfBudget` chưa có)* |
-| N9 Maintainability | `Core` độc lập văn bản | `Norm` không mang tham số kiểu; `check` nhận `S`, `P` trừu tượng | — *(`Laws/` rỗng nên chưa kiểm được)* | Planned |
-| N10 Usability | Tier 4 | `deriving Repr` | — | Planned |
-| N11 Legal/ethical | Chính sách | — | — | Planned |
-| N12 Build integrity | `LexProof.lean` import đủ 5 module | — | `lake build` trần: 20 jobs, biên dịch mọi module | Implemented *(build xanh **không** kiểm axiom — đó là FR11)* |
+| N1 Soundness | [ADR-0010](decisions.md#adr-0010) | `isConflictAt_eq_true_iff`, `conflict_of_witness`, `not_conflict_of_consistentOn` | `#audit_axioms` trong `lake build` | Implemented |
+| N2 Honest scope | `Result`, `Scope`, `ReviewStatus` | `Result.consistentOn` bắt buộc mang `Scope`; `analyzeReport_core` | `smoke_consistent` | Implemented ở mức kiểu; `Scope` chưa ghi tên tham số và trạng thái duyệt ([ADR-0018](decisions.md#adr-0018)) |
+| N3 Fail-closed | [ADR-0002](decisions.md#adr-0002), [ADR-0017](decisions.md#adr-0017) | `Cond.eval : … → Option Bool`, `validate`, `Result.invalid` | `Verify/Tests.lean` ca 4, 5, 9 | Implemented trừ ngân sách (không có `outOfBudget`) |
+| N4 Faithfulness | [ADR-0011](decisions.md#adr-0011) | — (không chứng minh được) | phiếu duyệt của một người; `pipeline/gate.py`, `test_gate.py` | Partial (chưa có người thứ hai, chưa đo ≥95%) |
+| N5 Evaluability (Should) | Tiêm xung đột | — | `eval/mutation/`, `eval/entailment/` | Partial (recall đo trên lỗi gieo; precision phụ thuộc FR12) |
+| N6 Traceability | `SourceId` | `SourceId.article`, `Counterexample.sources`, `Scope.articles` | `smoke_conflict` | Implemented mức lược đồ (chưa kiểm «khác rỗng») |
+| N7 Reproducibility | Ghim toolchain | — | `lean-toolchain` = `v4.35.0`; `eval/translate/`; `pipeline/demo.py` | Implemented |
+| N8 Scale (Should) | Đo và ghi giới hạn | `Scope.situations`, `Scope.params` | [experiments.md#situation-model-experiment](experiments.md#situation-model-experiment) | Implemented theo nghĩa đã hạ (không có `outOfBudget`) |
+| N9 Maintainability (Should) | `Core` độc lập văn bản | các module `Laws/` | thêm module không đổi `Core/` (kiểm 2026-11-25) | Implemented |
+| N10 Usability | Báo cáo, phiếu, web | — | người duyệt đọc phiếu không cần biết Lean | Partial (chưa thử với người thứ hai) |
+| N11 Legal/ethical | Chính sách | — | dòng «Không phải tư vấn pháp lý»; `data/README.md` | Implemented |
+| N12 Build integrity | `LexProof.lean` | — | `lake build` trần: 132 jobs (2026-12-17) | Implemented |
 
-#### 1.3 Yêu cầu không có phần tử Lean nào
+#### 1.3 Yêu cầu không có định lý Lean
 
-FR1, FR2, FR4, FR5, FR11, FR12, N4, N5, N10, N11 hiện **không có** khai báo
-Lean nào tương ứng. Với **FR11** (audit axiom tự động, `Cert/` rỗng) đây là rủi
-ro trực tiếp cho G1: `lake build` nay biên dịch mọi module (N12 đã sửa), nhưng
-build xanh không kiểm axiom, nên không có gì chặn một commit sau đưa
-`native_decide` hay `sorryAx` vào mà CI vẫn xanh.
+FR2, FR3 (bước dịch), FR4, FR5, FR10, FR15, N4, N5, N10, N11 không có định lý Lean
+nào chống lưng. Những phần đã làm trong số này là công cụ Python hoặc việc của người,
+nằm ngoài biên tin cậy: test của chúng không nâng thành khẳng định G1.
 
 ---
 
@@ -521,7 +521,7 @@ bằng chứng hiện có, và **giới hạn** của bằng chứng đó.
 | G1.9 | `cycle_of_validate_finding` — chu trình ưu tiên được báo là chu trình **thật** của quan hệ `overrides` (soundness; completeness thì không — mục 3) | Implemented |
 | G1.10 | `singleDocId_isSome_of_validate_nil` — validate sạch ⇒ danh sách thuộc đúng một văn bản, nên `Scope.docId` là câu trả lời thật chứ không phải phỏng đoán | Implemented |
 | G1.11 | `analyze` là điểm vào duy nhất; search nằm trong `LexProof.Internal`, nên không gọi được bộ kiểm mà bỏ qua validator | Implemented |
-| G1.5 | `#audit_axioms` chạy trong **mỗi `lake build`**: 3118 khai báo, tất cả ⊆ `{propext, Classical.choice, Quot.sound}`; từ chối `sorryAx`, axiom do `native_decide`/`bv_decide` sinh, và mọi `axiom` tự khai. Danh sách khai báo đọc từ môi trường, không viết tay | **Implemented (tự động)** |
+| G1.5 | `#audit_axioms` chạy trong **mỗi `lake build`**: 5464 khai báo (2026-12-17), tất cả ⊆ `{propext, Classical.choice, Quot.sound}`; từ chối `sorryAx`, axiom do `native_decide`/`bv_decide` sinh, và mọi `axiom` tự khai. Danh sách khai báo đọc từ môi trường, không viết tay | **Implemented (tự động)** |
 | G1.6 | `#audit_encapsulation` chạy trong mỗi `lake build`: không khai báo nào ngoài `Verify.{Conflict,Tests,Smoke}` nhắc tới `LexProof.Internal.*`, nên không thể gọi bộ kiểm mà bỏ qua validator | **Implemented (tự động)** |
 | G1.12 | `cycle_of_validate_finding` **và** `cycle_finding_of_reaches` — validator báo chu trình ưu tiên cho một norm **đúng khi** norm đó thật nằm trên một chu trình. Hai chiều, không còn trust base | **Implemented** (định lý) |
 | G1.13 | Negative test của audit trong CI (`ci/audit-negative.sh`): một file ngoài thư viện dùng `sorry`, `native_decide` và một `axiom`; CI đỏ nếu audit **không** từ chối cả ba | **Tested** (script + Lean, không phải kernel) |
@@ -537,13 +537,12 @@ bằng chứng hiện có, và **giới hạn** của bằng chứng đó.
 | G1.23 | `resolvedPairs_sound`, `resolvedPairs_complete` (D48) — các cặp cùng act, khắc modality mà ưu tiên giải quyết được liệt kê đúng và đủ, **ở mức cặp** (không xét đồng áp dụng tại một điểm, tức không phải D23) | **Implemented** (định lý) |
 | G1.24 | `singleUseActs_sound`, `unusedCatalogActs_sound`, `actFindings_sound` (D49) — các danh sách dùng act so với danh mục do người gọi cung cấp là đúng (không chứng minh đầy đủ) | **Implemented** (định lý, chiều đúng) |
 | G1.25 | `analyzeReport_core` — trường `core` của báo cáo bằng đúng `analyzeP` | **Implemented** (định lý) |
+| G1.26 | `mem_danglingFindings_iff`, `mem_unknownOverrideFindings_iff` — finding tham chiếu treo và override lạ được báo **đúng khi** có lỗi đó; `references_in_catalog_of_validate_nil`, `overrides_known_of_validate_nil` — validate sạch ⇒ mọi tham chiếu nằm trong catalog, mọi đích override là id của một norm trong danh sách. Catalog do người gọi đưa vào, không được kiểm | **Implemented** (định lý, 2026-12-17) |
 
 **G1 KHÔNG bao phủ**
 
 - **Không** bao phủ việc `Conflict` có đúng là khái niệm xung đột pháp lý hay
   không. Đó là G2. Kernel kiểm *suy luận*, không kiểm *định nghĩa*.
-- **Không** bao phủ tính đúng đắn của `danglingFindings` và
-  `unknownOverrideFindings`: chỉ có ca kiểm thử, không có định lý.
   (`duplicateIds` **nay đã có** — `nodup_ids_of_validate_nil`, xem G1.15.)
 - **Không** bao phủ tính **sắp xếp** của `sortStrings`: chỉ chứng minh *bảo toàn
   phần tử* (`mem_sortStrings`). Việc `docIdsOf` không phụ thuộc thứ tự đầu vào
@@ -594,9 +593,8 @@ bằng chứng hiện có, và **giới hạn** của bằng chứng đó.
   kiểm một bản mã hóa có khớp với một văn bản tiếng Việt hay không. Mọi bằng
   chứng cho G2 là *của con người* và *theo mẫu*.
 - `Laws/AlcoholSale.lean` là **bản nháp chưa duyệt**; các định lý `silent`/`consistent` của nó chỉ nói về phần đã mã hóa và đúng cả khi mọi điều kiện bị thay bằng điều kiện khác (mọi norm là cấm).
-- Hiện tại **gần như trống**: G2.1 chưa cưỡng chế, G2.2 chưa quyết, G2.3 chưa
-  có. Thực tế đang dựa vào G2.4 và G2.5, tức chỉ là *khả năng* duyệt được, chứ
-  chưa phải *đã duyệt*.
+- Bằng chứng còn mỏng (2026-12-17): G2.1 kiểm được phiếu và sha256 nhưng không kiểm norm trong tệp Lean đúng là
+  norm phiếu chấp nhận; duyệt do một người, không độc lập; G2.3 chưa có nhãn độc lập.
 - Bị chặn trên bởi chất lượng việc duyệt: người duyệt bỏ qua thì không còn lớp
   nào phía sau.
 - Những sai sót mà G2 đặc biệt khó bắt: hai act đáng ra giống nhau bị gán hai id

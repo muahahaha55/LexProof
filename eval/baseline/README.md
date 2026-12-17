@@ -28,3 +28,12 @@ Ghi **trước khi chạy** (2026-12-08). Câu lệnh sinh bằng `python eval/b
 So với công cụ: công cụ chỉ trả lời được trong phạm vi đã mã hóa; ca ngoài phạm vi được tính riêng, không tính là đúng.
 
 **Không so được:** đơn vị so sánh là trả lời tình huống, không phải bảo đảm «không bỏ sót xung đột» mà bộ kiểm có định lý.
+
+## Chấm (thêm 2026-12-17, trước khi có câu trả lời nào)
+
+`python eval/baseline/score.py eval/baseline/answers/<mô-hình>-law44-<ngày>-run1.json ...run2 ...run3`
+
+In cho mỗi lần chạy: lỗi định dạng (thiếu ca, trùng mã, nhãn lạ); trên các ca trong phạm vi, số ca **giống bản mã hóa**
+(`Law44`, cột «Mã hóa» của `eval/law44-cases/key.md`) và số ca khác mà mô hình chắc chắn (mức 3); số ca ngoài phạm vi
+(tính riêng); số ca căn cứ đúng điều của khóa; và qua các lần chạy, số ca cùng nhãn mọi lần. Bộ `level2` chỉ được kiểm
+định dạng. «Giống bản mã hóa» **không** phải độ chính xác: đáp án chuẩn vẫn là nhãn của người gán nhãn độc lập.

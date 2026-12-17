@@ -45,6 +45,8 @@ ROOT = T.ROOT
 WORK = os.path.join(ROOT, "eval", "web")
 REPO_DOCS = set(T.SEGMENTED)          # documents the repo itself owns: an upload may not take their doc_id
 DOC_TYPES = {"law": "Luật", "decree": "Nghị định", "circular": "Thông tư", "decision": "Quyết định"}
+MAX_BODY = 30 * 1024 * 1024           # largest request body accepted (an upload included); larger: 413
+LOCAL_HOSTS = ("127.0.0.1", "localhost")
 MIN_LETTERS = 500                     # fewer letters than this in the extracted text: a scanned PDF, refused
 
 
@@ -1140,6 +1142,33 @@ def read_page(name, article=None):
     return page("Đọc: " + name, body, active="/read")
 
 
+class RequestRefused(Exception):
+    def __init__(self, code, message):
+        super().__init__(message)
+        self.code, self.message = code, message
+
+
+def _hostname(netloc):
+    return (urllib.parse.urlsplit("//" + netloc).hostname or "") if netloc else ""
+
+
+def check_request(headers, post):
+    """Refuse requests not addressed to this machine (DNS rebinding) and POSTs sent by another site (CSRF).
+    A POST without an Origin header (curl, scripts) is allowed: browsers always send one on a cross-site POST."""
+    if _hostname(headers.get("Host", "")) not in LOCAL_HOSTS:
+        raise RequestRefused(403, "Chỉ nhận yêu cầu gửi tới 127.0.0.1 hoặc localhost.")
+    if post:
+        try:
+            n = int(headers.get("Content-Length") or 0)
+        except ValueError:
+            raise RequestRefused(400, "Content-Length không hợp lệ.")
+        if n < 0 or n > MAX_BODY:
+            raise RequestRefused(413, "Dữ liệu gửi lên quá lớn (tối đa %d MB)." % (MAX_BODY // (1024 * 1024)))
+        origin = headers.get("Origin")
+        if origin is not None and _hostname(urllib.parse.urlsplit(origin).netloc) not in LOCAL_HOSTS:
+            raise RequestRefused(403, "Từ chối: yêu cầu gửi từ trang khác (%s)." % origin)
+
+
 class Handler(BaseHTTPRequestHandler):
     def send_html(self, text, code=200):
         b = text.encode("utf-8")
@@ -1165,17 +1194,28 @@ class Handler(BaseHTTPRequestHandler):
     def log_message(self, fmt, *args):   # keep the console quiet
         pass
 
+    def fail(self, e):
+        """Show a short message; the traceback goes to the server console only."""
+        if isinstance(e, RequestRefused):
+            return self.send_html(page("Lỗi", "<p class=bad>%s</p>" % E(e.message)), e.code)
+        ref = uuid.uuid4().hex[:8]
+        sys.stderr.write("[web error %s] %s %s\n%s\n" % (ref, self.command, self.path, traceback.format_exc()))
+        self.send_html(page("Lỗi", "<p class=bad>Có lỗi bên trong máy chủ (mã %s). Chi tiết in ở cửa sổ chạy "
+                                  "<code>web.py</code>.</p>" % ref), 500)
+
     def do_GET(self):
         try:
+            check_request(self.headers, post=False)
             self.route_get(urllib.parse.urlparse(self.path))
         except Exception as e:   # noqa: BLE001
-            self.send_html(page("Lỗi", "<pre class=bad>%s</pre>" % E(traceback.format_exc())), 500)
+            self.fail(e)
 
     def do_POST(self):
         try:
+            check_request(self.headers, post=True)
             self.route_post(urllib.parse.urlparse(self.path).path)
-        except Exception:   # noqa: BLE001
-            self.send_html(page("Lỗi", "<pre class=bad>%s</pre>" % E(traceback.format_exc())), 500)
+        except Exception as e:   # noqa: BLE001
+            self.fail(e)
 
     def route_get(self, u):
         p, q = u.path, urllib.parse.parse_qs(u.query)

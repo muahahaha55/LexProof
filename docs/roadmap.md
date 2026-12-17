@@ -124,6 +124,9 @@ chọn hội nghị hay tạp chí sau. Thông tin ICAIL 2027 giữ ở [researc
 - **Nghị quyết 66.18/2026/NQ-CP và ca C24**: Level 2. Chỉ ghi giới hạn vào báo cáo. Câu hỏi Q8–Q10 đang chờ người đối chiếu (`docs/review/huong-dan-doi-chieu.md`).
 - **G4** (ngoại lệ «trừ…» có tạo quyền không): Phong cho là có; chờ ý kiến người thứ hai trước khi đổi bản mã hóa.
 - **Tệp của Phong**: C37 mâu thuẫn với Q4; ô «Đúng ý / Sai ý» ghi nhầm ở C26, C28, C30, C35; 15 ca «được phép» so với «không điều chỉnh». Chờ Phong trả lời.
+- **Vận hành của web trên máy** (ghi 2026-12-17, xử lý sau): hiện là bản demo một máy, một người dùng.
+  - Vá nhỏ: **xong 2026-12-17** (`pipeline/web.py`, 4 test trong `test_web.py`): trang lỗi chỉ báo mã lỗi, traceback in ở cửa sổ chạy server; yêu cầu quá 30 MB bị từ chối (413); yêu cầu có `Host` không phải 127.0.0.1/localhost bị từ chối (chặn DNS rebinding); POST có `Origin` của trang khác bị từ chối (403). POST không có `Origin` (curl, script) vẫn được nhận.
+  - Làm sau, khi biết ai dùng: không có database (tệp JSON, git; chưa xử lý hai người sửa cùng lúc); không có hàng đợi hay giới hạn số việc; mỗi câu hỏi gọi Lean khoảng 8 giây; chưa đo tải; việc đang chạy mất khi khởi động lại; chưa đăng nhập. Chưa được mở ra mạng.
 
 <a id="plan"></a>
 

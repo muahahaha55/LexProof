@@ -184,5 +184,54 @@ class WebTests(unittest.TestCase):
         self.assertEqual(json.loads(a)["articles"], pinned["articles"])
 
 
+class RequestGuardTests(unittest.TestCase):
+    """Host and Origin checks, body size limit, and a 500 page without a traceback."""
+
+    def refused(self, headers, post):
+        try:
+            W.check_request(headers, post)
+        except W.RequestRefused as e:
+            return e.code
+        return None
+
+    def test_local_requests_pass(self):
+        self.assertIsNone(self.refused({"Host": "127.0.0.1:8765"}, False))
+        self.assertIsNone(self.refused({"Host": "localhost:8765", "Origin": "http://localhost:8765"}, True))
+        self.assertIsNone(self.refused({"Host": "127.0.0.1:8765"}, True))   # no Origin: curl, scripts
+
+    def test_foreign_host_and_origin_refused(self):
+        self.assertEqual(self.refused({"Host": "evil.example:8765"}, False), 403)
+        self.assertEqual(self.refused({"Host": "127.0.0.1:8765", "Origin": "https://evil.example"}, True), 403)
+        self.assertEqual(self.refused({"Host": "127.0.0.1:8765", "Origin": "null"}, True), 403)
+
+    def handler(self, method, headers, body=b""):
+        h = W.Handler.__new__(W.Handler)
+        h.command, h.path, h.headers = method, "/ask", headers
+        h.rfile, h.wfile = io.BytesIO(body), io.BytesIO()
+        h.request_version = "HTTP/1.1"
+        h.requestline = "%s /ask HTTP/1.1" % method
+        h.client_address = ("127.0.0.1", 0)
+        return h
+
+    def test_body_too_large_is_413(self):
+        h = self.handler("POST", {"Host": "127.0.0.1:8765", "Content-Length": str(W.MAX_BODY + 1)})
+        h.do_POST()
+        self.assertIn(b" 413 ", h.wfile.getvalue().split(b"\r\n", 1)[0] + b" ")
+
+    def test_500_page_hides_traceback(self):
+        h = self.handler("GET", {"Host": "127.0.0.1:8765"})
+        h.route_get = lambda u: 1 / 0
+        err = io.StringIO()
+        old, sys.stderr = sys.stderr, err
+        try:
+            h.do_GET()
+        finally:
+            sys.stderr = old
+        out = h.wfile.getvalue()
+        self.assertIn(b" 500 ", out.split(b"\r\n", 1)[0] + b" ")
+        self.assertNotIn(b"Traceback", out)
+        self.assertIn("ZeroDivisionError", err.getvalue())
+
+
 if __name__ == "__main__":
     unittest.main()

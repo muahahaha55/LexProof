@@ -1,0 +1,241 @@
+{
+ "doc_id": "91/2025/QH15",
+ "doc_type": "law",
+ "effective": "2026-01-01",
+ "article": 14,
+ "not_encoded": [],
+ "assumptions": [
+  "Điều 14 khoản 1 liệt kê các trường hợp được phép xóa, hủy. Vì đây là danh sách điều kiện để thực hiện hành vi (xóa, hủy), nên được mã hóa dưới dạng 'requirement' với act 'xoa_huy_du_lieu_ca_nhan'.",
+  "Điều 14 khoản 2 cấm thực hiện yêu cầu của chủ thể trong các trường hợp cụ thể. Được mã hóa là 'prohibition' của việc thực hiện yêu cầu, với ngoại lệ là các trường hợp không cần đồng ý (Điều 19) và lý do chính đáng.",
+  "Điều 14 khoản 3 quy định nghĩa vụ xóa, hủy khi có điều kiện ở khoản 1 hoặc yêu cầu từ chủ thể. Được mã hóa là 'obligation' của act 'xoa_huy_du_lieu_ca_nhan'.",
+  "Điều 14 khoản 4 cấm cố ý khôi phục dữ liệu đã bị xóa, hủy. Được mã hóa là 'prohibition' của act 'khoi_phuc_du_lieu_da_xoa_huy'.",
+  "Điều 14 khoản 5 quy định nghĩa vụ thông báo khi không thể xóa, hủy vì lý do chính đáng. Được mã hóa là 'obligation' của act 'thong_bao_cho_chu_the', điều kiện áp dụng là có 'ly_do_chinh_dang'.",
+  "Điều 14 khoản 6 quy định về khử nhận dạng. Điểm a và c là các nghĩa vụ/quy định chung cho quá trình này, điểm b là lệnh cấm tái nhận dạng.",
+  "Các tham số như 'ly_do_chinh_dang' được dùng để biểu diễn các khái niệm mở trong luật mà không thể tự quyết giá trị."
+ ],
+ "glossary": "data/glossary/91-2025-QH15.json",
+ "atoms": {
+  "situation": [],
+  "parameters": []
+ },
+ "glossary_proposals": {
+  "acts": [],
+  "atoms": []
+ },
+ "norms": [
+  {
+   "act": "xoa_huy_du_lieu_ca_nhan",
+   "source": "Điều 14 khoản 1 điểm a",
+   "quote": "Chủ thể dữ liệu cá nhân có yêu cầu và chấp nhận các rủi ro, thiệt hại có thể xảy ra đối với mình. Yêu cầu của chủ thể dữ liệu cá nhân trong trường hợp này phải tuân thủ đầy đủ các nguyên tắc quy định tại khoản 3 Điều 4 của Luật này;",
+   "references": [
+    "Điều 14 khoản 1",
+    "Điều 4 khoản 3"
+   ],
+   "id": "14.1.a",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "and": [
+      {
+       "sit": "chu_the_yeu_cau"
+      },
+      {
+       "sit": "chu_the_chap_nhan_rui_ro"
+      }
+     ]
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "xoa_huy_du_lieu_ca_nhan",
+   "source": "Điều 14 khoản 1 điểm a",
+   "quote": "Chủ thể dữ liệu cá nhân có yêu cầu và chấp nhận các rủi ro, thiệt hại có thể xảy ra đối với mình. Yêu cầu của chủ thể dữ liệu cá nhân trong trường hợp này phải tuân thủ đầy đủ các nguyên tắc quy định tại khoản 3 Điều 4 của Luật này;",
+   "references": [
+    "Điều 14 khoản 1"
+   ],
+   "id": "14.1.b",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "sit": "da_hoan_thanh_muc_dich_xu_ly"
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "xoa_huy_du_lieu_ca_nhan",
+   "source": "Điều 14 khoản 1 điểm a",
+   "quote": "Chủ thể dữ liệu cá nhân có yêu cầu và chấp nhận các rủi ro, thiệt hại có thể xảy ra đối với mình. Yêu cầu của chủ thể dữ liệu cá nhân trong trường hợp này phải tuân thủ đầy đủ các nguyên tắc quy định tại khoản 3 Điều 4 của Luật này;",
+   "references": [
+    "Điều 14 khoản 1"
+   ],
+   "id": "14.1.c",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "sit": "het_thoi_han_luu_tru"
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "xoa_huy_du_lieu_ca_nhan",
+   "source": "Điều 14 khoản 1 điểm a",
+   "quote": "Chủ thể dữ liệu cá nhân có yêu cầu và chấp nhận các rủi ro, thiệt hại có thể xảy ra đối với mình. Yêu cầu của chủ thể dữ liệu cá nhân trong trường hợp này phải tuân thủ đầy đủ các nguyên tắc quy định tại khoản 3 Điều 4 của Luật này;",
+   "references": [
+    "Điều 14 khoản 1"
+   ],
+   "id": "14.1.d",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "sit": "co_quyet_dinh_co_quan_nha_nuoc"
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "xoa_huy_du_lieu_ca_nhan",
+   "source": "Điều 14 khoản 1 điểm a",
+   "quote": "Chủ thể dữ liệu cá nhân có yêu cầu và chấp nhận các rủi ro, thiệt hại có thể xảy ra đối với mình. Yêu cầu của chủ thể dữ liệu cá nhân trong trường hợp này phải tuân thủ đầy đủ các nguyên tắc quy định tại khoản 3 Điều 4 của Luật này;",
+   "references": [
+    "Điều 14 khoản 1"
+   ],
+   "id": "14.1.e",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "sit": "co_thoa_thuan_voi_chu_the"
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "act": "xoa_huy_du_lieu_ca_nhan",
+   "source": "Điều 14 khoản 1 điểm a",
+   "quote": "Chủ thể dữ liệu cá nhân có yêu cầu và chấp nhận các rủi ro, thiệt hại có thể xảy ra đối với mình. Yêu cầu của chủ thể dữ liệu cá nhân trong trường hợp này phải tuân thủ đầy đủ các nguyên tắc quy định tại khoản 3 Điều 4 của Luật này;",
+   "references": [
+    "Điều 14 khoản 1"
+   ],
+   "id": "14.1.f",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "sit": "theo_quy_dinh_cua_phap_luat"
+    }
+   },
+   "exceptions": []
+  },
+  {
+   "id": "14.2",
+   "modality": "prohibition",
+   "act": "thuc_hien_yeu_cau_cua_chu_the",
+   "condition": "true",
+   "exceptions": [
+    {
+     "sit": "truong_hop_khong_can_dong_y",
+     "value": "không thuộc khoản 1 Điều 19"
+    },
+    {
+     "param": "co_the_gay_ton_hai_an_ninh_hoac_nguoi_khac"
+    }
+   ],
+   "source": "Điều 14 khoản 2",
+   "quote": "Không thực hiện yêu cầu của chủ thể dữ liệu cá nhân về việc xóa, hủy dữ liệu cá nhân trong các trường hợp quy định tại Điều 19 của Luật này hoặc việc xóa, hủy dữ liệu cá nhân vi phạm quy định tại khoản 3 Điều 4 của Luật này.",
+   "references": [
+    "Điều 14 khoản 2",
+    "Điều 19"
+   ]
+  },
+  {
+   "id": "14.3",
+   "modality": "obligation",
+   "act": "xoa_huy_du_lieu_ca_nhan",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 14 khoản 3",
+   "quote": "Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân xóa, hủy dữ liệu cá nhân trong các trường hợp quy định tại khoản 1 Điều này hoặc yêu cầu bên xử lý dữ liệu cá nhân, bên thứ ba xóa, hủy dữ liệu cá nhân của chủ thể dữ liệu cá nhân. Việc xóa, hủy dữ liệu cá nhân phải được thực hiện bằng các biện pháp an toàn; ngăn chặn hoạt động xâm nhập và khôi phục trái phép dữ liệu cá nhân đã bị xóa, hủy.",
+   "references": [
+    "Điều 14 khoản 3"
+   ]
+  },
+  {
+   "id": "14.4",
+   "modality": "prohibition",
+   "act": "khoi_phuc_du_lieu_da_xoa_huy",
+   "condition": "true",
+   "exceptions": [],
+   "source": "Điều 14 khoản 4",
+   "quote": "Cơ quan, tổ chức, cá nhân không được cố ý khôi phục trái phép dữ liệu cá nhân đã bị xóa, hủy.",
+   "references": [
+    "Điều 14 khoản 4"
+   ]
+  },
+  {
+   "id": "14.5",
+   "modality": "obligation",
+   "act": "thong_bao_cho_chu_the",
+   "condition": {
+    "param": "ly_do_chinh_dang"
+   },
+   "exceptions": [],
+   "source": "Điều 14 khoản 5",
+   "quote": "Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân, bên xử lý dữ liệu cá nhân có trách nhiệm tuân thủ quy định của Luật này. Trường hợp không thể xóa, hủy dữ liệu cá nhân vì lý do chính đáng sau khi nhận được yêu cầu của chủ thể dữ liệu cá nhân, bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân phải thông báo để chủ thể dữ liệu cá nhân biết.",
+   "references": [
+    "Điều 14 khoản 5"
+   ]
+  },
+  {
+   "id": "14.6.a",
+   "modality": "obligation",
+   "act": "xoa_huy_du_lieu_ca_nhan",
+   "condition": {
+    "sit": "truong_hop_khong_can_dong_y",
+    "value": "không thuộc khoản 1 Điều 19"
+   },
+   "exceptions": [],
+   "source": "Điều 14 khoản 6 điểm a",
+   "quote": "Cơ quan, tổ chức, cá nhân khử nhận dạng dữ liệu cá nhân có trách nhiệm kiểm soát và giám sát chặt chẽ quá trình khử nhận dạng dữ liệu cá nhân; ngăn chặn việc truy cập trái phép, sao chép, chiếm đoạt, làm lộ, làm mất dữ liệu cá nhân trong quá trình khử nhận dạng;",
+   "references": [
+    "Điều 14 khoản 6"
+   ]
+  },
+  {
+   "id": "14.6.b",
+   "modality": "prohibition",
+   "act": "tai_nhan_dang_du_lieu_ca_nhan",
+   "condition": {
+    "sit": "truong_hop_khong_can_dong_y",
+    "value": "không thuộc khoản 1 Điều 19"
+   },
+   "exceptions": [
+    {
+     "sit": "phap_luat_co_quy_dinh_khac"
+    }
+   ],
+   "source": "Điều 14 khoản 6 điểm b",
+   "quote": "Không được tái nhận dạng dữ liệu cá nhân sau khi đã được khử nhận dạng, trừ trường hợp pháp luật có quy định khác;",
+   "references": [
+    "Điều 14 khoản 6"
+   ]
+  },
+  {
+   "act": "xoa_huy_du_lieu_ca_nhan",
+   "source": "Điều 14 khoản 6 điểm c",
+   "quote": "Việc khử nhận dạng dữ liệu cá nhân tuân thủ quy định của Luật này và quy định khác của pháp luật có liên quan.",
+   "references": [
+    "Điều 14 khoản 6"
+   ],
+   "id": "14.6.c",
+   "modality": "prohibition",
+   "condition": {
+    "not": {
+     "sit": "truong_hop_khong_can_dong_y",
+     "value": "không thuộc khoản 1 Điều 19"
+    }
+   },
+   "exceptions": []
+  }
+ ]
+}
