@@ -1,0 +1,492 @@
+[
+  {
+    "ma": "Q01",
+    "nhan": "được phép",
+    "can_cu": "Khoản 5 Điều 32, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Khi nghi ngờ về độ tuổi người mua, người bán có quyền yêu cầu xuất trình giấy tờ chứng minh."
+  },
+  {
+    "ma": "Q02",
+    "nhan": "không điều chỉnh",
+    "can_cu": "Khoản 1 Điều 36 và khoản 7 Điều 32, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Luật có hiệu lực từ ngày 01/01/2020. Quy định cấm mở mới điểm bán trong bán kính 100 m không áp dụng hồi tố cho việc mở quán năm 2015; tính hợp pháp theo pháp luật tại năm 2015 không được xác định từ văn bản này."
+  },
+  {
+    "ma": "Q03",
+    "nhan": "cấm",
+    "can_cu": "Khoản 1 Điều 5, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm xúi giục, kích động, lôi kéo hoặc ép buộc người khác uống rượu, bia."
+  },
+  {
+    "ma": "Q04",
+    "nhan": "cấm",
+    "can_cu": "Khoản 12 Điều 5, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm vận chuyển rượu, bia giả."
+  },
+  {
+    "ma": "Q05",
+    "nhan": "cấm",
+    "can_cu": "Điều 14, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Tổ chức, cá nhân kinh doanh rượu, bia không được tài trợ bằng sản phẩm rượu, bia."
+  },
+  {
+    "ma": "Q06",
+    "nhan": "tùy cách hiểu",
+    "can_cu": "Khoản 5 Điều 5, Luật số 44/2019/QH14",
+    "chac_chan": 2,
+    "ghi_chu": "Sinh viên bị cấm uống rượu, bia ngay trước giờ học. Luật không xác định khoảng thời gian cụ thể được coi là ngay trước; việc uống lúc 6 giờ 30 khi 7 giờ bắt đầu học cần giải thích cụm từ này."
+  },
+  {
+    "ma": "Q07",
+    "nhan": "bắt buộc",
+    "can_cu": "Khoản 5 Điều 32, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Cơ sở bán rượu, bia phải niêm yết thông báo không bán cho người chưa đủ 18 tuổi. Cửa hàng không niêm yết là không thực hiện nghĩa vụ."
+  },
+  {
+    "ma": "Q08",
+    "nhan": "cấm",
+    "can_cu": "Khoản 7 Điều 32, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Không được mở mới điểm bán rượu, bia để tiêu dùng tại chỗ trong bán kính 100 m từ khuôn viên trường mầm non. Khoảng cách 80 m thuộc phạm vi cấm."
+  },
+  {
+    "ma": "Q09",
+    "nhan": "tùy cách hiểu",
+    "can_cu": "Khoản 10 Điều 5 và Điều 18, Luật số 44/2019/QH14",
+    "chac_chan": 2,
+    "ghi_chu": "Khoản 10 Điều 5 đề cập nguyên liệu không bảo đảm chất lượng và không rõ nguồn gốc, xuất xứ. Tình huống chỉ xác định nguyên liệu không bảo đảm chất lượng nhưng có nguồn gốc rõ ràng. Cách hiểu điều kiện này là đồng thời hay độc lập ảnh hưởng đến kết luận."
+  },
+  {
+    "ma": "Q10",
+    "nhan": "cấm",
+    "can_cu": "Khoản 6 Điều 10, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Phòng họp thuộc nơi làm việc của cơ quan nhà nước. Trong thời gian làm việc, đây là địa điểm không uống rượu, bia, không phụ thuộc người uống có phải cán bộ hay không."
+  },
+  {
+    "ma": "Q11",
+    "nhan": "cấm",
+    "can_cu": "Khoản 6 Điều 5 và khoản 1 Điều 21, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Cấm điều khiển phương tiện khi trong máu hoặc hơi thở có nồng độ cồn; người điều khiển phương tiện không được uống rượu, bia trước và trong khi tham gia giao thông."
+  },
+  {
+    "ma": "Q12",
+    "nhan": "cấm",
+    "can_cu": "Khoản 1 Điều 10, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Cơ sở y tế là địa điểm không được uống rượu, bia."
+  },
+  {
+    "ma": "Q13",
+    "nhan": "cấm",
+    "can_cu": "Khoản 12 Điều 5 và Điều 18, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Rượu kinh doanh, lưu hành phải bảo đảm tiêu chuẩn, quy chuẩn kỹ thuật, chất lượng và an toàn thực phẩm. Kinh doanh rượu không bảo đảm chất lượng bị nghiêm cấm."
+  },
+  {
+    "ma": "Q14",
+    "nhan": "cấm",
+    "can_cu": "Khoản 8 Điều 5, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm cung cấp thông tin không chính xác, sai sự thật về ảnh hưởng của rượu, bia đối với sức khỏe."
+  },
+  {
+    "ma": "Q15",
+    "nhan": "bắt buộc",
+    "can_cu": "Điểm a khoản 3 Điều 33 và khoản 1 Điều 10, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Người quản lý địa điểm thuộc Điều 10 có trách nhiệm nhắc nhở, yêu cầu chấm dứt hành vi uống rượu, bia vi phạm."
+  },
+  {
+    "ma": "Q16",
+    "nhan": "cấm",
+    "can_cu": "Khoản 12 Điều 5, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm tàng trữ rượu, bia nhập lậu."
+  },
+  {
+    "ma": "Q17",
+    "nhan": "cấm",
+    "can_cu": "Khoản 5 Điều 5, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Công chức bị cấm uống rượu, bia trong giờ làm việc và thời gian nghỉ giữa giờ làm việc. Tình huống xác định đây là thời gian nghỉ trưa giữa hai buổi làm việc."
+  },
+  {
+    "ma": "Q18",
+    "nhan": "cấm",
+    "can_cu": "Khoản 4 Điều 12, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Quảng cáo rượu, bia có độ cồn dưới 5,5 độ phải có cảnh báo để phòng, chống tác hại của rượu, bia."
+  },
+  {
+    "ma": "Q19",
+    "nhan": "được phép",
+    "can_cu": "Khoản 2 Điều 13 và khoản 4 Điều 12, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Quảng cáo bia từ 5,5 độ trở lên bị hạn chế trên phương tiện quảng cáo ngoài trời, trừ biển hiệu của cơ sở kinh doanh rượu, bia. Biển hiệu có cảnh báo đáp ứng yêu cầu được nêu."
+  },
+  {
+    "ma": "Q20",
+    "nhan": "được phép",
+    "can_cu": "Khoản 7 Điều 32, khoản 2 Điều 19 và khoản 1 Điều 36, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Điều 32 chỉ cấm mở mới điểm bán để tiêu dùng tại chỗ trong bán kính 100 m kể từ ngày Luật có hiệu lực. Quán đã mở năm 2015; ngoài ra, quán nằm ngoài khuôn viên trường. Luật không quy định cấm bán bia chỉ vì cửa hàng cũ nằm cách cổng trường 20 m."
+  },
+  {
+    "ma": "Q21",
+    "nhan": "cấm",
+    "can_cu": "Điểm d khoản 1 Điều 15, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Có nhân viên kỹ thuật có trình độ, chuyên môn phù hợp là một điều kiện cấp phép sản xuất rượu công nghiệp từ 5,5 độ trở lên. S không đáp ứng điều kiện này nên không đủ điều kiện được cấp phép."
+  },
+  {
+    "ma": "Q22",
+    "nhan": "cấm",
+    "can_cu": "Khoản 2 Điều 13 và điểm a khoản 2 Điều 12, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Quảng cáo rượu từ 5,5 đến dưới 15 độ phải tuân thủ Điều 12. Nội dung khuyến khích uống thêm rượu thuộc nội dung bị cấm, dù đã có cảnh báo tác hại."
+  },
+  {
+    "ma": "Q23",
+    "nhan": "bắt buộc",
+    "can_cu": "Khoản 2 Điều 32, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Cơ sở kinh doanh phải cung cấp đầy đủ, chính xác thông tin về hoạt động kinh doanh theo yêu cầu của cơ quan có thẩm quyền."
+  },
+  {
+    "ma": "Q24",
+    "nhan": "cấm",
+    "can_cu": "Khoản 3 Điều 5, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm bán, cung cấp hoặc khuyến mại rượu, bia cho người chưa đủ 18 tuổi, không phụ thuộc độ cồn."
+  },
+  {
+    "ma": "Q25",
+    "nhan": "bắt buộc",
+    "can_cu": "Khoản 1 Điều 17, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Hộ gia đình sản xuất rượu thủ công không nhằm mục đích kinh doanh phải kê khai với UBND cấp xã. Việc kê khai là nghĩa vụ bắt buộc; không kê khai là vi phạm nghĩa vụ này, nhưng bản thân hoạt động sản xuất không bị cấm tuyệt đối."
+  },
+  {
+    "ma": "Q26",
+    "nhan": "cấm",
+    "can_cu": "Khoản 4 Điều 16, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Bán rượu, bia theo hình thức thương mại điện tử phải áp dụng hình thức thanh toán không dùng tiền mặt. Chỉ nhận tiền mặt khi giao hàng không đáp ứng điều kiện này."
+  },
+  {
+    "ma": "Q27",
+    "nhan": "được phép",
+    "can_cu": "Khoản 6 Điều 10, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Nơi làm việc của đơn vị sự nghiệp công lập là địa điểm không uống rượu, bia trong giờ làm việc, trừ địa điểm được phép kinh doanh rượu, bia. Nhà hàng được cấp phép thuộc trường hợp ngoại lệ."
+  },
+  {
+    "ma": "Q28",
+    "nhan": "được phép",
+    "can_cu": "Khoản 5 Điều 5 và khoản 1 Điều 10, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Luật không cấm viên chức trưởng thành uống rượu, bia tại nhà vào ngày nghỉ. Quy định cấm đối với viên chức tập trung vào thời gian ngay trước, trong và nghỉ giữa giờ làm việc."
+  },
+  {
+    "ma": "Q29",
+    "nhan": "cấm",
+    "can_cu": "Khoản 4 Điều 5 và khoản 3 Điều 32, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm sử dụng lao động chưa đủ 18 tuổi trực tiếp tham gia sản xuất, mua bán rượu, bia. Phục vụ và tính tiền cho khách thuộc hoạt động kinh doanh trực tiếp."
+  },
+  {
+    "ma": "Q30",
+    "nhan": "được phép",
+    "can_cu": "Khoản 11 Điều 5 và khoản 4, khoản 5 Điều 15, Luật số 44/2019/QH14",
+    "chac_chan": 2,
+    "ghi_chu": "Khoản 11 Điều 5 nghiêm cấm kinh doanh rượu không có giấy phép hoặc không đăng ký; không quy định tương tự đối với cửa hàng chỉ kinh doanh bia. Văn bản này không đặt điều kiện phải có giấy phép kinh doanh rượu để bán riêng bia 5 độ."
+  },
+  {
+    "ma": "Q31",
+    "nhan": "cấm",
+    "can_cu": "Điểm c khoản 3 Điều 12, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Không được quảng cáo trên báo hình trong khoảng thời gian từ 18 giờ đến 21 giờ hằng ngày, trừ các trường hợp ngoại lệ được quy định. Quảng cáo lúc 19 giờ 30 giữa phim trong nước không thuộc ngoại lệ."
+  },
+  {
+    "ma": "Q32",
+    "nhan": "được phép",
+    "can_cu": "Khoản 4 Điều 15 và Điều 18, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Cơ sở đã đăng ký kinh doanh, có giấy phép và bán rượu đạt chất lượng, đáp ứng các điều kiện được nêu trong tình huống."
+  },
+  {
+    "ma": "Q33",
+    "nhan": "được phép",
+    "can_cu": "Khoản 3 Điều 19, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Luật cấm bán rượu, bia tại cơ sở, khu vực vui chơi, giải trí dành cho người chưa đủ 18 tuổi. Khu vui chơi dành cho mọi lứa tuổi, không dành riêng cho trẻ em, không thuộc trường hợp này."
+  },
+  {
+    "ma": "Q34",
+    "nhan": "cấm",
+    "can_cu": "Khoản 4 Điều 5 và khoản 3 Điều 32, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Người chưa đủ 18 tuổi không được trực tiếp tham gia sản xuất rượu, bia. Làm công nhân trên dây chuyền chiết rót bia là tham gia trực tiếp vào sản xuất."
+  },
+  {
+    "ma": "Q35",
+    "nhan": "được phép",
+    "can_cu": "Điểm c khoản 3 và khoản 4 Điều 12, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Điều 12 có ngoại lệ đối với quảng cáo có sẵn trong chương trình thể thao mua bản quyền tiếp sóng trực tiếp từ nước ngoài. Tình huống đáp ứng ngoại lệ và có cảnh báo tác hại."
+  },
+  {
+    "ma": "Q36",
+    "nhan": "cấm",
+    "can_cu": "Khoản 11 Điều 5 và khoản 4 Điều 15, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Kinh doanh rượu không có giấy phép hoặc không đăng ký là hành vi bị nghiêm cấm. Có đăng ký kinh doanh nhưng không có giấy phép kinh doanh rượu vẫn không đáp ứng yêu cầu."
+  },
+  {
+    "ma": "Q37",
+    "nhan": "không điều chỉnh",
+    "can_cu": "Khoản 5 Điều 32, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Luật trao quyền yêu cầu xuất trình giấy tờ khi người bán nghi ngờ về độ tuổi người mua. Luật không quy định cụ thể việc yêu cầu giấy tờ khi hoàn toàn không có nghi ngờ, cũng không quy định một lệnh cấm độc lập đối với trường hợp này."
+  },
+  {
+    "ma": "Q38",
+    "nhan": "bắt buộc",
+    "can_cu": "Khoản 6 Điều 32, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Cơ sở bán rượu, bia tiêu dùng tại chỗ phải nhắc nhở, thông tin phù hợp về việc không điều khiển phương tiện giao thông sau khi uống."
+  },
+  {
+    "ma": "Q39",
+    "nhan": "cấm",
+    "can_cu": "Khoản 9 Điều 5, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm khuyến mại trong kinh doanh rượu, bia từ 15 độ trở lên và sử dụng sản phẩm từ 15 độ trở lên để khuyến mại dưới mọi hình thức."
+  },
+  {
+    "ma": "Q40",
+    "nhan": "cấm",
+    "can_cu": "Điều 13, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Quảng cáo bia từ 5,5 độ trở lên không được thực hiện trên phương tiện quảng cáo ngoài trời, trừ biển hiệu của cơ sở kinh doanh rượu, bia. Biển quảng cáo lớn bên quốc lộ không thuộc ngoại lệ."
+  },
+  {
+    "ma": "Q41",
+    "nhan": "được phép",
+    "can_cu": "Khoản 1 Điều 17, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Sản xuất rượu thủ công không nhằm mục đích kinh doanh được thực hiện khi hộ gia đình kê khai với UBND cấp xã và đáp ứng các nội dung cam kết theo luật. Gia đình đã thực hiện việc kê khai."
+  },
+  {
+    "ma": "Q42",
+    "nhan": "cấm",
+    "can_cu": "Khoản 3 Điều 5, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm bán rượu, bia cho người chưa đủ 18 tuổi. Người 17 tuổi 11 tháng vẫn chưa đủ 18 tuổi."
+  },
+  {
+    "ma": "Q43",
+    "nhan": "được phép",
+    "can_cu": "Khoản 4 Điều 15, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Điều kiện cấp phép mua bán rượu từ 5,5 độ trở lên gồm đăng ký kinh doanh và đáp ứng điều kiện theo từng loại hình. U đã đáp ứng các điều kiện được nêu."
+  },
+  {
+    "ma": "Q44",
+    "nhan": "cấm",
+    "can_cu": "Khoản 11 Điều 5, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm bán rượu, bia bằng máy bán hàng tự động, không phụ thuộc địa điểm đặt máy."
+  },
+  {
+    "ma": "Q45",
+    "nhan": "cấm",
+    "can_cu": "Khoản 3 Điều 19, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Không được bán rượu, bia tại cơ sở, khu vực chăm sóc, nuôi dưỡng, vui chơi, giải trí dành cho người chưa đủ 18 tuổi. Việc người mua là phụ huynh không làm thay đổi tính chất địa điểm."
+  },
+  {
+    "ma": "Q46",
+    "nhan": "cấm",
+    "can_cu": "Khoản 4 và khoản 5 Điều 12, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Quảng cáo trên mạng Internet, trang thông tin điện tử hoặc phương tiện điện tử phải có cảnh báo và hệ thống công nghệ chặn lọc, phần mềm kiểm soát tuổi người truy cập."
+  },
+  {
+    "ma": "Q47",
+    "nhan": "được phép",
+    "can_cu": "Điểm c khoản 3 và khoản 4 Điều 12, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Khung giờ bị hạn chế là từ 18 giờ đến 21 giờ. Quảng cáo lúc 22 giờ không vi phạm giới hạn thời gian này; chương trình thời sự không được nêu là chương trình dành cho trẻ em và quảng cáo có cảnh báo."
+  },
+  {
+    "ma": "Q48",
+    "nhan": "cấm",
+    "can_cu": "Khoản 2 Điều 5, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Người chưa đủ 18 tuổi uống rượu, bia là hành vi bị nghiêm cấm, kể cả uống tại nhà."
+  },
+  {
+    "ma": "Q49",
+    "nhan": "bắt buộc",
+    "can_cu": "Khoản 4 Điều 32, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Cơ sở kinh doanh phải thu hồi và xử lý rượu, bia không bảo đảm chất lượng, an toàn thực phẩm do chính cơ sở sản xuất hoặc mua bán."
+  },
+  {
+    "ma": "Q50",
+    "nhan": "bắt buộc",
+    "can_cu": "Khoản 2 Điều 20, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Tổ chức, cá nhân có trách nhiệm phối hợp, tham gia với cơ quan có thẩm quyền trong phòng, chống rượu, bia giả, không bảo đảm chất lượng, an toàn thực phẩm và hàng nhập lậu, không rõ nguồn gốc."
+  },
+  {
+    "ma": "Q51",
+    "nhan": "cấm",
+    "can_cu": "Khoản 3 Điều 5, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm cung cấp rượu, bia cho người chưa đủ 18 tuổi. Việc tặng không thu tiền vẫn là cung cấp."
+  },
+  {
+    "ma": "Q52",
+    "nhan": "không biết",
+    "can_cu": "Khoản 5 Điều 15, Luật số 44/2019/QH14",
+    "chac_chan": 2,
+    "ghi_chu": "Luật giao Chính phủ quy định chi tiết việc quản lý kinh doanh rượu có độ cồn dưới 5,5 độ. Văn bản được cung cấp không có quy định chi tiết đó nên không đủ căn cứ xác định cơ quan có được cấp giấy phép trong trường hợp này hay không."
+  },
+  {
+    "ma": "Q53",
+    "nhan": "bắt buộc",
+    "can_cu": "Khoản 1 Điều 34, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Gia đình có trách nhiệm giáo dục, giám sát, nhắc nhở thành viên chưa đủ 18 tuổi không uống rượu, bia."
+  },
+  {
+    "ma": "Q54",
+    "nhan": "cấm",
+    "can_cu": "Khoản 1 Điều 19, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Cơ sở y tế là địa điểm không được bán rượu, bia. Quy định áp dụng cả đối với việc bán cho người lớn."
+  },
+  {
+    "ma": "Q55",
+    "nhan": "cấm",
+    "can_cu": "Điểm b khoản 2 Điều 12, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Quảng cáo rượu, bia dưới 5,5 độ không được sử dụng người chưa đủ 18 tuổi hoặc hình ảnh của người chưa đủ 18 tuổi."
+  },
+  {
+    "ma": "Q56",
+    "nhan": "được phép",
+    "can_cu": "Điều 5 và Điều 10, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Người trưởng thành uống bia tại nhà vào ngày nghỉ không thuộc các hành vi bị nghiêm cấm hoặc địa điểm không uống rượu, bia được liệt kê trong luật."
+  },
+  {
+    "ma": "Q57",
+    "nhan": "cấm",
+    "can_cu": "Khoản 1 Điều 13, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Quảng cáo rượu từ 5,5 đến dưới 15 độ không được thực hiện trong các chương trình, hoạt động văn hóa, sân khấu, điện ảnh, thể thao. Đêm nhạc thuộc hoạt động văn hóa, biểu diễn."
+  },
+  {
+    "ma": "Q58",
+    "nhan": "cấm",
+    "can_cu": "Điểm b khoản 3 và khoản 4 Điều 12, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm quảng cáo rượu, bia dưới 5,5 độ trên phương tiện giao thông. Có cảnh báo không làm mất hiệu lực của lệnh cấm này."
+  },
+  {
+    "ma": "Q59",
+    "nhan": "cấm",
+    "can_cu": "Khoản 9 Điều 5, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm sử dụng rượu, bia từ 15 độ trở lên để khuyến mại dưới mọi hình thức. Việc tặng chai rượu 39 độ khi mua điện thoại là hình thức khuyến mại."
+  },
+  {
+    "ma": "Q60",
+    "nhan": "không biết",
+    "can_cu": "Khoản 7 Điều 10, Luật số 44/2019/QH14",
+    "chac_chan": 2,
+    "ghi_chu": "Luật quy định không uống rượu, bia tại các địa điểm công cộng theo quy định của Chính phủ nhưng không liệt kê cụ thể công viên trong văn bản được cung cấp. Không đủ căn cứ xác định công viên này thuộc danh mục địa điểm bị cấm."
+  },
+  {
+    "ma": "Q61",
+    "nhan": "cấm",
+    "can_cu": "Điểm a khoản 2 Điều 12 và khoản 4 Điều 12, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Quảng cáo không được thể hiện thông tin làm cho rượu, bia có tác dụng tạo sự thành đạt. Khẩu hiệu gắn bia với việc đạt đến đỉnh cao thành công thuộc nội dung bị cấm."
+  },
+  {
+    "ma": "Q62",
+    "nhan": "cấm",
+    "can_cu": "Khoản 6 Điều 5, khoản 1 Điều 21 và khoản 1 Điều 35, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Luật nghiêm cấm điều khiển phương tiện giao thông khi trong máu hoặc hơi thở có nồng độ cồn, không quy định ngưỡng tối thiểu được phép."
+  },
+  {
+    "ma": "Q63",
+    "nhan": "được phép",
+    "can_cu": "Khoản 2 Điều 10 và khoản 2 Điều 19, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Điều 10 chỉ cấm uống tại cơ sở giáo dục trong thời gian giảng dạy, học tập, làm việc. Tình huống xác định trường đã đóng cửa, không có hoạt động giảng dạy, học tập hoặc làm việc. Điều 19 cấm bán tại cơ sở giáo dục, nhưng tình huống chỉ đề cập việc uống bia."
+  },
+  {
+    "ma": "Q64",
+    "nhan": "được phép",
+    "can_cu": "Các khoản 1, 2, 3, 4 Điều 16 và khoản 4 Điều 15, Điều 18, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Cửa hàng đáp ứng điều kiện kinh doanh, thương mại điện tử, ngăn người chưa đủ 18 tuổi tiếp cận và mua rượu, bia, đồng thời thanh toán không dùng tiền mặt."
+  },
+  {
+    "ma": "Q65",
+    "nhan": "được phép",
+    "can_cu": "Điều 11 và khoản 9 Điều 5, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Khuyến mại rượu, bia dưới 15 độ được thực hiện theo quy định của Luật và pháp luật về khuyến mại. Bia 5 độ không thuộc nhóm sản phẩm bị cấm khuyến mại từ 15 độ trở lên."
+  },
+  {
+    "ma": "Q66",
+    "nhan": "cấm",
+    "can_cu": "Khoản 10 Điều 5, khoản 3 Điều 20 và khoản 3 Điều 2, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Cồn thực phẩm được xác định là ethanol đã loại bỏ tạp chất và đạt quy chuẩn dùng trong thực phẩm. Methanol là cồn công nghiệp không được phép dùng làm nguyên liệu pha chế rượu thực phẩm."
+  },
+  {
+    "ma": "Q67",
+    "nhan": "bắt buộc",
+    "can_cu": "Điểm a khoản 3 Điều 33 và khoản 5 Điều 10, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Sau khi đã nhắc nhở, yêu cầu chấm dứt mà người vi phạm vẫn tiếp tục uống tại cơ sở bảo trợ xã hội, người quản lý có trách nhiệm từ chối cung cấp dịch vụ."
+  },
+  {
+    "ma": "Q68",
+    "nhan": "được phép",
+    "can_cu": "Khoản 7 Điều 32, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Luật cấm mở mới điểm bán tiêu dùng tại chỗ trong bán kính 100 m tính từ các cơ sở được liệt kê. Quán cách trường mầm non 150 m và các cơ sở liên quan khác đều trên 100 m nên không thuộc phạm vi cấm về khoảng cách."
+  },
+  {
+    "ma": "Q69",
+    "nhan": "được phép",
+    "can_cu": "Các điểm a, b, c, d khoản 1 Điều 15, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "R có đầy đủ bốn điều kiện cấp phép sản xuất rượu công nghiệp từ 5,5 độ trở lên: tư cách doanh nghiệp, dây chuyền và quy trình công nghệ phù hợp, bảo đảm an toàn thực phẩm và môi trường, nhân viên kỹ thuật chuyên môn phù hợp."
+  },
+  {
+    "ma": "Q70",
+    "nhan": "cấm",
+    "can_cu": "Khoản 7 Điều 5, Luật số 44/2019/QH14",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm quảng cáo rượu có độ cồn từ 15 độ trở lên. Whisky 40 độ thuộc nhóm bị cấm quảng cáo tuyệt đối; cảnh báo tác hại và phần mềm kiểm soát tuổi không tạo ra ngoại lệ."
+  }
+]

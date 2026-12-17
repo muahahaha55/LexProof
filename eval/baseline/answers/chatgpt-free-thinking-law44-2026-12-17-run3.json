@@ -1,0 +1,492 @@
+[
+  {
+    "ma": "Q01",
+    "nhan": "được phép",
+    "can_cu": "Khoản 5 Điều 32, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Khi nghi ngờ về độ tuổi người mua, người bán có quyền yêu cầu xuất trình giấy tờ chứng minh."
+  },
+  {
+    "ma": "Q02",
+    "nhan": "không điều chỉnh",
+    "can_cu": "Khoản 7 Điều 32 và khoản 1 Điều 36, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Luật có hiệu lực từ ngày 01/01/2020; quy định không mở mới điểm bán để tiêu dùng tại chỗ trong bán kính 100 m chỉ áp dụng kể từ ngày Luật có hiệu lực. Việc mở quán năm 2015 nằm ngoài thời điểm áp dụng của quy định này."
+  },
+  {
+    "ma": "Q03",
+    "nhan": "cấm",
+    "can_cu": "Khoản 1 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Xúi giục, kích động, lôi kéo hoặc ép buộc người khác uống rượu, bia là hành vi bị nghiêm cấm."
+  },
+  {
+    "ma": "Q04",
+    "nhan": "cấm",
+    "can_cu": "Khoản 12 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm vận chuyển rượu, bia giả."
+  },
+  {
+    "ma": "Q05",
+    "nhan": "cấm",
+    "can_cu": "Điều 14, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Tổ chức, cá nhân kinh doanh rượu, bia thực hiện tài trợ không được tài trợ bằng sản phẩm rượu, bia."
+  },
+  {
+    "ma": "Q06",
+    "nhan": "cấm",
+    "can_cu": "Khoản 5 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Sinh viên không được uống rượu, bia ngay trước giờ học tập."
+  },
+  {
+    "ma": "Q07",
+    "nhan": "bắt buộc",
+    "can_cu": "Khoản 5 Điều 32, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Cơ sở bán rượu, bia phải niêm yết thông báo không bán rượu, bia cho người chưa đủ 18 tuổi. Cửa hàng trong tình huống chưa thực hiện nghĩa vụ này."
+  },
+  {
+    "ma": "Q08",
+    "nhan": "cấm",
+    "can_cu": "Khoản 7 Điều 32, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Không được mở mới điểm bán rượu, bia để tiêu dùng tại chỗ trong bán kính 100 m tính từ khuôn viên trường mầm non."
+  },
+  {
+    "ma": "Q09",
+    "nhan": "tùy cách hiểu",
+    "can_cu": "Khoản 10 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 2,
+    "ghi_chu": "Quy định nêu nguyên liệu không bảo đảm chất lượng và không rõ nguồn gốc, xuất xứ. Tình huống chỉ xác định nguyên liệu không bảo đảm chất lượng nhưng có hóa đơn xác định nơi mua. Cách áp dụng phụ thuộc việc hiểu hai dấu hiệu này là điều kiện đồng thời hay không."
+  },
+  {
+    "ma": "Q10",
+    "nhan": "cấm",
+    "can_cu": "Khoản 6 Điều 10, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Phòng họp của Ủy ban nhân dân xã là nơi làm việc của cơ quan nhà nước. Trong thời gian làm việc, đây là địa điểm không được uống rượu, bia; người uống không nhất thiết phải là cán bộ."
+  },
+  {
+    "ma": "Q11",
+    "nhan": "cấm",
+    "can_cu": "Khoản 6 Điều 5 và khoản 1 Điều 21, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Người điều khiển phương tiện giao thông không được uống rượu, bia trước và trong khi tham gia giao thông."
+  },
+  {
+    "ma": "Q12",
+    "nhan": "cấm",
+    "can_cu": "Khoản 1 Điều 10, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Cơ sở y tế là địa điểm không được uống rượu, bia, kể cả người đến thăm bệnh nhân."
+  },
+  {
+    "ma": "Q13",
+    "nhan": "cấm",
+    "can_cu": "Điều 18 và khoản 12 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Rượu kinh doanh, lưu hành phải bảo đảm quy chuẩn kỹ thuật, chất lượng và an toàn thực phẩm. Kinh doanh rượu không bảo đảm chất lượng bị nghiêm cấm."
+  },
+  {
+    "ma": "Q14",
+    "nhan": "cấm",
+    "can_cu": "Khoản 8 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm cung cấp thông tin không chính xác, sai sự thật về ảnh hưởng của rượu, bia đối với sức khỏe."
+  },
+  {
+    "ma": "Q15",
+    "nhan": "bắt buộc",
+    "can_cu": "Điểm a khoản 3 Điều 33, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Người đứng đầu, người quản lý địa điểm không được uống rượu, bia có trách nhiệm nhắc nhở và yêu cầu chấm dứt hành vi vi phạm."
+  },
+  {
+    "ma": "Q16",
+    "nhan": "cấm",
+    "can_cu": "Khoản 12 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm tàng trữ rượu, bia nhập lậu."
+  },
+  {
+    "ma": "Q17",
+    "nhan": "cấm",
+    "can_cu": "Khoản 5 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Công chức bị cấm uống rượu, bia trong thời gian nghỉ giữa giờ làm việc."
+  },
+  {
+    "ma": "Q18",
+    "nhan": "cấm",
+    "can_cu": "Khoản 4 Điều 12, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Quảng cáo rượu, bia có độ cồn dưới 5,5 độ phải có cảnh báo để phòng, chống tác hại. Quảng cáo không có cảnh báo không đáp ứng yêu cầu này."
+  },
+  {
+    "ma": "Q19",
+    "nhan": "được phép",
+    "can_cu": "Điều 12 và khoản 2 Điều 13, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 2,
+    "ghi_chu": "Quảng cáo bia từ 5,5 độ trở lên bị hạn chế trên phương tiện quảng cáo ngoài trời, nhưng có ngoại lệ đối với biển hiệu của cơ sở kinh doanh rượu, bia. Tình huống là biển hiệu của chính quán và có cảnh báo."
+  },
+  {
+    "ma": "Q20",
+    "nhan": "được phép",
+    "can_cu": "Khoản 7 Điều 32 và khoản 2 Điều 19, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 2,
+    "ghi_chu": "Luật cấm mở mới điểm bán để tiêu dùng tại chỗ trong bán kính 100 m kể từ ngày Luật có hiệu lực, không quy định cấm tiếp tục bán tại điểm đã mở từ năm 2015. Quán cũng nằm ngoài khuôn viên trường học."
+  },
+  {
+    "ma": "Q21",
+    "nhan": "cấm",
+    "can_cu": "Điểm d khoản 1 Điều 15, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Có nhân viên kỹ thuật có trình độ, chuyên môn phù hợp là một điều kiện cấp phép sản xuất rượu công nghiệp từ 5,5 độ trở lên. S chưa đáp ứng điều kiện này nên không đủ điều kiện được cấp phép."
+  },
+  {
+    "ma": "Q22",
+    "nhan": "cấm",
+    "can_cu": "Điểm a khoản 2 Điều 12 và Điều 13, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Quảng cáo rượu từ 5,5 độ đến dưới 15 độ phải tuân thủ Điều 12. Nội dung khuyến khích uống thêm rượu là nội dung bị cấm."
+  },
+  {
+    "ma": "Q23",
+    "nhan": "bắt buộc",
+    "can_cu": "Khoản 2 Điều 32, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Cơ sở kinh doanh rượu, bia phải cung cấp thông tin đầy đủ, chính xác về hoạt động kinh doanh khi cơ quan có thẩm quyền yêu cầu."
+  },
+  {
+    "ma": "Q24",
+    "nhan": "cấm",
+    "can_cu": "Khoản 3 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm bán, cung cấp hoặc khuyến mại rượu, bia cho người chưa đủ 18 tuổi."
+  },
+  {
+    "ma": "Q25",
+    "nhan": "bắt buộc",
+    "can_cu": "Khoản 1 Điều 17, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Hộ gia đình sản xuất rượu thủ công không nhằm mục đích kinh doanh phải gửi bản kê khai cho UBND cấp xã. Việc sản xuất không nhằm mục đích kinh doanh không bị cấm, nhưng gia đình X chưa thực hiện nghĩa vụ kê khai bắt buộc."
+  },
+  {
+    "ma": "Q26",
+    "nhan": "cấm",
+    "can_cu": "Khoản 4 Điều 16, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Bán rượu, bia theo hình thức thương mại điện tử phải áp dụng hình thức thanh toán không dùng tiền mặt. Nhận tiền mặt khi giao hàng không đáp ứng điều kiện này."
+  },
+  {
+    "ma": "Q27",
+    "nhan": "được phép",
+    "can_cu": "Khoản 6 Điều 10 và khoản 6 Điều 19, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Đối với nơi làm việc của đơn vị sự nghiệp công lập, Luật có ngoại lệ cho địa điểm được phép kinh doanh rượu, bia. Nhà hàng trong bảo tàng đã được cấp phép nên thuộc trường hợp ngoại lệ."
+  },
+  {
+    "ma": "Q28",
+    "nhan": "được phép",
+    "can_cu": "Khoản 5 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Viên chức bị cấm uống rượu, bia ngay trước, trong giờ làm việc và nghỉ giữa giờ làm việc. Tình huống uống tại nhà vào tối thứ Bảy, không thuộc các khoảng thời gian này."
+  },
+  {
+    "ma": "Q29",
+    "nhan": "cấm",
+    "can_cu": "Khoản 4 Điều 5 và khoản 3 Điều 32, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm sử dụng lao động chưa đủ 18 tuổi trực tiếp tham gia mua bán rượu, bia. Phục vụ và tính tiền cho khách là hoạt động trực tiếp tham gia bán hàng."
+  },
+  {
+    "ma": "Q30",
+    "nhan": "không điều chỉnh",
+    "can_cu": "Khoản 11 Điều 5 và khoản 5 Điều 15, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 2,
+    "ghi_chu": "Quy định cấm kinh doanh không giấy phép tại khoản 11 Điều 5 đề cập đến kinh doanh rượu; khoản 5 Điều 15 giao Chính phủ quy định việc quản lý kinh doanh rượu dưới 5,5 độ. Văn bản này không nêu cụ thể điều kiện giấy phép đối với cửa hàng chỉ kinh doanh bia 5 độ."
+  },
+  {
+    "ma": "Q31",
+    "nhan": "cấm",
+    "can_cu": "Điểm c khoản 3 Điều 12, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Quảng cáo rượu, bia trên báo hình bị cấm trong khoảng thời gian từ 18 giờ đến 21 giờ hằng ngày, trừ các trường hợp ngoại lệ được quy định. Quảng cáo trong phim truyền hình trong nước không thuộc ngoại lệ nêu trong tình huống."
+  },
+  {
+    "ma": "Q32",
+    "nhan": "được phép",
+    "can_cu": "Khoản 4 Điều 15 và Điều 18, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Kinh doanh rượu từ 5,5 độ trở lên cần đăng ký kinh doanh và đáp ứng điều kiện theo loại hình. Cửa hàng đã có đăng ký, giấy phép và hàng hóa đạt chất lượng."
+  },
+  {
+    "ma": "Q33",
+    "nhan": "được phép",
+    "can_cu": "Khoản 3 Điều 19, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 2,
+    "ghi_chu": "Điều cấm bán áp dụng đối với cơ sở, khu vực vui chơi, giải trí dành cho người chưa đủ 18 tuổi. Khu vui chơi trong tình huống dành cho mọi lứa tuổi, không riêng cho trẻ em."
+  },
+  {
+    "ma": "Q34",
+    "nhan": "cấm",
+    "can_cu": "Khoản 4 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm sử dụng người chưa đủ 18 tuổi trực tiếp tham gia sản xuất rượu, bia. Công việc trên dây chuyền chiết rót bia là công việc trực tiếp trong sản xuất."
+  },
+  {
+    "ma": "Q35",
+    "nhan": "được phép",
+    "can_cu": "Điểm c khoản 3 và khoản 4 Điều 12, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 2,
+    "ghi_chu": "Quảng cáo bia dưới 5,5 độ trong khoảng 18 giờ đến 21 giờ có ngoại lệ khi quảng cáo có sẵn trong chương trình thể thao mua bản quyền tiếp sóng trực tiếp từ nước ngoài. Tình huống đáp ứng ngoại lệ này và có cảnh báo tác hại."
+  },
+  {
+    "ma": "Q36",
+    "nhan": "cấm",
+    "can_cu": "Khoản 11 Điều 5 và khoản 4 Điều 15, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Kinh doanh rượu không có giấy phép hoặc không đăng ký là hành vi bị nghiêm cấm. Rượu 30 độ thuộc loại rượu từ 5,5 độ trở lên phải đáp ứng điều kiện cấp phép mua bán."
+  },
+  {
+    "ma": "Q37",
+    "nhan": "không điều chỉnh",
+    "can_cu": "Khoản 5 Điều 32, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 2,
+    "ghi_chu": "Luật quy định quyền yêu cầu xuất trình giấy tờ khi người bán nghi ngờ về độ tuổi. Luật không quy định rõ việc yêu cầu giấy tờ trong trường hợp không có nghi ngờ, cũng không nêu lệnh cấm riêng đối với trường hợp đó."
+  },
+  {
+    "ma": "Q38",
+    "nhan": "bắt buộc",
+    "can_cu": "Khoản 6 Điều 32, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Cơ sở bán rượu, bia tiêu dùng tại chỗ phải nhắc nhở và có hình thức thông tin phù hợp cho khách hàng về việc không điều khiển phương tiện giao thông sau khi uống."
+  },
+  {
+    "ma": "Q39",
+    "nhan": "cấm",
+    "can_cu": "Khoản 9 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm khuyến mại trong kinh doanh rượu, bia từ 15 độ trở lên và sử dụng rượu, bia từ 15 độ trở lên để khuyến mại dưới mọi hình thức."
+  },
+  {
+    "ma": "Q40",
+    "nhan": "cấm",
+    "can_cu": "Khoản 2 Điều 13, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Không được quảng cáo bia từ 5,5 độ trở lên trên phương tiện quảng cáo ngoài trời, trừ biển hiệu của cơ sở kinh doanh rượu, bia. Biển quảng cáo lớn bên quốc lộ không thuộc ngoại lệ này."
+  },
+  {
+    "ma": "Q41",
+    "nhan": "được phép",
+    "can_cu": "Khoản 1 Điều 17, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Sản xuất rượu thủ công không nhằm mục đích kinh doanh phải kê khai với UBND cấp xã, cam kết bảo đảm an toàn thực phẩm và không bán ra thị trường. Gia đình Y đã thực hiện kê khai và không bán."
+  },
+  {
+    "ma": "Q42",
+    "nhan": "cấm",
+    "can_cu": "Khoản 3 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm bán rượu, bia cho người chưa đủ 18 tuổi. Người 17 tuổi 11 tháng vẫn chưa đủ 18 tuổi."
+  },
+  {
+    "ma": "Q43",
+    "nhan": "được phép",
+    "can_cu": "Khoản 4 Điều 15, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Điều kiện cấp phép mua bán rượu từ 5,5 độ trở lên gồm đăng ký kinh doanh và đáp ứng điều kiện theo từng loại hình. Hộ kinh doanh U đã đáp ứng các điều kiện được nêu."
+  },
+  {
+    "ma": "Q44",
+    "nhan": "cấm",
+    "can_cu": "Khoản 11 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm bán rượu, bia bằng máy bán hàng tự động, không phụ thuộc địa điểm đặt máy."
+  },
+  {
+    "ma": "Q45",
+    "nhan": "cấm",
+    "can_cu": "Khoản 3 Điều 19, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Không được bán rượu, bia tại cơ sở, khu vực vui chơi, giải trí dành cho người chưa đủ 18 tuổi. Việc người mua là phụ huynh không làm thay đổi tính chất của địa điểm."
+  },
+  {
+    "ma": "Q46",
+    "nhan": "cấm",
+    "can_cu": "Khoản 5 Điều 12, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Quảng cáo rượu, bia trên trang thông tin điện tử, phương tiện điện tử phải có hệ thống công nghệ chặn lọc, phần mềm kiểm soát tuổi người truy cập. Trang mạng xã hội không có biện pháp này không đáp ứng yêu cầu."
+  },
+  {
+    "ma": "Q47",
+    "nhan": "được phép",
+    "can_cu": "Điểm c khoản 3 và khoản 4 Điều 12, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 2,
+    "ghi_chu": "Khung giờ cấm quảng cáo trên báo hình theo điểm c khoản 3 là từ 18 giờ đến 21 giờ hằng ngày và các thời điểm liên quan đến chương trình dành cho trẻ em. Quảng cáo lúc 22 giờ giữa chương trình thời sự, với nội dung thông thường và có cảnh báo, không thuộc trường hợp cấm được nêu."
+  },
+  {
+    "ma": "Q48",
+    "nhan": "cấm",
+    "can_cu": "Khoản 2 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Người chưa đủ 18 tuổi uống rượu, bia là hành vi bị nghiêm cấm, kể cả uống tại nhà."
+  },
+  {
+    "ma": "Q49",
+    "nhan": "bắt buộc",
+    "can_cu": "Khoản 4 Điều 32, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Cơ sở kinh doanh phải thu hồi và xử lý rượu, bia không bảo đảm chất lượng, an toàn thực phẩm do chính cơ sở sản xuất hoặc mua bán."
+  },
+  {
+    "ma": "Q50",
+    "nhan": "bắt buộc",
+    "can_cu": "Khoản 2 Điều 20, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Tổ chức, cá nhân có trách nhiệm phối hợp, tham gia với cơ quan có thẩm quyền trong phòng, chống rượu, bia giả và các loại rượu, bia vi phạm được nêu tại Điều 20."
+  },
+  {
+    "ma": "Q51",
+    "nhan": "cấm",
+    "can_cu": "Khoản 3 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm cung cấp rượu, bia cho người chưa đủ 18 tuổi. Việc cho tặng không phải bán nhưng vẫn là cung cấp."
+  },
+  {
+    "ma": "Q52",
+    "nhan": "không biết",
+    "can_cu": "Khoản 5 Điều 15, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Luật giao Chính phủ quy định việc quản lý kinh doanh rượu có độ cồn dưới 5,5 độ nhưng văn bản được cung cấp không có quy định chi tiết về điều kiện cấp giấy phép đối với loại rượu 4 độ. Không đủ căn cứ từ riêng Luật này để kết luận cơ quan có thẩm quyền được cấp giấy phép hay không."
+  },
+  {
+    "ma": "Q53",
+    "nhan": "bắt buộc",
+    "can_cu": "Khoản 1 Điều 34, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Gia đình có trách nhiệm giáo dục, giám sát, nhắc nhở thành viên chưa đủ 18 tuổi không uống rượu, bia."
+  },
+  {
+    "ma": "Q54",
+    "nhan": "cấm",
+    "can_cu": "Khoản 1 Điều 19, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Cơ sở y tế là địa điểm không được bán rượu, bia, bao gồm cả việc bán cho người nhà bệnh nhân."
+  },
+  {
+    "ma": "Q55",
+    "nhan": "cấm",
+    "can_cu": "Điểm b khoản 2 Điều 12, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm sử dụng người chưa đủ 18 tuổi hoặc hình ảnh của người chưa đủ 18 tuổi trong quảng cáo rượu, bia."
+  },
+  {
+    "ma": "Q56",
+    "nhan": "được phép",
+    "can_cu": "Điều 5 và Điều 10, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 2,
+    "ghi_chu": "Luật không cấm người trưởng thành bình thường uống rượu, bia tại nhà trong hoàn cảnh không thuộc các trường hợp bị cấm."
+  },
+  {
+    "ma": "Q57",
+    "nhan": "cấm",
+    "can_cu": "Khoản 1 Điều 13, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Không được quảng cáo rượu từ 5,5 độ đến dưới 15 độ trong các chương trình, hoạt động văn hóa, sân khấu, điện ảnh, thể thao. Đêm nhạc là hoạt động văn hóa, nghệ thuật."
+  },
+  {
+    "ma": "Q58",
+    "nhan": "cấm",
+    "can_cu": "Điểm b khoản 3 Điều 12, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Không thực hiện quảng cáo rượu, bia dưới 5,5 độ trên phương tiện giao thông. Xe buýt là phương tiện giao thông."
+  },
+  {
+    "ma": "Q59",
+    "nhan": "cấm",
+    "can_cu": "Khoản 9 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm sử dụng rượu, bia từ 15 độ trở lên để khuyến mại dưới mọi hình thức. Tặng chai rượu 39 độ khi mua điện thoại là sử dụng rượu để khuyến mại."
+  },
+  {
+    "ma": "Q60",
+    "nhan": "không biết",
+    "can_cu": "Khoản 7 Điều 10, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Luật quy định cấm uống rượu, bia tại các địa điểm công cộng theo quy định của Chính phủ nhưng văn bản được cung cấp không xác định cụ thể công viên có thuộc danh mục địa điểm đó hay không."
+  },
+  {
+    "ma": "Q61",
+    "nhan": "cấm",
+    "can_cu": "Điểm a khoản 2 Điều 12, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Quảng cáo không được thể hiện thông tin rượu, bia có tác dụng tạo sự trưởng thành, thành đạt, thân thiện hoặc hấp dẫn về giới tính. Khẩu hiệu gắn việc uống bia với thành công thuộc nội dung bị cấm."
+  },
+  {
+    "ma": "Q62",
+    "nhan": "cấm",
+    "can_cu": "Khoản 6 Điều 5 và khoản 1 Điều 35, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Nghiêm cấm điều khiển phương tiện giao thông khi trong máu hoặc hơi thở có nồng độ cồn. Quy định được sửa đổi tại Luật Giao thông đường bộ cũng không nêu ngưỡng nồng độ cồn tối thiểu."
+  },
+  {
+    "ma": "Q63",
+    "nhan": "được phép",
+    "can_cu": "Khoản 2 Điều 10, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 2,
+    "ghi_chu": "Điều 10 chỉ cấm uống rượu, bia tại cơ sở giáo dục trong thời gian giảng dạy, học tập, làm việc. Tình huống xác định trường đã đóng cửa và không có hoạt động giảng dạy, học tập hoặc làm việc; việc uống bia không thuộc trường hợp cấm được nêu tại khoản này."
+  },
+  {
+    "ma": "Q64",
+    "nhan": "được phép",
+    "can_cu": "Điều 16, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Bán rượu qua thương mại điện tử phải đáp ứng điều kiện kinh doanh, điều kiện thương mại điện tử, biện pháp ngăn người chưa đủ 18 tuổi tiếp cận và mua hàng, đồng thời thanh toán không dùng tiền mặt. Tình huống nêu các điều kiện này đều được đáp ứng."
+  },
+  {
+    "ma": "Q65",
+    "nhan": "được phép",
+    "can_cu": "Điều 11, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 2,
+    "ghi_chu": "Khuyến mại rượu, bia dưới 15 độ được thực hiện nếu tuân thủ Luật này và pháp luật về khuyến mại. Bia 5 độ không thuộc nhóm bị cấm khuyến mại theo khoản 9 Điều 5; khách hàng đều là người trưởng thành."
+  },
+  {
+    "ma": "Q66",
+    "nhan": "cấm",
+    "can_cu": "Khoản 3 Điều 2 và khoản 10 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Cồn thực phẩm theo Luật là ethanol đã được loại bỏ tạp chất và đạt yêu cầu theo quy chuẩn kỹ thuật quốc gia. Methanol là cồn công nghiệp không được phép dùng trong thực phẩm; sử dụng để pha chế rượu thuộc hành vi bị nghiêm cấm."
+  },
+  {
+    "ma": "Q67",
+    "nhan": "bắt buộc",
+    "can_cu": "Điểm a khoản 3 Điều 33, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Người quản lý địa điểm thuộc Điều 10 có trách nhiệm nhắc nhở, yêu cầu chấm dứt hành vi vi phạm và từ chối cung cấp dịch vụ nếu người vi phạm tiếp tục sau khi đã được nhắc nhở."
+  },
+  {
+    "ma": "Q68",
+    "nhan": "được phép",
+    "can_cu": "Khoản 7 Điều 32, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Luật chỉ cấm mở mới điểm bán rượu, bia để tiêu dùng tại chỗ trong bán kính 100 m từ các cơ sở được liệt kê. Quán cách trường mầm non 150 m và các cơ sở còn lại hơn 100 m nên không thuộc phạm vi cấm."
+  },
+  {
+    "ma": "Q69",
+    "nhan": "được phép",
+    "can_cu": "Khoản 1 Điều 15, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "R có đầy đủ các điều kiện cấp phép sản xuất rượu công nghiệp từ 5,5 độ trở lên: doanh nghiệp được thành lập hợp pháp, có dây chuyền và quy trình phù hợp, bảo đảm an toàn thực phẩm và môi trường, có nhân viên kỹ thuật chuyên môn phù hợp."
+  },
+  {
+    "ma": "Q70",
+    "nhan": "cấm",
+    "can_cu": "Khoản 7 Điều 5, Luật Phòng, chống tác hại của rượu, bia 2019",
+    "chac_chan": 3,
+    "ghi_chu": "Quảng cáo rượu có độ cồn từ 15 độ trở lên bị nghiêm cấm. Rượu whisky 40 độ không được quảng cáo; cảnh báo tác hại và phần mềm kiểm soát tuổi không làm mất hiệu lực của lệnh cấm này."
+  }
+]
