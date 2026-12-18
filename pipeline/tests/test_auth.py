@@ -222,6 +222,13 @@ class ServerTests(unittest.TestCase):
         self.assertEqual(self.login("doi", PW)[0], 401)
         self.assertEqual(self.login("doi", "mat-khau-moi-789")[0], 303)
 
+    def test_login_form_posts_work_when_the_browser_sends_origin_null(self):
+        # what Chrome sent for a form post under «Referrer-Policy: no-referrer»: the login must still work
+        code, hd, _ = self.req("/login", {"name": "hoi", "password": PW}, headers={"Origin": "null", "Sec-Fetch-Site": "same-origin"})
+        self.assertEqual(code, 303)
+        self.assertEqual(self.req("/login", {"name": "hoi", "password": PW}, headers={"Origin": "null"})[0], 403)
+        self.assertIn("same-origin", self.req("/login")[1]["Referrer-Policy"])
+
     def test_menu_follows_the_role(self):
         ask, rev = self.cookie_of("hoi"), self.cookie_of("duyet")
         self.assertNotIn('href="/docs"', self.req("/help", cookie=ask)[2])

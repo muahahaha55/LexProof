@@ -70,7 +70,7 @@ LIMITER = AU.LoginLimiter()
 CTX = threading.local()                # CTX.user: the account of the request being served (page() shows it)
 LOCAL_USER = {"name": "local", "display": "", "role": "admin"}   # without login the person at the machine is the admin
 SECURITY_HEADERS = {
-    "X-Content-Type-Options": "nosniff", "X-Frame-Options": "DENY", "Referrer-Policy": "no-referrer",
+    "X-Content-Type-Options": "nosniff", "X-Frame-Options": "DENY", "Referrer-Policy": "same-origin",
     "Content-Security-Policy": "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; "
                                "img-src 'self' data:; frame-ancestors 'none'; form-action 'self'"}
 MAX_DOCX_XML = 50 * 1024 * 1024               # uncompressed word/document.xml larger than this: refused (zip bomb)
@@ -1385,6 +1385,8 @@ def check_request(headers, post):
         if n < 0 or n > MAX_BODY:
             raise RequestRefused(413, "Dữ liệu gửi lên quá lớn (tối đa %d MB)." % (MAX_BODY // (1024 * 1024)))
         origin = headers.get("Origin")
+        if origin == "null" and headers.get("Sec-Fetch-Site") == "same-origin":
+            origin = None   # some browsers send «null» for a same-site form post; the browser itself says it is same-origin
         if origin is not None and _hostname(urllib.parse.urlsplit(origin).netloc) not in ALLOWED_HOSTS:
             raise RequestRefused(403, "Từ chối: yêu cầu gửi từ trang khác (%s)." % origin)
 

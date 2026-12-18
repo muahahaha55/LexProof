@@ -215,6 +215,8 @@ class RequestGuardTests(unittest.TestCase):
         self.assertEqual(self.refused({"Host": "evil.example:8765"}, False), 403)
         self.assertEqual(self.refused({"Host": "127.0.0.1:8765", "Origin": "https://evil.example"}, True), 403)
         self.assertEqual(self.refused({"Host": "127.0.0.1:8765", "Origin": "null"}, True), 403)
+        self.assertEqual(self.refused({"Host": "127.0.0.1:8765", "Origin": "null", "Sec-Fetch-Site": "cross-site"}, True), 403)
+        self.assertIsNone(self.refused({"Host": "127.0.0.1:8765", "Origin": "null", "Sec-Fetch-Site": "same-origin"}, True))
 
     def handler(self, method, headers, body=b""):
         h = W.Handler.__new__(W.Handler)
