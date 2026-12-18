@@ -456,6 +456,24 @@ và [ADR-0041](decisions.md#adr-0041).
 
 Dừng bằng Ctrl+C trong cửa sổ PowerShell.
 
+### Mở cho người khác dùng (đăng nhập)
+
+Chạy như trên thì chỉ người ngồi tại máy dùng được. Để nhiều người dùng, tạo tài khoản rồi chạy với đăng nhập
+([ADR-0042](decisions.md#adr-0042)); vai: `ask` (hỏi và đọc), `review` (thêm tải văn bản, dịch, duyệt), `admin` (thêm quản trị):
+
+```
+python pipeline/auth.py create quan --role admin --display "Tên người quản trị"
+python pipeline/auth.py create an --role review --display "Nguyễn An"
+python pipeline/web.py --require-login                  # chỉ trên máy này, nhưng có đăng nhập
+python pipeline/web.py --host 0.0.0.0 --allow-remote --allow-host ten-may-hoac-ip    # mở ra mạng
+```
+
+Mở ra mạng chưa có HTTPS thì mật khẩu đi qua mạng không mã hóa: đặt sau một reverse proxy có HTTPS rồi thêm `--secure-cookies`.
+Đổi mật khẩu, khóa tài khoản: `python pipeline/auth.py passwd|disable|enable TEN`; xem tài khoản: `list`. **Người dùng quên mật khẩu**: quản
+trị chạy `python pipeline/auth.py reset TEN`, gửi đường dẫn `/reset?token=…` in ra (thêm địa chỉ trang web phía trước); liên kết dùng một
+lần, hết hạn sau 60 phút. Người đang đăng nhập tự đổi mật khẩu ở mục **Tài khoản**. Nhật ký thao tác ở
+trang **Quản trị**. Câu hỏi của mỗi người tự xóa sau 90 ngày (`--retention-days`).
+
 ### Cập nhật khi repo có bản mới
 
 ```

@@ -6,6 +6,8 @@ SQLite from the Python standard library, one file (default eval/web/lexproof.db)
 - jobs: background work (Lean on a draft, model translation, promote). A job that was running when the server stopped
   is marked "interrupted" at the next start, never "done": its result is unknown (fail closed).
 - asks: every question answered on /ask, with the deterministic answer that was shown. A log, never read back.
+- users, sessions, audit (ADR-0042): accounts with a salted scrypt password hash and a role, login sessions kept as the
+  sha256 of the cookie token (a copy of the database does not hold usable tokens), and an append-only log of who did what.
 - answers: the case runner's output for one question, keyed by the sha256 of every Lean source the runner depends on
   plus the question. The runner is deterministic, so the same key gives the same output; any change to a Lean file or
   to pipeline/ask.py changes the key, so a stale answer cannot be served.
@@ -30,6 +32,13 @@ CREATE TABLE IF NOT EXISTS asks (
   id INTEGER PRIMARY KEY AUTOINCREMENT, at TEXT NOT NULL, module TEXT NOT NULL, act TEXT,
   question TEXT, facts TEXT NOT NULL, answer_kind TEXT, status TEXT, scope TEXT, text TEXT NOT NULL);
 CREATE INDEX IF NOT EXISTS asks_at ON asks(at);
+CREATE TABLE IF NOT EXISTS users (
+  name TEXT PRIMARY KEY, display TEXT NOT NULL, role TEXT NOT NULL, pw TEXT NOT NULL,
+  disabled INTEGER NOT NULL DEFAULT 0, created TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS sessions (token_hash TEXT PRIMARY KEY, user TEXT NOT NULL, created TEXT NOT NULL, expires TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS resets (token_hash TEXT PRIMARY KEY, user TEXT NOT NULL, created TEXT NOT NULL, expires TEXT NOT NULL, used INTEGER NOT NULL DEFAULT 0);
+CREATE TABLE IF NOT EXISTS audit (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, at TEXT NOT NULL, user TEXT, action TEXT NOT NULL, target TEXT, detail TEXT);
 CREATE TABLE IF NOT EXISTS answers (key TEXT PRIMARY KEY, module TEXT NOT NULL, result TEXT NOT NULL, created TEXT NOT NULL);
 """
 STATUSES = ("queued", "running", "done", "failed", "interrupted")
@@ -53,6 +62,8 @@ class Store:
         with self.lock, self.db:
             self.db.execute("PRAGMA journal_mode=WAL")
             self.db.executescript(SCHEMA)
+            if "user" not in [r[1] for r in self.db.execute("PRAGMA table_info(asks)")]:
+                self.db.execute("ALTER TABLE asks ADD COLUMN user TEXT")   # databases made before ADR-0042
             self.interrupted_at_start = self.db.execute(
                 "UPDATE jobs SET status='interrupted', finished=?, error=COALESCE(error, ?) "
                 "WHERE status IN ('queued','running')",
@@ -113,20 +124,102 @@ class Store:
 
     # ---------------------------------------------------------------- asks
 
-    def log_ask(self, module, act, question, facts, res, text):
+    def log_ask(self, module, act, question, facts, res, text, user=None):
         ans = (res or {}).get("answer") or {}
         with self.lock, self.db:
             self.db.execute(
-                "INSERT INTO asks(at, module, act, question, facts, answer_kind, status, scope, text) "
-                "VALUES (?,?,?,?,?,?,?,?,?)",
+                "INSERT INTO asks(at, module, act, question, facts, answer_kind, status, scope, text, user) "
+                "VALUES (?,?,?,?,?,?,?,?,?,?)",
                 (now(), module, act, question, json.dumps(facts, ensure_ascii=False), ans.get("kind"),
-                 ans.get("status"), ((res or {}).get("scope") or {}).get("kind"), text))
+                 ans.get("status"), ((res or {}).get("scope") or {}).get("kind"), text, user))
 
-    def recent_asks(self, limit=50):
+    def recent_asks(self, limit=50, user=None):
+        """Newest first. `user` set: only that account's questions (what a non-admin may see)."""
+        sql = "SELECT id, at, module, act, question, answer_kind, status, scope, user FROM asks %s ORDER BY id DESC LIMIT ?"
         with self.lock:
-            return [dict(r) for r in self.db.execute(
-                "SELECT id, at, module, act, question, answer_kind, status, scope FROM asks ORDER BY id DESC LIMIT ?",
-                (limit,))]
+            if user is None:
+                rows = self.db.execute(sql % "", (limit,))
+            else:
+                rows = self.db.execute(sql % "WHERE user=?", (user, limit))
+            return [dict(r) for r in rows]
+
+    def purge_asks(self, days):
+        """Deletes questions older than `days` (privacy retention). Returns how many."""
+        cut = (datetime.datetime.now() - datetime.timedelta(days=days)).isoformat(timespec="seconds")
+        with self.lock, self.db:
+            return self.db.execute("DELETE FROM asks WHERE at < ?", (cut,)).rowcount
+
+    # ---------------------------------------------------------------- accounts, sessions, audit
+
+    def create_user(self, name, display, role, pw_hash):
+        with self.lock, self.db:
+            self.db.execute("INSERT INTO users(name, display, role, pw, created) VALUES (?,?,?,?,?)",
+                            (name, display, role, pw_hash, now()))
+
+    def user(self, name):
+        with self.lock:
+            r = self.db.execute("SELECT * FROM users WHERE name=?", (name,)).fetchone()
+        return dict(r) if r else None
+
+    def users(self):
+        with self.lock:
+            return [dict(r) for r in self.db.execute("SELECT name, display, role, disabled, created FROM users ORDER BY name")]
+
+    def update_user(self, name, **kw):
+        cols = ", ".join("%s=?" % k for k in kw)
+        with self.lock, self.db:
+            n = self.db.execute("UPDATE users SET %s WHERE name=?" % cols, (*kw.values(), name)).rowcount
+            if "pw" in kw or kw.get("disabled"):   # a new password or a disabled account ends every session
+                self.db.execute("DELETE FROM sessions WHERE user=?", (name,))
+        return n
+
+    def create_session(self, token_hash, user, hours):
+        exp = (datetime.datetime.now() + datetime.timedelta(hours=hours)).isoformat(timespec="seconds")
+        with self.lock, self.db:
+            self.db.execute("DELETE FROM sessions WHERE expires < ?", (now(),))
+            self.db.execute("INSERT INTO sessions(token_hash, user, created, expires) VALUES (?,?,?,?)",
+                            (token_hash, user, now(), exp))
+
+    def session_user(self, token_hash):
+        """The enabled account behind a live session, or None."""
+        with self.lock:
+            r = self.db.execute(
+                "SELECT u.name, u.display, u.role FROM sessions s JOIN users u ON u.name = s.user "
+                "WHERE s.token_hash=? AND s.expires > ? AND u.disabled = 0", (token_hash, now())).fetchone()
+        return dict(r) if r else None
+
+    def delete_session(self, token_hash):
+        with self.lock, self.db:
+            self.db.execute("DELETE FROM sessions WHERE token_hash=?", (token_hash,))
+
+    def create_reset(self, token_hash, user, minutes):
+        """A single-use password reset. Older unused resets of the same account stop working."""
+        exp = (datetime.datetime.now() + datetime.timedelta(minutes=minutes)).isoformat(timespec="seconds")
+        with self.lock, self.db:
+            self.db.execute("UPDATE resets SET used=1 WHERE user=?", (user,))
+            self.db.execute("INSERT INTO resets(token_hash, user, created, expires) VALUES (?,?,?,?)", (token_hash, user, now(), exp))
+
+    def reset_user(self, token_hash):
+        """The enabled account a live, unused reset belongs to (does not use it up), or None."""
+        with self.lock:
+            r = self.db.execute("SELECT u.name FROM resets r JOIN users u ON u.name = r.user "
+                                "WHERE r.token_hash=? AND r.used=0 AND r.expires > ? AND u.disabled=0", (token_hash, now())).fetchone()
+        return r["name"] if r else None
+
+    def use_reset(self, token_hash):
+        """Atomically uses the reset up; True for exactly one caller."""
+        with self.lock, self.db:
+            return self.db.execute("UPDATE resets SET used=1 WHERE token_hash=? AND used=0 AND expires > ?",
+                                   (token_hash, now())).rowcount == 1
+
+    def audit(self, user, action, target=None, detail=None):
+        with self.lock, self.db:
+            self.db.execute("INSERT INTO audit(at, user, action, target, detail) VALUES (?,?,?,?,?)",
+                            (now(), user, action, target, detail))
+
+    def recent_audit(self, limit=100):
+        with self.lock:
+            return [dict(r) for r in self.db.execute("SELECT * FROM audit ORDER BY id DESC LIMIT ?", (limit,))]
 
     # ---------------------------------------------------------------- answer cache
 

@@ -47,6 +47,7 @@ import ask as ASK           # noqa: E402
 import readout as RO        # noqa: E402
 import askwords as AW       # noqa: E402
 import store as ST          # noqa: E402
+import auth as AU           # noqa: E402
 
 ROOT = T.ROOT
 WORK = os.path.join(ROOT, "eval", "web")
@@ -61,6 +62,13 @@ STARTED = time.time()
 LEAN_SLOTS = threading.BoundedSemaphore(2)    # questions computed by Lean at once (main: --lean-slots)
 MODEL_SLOTS = threading.BoundedSemaphore(1)   # questions read by the model at once (one GPU)
 SLOT_WAIT = 60                                # seconds a request waits for a slot before "busy" (503)
+AUTH_REQUIRED = False                 # login needed (ADR-0042): --require-login, or any non-loopback --host
+SECURE_COOKIES = False                # add «Secure» to the session cookie (set when HTTPS is in front)
+SESSION_HOURS = 12
+RETENTION_DAYS = 90                   # questions older than this are deleted
+LIMITER = AU.LoginLimiter()
+CTX = threading.local()                # CTX.user: the account of the request being served (page() shows it)
+LOCAL_USER = {"name": "local", "display": "", "role": "admin"}   # without login the person at the machine is the admin
 SECURITY_HEADERS = {
     "X-Content-Type-Options": "nosniff", "X-Frame-Options": "DENY", "Referrer-Policy": "no-referrer",
     "Content-Security-Policy": "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; "
@@ -543,9 +551,28 @@ WAIT_JS = """<script>document.querySelectorAll('form[data-wait]').forEach(functi
 var b=f.querySelector('button[type=submit],button:not([type])');if(b){b.disabled=true;b.textContent=f.getAttribute('data-wait');}});});</script>"""
 
 
+def current():
+    return getattr(CTX, "user", None) or LOCAL_USER
+
+
+def actor():
+    return current()["name"]
+
+
+def audit(action, target=None, detail=None):
+    get_store().audit(actor(), action, target, detail)
+
+
 def page(title, body, refresh=None, active=None):
     head = '<meta http-equiv="refresh" content="%d">' % refresh if refresh else ""
-    nav = "".join('<a class="item%s" href="%s">%s</a>' % (" on" if href == active else "", href, label) for href, label in NAV)
+    u = current()
+    items = [(h, l) for h, l in NAV if AU.has_role(u, "review" if h == "/docs" else "ask")]
+    if AU.has_role(u, "admin") and AUTH_REQUIRED:
+        items.append(("/admin", "Quản trị"))
+    nav = "".join('<a class="item%s" href="%s">%s</a>' % (" on" if href == active else "", href, label) for href, label in items)
+    if AUTH_REQUIRED and u is not LOCAL_USER:
+        nav += ('<form method=post action="/logout" style="margin:0 0 0 auto;display:inline"><a href="/account"><span class=small>%s (%s)</span></a> '
+                '<button class=ghost>Đăng xuất</button></form>') % (E(u["display"] or u["name"]), E(AU.ROLE_VI[u["role"]]))
     return ("<!DOCTYPE html><html lang=vi><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>"
             "%s<title>%s · LexProof</title><style>%s</style></head><body>"
             '<div class=nav><div class=in><a class=brand href="/">Lex<span>Proof</span></a>%s</div></div>'
@@ -823,8 +850,10 @@ def review_page(slug, n, msg=""):
     radio = lambda key, labels: " ".join('<label><input type=radio name="%s" value=%d required> %s</label>' % (E(key), i, lab)
                                          for i, lab in enumerate(labels))
     body += '<form method=post action="/d/%s/r/%d">' % (slug, n)
-    body += ('<p>Người duyệt: <input name=reviewer required> Ngày duyệt: <input name=date value="%s" required></p>'
-             % datetime.date.today().isoformat())
+    who = ('<input name=reviewer value="%s" readonly title="lấy từ tài khoản đăng nhập">' % E(current()["display"] or current()["name"])
+           if AUTH_REQUIRED else "<input name=reviewer required>")
+    body += ('<p>Người duyệt: %s Ngày duyệt: <input name=date value="%s" required></p>'
+             % (who, datetime.date.today().isoformat()))
     body += "<h2>Norm</h2><table><tr><th>Norm</th><th>Chữ của luật</th><th>Bản dịch nói</th><th>Quyết định</th></tr>"
     for x in data["norms"]:
         ex = "; ".join(P.words(e) for e in x["exceptions"]) or "không"
@@ -891,17 +920,69 @@ def health():
 
 def history_page():
     st = get_store()
-    asks = st.recent_asks()
-    rows = "".join("<tr><td class=small>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>" % (
-        E(a["at"]), E(a["module"]), E((a["act"] or "").replace("_", " ")), E(a["question"] or "(chọn trực tiếp)"),
+    u = current()
+    admin = AU.has_role(u, "admin")
+    asks = st.recent_asks(user=None if admin else u["name"])
+    show_user = admin and AUTH_REQUIRED
+    rows = "".join("<tr><td class=small>%s</td>%s<td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>" % (
+        E(a["at"]), ("<td>%s</td>" % E(a["user"] or "")) if show_user else "", E(a["module"]),
+        E((a["act"] or "").replace("_", " ")), E(a["question"] or "(chọn trực tiếp)"),
         E(" · ".join(x for x in (a["answer_kind"], a["status"], a["scope"]) if x))) for a in asks)
-    jobs = "".join("<tr><td class=small>%s</td><td>%s</td><td>%s</td><td class=small>%s</td></tr>" % (
-        E(j["created"]), E(j["label"]), E(j["status"]), E(j["finished"] or "")) for j in st.recent_jobs())
-    body = ("<h1>Lịch sử</h1><p class=small>Ghi lại để tra cứu. Câu trả lời luôn được bộ chạy ca tính lại, không đọc từ đây.</p>"
-            "<div class=card><h2>Câu hỏi gần đây (%d)</h2><table><tr><th>Lúc</th><th>Module</th><th>Hành vi</th><th>Câu hỏi</th>"
-            "<th>Kết quả</th></tr>%s</table></div><div class=card><h2>Việc chạy nền</h2><table><tr><th>Tạo lúc</th><th>Việc</th>"
-            "<th>Trạng thái</th><th>Xong lúc</th></tr>%s</table></div>") % (len(asks), rows, jobs)
+    head = "<th>Lúc</th>%s<th>Module</th><th>Hành vi</th><th>Câu hỏi</th><th>Kết quả</th>" % ("<th>Người hỏi</th>" if show_user else "")
+    body = ("<h1>Lịch sử</h1><p class=small>%s Câu hỏi tự xóa sau %d ngày. Câu trả lời luôn được bộ chạy ca tính lại, "
+            "không đọc từ đây.</p>" % ("Mọi người dùng." if show_user else "Chỉ câu hỏi của bạn.", RETENTION_DAYS))
+    body += "<div class=card><h2>Câu hỏi gần đây (%d)</h2><table><tr>%s</tr>%s</table></div>" % (len(asks), head, rows)
+    if AU.has_role(u, "review"):
+        jobs = "".join("<tr><td class=small>%s</td><td>%s</td><td>%s</td><td class=small>%s</td></tr>" % (
+            E(j["created"]), E(j["label"]), E(j["status"]), E(j["finished"] or "")) for j in st.recent_jobs())
+        body += ("<div class=card><h2>Việc chạy nền</h2><table><tr><th>Tạo lúc</th><th>Việc</th><th>Trạng thái</th>"
+                 "<th>Xong lúc</th></tr>%s</table></div>" % jobs)
     return page("Lịch sử", body, active="/history")
+
+
+def login_page(nxt="/", msg=""):
+    msg += ('<p class=small>Quên mật khẩu: nhờ quản trị tạo liên kết đặt lại (không có thư điện tử trong hệ thống này).</p>')
+    body = ('<h1>Đăng nhập</h1>%s<div class=card><form method=post action="/login" data-wait="Đang kiểm tra…">'
+            '<input type=hidden name=next value="%s"><p><label>Tên đăng nhập<br><input name=name autocomplete=username required autofocus></label></p>'
+            '<p><label>Mật khẩu<br><input name=password type=password autocomplete=current-password required></label></p>'
+            '<p><button>Đăng nhập</button></p></form></div>') % (msg, E(nxt))
+    return page("Đăng nhập", body)
+
+
+def password_form(action, hidden, extra_top, msg, button):
+    return ('<div class=card><form method=post action="%s" data-wait="Đang lưu…">%s%s'
+            '<p><label>Mật khẩu mới (ít nhất %d ký tự)<br><input name=password type=password autocomplete=new-password required></label></p>'
+            '<p><label>Nhập lại mật khẩu mới<br><input name=password2 type=password autocomplete=new-password required></label></p>'
+            '<p><button>%s</button></p></form></div>') % (action, hidden, extra_top, AU.MIN_PASSWORD, button)
+
+
+def reset_page(token, msg=""):
+    body = "<h1>Đặt lại mật khẩu</h1>%s" % msg + password_form(
+        "/reset", '<input type=hidden name=token value="%s">' % E(token), "", msg, "Đặt mật khẩu mới")
+    return page("Đặt lại mật khẩu", body)
+
+
+def account_page(msg=""):
+    u = current()
+    body = ("<h1>Tài khoản</h1><p>%s · vai «%s»</p>%s" % (E(u["display"] or u["name"]), E(AU.ROLE_VI[u["role"]]), msg)
+            + password_form("/account", "", '<p><label>Mật khẩu hiện tại<br><input name=current type=password '
+                            'autocomplete=current-password required></label></p>', msg, "Đổi mật khẩu"))
+    return page("Tài khoản", body, active="/account")
+
+
+def admin_page():
+    st = get_store()
+    users = "".join("<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td class=small>%s</td></tr>" % (
+        E(x["name"]), E(x["display"]), E(AU.ROLE_VI[x["role"]]), "khóa" if x["disabled"] else "đang dùng", E(x["created"]))
+        for x in st.users())
+    logs = "".join("<tr><td class=small>%s</td><td>%s</td><td>%s</td><td>%s</td><td class=small>%s</td></tr>" % (
+        E(a["at"]), E(a["user"] or ""), E(a["action"]), E(a["target"] or ""), E(a["detail"] or "")) for a in st.recent_audit())
+    body = ("<h1>Quản trị</h1><div class=card><h2>Tài khoản</h2><table><tr><th>Tên đăng nhập</th><th>Tên hiển thị</th><th>Vai</th>"
+            "<th>Trạng thái</th><th>Tạo lúc</th></tr>%s</table><p class=small>Tạo, đổi mật khẩu, khóa tài khoản: "
+            "<code>python pipeline/auth.py</code> trên máy chủ (không làm qua web).</p></div>"
+            "<div class=card><h2>Nhật ký thao tác (100 gần nhất)</h2><table><tr><th>Lúc</th><th>Ai</th><th>Việc</th><th>Đối tượng</th>"
+            "<th>Chi tiết</th></tr>%s</table></div>") % (users, logs)
+    return page("Quản trị", body, active="/admin")
 
 
 # ------------------------------------------------------------------ HTTP
@@ -1188,7 +1269,8 @@ def ask_post(mod, form):
         text += "\nGIẢ ĐỊNH ĐÃ DÙNG (không phải sự kiện bạn chọn): " + "; ".join(assumed)
     out = {"res": res, "text": text, "assumed": assumed, "proof": None, "proof_ok": False, "q": chosen}
     get_store().log_ask(mod, act, (form.get("question") or "").strip() or None,
-                        {"situation": q["situation"], "params": q["params"], "clause": q["clause"], "assumed": assumed}, res, text)
+                        {"situation": q["situation"], "params": q["params"], "clause": q["clause"], "assumed": assumed}, res, text,
+                        user=actor())
     if form.get("proof"):
         if res["answer"]["kind"] != "status" or res["scope"]["kind"] == "outOfScope":
             out["proof"] = "Không xuất chứng minh: chỉ làm được khi có kết quả trong phạm vi (không phải «không biết» hay «ngoài phạm vi»)."
@@ -1318,10 +1400,111 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(b)
 
-    def redirect(self, to):
+    def redirect(self, to, cookie=None):
         self.send_response(303)
         self.send_header("Location", to)
+        if cookie:
+            self.send_header("Set-Cookie", cookie)
         self.end_headers()
+
+    # ---- accounts (ADR-0042)
+
+    def session_cookie(self, token, max_age):
+        return "%s=%s; HttpOnly; SameSite=Strict; Path=/; Max-Age=%d%s" % (AU.COOKIE, token, max_age, "; Secure" if SECURE_COOKIES else "")
+
+    def find_user(self):
+        """The account of this request: the person at the machine when login is off, else the one behind the cookie."""
+        if not AUTH_REQUIRED:
+            return LOCAL_USER
+        tok = AU.token_from_cookie(self.headers.get("Cookie"))
+        return get_store().session_user(AU.token_hash(tok)) if tok else None
+
+    def gate(self, method, path):
+        """Answers and returns True when the request may not go on (login needed or role too low)."""
+        if path in ("/login", "/reset") or (path == "/healthz" and method == "GET") or (path == "/logout" and method == "POST"):
+            return False
+        if self.user is None:
+            nxt = self.path if method == "GET" else "/"
+            self.redirect("/login?next=" + urllib.parse.quote(AU.safe_next(nxt), safe="/"))
+            return True
+        need = "admin" if path.startswith("/admin") else "review" if (path in ("/docs", "/upload") or path.startswith("/d/")) else "ask"
+        if not AU.has_role(self.user, need):
+            audit("denied", path, "cần vai %s, có vai %s" % (need, self.user["role"]))
+            self.send_html(page("Không đủ quyền", "<p class=bad>Tài khoản của bạn (vai «%s») không dùng được trang này; cần vai «%s».</p>"
+                                % (E(AU.ROLE_VI[self.user["role"]]), E(AU.ROLE_VI[need]))), 403)
+            return True
+        return False
+
+    def do_login(self):
+        f = self.form()
+        name, nxt = (f.get("name") or "").strip(), AU.safe_next(f.get("next"))
+        keys = ("user:" + name.lower(), "ip:" + self.client_address[0])
+        if LIMITER.blocked(*keys):
+            get_store().audit(name, "login-blocked", self.client_address[0], None)
+            return self.send_html(login_page(nxt, "<p class=bad>Sai quá nhiều lần. Thử lại sau 15 phút.</p>"), 429)
+        u = AU.check_login(get_store(), name, f.get("password") or "")
+        if u is None:
+            LIMITER.fail(*keys)
+            get_store().audit(name, "login-fail", self.client_address[0], None)
+            return self.send_html(login_page(nxt, "<p class=bad>Sai tên đăng nhập hoặc mật khẩu.</p>"), 401)
+        LIMITER.clear(*keys)
+        tok = AU.new_token()
+        get_store().create_session(AU.token_hash(tok), u["name"], SESSION_HOURS)
+        get_store().audit(u["name"], "login", self.client_address[0], None)
+        self.redirect(nxt, self.session_cookie(tok, SESSION_HOURS * 3600))
+
+    def do_reset(self):
+        """Sets a new password from a one-time link made by the administrator (`auth.py reset NAME`)."""
+        f = self.form()
+        tok, ip = f.get("token") or "", "ip:" + self.client_address[0]
+        if LIMITER.blocked(ip):
+            return self.send_html(login_page("/", "<p class=bad>Quá nhiều lần thử. Thử lại sau 15 phút.</p>"), 429)
+        name = get_store().reset_user(AU.token_hash(tok))
+        if not name:
+            LIMITER.fail(ip)
+            return self.send_html(login_page("/", "<p class=bad>Liên kết không dùng được: đã dùng, hết hạn hoặc sai.</p>"), 400)
+        pw = f.get("password") or ""
+        why = "hai lần nhập mật khẩu khác nhau" if pw != f.get("password2") else AU.password_problem(pw, name)
+        if why:
+            return self.send_html(reset_page(tok, "<p class=bad>%s.</p>" % E(why)), 400)
+        if not get_store().use_reset(AU.token_hash(tok)):   # two people with the same link: only one wins
+            return self.send_html(login_page("/", "<p class=bad>Liên kết vừa được dùng.</p>"), 400)
+        get_store().update_user(name, pw=AU.hash_password(pw))   # ends every session of the account
+        get_store().audit(name, "password-reset", self.client_address[0], None)
+        self.redirect("/login?done=1")
+
+    def do_account(self):
+        """A signed-in user changes their own password; the current one is required."""
+        f = self.form()
+        u = self.user
+        if u is LOCAL_USER:
+            return self.send_html(account_page("<p class=note>Chạy không đăng nhập: chưa có tài khoản.</p>"), 400)
+        if LIMITER.blocked("user:" + u["name"].lower()):
+            return self.send_html(account_page("<p class=bad>Sai quá nhiều lần. Thử lại sau 15 phút.</p>"), 429)
+        full = get_store().user(u["name"])
+        if not AU.verify_password(f.get("current") or "", full["pw"]):
+            LIMITER.fail("user:" + u["name"].lower())
+            get_store().audit(u["name"], "password-change-fail", None, None)
+            return self.send_html(account_page("<p class=bad>Mật khẩu hiện tại sai.</p>"), 400)
+        pw = f.get("password") or ""
+        why = "hai lần nhập mật khẩu mới khác nhau" if pw != f.get("password2") else AU.password_problem(pw, u["name"])
+        if why:
+            return self.send_html(account_page("<p class=bad>%s.</p>" % E(why)), 400)
+        get_store().update_user(u["name"], pw=AU.hash_password(pw))   # ends all sessions, this one included
+        tok = AU.new_token()
+        get_store().create_session(AU.token_hash(tok), u["name"], SESSION_HOURS)
+        get_store().audit(u["name"], "password-change", None, None)
+        self.send_response(303)
+        self.send_header("Location", "/account?ok=1")
+        self.send_header("Set-Cookie", self.session_cookie(tok, SESSION_HOURS * 3600))
+        self.end_headers()
+
+    def do_logout(self):
+        tok = AU.token_from_cookie(self.headers.get("Cookie"))
+        if tok:
+            get_store().delete_session(AU.token_hash(tok))
+        get_store().audit(actor(), "logout", None, None)
+        self.redirect("/login", self.session_cookie("", 0))
 
     def form(self):
         n = int(self.headers.get("Content-Length") or 0)
@@ -1350,14 +1533,20 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         try:
             check_request(self.headers, post=False)
-            self.route_get(urllib.parse.urlparse(self.path))
+            u = urllib.parse.urlparse(self.path)
+            CTX.user = self.user = self.find_user()
+            if not self.gate("GET", u.path):
+                self.route_get(u)
         except Exception as e:   # noqa: BLE001
             self.fail(e)
 
     def do_POST(self):
         try:
             check_request(self.headers, post=True)
-            self.route_post(urllib.parse.urlparse(self.path).path)
+            path = urllib.parse.urlparse(self.path).path
+            CTX.user = self.user = self.find_user()
+            if not self.gate("POST", path):
+                self.route_post(path)
         except Exception as e:   # noqa: BLE001
             self.fail(e)
 
@@ -1373,8 +1562,21 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_html(help_page())
         if p == "/history":
             return self.send_html(history_page())
+        if p == "/login":
+            done = "<p class=ok>Đã đặt mật khẩu mới. Hãy đăng nhập.</p>" if "done" in q else ""
+            return self.send_html(login_page(AU.safe_next(q.get("next", ["/"])[0]), done))
+        if p == "/reset":
+            tok = q.get("token", [""])[0]
+            if not get_store().reset_user(AU.token_hash(tok)):
+                return self.send_html(login_page("/", "<p class=bad>Liên kết không dùng được: đã dùng, hết hạn hoặc sai. "
+                                                 "Nhờ quản trị tạo liên kết mới.</p>"), 400)
+            return self.send_html(reset_page(tok))
+        if p == "/account":
+            return self.send_html(account_page("<p class=ok>Đã đổi mật khẩu. Các nơi khác đã bị đăng xuất.</p>" if "ok" in q else ""))
+        if p == "/admin":
+            return self.send_html(admin_page())
         if p == "/healthz":
-            h = health()
+            h = health() if AU.has_role(self.user, "admin") else {"ok": health()["ok"]}
             b = json.dumps(h, ensure_ascii=False, indent=1).encode("utf-8")
             self.send_response(200 if h["ok"] else 503)
             self.send_header("Content-Type", "application/json; charset=utf-8")
@@ -1430,6 +1632,14 @@ class Handler(BaseHTTPRequestHandler):
         self.send_html(page("Không có", "<p>Không có trang này. <a href='/'>Trang chủ</a></p>"), 404)
 
     def route_post(self, p):
+        if p == "/login":
+            return self.do_login()
+        if p == "/logout":
+            return self.do_logout()
+        if p == "/reset":
+            return self.do_reset()
+        if p == "/account":
+            return self.do_account()
         m = re.match(r"^/ask/([\w-]+)/words$", p)
         if m and m.group(1) in ASK.all_modules():
             return self.send_html(ask_words(m.group(1), self.form()))
@@ -1437,10 +1647,12 @@ class Handler(BaseHTTPRequestHandler):
         if m and m.group(1) in ASK.all_modules():
             return self.send_html(ask_post(m.group(1), self.form()))
         if p == "/upload":
+            f = self.form()
             try:
-                slug = create_doc(self.form())
+                slug = create_doc(f)
             except ValueError as e:
                 return self.send_html(docs_page('<div class=note>Không nhận tệp: %s</div>' % E(str(e))), 400)
+            audit("upload", slug, f.get("doc_id"))
             return self.redirect("/d/%s" % slug)
         m = re.match(r"^/d/([\w-]+)/a/(\d+)/(paste|model)$", p)
         if m and os.path.isdir(doc_dir(m.group(1))):
@@ -1448,24 +1660,32 @@ class Handler(BaseHTTPRequestHandler):
             f = self.form()
             if how == "paste":
                 save_translation(slug, n, f.get("answer", ""), "dán tay: " + f.get("origin", "?").strip())
+                audit("translation-paste", "%s/%d" % (slug, n), f.get("origin", "?").strip())
                 return self.redirect("/d/%s/a/%d" % (slug, n))
+            audit("translation-model", "%s/%d" % (slug, n), f.get("model"))
             jid = start_job("dịch Điều %d bằng %s" % (n, f.get("model")), lambda: model_job(slug, n, f.get("model")))
             return self.redirect("/d/%s/a/%d?job=%s" % (slug, n, jid))
         m = re.match(r"^/d/([\w-]+)/r/(\d+)$", p)
         if m and os.path.isdir(doc_dir(m.group(1))):
             slug, n = m.group(1), int(m.group(2))
-            problems = save_review(slug, n, self.form())
+            f = self.form()
+            if AUTH_REQUIRED:   # the reviewer on the sheet is the logged-in account, never typed text
+                f["reviewer"] = self.user["display"] or self.user["name"]
+            problems = save_review(slug, n, f)
+            audit("review", "%s/%d" % (slug, n), "%d vấn đề" % len(problems))
             if problems:
                 return self.send_html(review_page(slug, n, '<p class=bad>Phiếu chưa xong (%d vấn đề), xem bên dưới.</p>' % len(problems)))
             return self.redirect("/d/%s" % slug)
         m = re.match(r"^/d/([\w-]+)/promote$", p)
         if m and os.path.isdir(doc_dir(m.group(1))):
             slug = m.group(1)
+            audit("promote", slug)
             jid = start_job("đưa %s vào thư viện (lake build)" % slug, lambda: promote_job(slug))
             return self.redirect("/d/%s/promote?job=%s" % (slug, jid))
         m = re.match(r"^/d/([\w-]+)/lean$", p)
         if m and os.path.isdir(doc_dir(m.group(1))):
             slug = m.group(1)
+            audit("lean-draft", slug)
             jid = start_job("Lean trên bản nháp %s" % slug, lambda: run_lean_job(slug))
             return self.redirect("/d/%s/lean?job=%s" % (slug, jid))
         self.send_html(page("Không có", "<p>Không có trang này</p>"), 404)
@@ -1481,7 +1701,7 @@ def setup_logging(data_dir):
 
 
 def main(argv=None):
-    global WORK, STORE, LEAN_SLOTS
+    global WORK, STORE, LEAN_SLOTS, AUTH_REQUIRED, SECURE_COOKIES, SESSION_HOURS, RETENTION_DAYS
     env = os.environ.get
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--host", default=env("LEXPROOF_HOST", "127.0.0.1"))
@@ -1492,6 +1712,11 @@ def main(argv=None):
     ap.add_argument("--lean-slots", type=int, default=int(env("LEXPROOF_LEAN_SLOTS", "2")), help="questions computed at once")
     ap.add_argument("--backup-hours", type=float, default=float(env("LEXPROOF_BACKUP_HOURS", "24")),
                     help="copy the store every N hours into backups/ (0: never)")
+    ap.add_argument("--require-login", action="store_true", help="accounts needed even on 127.0.0.1 (always on for other hosts)")
+    ap.add_argument("--secure-cookies", action="store_true", help="mark the session cookie Secure (use behind HTTPS)")
+    ap.add_argument("--retention-days", type=int, default=int(env("LEXPROOF_RETENTION_DAYS", "90")),
+                    help="delete questions older than this many days")
+    ap.add_argument("--session-hours", type=int, default=int(env("LEXPROOF_SESSION_HOURS", "12")))
     ap.add_argument("--allow-remote", action="store_true", help="serve on a non-loopback address (ADR-0041)")
     ap.add_argument("--allow-host", action="append", default=[], help="extra Host name to answer to (repeatable)")
     a = ap.parse_args(argv)
@@ -1504,6 +1729,21 @@ def main(argv=None):
     setup_logging(WORK)
     STORE = ST.Store(os.path.join(WORK, "lexproof.db"), workers=a.workers, max_queue=a.max_queue)
     LEAN_SLOTS = threading.BoundedSemaphore(a.lean_slots)
+    AUTH_REQUIRED = a.require_login or a.host not in LOCAL_HOSTS
+    SECURE_COOKIES, SESSION_HOURS, RETENTION_DAYS = a.secure_cookies, a.session_hours, a.retention_days
+    if AUTH_REQUIRED and not any(u["role"] == "admin" and not u["disabled"] for u in STORE.users()):
+        ap.error("cần đăng nhập nhưng chưa có tài khoản quản trị: chạy "
+                 "`python pipeline/auth.py create TEN --role admin --data-dir %s`" % WORK)
+
+    def retention():   # privacy: questions are kept RETENTION_DAYS days; runs at start and then daily
+        while True:
+            try:
+                n = STORE.purge_asks(RETENTION_DAYS)
+                LOG.info("retention: %d questions older than %d days deleted", n, RETENTION_DAYS)
+            except Exception:   # noqa: BLE001
+                LOG.error("retention failed", exc_info=True)
+            time.sleep(24 * 3600)
+    threading.Thread(target=retention, daemon=True).start()
 
     def backups():   # one copy at start, then every N hours; a failed copy is logged, never fatal
         while a.backup_hours > 0:
@@ -1531,8 +1771,8 @@ def main(argv=None):
 
     LOG.info("start commit=%s host=%s port=%d data=%s workers=%d max_queue=%d interrupted_at_start=%d",
              git_commit(), a.host, a.port, WORK, a.workers, a.max_queue, STORE.interrupted_at_start)
-    if a.host not in LOCAL_HOSTS:
-        print("CẢNH BÁO: đang mở ở %s, chưa có đăng nhập. Chỉ dùng trong mạng tin cậy." % a.host)
+    if a.host not in LOCAL_HOSTS and not a.secure_cookies:
+        print("CẢNH BÁO: đang mở ở %s bằng HTTP thường: mật khẩu đi qua mạng không mã hóa. Đặt sau HTTPS rồi thêm --secure-cookies." % a.host)
     print("LexProof web: http://%s:%d (Ctrl+C để dừng). Dữ liệu và log: %s" % (a.host, a.port, WORK))
     try:
         srv.serve_forever()

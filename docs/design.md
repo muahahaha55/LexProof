@@ -164,8 +164,27 @@ Trạng thái cài đặt của từng khối (cập nhật 2026-12-11; chi ti�
 | Cổng duyệt | **Partial** — `promote.py` từ chối phiếu chưa xong; `gate.py` kiểm lại mọi module ghi «đã duyệt» trong CI (B5) |
 | Truy vấn kèm chứng minh | **Implemented** — `ask.py` (dòng lệnh và trang `/ask`), xuất chứng minh kernel (B1) |
 | Báo cáo | **Implemented** — `report.py` (tệp trong `reports/`), trang `/read` (`readout.py`) |
-| Giao diện web trên máy | **Implemented** — `web.py` ([ADR-0039](decisions.md#adr-0039), [ADR-0040](decisions.md#adr-0040)): đọc kết quả, hỏi tình huống (có hỏi bằng lời qua model, model chỉ đọc câu hỏi), tải văn bản, dịch, duyệt, đưa vào thư viện |
+| Giao diện web trên máy | **Implemented** — `web.py`, `store.py`, `auth.py` ([ADR-0039](decisions.md#adr-0039), [ADR-0040](decisions.md#adr-0040), [ADR-0041](decisions.md#adr-0041), [ADR-0042](decisions.md#adr-0042)); luồng dữ liệu ở mục «Luồng dữ liệu của web» dưới bảng này: đọc kết quả, hỏi tình huống (có hỏi bằng lời qua model, model chỉ đọc câu hỏi), tải văn bản, dịch, duyệt, đưa vào thư viện |
 | Phiên bản văn bản | **Partial** — Level 2 (ADR-0035, 0036), tạm dừng tới 01/01/2027 |
+
+#### Luồng dữ liệu của web
+
+Hai luồng, cùng một ranh giới tin cậy ([ADR-0011](decisions.md#adr-0011)): Python, AI và model không được tin; người duyệt được tin về
+nghĩa của quy định; chỉ phần Lean được kernel kiểm.
+
+```
+Nạp văn bản (một lần):
+  PDF/Word/txt → segment.py → bảng thuật ngữ (người duyệt chấp nhận từng mục) → AI dịch (bản nháp) → translate.check
+    → phiếu duyệt (promote.py sheet) → NGƯỜI DUYỆT → promote.py + gate.py (sha256 khớp) → LexProof/Laws/*.lean → lake build
+
+Hỏi một tình huống (mỗi lần):
+  câu hỏi → askwords.py (model chọn hành vi, sự kiện; không trả lời) → người dùng kiểm → bộ nhớ đệm (khóa: sha256 mọi tệp Lean +
+    câu hỏi) → ask.py (lake env lean --run, giới hạn LEAN_SLOTS, thời hạn 120 s) → kết quả + điều luật → bảng asks
+```
+
+Lưu trữ: tệp trong `data/` và `LexProof/Laws/` (git); `eval/web/<mã>/` cho văn bản tải lên (JSON, ngoài git); SQLite
+`eval/web/lexproof.db` cho tài khoản, phiên (chỉ lưu sha256 mã), nhật ký thao tác, việc nền, lịch sử câu hỏi (xóa sau 90 ngày),
+bộ nhớ đệm câu trả lời. Mọi yêu cầu đi qua `Handler.gate` (đăng nhập, vai `ask` < `review` < `admin`) trước khi tới đường dẫn.
 
 ### 6. Khung nhìn thời gian chạy — hai vòng phản hồi
 

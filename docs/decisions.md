@@ -62,6 +62,7 @@ Một quyết định có thể `Accepted` mà vẫn `Planned`: đã chốt làm
 | [0038](#adr-0038) | Thiết kế sửa bản mã hóa (b) và đề xuất sửa văn bản (c), Level 1 (Proposed): so sánh phiên bản có chứng minh, kiểm tăng dần, S1–S4 thành một hàm kiểm có định lý, toán tử C1–C8 không xếp hạng |
 | [0039](#adr-0039) | Hệ thống web chạy trên máy (Accepted): tải văn bản lên, tách, dịch (dán tay hoặc model mở qua Ollama), kiểm, Lean bản nháp, duyệt trên web; fine-tune để sau |
 | [0040](#adr-0040) | Hỏi bằng lời qua Qwen3.5-9B trên web (Accepted): model chỉ đổi câu hỏi thành sự kiện trong bảng đã duyệt, người dùng xác nhận, câu trả lời tất định do kernel tính; trang đọc kết quả; thay phần «chatbot sau Level 2» của ADR-0034 |
+| [0042](#adr-0042) | Tài khoản, vai trò và nhật ký thao tác cho web (Accepted): mật khẩu băm scrypt, phiên bằng cookie HttpOnly lưu sha256, ba vai hỏi / duyệt / quản trị, người duyệt lấy từ tài khoản, mỗi người chỉ thấy câu hỏi của mình và câu hỏi tự xóa sau 90 ngày; bắt buộc khi mở ra ngoài 127.0.0.1 |
 | [0041](#adr-0041) | Web vận hành được (Accepted): SQLite của Python lưu việc nền và lịch sử câu hỏi, hàng đợi có giới hạn, việc dở thành «bị ngắt», log ra tệp, `/healthz`, cấu hình qua tham số và biến môi trường; mặc định vẫn chỉ 127.0.0.1, mở ra mạng cần `--allow-remote` và chưa có đăng nhập |
 | [0026](#adr-0026) | Đưa bản dịch đã duyệt vào `Laws` qua phiếu ghim sha256; module có định lý kernel; build hỏng thì hoàn tác |
 | [0025](#adr-0025) | Một lệnh cho đường nháp: gộp bản dịch đã kiểm, chạy Lean, báo cáo nháp vào `eval/run/` |
@@ -2914,3 +2915,56 @@ câu hỏi, lỗi chỉ in ra cửa sổ. Người phụ trách dự án muốn 
 12. **Bảo mật**: tệp tải lên phải đúng loại (chữ ký `%PDF-`, zip có `word/document.xml` giải nén không quá 50 MB, văn bản
     UTF-8); mọi trang có header `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Content-Security-Policy`.
 13. **Đo tải**: `eval/load/loadtest.py`, kết quả cạnh script.
+
+<a id="adr-0042"></a>
+
+## ADR-0042: Tài khoản, vai trò, nhật ký thao tác và thời hạn giữ câu hỏi cho web
+
+- **Status**: **Accepted** 2026-12-18 (người phụ trách dự án chọn: tài khoản riêng có mật khẩu, ba vai hỏi / duyệt / quản trị, mỗi
+  người chỉ thấy câu hỏi của mình và câu hỏi tự xóa sau 90 ngày).
+- **Liên quan**: [ADR-0041](#adr-0041), [ADR-0011](#adr-0011) (người duyệt là cổng duy nhất vào `Laws`), [ADR-0039](#adr-0039).
+
+### Bối cảnh
+
+ADR-0041 để lại ba thiếu sót trước khi mở web cho người khác: không có đăng nhập (ai vào cũng tải văn bản, dịch, duyệt, và tự gõ
+tên người duyệt), lịch sử câu hỏi ai cũng xem được và giữ mãi, không có nhật ký ai làm gì.
+
+### Quyết định
+
+1. **Tài khoản trong cùng cơ sở dữ liệu SQLite** (`pipeline/auth.py`, `store.py`), không thêm thư viện. Mật khẩu băm scrypt của
+   thư viện chuẩn, có muối, so sánh thời gian không đổi; tối thiểu 10 ký tự, không chứa tên đăng nhập. Tên không có thật cũng
+   tốn cùng thời gian kiểm.
+2. **Phiên**: mã ngẫu nhiên trong cookie `HttpOnly; SameSite=Strict` (thêm `Secure` bằng `--secure-cookies` khi có HTTPS), hết
+   hạn sau 12 giờ. Cơ sở dữ liệu chỉ giữ sha256 của mã, nên bản sao lưu không chứa mã dùng được. Đổi mật khẩu hoặc khóa tài
+   khoản kết thúc mọi phiên của tài khoản đó.
+3. **Ba vai**: `ask` (đọc kết quả, hỏi tình huống, xem câu hỏi của mình), `review` (thêm: tải văn bản, dịch, ghi phiếu duyệt, kiểm
+   bằng Lean, đưa vào thư viện), `admin` (thêm: trang quản trị, nhật ký, xem mọi câu hỏi). Kiểm vai ở một chỗ duy nhất trước
+   mọi đường dẫn (`Handler.gate`); đường dẫn không nhận ra mặc định cần vai thấp nhất đã đăng nhập, không bao giờ mở công khai.
+4. **Người duyệt là tài khoản**: khi bật đăng nhập, tên người duyệt trên phiếu là tên hiển thị của tài khoản, máy chủ ghi đè
+   mọi giá trị gửi lên. Điều này làm G2.1 (ADR-0011) kiểm được «ai duyệt» ở lớp web; chưa phải chữ ký mật mã.
+5. **Tạo tài khoản chỉ bằng dòng lệnh** trên máy chủ (`python pipeline/auth.py create|passwd|disable|enable|list`), không có
+   trang web nào tạo hoặc nâng quyền tài khoản.
+6. **Chống dò mật khẩu**: tối đa 5 lần sai trong 15 phút cho mỗi tên đăng nhập và mỗi địa chỉ; quá thì trả 429 kể cả khi sau đó
+   nhập đúng.
+7. **Nhật ký thao tác** (bảng `audit`, trang quản trị): đăng nhập, đăng nhập sai, bị chặn, đăng xuất, tải văn bản, dán hoặc dịch
+   bằng model, ghi phiếu duyệt, kiểm Lean, đưa vào thư viện, bị từ chối vì thiếu quyền, thao tác tài khoản.
+8. **Giữ câu hỏi 90 ngày** (`--retention-days`): xóa khi khởi động và mỗi 24 giờ; mỗi câu hỏi ghi tên tài khoản hỏi; người vai
+   `ask` hoặc `review` chỉ thấy câu hỏi của mình.
+9. **Khi nào bắt buộc**: đăng nhập luôn bật nếu `--host` không phải địa chỉ trên máy, hoặc khi thêm `--require-login`; máy chủ
+   không khởi động nếu chưa có tài khoản quản trị. Chạy trên 127.0.0.1 không cờ nào thì người ngồi tại máy là quản trị, như trước.
+10. `/healthz` cho người chưa đăng nhập chỉ trả `{"ok": …}`; chi tiết (commit, đường dẫn, số việc) chỉ cho quản trị.
+11. **Quên mật khẩu và đặt lại** (bổ sung cùng ngày). Hệ thống **không có thư điện tử**, nên không tự gửi liên kết: người dùng nhờ
+    quản trị, quản trị chạy `python pipeline/auth.py reset TEN` và gửi đường dẫn `/reset?token=…` in ra. Liên kết dùng một lần,
+    hết hạn sau 60 phút, liên kết mới hủy liên kết cũ; trong cơ sở dữ liệu chỉ có sha256 của mã. Đặt lại xong thì mọi phiên của
+    tài khoản bị kết thúc, và việc thử liên kết sai bị giới hạn theo địa chỉ như đăng nhập sai. Người đang đăng nhập đổi mật khẩu
+    ở trang **Tài khoản** (phải nhập mật khẩu hiện tại; các phiên khác bị đăng xuất, phiên đang dùng được cấp mã mới). Cả hai
+    việc đều vào nhật ký. Tự phục vụ qua thư điện tử cần máy chủ gửi thư; chưa làm.
+
+### Hệ quả
+
+- Còn thiếu để triển khai thật: HTTPS (đặt sau reverse proxy, rồi `--secure-cookies`), đóng gói Lean và model, đặt lại mật khẩu
+  tự phục vụ qua thư điện tử, xác thực hai bước, đăng nhập qua nhà cung cấp ngoài.
+- Nhật ký chỉ thêm, không có gì sửa hay xóa nó qua web; chưa chống sửa trực tiếp tệp cơ sở dữ liệu.
+- Test: `pipeline/tests/test_auth.py` (băm và chính sách mật khẩu, khóa sau lần sai, chỉ chuyển hướng cùng trang, phiên hết hạn
+  và chỉ lưu băm, khóa tài khoản kết thúc phiên, xóa câu hỏi cũ, nâng cấp cơ sở dữ liệu cũ, và một máy chủ thật: chuyển tới trang
+  đăng nhập, vai, khóa 429, đăng xuất, Origin lạ, menu theo vai, đặt lại mật khẩu dùng một lần, đổi mật khẩu của chính mình).

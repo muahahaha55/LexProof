@@ -265,6 +265,20 @@ Nhóm theo đặc tính chất lượng **ISO/IEC 25010**.
   hỏi ở `eval/askwords/`
 - **Trạng thái**: **Implemented** (2026-12-10): `pipeline/ask.py`, `askwords.py`, trang `/ask` của `web.py`. Chất lượng đọc câu hỏi
   bằng lời mới đo trên bộ câu hỏi do AI soạn (không độc lập).
+#### FR18 — Web vận hành được và an toàn dữ liệu
+- **Phát biểu**: Web ([ADR-0039](decisions.md#adr-0039), [ADR-0040](decisions.md#adr-0040)) lưu trạng thái qua khởi động lại, giới hạn tải,
+  không treo khi Lean hoặc model chậm, và khi mở cho nhiều người thì có tài khoản, vai trò, nhật ký thao tác và thời hạn giữ câu hỏi
+  ([ADR-0041](decisions.md#adr-0041), [ADR-0042](decisions.md#adr-0042)).
+- **Ưu tiên**: Should (giai đoạn 2; chưa phải đóng góp nghiên cứu)
+- **AC**: việc dở khi máy chủ dừng là «bị ngắt», không bao giờ «xong»; Lean quá hạn cho «không biết», không cho câu trả lời; câu trả
+  lời lấy từ bộ nhớ đệm chỉ khi mã băm mọi tệp Lean và câu hỏi trùng; người chưa đăng nhập không đọc được trang nào (trừ
+  `/login`, `/reset` và `/healthz` rút gọn); tên người duyệt trên phiếu là tên tài khoản; câu hỏi chỉ chủ nhân và quản trị thấy, tự
+  xóa sau 90 ngày; mật khẩu chỉ lưu dạng băm có muối.
+- **Kiểm chứng**: Test (`test_store.py`, `test_web.py`, `test_auth.py`) và phép đo tải (`eval/load/results-2026-12-18.md`)
+- **Trạng thái**: **Implemented cho một máy chủ** (2026-12-18). **Chưa có**: HTTPS (đặt sau reverse proxy), đặt lại mật khẩu tự phục
+  vụ qua thư điện tử, xác thực hai bước, đóng gói Lean và model kèm theo, nhiều máy chủ dùng chung kho. Đo tải mới trên một máy
+  dev (khoảng 27 câu hỏi mới mỗi phút, câu lặp lại dưới 1 giây).
+
 #### 2.1 Functional suitability (đúng đắn chức năng)
 
 ##### N1 — Soundness
@@ -423,7 +437,7 @@ Nhóm theo đặc tính chất lượng **ISO/IEC 25010**.
 
 | Đặc tính | Lý do |
 |---|---|
-| **Security** (xác thực, phân quyền, mã hóa) | Công cụ chạy cục bộ, một người dùng, dữ liệu công khai. Chỉ giữ phần *trust boundary* (ADR-0011) vì nó thuộc về tính đúng đắn, không phải bảo mật. |
+| **Security** (xác thực, phân quyền, mã hóa) | Với lõi Lean và công cụ dòng lệnh: ngoài phạm vi (cục bộ, dữ liệu công khai); chỉ giữ *trust boundary* ([ADR-0011](decisions.md#adr-0011)). Với **web**: trong phạm vi từ 2026-12-18, xem FR18 ([ADR-0041](decisions.md#adr-0041), [ADR-0042](decisions.md#adr-0042)); mã hóa dữ liệu lưu trữ vẫn ngoài phạm vi. |
 | **Compatibility** (liên thông với hệ legal-tech khác) | Không có bên thứ ba tiêu thụ đầu ra trong phạm vi đồ án. |
 | **Portability** (triển khai web/mobile, đa nền) | Chỉ cần chạy trên máy dev (Windows) và CI (ubuntu). Toolchain ghim là đủ. |
 | **Safety** (bổ sung ở 25010:2023) | Hệ thống không điều khiển thiết bị và không tự động ra quyết định pháp lý; rủi ro được xử lý bằng N11 và bắt buộc có người duyệt. |
@@ -471,6 +485,7 @@ Cập nhật 2026-12-17. «Trạng thái» theo mục yêu cầu ở trên. Cộ
 | FR14 | Lỗi soạn thảo ([ADR-0030](decisions.md#adr-0030)) | `Verify/Drafting.lean`, `Laws/Law44Drafting.lean` | `Verify/DraftingTests.lean`, `test_drafting.py` | Implemented |
 | FR15 | Đề xuất sửa văn bản ([ADR-0034](decisions.md#adr-0034)) | — | — | Planned ([ADR-0038](decisions.md#adr-0038) chờ duyệt) |
 | FR16 | Level 2 ([ADR-0035](decisions.md#adr-0035), [ADR-0036](decisions.md#adr-0036), [ADR-0037](decisions.md#adr-0037)) | L2-a `sliceAt_congr`, `window_complete`, `checkWindow_sound`; L2-b `crossConflict_iff_slice`; L2-c `resolve_m1`, `resolve_m2`, `resolve_winsCond`, `resolve_disagree`, `resolve_unresolved`; `analyzeL2` | `Verify/*Tests.lean` của Level 2, `Laws/Level2*.lean` | Partial: phần chung đã chứng minh; dữ liệu `proposed`, mọi kết quả là ứng viên; chưa có X7, `cites`, bộ ca có nhãn. Tạm dừng tới 2027-01-01 |
+| FR18 | Web vận hành ([ADR-0041](decisions.md#adr-0041), [ADR-0042](decisions.md#adr-0042)) | — *(công cụ Python, ngoài biên tin cậy)*; `pipeline/store.py`, `auth.py`, `web.py` | `test_store.py`, `test_auth.py`, `test_web.py`; `eval/load/` | Implemented cho một máy chủ; chưa HTTPS, chưa đặt lại qua thư điện tử |
 | FR17 | Hỏi một tình huống ([ADR-0040](decisions.md#adr-0040)) | `runCase_pass_sound`, `runCaseScoped`; `pipeline/ask.py`, `askwords.py`, `web.py` | `test_ask.py`, `test_askwords.py`, `test_web.py`; `eval/askwords/` | Implemented; việc đọc câu hỏi mới đo trên câu do AI soạn |
 
 #### 1.2 Yêu cầu phi chức năng
@@ -492,7 +507,7 @@ Cập nhật 2026-12-17. «Trạng thái» theo mục yêu cầu ở trên. Cộ
 
 #### 1.3 Yêu cầu không có định lý Lean
 
-FR2, FR3 (bước dịch), FR4, FR5, FR10, FR15, N4, N5, N10, N11 không có định lý Lean
+FR2, FR3 (bước dịch), FR4, FR5, FR10, FR15, FR18, N4, N5, N10, N11 không có định lý Lean
 nào chống lưng. Những phần đã làm trong số này là công cụ Python hoặc việc của người,
 nằm ngoài biên tin cậy: test của chúng không nâng thành khẳng định G1.
 
