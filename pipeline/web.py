@@ -1,9 +1,11 @@
 # -*- coding: utf-8 -*-
-"""LexProof local web system (ADR-0039). UNTRUSTED driver: it calls the existing tools and shows what they say.
+"""LexProof local web system (ADR-0039, ADR-0041). UNTRUSTED driver: it calls the existing tools and shows what they say.
 
-    python pipeline/web.py [--port 8765]
+    python pipeline/web.py [--port 8765] [--data-dir eval/web] [--workers 1] [--max-queue 8]
 
-Then open http://127.0.0.1:8765. Only 127.0.0.1 is served. Work files go to eval/web/<id>/ (ignored by git).
+Then open http://127.0.0.1:8765. By default only 127.0.0.1 is served; another address needs --allow-remote and an
+--allow-host for each name the server answers to (ADR-0041). Work files, the SQLite store (lexproof.db) and the log
+(logs/web.log) go to the data directory, eval/web/ by default (ignored by git). Health: GET /healthz (JSON).
 
 Steps: upload a law (PDF with a text layer, .docx or .txt) -> extract text -> segment (`segment.segment`, generic
 patterns) -> translate each article (paste the answer of an LLM chat, or ask a local model through Ollama) ->
@@ -16,12 +18,16 @@ import email.policy
 import hashlib
 import html
 import json
+import logging
+import logging.handlers
 import os
 import re
 import shutil
 import subprocess
 import sys
+import signal
 import threading
+import time
 import traceback
 import urllib.parse
 import uuid
@@ -40,13 +46,26 @@ import promote as P         # noqa: E402
 import ask as ASK           # noqa: E402
 import readout as RO        # noqa: E402
 import askwords as AW       # noqa: E402
+import store as ST          # noqa: E402
 
 ROOT = T.ROOT
 WORK = os.path.join(ROOT, "eval", "web")
 REPO_DOCS = set(T.SEGMENTED)          # documents the repo itself owns: an upload may not take their doc_id
 DOC_TYPES = {"law": "Luật", "decree": "Nghị định", "circular": "Thông tư", "decision": "Quyết định"}
 MAX_BODY = 30 * 1024 * 1024           # largest request body accepted (an upload included); larger: 413
-LOCAL_HOSTS = ("127.0.0.1", "localhost")
+LOCAL_HOSTS = ("127.0.0.1", "localhost", "::1")
+ALLOWED_HOSTS = set(LOCAL_HOSTS)      # names this server answers to; main() adds --allow-host values
+STORE = None                          # ST.Store, opened by main() or by get_store() on first use
+LOG = logging.getLogger("lexproof.web")
+STARTED = time.time()
+LEAN_SLOTS = threading.BoundedSemaphore(2)    # questions computed by Lean at once (main: --lean-slots)
+MODEL_SLOTS = threading.BoundedSemaphore(1)   # questions read by the model at once (one GPU)
+SLOT_WAIT = 60                                # seconds a request waits for a slot before "busy" (503)
+SECURITY_HEADERS = {
+    "X-Content-Type-Options": "nosniff", "X-Frame-Options": "DENY", "Referrer-Policy": "no-referrer",
+    "Content-Security-Policy": "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; "
+                               "img-src 'self' data:; frame-ancestors 'none'; form-action 'self'"}
+MAX_DOCX_XML = 50 * 1024 * 1024               # uncompressed word/document.xml larger than this: refused (zip bomb)
 MIN_LETTERS = 500                     # fewer letters than this in the extracted text: a scanned PDF, refused
 
 
@@ -69,8 +88,14 @@ W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 
 def docx_lines(data):
     """One line per paragraph of word/document.xml. Auto-numbering (w:numPr) is not rendered: reported to the caller."""
-    with zipfile.ZipFile(_bytes_io(data)) as z:
-        root = ET.fromstring(z.read("word/document.xml"))
+    try:
+        with zipfile.ZipFile(_bytes_io(data)) as z:
+            info = z.getinfo("word/document.xml")
+            if info.file_size > MAX_DOCX_XML:
+                raise ValueError("nội dung .docx quá lớn khi giải nén (%d MB)" % (info.file_size // 2**20))
+            root = ET.fromstring(z.read(info))
+    except (zipfile.BadZipFile, KeyError, ET.ParseError):
+        raise ValueError("tệp .docx hỏng hoặc không có word/document.xml") from None
     lines, autonum = [], 0
     for p in root.iter(W + "p"):
         if p.find(".//" + W + "numPr") is not None:
@@ -94,6 +119,10 @@ def extract(name, data, out_txt):
     """Writes the text to `out_txt`. Returns (kind, notes). Raises ValueError with a reason in Vietnamese."""
     ext = os.path.splitext(name.lower())[1]
     notes = []
+    if ext == ".pdf" and not data.startswith(b"%PDF-"):
+        raise ValueError("tệp .pdf không phải PDF (thiếu chữ ký %PDF-)")
+    if ext == ".docx" and not data.startswith(b"PK\x03\x04"):
+        raise ValueError("tệp .docx không phải tệp Word (không phải zip)")
     if ext == ".pdf":
         exe = find_pdftotext()
         if not exe:
@@ -101,8 +130,12 @@ def extract(name, data, out_txt):
         src = out_txt + ".pdf.tmp"
         with open(src, "wb") as f:
             f.write(data)
-        r = subprocess.run([exe, "-enc", "UTF-8", "-layout", src, out_txt], capture_output=True)
-        os.remove(src)
+        try:
+            r = subprocess.run([exe, "-enc", "UTF-8", "-layout", src, out_txt], capture_output=True, timeout=120)
+        except subprocess.TimeoutExpired:
+            raise ValueError("pdftotext không xong trong 120 giây") from None
+        finally:
+            os.remove(src)
         if r.returncode != 0:
             raise ValueError("pdftotext lỗi: %s" % r.stderr.decode("utf-8", "replace")[:300])
         kind = "pdf"
@@ -115,7 +148,10 @@ def extract(name, data, out_txt):
             f.write("\n".join(("    " + l.strip()) if l.strip() else "" for l in lines) + "\n")
         kind = "docx"
     elif ext == ".txt":
-        text = data.decode("utf-8-sig")
+        try:
+            text = data.decode("utf-8-sig")
+        except UnicodeDecodeError:
+            raise ValueError("tệp .txt phải là UTF-8") from None
         with open(out_txt, "w", encoding="utf-8", newline="\n") as f:
             f.write("\n".join(("    " + l.strip()) if l.strip() and not l.startswith((" ", "\t")) else l
                               for l in text.splitlines()) + "\n")
@@ -303,25 +339,17 @@ def article_status(slug, n):
 
 # ------------------------------------------------------------------ background jobs
 
-JOBS = {}
-JOBS_LOCK = threading.Lock()
+def get_store():
+    global STORE
+    if STORE is None:
+        STORE = ST.Store(os.path.join(WORK, "lexproof.db"))
+    return STORE
 
 
 def start_job(label, fn):
-    jid = uuid.uuid4().hex[:10]
-    with JOBS_LOCK:
-        JOBS[jid] = {"label": label, "status": "running", "result": None, "error": None,
-                     "started": datetime.datetime.now().isoformat(timespec="seconds")}
-
-    def work():
-        try:
-            res = fn()
-            with JOBS_LOCK:
-                JOBS[jid].update(status="done", result=res)
-        except Exception as e:   # noqa: BLE001 - shown to the user, never swallowed
-            with JOBS_LOCK:
-                JOBS[jid].update(status="failed", error="%s\n%s" % (e, traceback.format_exc()[-2000:]))
-    threading.Thread(target=work, daemon=True).start()
+    """Queue a background job (bounded pool, persisted in SQLite). Raises ST.QueueFull when the queue is full."""
+    jid = get_store().submit(label, fn)
+    LOG.info("job %s queued: %s", jid, label)
     return jid
 
 
@@ -510,7 +538,7 @@ form.inline{display:inline}.banner{background:var(--amberbg);border:1px solid #f
 
 E = html.escape
 
-NAV = [("/ask", "Hỏi tình huống"), ("/read", "Đọc kết quả"), ("/docs", "Văn bản & dịch"), ("/help", "Cách đọc kết quả")]
+NAV = [("/ask", "Hỏi tình huống"), ("/read", "Đọc kết quả"), ("/docs", "Văn bản & dịch"), ("/help", "Cách đọc kết quả"), ("/history", "Lịch sử")]
 WAIT_JS = """<script>document.querySelectorAll('form[data-wait]').forEach(function(f){f.addEventListener('submit',function(){
 var b=f.querySelector('button[type=submit],button:not([type])');if(b){b.disabled=true;b.textContent=f.getAttribute('data-wait');}});});</script>"""
 
@@ -823,15 +851,57 @@ def review_page(slug, n, msg=""):
 
 
 def job_page(jid, back):
-    with JOBS_LOCK:
-        j = dict(JOBS.get(jid) or {})
+    j = get_store().job(jid)
     if not j:
-        return page("Không có việc", "<p>Không có việc này (máy chủ đã khởi động lại?). <a href='%s'>Quay lại</a></p>" % E(back))
+        return page("Không có việc", "<p>Không có việc này. <a href='%s'>Quay lại</a></p>" % E(back))
+    if j["status"] == "queued":
+        return page("Đang chờ", "<h1>Đang chờ: %s</h1><p>Xếp hàng lúc %s, sẽ chạy khi việc trước xong. Trang tự tải lại mỗi 3 giây.</p>"
+                    % (E(j["label"]), j["created"]), refresh=3)
     if j["status"] == "running":
         return page("Đang chạy", "<h1>Đang chạy: %s</h1><p>Bắt đầu %s. Trang tự tải lại mỗi 3 giây.</p>" % (E(j["label"]), j["started"]), refresh=3)
+    if j["status"] == "interrupted":
+        return page("Bị ngắt", "<h1 class=bad>Bị ngắt: %s</h1><p>Máy chủ dừng khi việc này chưa xong, nên không có kết quả. "
+                    "Chạy lại từ trang trước.</p><p><a href='%s'>Quay lại</a></p>" % (E(j["label"]), E(back)))
     if j["status"] == "failed":
         return page("Lỗi", "<h1 class=bad>Lỗi: %s</h1><pre>%s</pre><p><a href='%s'>Quay lại</a></p>" % (E(j["label"]), E(j["error"]), E(back)))
     return None
+
+
+# ------------------------------------------------------------------ operations: history, health
+
+def git_commit():
+    try:
+        return subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True,
+                              timeout=5).stdout.strip() or None
+    except (OSError, subprocess.SubprocessError):
+        return None
+
+
+def health():
+    """What /healthz returns. `ok` is false when the store cannot be read or Lean (lake) is not on PATH."""
+    st = get_store()
+    db_ok = st.ok()
+    lake = shutil.which("lake")
+    return {"ok": bool(db_ok and lake), "commit": git_commit(), "uptime_s": int(time.time() - STARTED),
+            "store": {"ok": db_ok, "path": os.path.abspath(st.path), "interrupted_at_start": st.interrupted_at_start},
+            "jobs": st.counts(), "workers": st.workers, "max_queue": st.max_queue,
+            "last_backup": st.last_backup and os.path.basename(st.last_backup),
+            "lean": {"lake": bool(lake)}, "model": LM.status()}
+
+
+def history_page():
+    st = get_store()
+    asks = st.recent_asks()
+    rows = "".join("<tr><td class=small>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>" % (
+        E(a["at"]), E(a["module"]), E((a["act"] or "").replace("_", " ")), E(a["question"] or "(chọn trực tiếp)"),
+        E(" · ".join(x for x in (a["answer_kind"], a["status"], a["scope"]) if x))) for a in asks)
+    jobs = "".join("<tr><td class=small>%s</td><td>%s</td><td>%s</td><td class=small>%s</td></tr>" % (
+        E(j["created"]), E(j["label"]), E(j["status"]), E(j["finished"] or "")) for j in st.recent_jobs())
+    body = ("<h1>Lịch sử</h1><p class=small>Ghi lại để tra cứu. Câu trả lời luôn được bộ chạy ca tính lại, không đọc từ đây.</p>"
+            "<div class=card><h2>Câu hỏi gần đây (%d)</h2><table><tr><th>Lúc</th><th>Module</th><th>Hành vi</th><th>Câu hỏi</th>"
+            "<th>Kết quả</th></tr>%s</table></div><div class=card><h2>Việc chạy nền</h2><table><tr><th>Tạo lúc</th><th>Việc</th>"
+            "<th>Trạng thái</th><th>Xong lúc</th></tr>%s</table></div>") % (len(asks), rows, jobs)
+    return page("Lịch sử", body, active="/history")
 
 
 # ------------------------------------------------------------------ HTTP
@@ -852,6 +922,56 @@ def parse_multipart(ctype, body):
 
 ASK_MENUS = {}
 ASK_GLOSS = {"law44": "data/glossary/44-2019-QH14.json"}
+
+
+class slot:
+    """Waits up to SLOT_WAIT seconds for a place on `sem`; otherwise refuses with QueueFull (shown as 503 «busy»)."""
+    def __init__(self, sem, what):
+        self.sem, self.what = sem, what
+
+    def __enter__(self):
+        if not self.sem.acquire(timeout=SLOT_WAIT):
+            raise ST.QueueFull("mọi chỗ chạy %s đều bận quá %d giây" % (self.what, SLOT_WAIT))
+
+    def __exit__(self, *exc):
+        self.sem.release()
+
+
+_FP = {"sig": None, "hash": None}
+
+
+def lean_fingerprint():
+    """sha256 of every input the case runner's answer depends on: all Lean sources, the toolchain, pipeline/ask.py.
+    Recomputed when any of those files changes (size or modification time)."""
+    files = [os.path.join(ROOT, "lean-toolchain"), os.path.join(HERE, "ask.py")]
+    for d, _, fs in os.walk(os.path.join(ROOT, "LexProof")):
+        files += [os.path.join(d, f) for f in fs if f.endswith(".lean")]
+    files.sort()
+    sig = tuple((f, os.path.getmtime(f), os.path.getsize(f)) for f in files)
+    if sig != _FP["sig"]:
+        h = hashlib.sha256()
+        for f in files:
+            h.update(os.path.relpath(f, ROOT).replace("\\", "/").encode() + b"\0")
+            with open(f, "rb") as fh:
+                h.update(fh.read())
+        _FP.update(sig=sig, hash=h.hexdigest())
+    return _FP["hash"]
+
+
+def answer(mod, q):
+    """The case runner's output for one question, and the short fingerprint it was taken from when it came from the
+    cache (None when computed now). Same Lean sources + same question => same output (the runner is deterministic)."""
+    fp = lean_fingerprint()
+    key = hashlib.sha256(json.dumps([fp, mod, q["act"], q.get("situation", {}), q.get("params", {}), q.get("clause")],
+                                    sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()
+    st = get_store()
+    hit = st.cached_answer(key)
+    if hit is not None:
+        return hit, fp[:12]
+    with slot(LEAN_SLOTS, "Lean"):
+        res = ASK.ask_many(mod, [q])[0]
+    st.save_answer(key, mod, res)
+    return res, None
 
 
 def ask_menu(mod):
@@ -989,10 +1109,11 @@ def ask_page(mod, act=None, q=None, outcome=None, extracted=None, question="", m
     normal = ('<p><label><input type=checkbox name=assume_normal value=1> Sự kiện để trống lấy <b>giá trị bình thường</b> '
               '(người lớn, nơi bình thường, không lái xe…; mọi giả định dùng sẽ được ghi ra)</label></p>') if mod == "law44" else ""
     body += ('<form method=post action="/ask/%s" data-wait="Lean đang tính…"><input type=hidden name=act value="%s">'
+             '<input type=hidden name=question value="%s">'
              '<table class=fact><tr><th>Sự kiện</th><th>Giá trị</th></tr>%s</table>%s'
              '<p><label>Khoản đang hỏi (không bắt buộc, để kiểm phạm vi)<br><input name=clause value="%s" placeholder="ví dụ Điều 5 khoản 2"></label></p>'
              '<p><label><input type=checkbox name=proof value=1> Kèm chứng minh: cho Lean kernel kiểm câu trả lời (thêm vài giây)</label></p>'
-             '<p><button>Hỏi</button></p></form></div>') % (mod, E(act), "".join(rows), normal, E(q.get("clause") or ""))
+             '<p><button>Hỏi</button></p></form></div>') % (mod, E(act), E(question), "".join(rows), normal, E(q.get("clause") or ""))
     return page("Hỏi: " + title, body, active="/ask")
 
 
@@ -1004,12 +1125,18 @@ def ask_words(mod, form):
     mn = ask_menu(mod)
     gl = ask_glosses(mod)
     model = form.get("model") or "qwen3.5:9b"
-    if form.get("act"):   # the user picked one of the other candidate acts: only the facts step runs again
-        others = [x for x in (form.get("alternatives") or "").split(",") if x and x != form["act"]]
-        ex = AW.extract_facts(mn, question, form["act"], gl, model, alternatives=others, act_evidence="(bạn chọn)")
-        ex["act_grounded"] = True
-    else:
-        ex = AW.extract(mn, question, gl, model=model)
+    try:
+        with slot(MODEL_SLOTS, "model"):
+            if form.get("act"):   # the user picked one of the other candidate acts: only the facts step runs again
+                others = [x for x in (form.get("alternatives") or "").split(",") if x and x != form["act"]]
+                ex = AW.extract_facts(mn, question, form["act"], gl, model, alternatives=others, act_evidence="(bạn chọn)")
+                ex["act_grounded"] = True
+            else:
+                ex = AW.extract(mn, question, gl, model=model)
+    except (TimeoutError, OSError) as e:   # a model that hangs or is down: the user picks facts by hand
+        LOG.warning("model %s on %s: %s", model, mod, e)
+        return ask_page(mod, None, None, question=question,
+                        msg="<div class=note>Model không trả lời (%s). Hãy chọn hành vi và sự kiện ở bước ②.</div>" % E(str(e)))
     if ex["act"] is None:
         msg = ("<div class=note>Model không tìm được hành vi nào của văn bản này khớp với câu hỏi. Hãy chọn hành vi ở bước ②, "
                "hoặc hỏi lại rõ hơn.</div>")
@@ -1047,21 +1174,32 @@ def ask_post(mod, form):
               "params": {k[2:]: v for k, v in form.items() if k.startswith("p:") and v}}
     q = json.loads(json.dumps(chosen))
     assumed = ASK.assume_normal(mod, entry, q) if form.get("assume_normal") and mod == "law44" else []
-    res = ASK.ask_many(mod, [q])[0]
+    try:
+        res, cached = answer(mod, q)
+    except ASK.LeanTimeout as e:
+        LOG.warning("ask %s %s: %s", mod, act, e)
+        chosen["clause"] = chosen["clause"] or ""
+        return ask_page(mod, act, chosen, question=(form.get("question") or "").strip(),
+                        msg="<p class=bad>KHÔNG BIẾT: %s, nên chưa có câu trả lời. Thử lại sau.</p>" % E(str(e)))
     text = ASK.render(mod, mn, q, res)
+    if cached:
+        text += "\n(Lấy lại kết quả đã tính cho đúng câu hỏi này, cùng mã nguồn Lean %s.)" % cached
     if assumed:
         text += "\nGIẢ ĐỊNH ĐÃ DÙNG (không phải sự kiện bạn chọn): " + "; ".join(assumed)
     out = {"res": res, "text": text, "assumed": assumed, "proof": None, "proof_ok": False, "q": chosen}
+    get_store().log_ask(mod, act, (form.get("question") or "").strip() or None,
+                        {"situation": q["situation"], "params": q["params"], "clause": q["clause"], "assumed": assumed}, res, text)
     if form.get("proof"):
         if res["answer"]["kind"] != "status" or res["scope"]["kind"] == "outOfScope":
             out["proof"] = "Không xuất chứng minh: chỉ làm được khi có kết quả trong phạm vi (không phải «không biết» hay «ngoài phạm vi»)."
         else:
             path = os.path.join(ASK.WORK, "proof-%s.lean" % datetime.datetime.now().strftime("%Y%m%d-%H%M%S"))
-            ax = ASK.proof(mod, q, res["answer"]["status"], path)
+            with slot(LEAN_SLOTS, "Lean"):
+                ax = ASK.proof(mod, q, res["answer"]["status"], path)
             out["proof"] = "Lean kernel đã kiểm chứng minh của câu trả lời này (tệp %s). %s" % (rel(path), ax)
             out["proof_ok"] = True
     chosen["clause"] = chosen["clause"] or ""
-    return ask_page(mod, act, chosen, outcome=out)
+    return ask_page(mod, act, chosen, outcome=out, question=(form.get("question") or "").strip())
 
 
 # ------------------------------------------------------------------ read what the kernel checked (readout.py)
@@ -1155,8 +1293,8 @@ def _hostname(netloc):
 def check_request(headers, post):
     """Refuse requests not addressed to this machine (DNS rebinding) and POSTs sent by another site (CSRF).
     A POST without an Origin header (curl, scripts) is allowed: browsers always send one on a cross-site POST."""
-    if _hostname(headers.get("Host", "")) not in LOCAL_HOSTS:
-        raise RequestRefused(403, "Chỉ nhận yêu cầu gửi tới 127.0.0.1 hoặc localhost.")
+    if _hostname(headers.get("Host", "")) not in ALLOWED_HOSTS:
+        raise RequestRefused(403, "Máy chủ không nhận yêu cầu gửi tới tên này.")
     if post:
         try:
             n = int(headers.get("Content-Length") or 0)
@@ -1165,7 +1303,7 @@ def check_request(headers, post):
         if n < 0 or n > MAX_BODY:
             raise RequestRefused(413, "Dữ liệu gửi lên quá lớn (tối đa %d MB)." % (MAX_BODY // (1024 * 1024)))
         origin = headers.get("Origin")
-        if origin is not None and _hostname(urllib.parse.urlsplit(origin).netloc) not in LOCAL_HOSTS:
+        if origin is not None and _hostname(urllib.parse.urlsplit(origin).netloc) not in ALLOWED_HOSTS:
             raise RequestRefused(403, "Từ chối: yêu cầu gửi từ trang khác (%s)." % origin)
 
 
@@ -1175,6 +1313,8 @@ class Handler(BaseHTTPRequestHandler):
         self.send_response(code)
         self.send_header("Content-Type", "text/html; charset=utf-8")
         self.send_header("Content-Length", str(len(b)))
+        for k, v in SECURITY_HEADERS.items():
+            self.send_header(k, v)
         self.end_headers()
         self.wfile.write(b)
 
@@ -1191,14 +1331,18 @@ class Handler(BaseHTTPRequestHandler):
             return parse_multipart(ctype, body)
         return {k: v[0] for k, v in urllib.parse.parse_qs(body.decode("utf-8")).items()}
 
-    def log_message(self, fmt, *args):   # keep the console quiet
-        pass
+    def log_message(self, fmt, *args):   # access log goes to the log file, not the console
+        LOG.info("%s %s", self.address_string(), fmt % args)
 
     def fail(self, e):
         """Show a short message; the traceback goes to the server console only."""
         if isinstance(e, RequestRefused):
+            LOG.warning("refused %s %s: %s", self.command, self.path, e.message)
             return self.send_html(page("Lỗi", "<p class=bad>%s</p>" % E(e.message)), e.code)
+        if isinstance(e, ST.QueueFull):
+            return self.send_html(page("Bận", "<p class=bad>Máy chủ đang bận: %s. Thử lại sau vài phút.</p>" % E(str(e))), 503)
         ref = uuid.uuid4().hex[:8]
+        LOG.error("error %s on %s %s", ref, self.command, self.path, exc_info=True)
         sys.stderr.write("[web error %s] %s %s\n%s\n" % (ref, self.command, self.path, traceback.format_exc()))
         self.send_html(page("Lỗi", "<p class=bad>Có lỗi bên trong máy chủ (mã %s). Chi tiết in ở cửa sổ chạy "
                                   "<code>web.py</code>.</p>" % ref), 500)
@@ -1227,6 +1371,16 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_html(docs_page())
         if p == "/help":
             return self.send_html(help_page())
+        if p == "/history":
+            return self.send_html(history_page())
+        if p == "/healthz":
+            h = health()
+            b = json.dumps(h, ensure_ascii=False, indent=1).encode("utf-8")
+            self.send_response(200 if h["ok"] else 503)
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.send_header("Content-Length", str(len(b)))
+            self.end_headers()
+            return self.wfile.write(b)
         m = re.match(r"^/ask/([\w-]+)$", p)
         if m and m.group(1) in ASK.all_modules():
             return self.send_html(ask_page(m.group(1), q.get("act", [None])[0]))
@@ -1263,8 +1417,7 @@ class Handler(BaseHTTPRequestHandler):
             jp = job_page(q["job"][0], "/d/%s" % slug)
             if jp:
                 return self.send_html(jp)
-            with JOBS_LOCK:
-                res = JOBS[q["job"][0]]["result"]
+            res = get_store().job(q["job"][0])["result"]
             return self.redirect("/d/%s/report/%s" % (slug, os.path.basename(res["report"])))
         m = re.match(r"^/d/([\w-]+)/report/([\w.-]+\.(?:md|txt))$", p)
         if m:
@@ -1318,26 +1471,77 @@ class Handler(BaseHTTPRequestHandler):
         self.send_html(page("Không có", "<p>Không có trang này</p>"), 404)
 
 
+def setup_logging(data_dir):
+    os.makedirs(os.path.join(data_dir, "logs"), exist_ok=True)
+    h = logging.handlers.RotatingFileHandler(os.path.join(data_dir, "logs", "web.log"), maxBytes=5_000_000,
+                                             backupCount=5, encoding="utf-8")
+    h.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(threadName)s %(message)s"))
+    LOG.setLevel(logging.INFO)
+    LOG.handlers[:] = [h]
+
+
 def main(argv=None):
+    global WORK, STORE, LEAN_SLOTS
+    env = os.environ.get
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--port", type=int, default=8765)
+    ap.add_argument("--host", default=env("LEXPROOF_HOST", "127.0.0.1"))
+    ap.add_argument("--port", type=int, default=int(env("LEXPROOF_PORT", "8765")))
+    ap.add_argument("--data-dir", default=env("LEXPROOF_DATA", WORK), help="work files, SQLite store and logs")
+    ap.add_argument("--workers", type=int, default=int(env("LEXPROOF_WORKERS", "1")), help="background jobs at once")
+    ap.add_argument("--max-queue", type=int, default=int(env("LEXPROOF_MAX_QUEUE", "8")), help="jobs allowed to wait")
+    ap.add_argument("--lean-slots", type=int, default=int(env("LEXPROOF_LEAN_SLOTS", "2")), help="questions computed at once")
+    ap.add_argument("--backup-hours", type=float, default=float(env("LEXPROOF_BACKUP_HOURS", "24")),
+                    help="copy the store every N hours into backups/ (0: never)")
+    ap.add_argument("--allow-remote", action="store_true", help="serve on a non-loopback address (ADR-0041)")
+    ap.add_argument("--allow-host", action="append", default=[], help="extra Host name to answer to (repeatable)")
     a = ap.parse_args(argv)
     sys.stdout.reconfigure(encoding="utf-8")
+    if a.host not in LOCAL_HOSTS and not a.allow_remote:
+        ap.error("--host %s không phải địa chỉ trên máy: cần --allow-remote (xem ADR-0041; chưa có đăng nhập)" % a.host)
+    ALLOWED_HOSTS.update(a.allow_host)
+    WORK = os.path.abspath(a.data_dir)
     os.makedirs(WORK, exist_ok=True)
-    srv = ThreadingHTTPServer(("127.0.0.1", a.port), Handler)
+    setup_logging(WORK)
+    STORE = ST.Store(os.path.join(WORK, "lexproof.db"), workers=a.workers, max_queue=a.max_queue)
+    LEAN_SLOTS = threading.BoundedSemaphore(a.lean_slots)
+
+    def backups():   # one copy at start, then every N hours; a failed copy is logged, never fatal
+        while a.backup_hours > 0:
+            try:
+                LOG.info("backup %s", STORE.backup(os.path.join(WORK, "backups")))
+            except Exception:   # noqa: BLE001
+                LOG.error("backup failed", exc_info=True)
+            time.sleep(a.backup_hours * 3600)
+    threading.Thread(target=backups, daemon=True).start()
+    srv = ThreadingHTTPServer((a.host, a.port), Handler)
+    srv.daemon_threads = True
 
     def warm():   # the reading data needs one Lean run per module (about 25 s): do it before the first visitor asks
         for name in readable_modules():
             try:
                 RO.readout(name)
             except Exception:   # noqa: BLE001 - shown on the page when it is opened
-                pass
+                LOG.warning("warm-up of %s failed", name, exc_info=True)
     threading.Thread(target=warm, daemon=True).start()
-    print("LexProof web: http://127.0.0.1:%d (Ctrl+C để dừng)" % a.port)
+
+    def stop(signum, frame):   # SIGTERM (service manager, container stop): finish the current request, then exit
+        LOG.info("signal %s: stopping", signum)
+        threading.Thread(target=srv.shutdown, daemon=True).start()
+    signal.signal(signal.SIGTERM, stop)
+
+    LOG.info("start commit=%s host=%s port=%d data=%s workers=%d max_queue=%d interrupted_at_start=%d",
+             git_commit(), a.host, a.port, WORK, a.workers, a.max_queue, STORE.interrupted_at_start)
+    if a.host not in LOCAL_HOSTS:
+        print("CẢNH BÁO: đang mở ở %s, chưa có đăng nhập. Chỉ dùng trong mạng tin cậy." % a.host)
+    print("LexProof web: http://%s:%d (Ctrl+C để dừng). Dữ liệu và log: %s" % (a.host, a.port, WORK))
     try:
         srv.serve_forever()
     except KeyboardInterrupt:
         pass
+    finally:
+        srv.server_close()
+        STORE.close()
+        LOG.info("stopped")
 
 
 if __name__ == "__main__":

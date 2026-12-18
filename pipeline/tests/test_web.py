@@ -48,10 +48,16 @@ class WebTests(unittest.TestCase):
         self.tmp = tempfile.mkdtemp(prefix="_test-", dir=W.WORK)
         self.old = W.WORK
         W.WORK = self.tmp
+        self.old_store = W.STORE
+        self.dbdir = tempfile.mkdtemp(prefix="_testdb-", dir=self.old)   # kept apart: tests list self.tmp
+        W.STORE = W.ST.Store(os.path.join(self.dbdir, "lexproof.db"))
 
     def tearDown(self):
+        W.STORE.close()
+        W.STORE = self.old_store
         W.WORK = self.old
         shutil.rmtree(self.tmp, ignore_errors=True)
+        shutil.rmtree(self.dbdir, ignore_errors=True)
 
     def upload(self, name, data, doc_id="1/2027/QH99"):
         return W.create_doc({"file": {"filename": name, "data": data}, "doc_id": doc_id, "title": "Luật thử",
@@ -128,6 +134,12 @@ class WebTests(unittest.TestCase):
         self.assertIn("GIẢ ĐỊNH ĐÃ DÙNG", out)
         out = W.ask_post("law44", {"act": "uong_ruou_bia", "s:tuoi_nguoi_uong": "chưa đủ 18 tuổi"})
         self.assertIn("KẾT QUẢ: KHÔNG BIẾT", out)
+        again = W.ask_post("law44", {"act": "uong_ruou_bia", "s:tuoi_nguoi_uong": "chưa đủ 18 tuổi"})
+        self.assertIn("KẾT QUẢ: KHÔNG BIẾT", again)
+        self.assertIn("Lấy lại kết quả đã tính", again)   # same Lean sources, same question: served from the cache
+        asks = W.STORE.recent_asks()[1:]   # all questions logged, newest first, with the answer that was shown
+        self.assertEqual([a["answer_kind"] for a in asks][:2], ["unknown", "status"])
+        self.assertIn("uong ruou bia", W.history_page())
 
     def translated(self):
         slug = self.upload("luat.txt", LAW.encode("utf-8"))
@@ -231,6 +243,59 @@ class RequestGuardTests(unittest.TestCase):
         self.assertIn(b" 500 ", out.split(b"\r\n", 1)[0] + b" ")
         self.assertNotIn(b"Traceback", out)
         self.assertIn("ZeroDivisionError", err.getvalue())
+
+
+class HardeningTests(unittest.TestCase):
+    """ADR-0041: upload type checks, Lean timeout gives «không biết», busy slots give 503, security headers."""
+
+    def test_upload_type_checks(self):
+        with tempfile.TemporaryDirectory() as d:
+            out = os.path.join(d, "x.txt")
+            for name, data, why in (("a.pdf", b"not a pdf", "%PDF-"), ("a.docx", b"plain text", "zip"),
+                                    ("a.txt", b"\xff\xfe\x00bad", "UTF-8"), ("a.docx", b"PK\x03\x04junk", "hỏng")):
+                with self.assertRaises(ValueError) as e:
+                    W.extract(name, data, out)
+                self.assertIn(why, str(e.exception))
+
+    def test_lean_timeout_is_unknown_not_an_answer(self):
+        old_store, old_ask = W.STORE, W.ASK.ask_many
+        d = tempfile.mkdtemp()
+        W.STORE = W.ST.Store(os.path.join(d, "t.db"))
+
+        def hang(mod, qs):
+            raise W.ASK.LeanTimeout("Lean không trả lời trong 120 giây")
+        W.ASK.ask_many = hang
+        try:
+            out = W.ask_post("law44", {"act": "uong_ruou_bia", "s:tuoi_nguoi_uong": "chưa đủ 18 tuổi", "clause": "Điều 5 khoản 9"})
+            self.assertIn("KHÔNG BIẾT: Lean không trả lời", out)
+            self.assertNotIn("KẾT QUẢ:", out)
+            self.assertEqual(W.STORE.recent_asks(), [])      # nothing answered, nothing logged
+        finally:
+            W.ASK.ask_many = old_ask
+            W.STORE.close()
+            W.STORE = old_store
+            shutil.rmtree(d, ignore_errors=True)
+
+    def test_busy_slot_refuses(self):
+        old = W.SLOT_WAIT
+        W.SLOT_WAIT = 0.1
+        sem = __import__("threading").BoundedSemaphore(1)
+        try:
+            with W.slot(sem, "Lean"):
+                with self.assertRaises(W.ST.QueueFull):
+                    with W.slot(sem, "Lean"):
+                        pass
+        finally:
+            W.SLOT_WAIT = old
+
+    def test_security_headers(self):
+        h = W.Handler.__new__(W.Handler)
+        h.wfile, h.request_version, h.requestline = io.BytesIO(), "HTTP/1.1", "GET / HTTP/1.1"
+        h.command, h.path, h.client_address = "GET", "/", ("127.0.0.1", 0)
+        h.send_html("<p>x</p>")
+        head = h.wfile.getvalue().split(b"\r\n\r\n", 1)[0].decode()
+        for k in ("X-Content-Type-Options: nosniff", "X-Frame-Options: DENY", "Content-Security-Policy: default-src 'self'"):
+            self.assertIn(k, head)
 
 
 if __name__ == "__main__":

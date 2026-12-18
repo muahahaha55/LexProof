@@ -65,7 +65,10 @@ def lean_facts(name, thms):
     with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(prog) + "\n")
     try:
-        r = subprocess.run(["lake", "env", "lean", "--run", path], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+        r = subprocess.run(["lake", "env", "lean", "--run", path], cwd=ROOT, capture_output=True, text=True, encoding="utf-8",
+                           timeout=int(os.environ.get("LEXPROOF_READOUT_TIMEOUT", "600")))
+    except subprocess.TimeoutExpired:
+        raise RuntimeError("Lean không trả lời trong thời hạn khi đọc module %s" % name) from None
     finally:
         os.remove(path)
     if r.returncode != 0:

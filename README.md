@@ -44,7 +44,7 @@ Người chỉ muốn dùng trang web (đọc kết quả, hỏi tình huống):
 
 ```
 lake build                              # kernel kiểm mọi định lý, audit axiom, audit đóng gói (~5–6 phút lần đầu)
-python pipeline/web.py                  # web trên máy: http://127.0.0.1:8765 (đọc kết quả, hỏi tình huống, tải luật lên, dịch, duyệt; ADR-0039, ADR-0040)
+python pipeline/web.py                  # web trên máy: http://127.0.0.1:8765 (đọc kết quả, hỏi tình huống, tải luật lên, dịch, duyệt, lịch sử; /healthz; ADR-0039 đến ADR-0041)
 python pipeline/demo.py                 # một lệnh: build, báo cáo, gieo xung đột, cạnh, cách đọc, lỗi soạn thảo
 python pipeline/demo.py --no-build      # như trên, dùng bản đã build
 python pipeline/report.py --module law44 --status draft     # sinh báo cáo vào reports/

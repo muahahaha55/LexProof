@@ -62,6 +62,7 @@ Một quyết định có thể `Accepted` mà vẫn `Planned`: đã chốt làm
 | [0038](#adr-0038) | Thiết kế sửa bản mã hóa (b) và đề xuất sửa văn bản (c), Level 1 (Proposed): so sánh phiên bản có chứng minh, kiểm tăng dần, S1–S4 thành một hàm kiểm có định lý, toán tử C1–C8 không xếp hạng |
 | [0039](#adr-0039) | Hệ thống web chạy trên máy (Accepted): tải văn bản lên, tách, dịch (dán tay hoặc model mở qua Ollama), kiểm, Lean bản nháp, duyệt trên web; fine-tune để sau |
 | [0040](#adr-0040) | Hỏi bằng lời qua Qwen3.5-9B trên web (Accepted): model chỉ đổi câu hỏi thành sự kiện trong bảng đã duyệt, người dùng xác nhận, câu trả lời tất định do kernel tính; trang đọc kết quả; thay phần «chatbot sau Level 2» của ADR-0034 |
+| [0041](#adr-0041) | Web vận hành được (Accepted): SQLite của Python lưu việc nền và lịch sử câu hỏi, hàng đợi có giới hạn, việc dở thành «bị ngắt», log ra tệp, `/healthz`, cấu hình qua tham số và biến môi trường; mặc định vẫn chỉ 127.0.0.1, mở ra mạng cần `--allow-remote` và chưa có đăng nhập |
 | [0026](#adr-0026) | Đưa bản dịch đã duyệt vào `Laws` qua phiếu ghim sha256; module có định lý kernel; build hỏng thì hoàn tác |
 | [0025](#adr-0025) | Một lệnh cho đường nháp: gộp bản dịch đã kiểm, chạy Lean, báo cáo nháp vào `eval/run/` |
 | [0024](#adr-0024) | Bước dịch dán tay: LLM trả JSON, `check` từ chối bịa trích dẫn và khoản bị bỏ, bản nháp Lean nằm ngoài `Laws` |
@@ -2860,3 +2861,56 @@ kernel đã tính.
   xác nhận. Không có gì của model vào `Laws`.
 - Chất lượng rút sự kiện chưa được đo; trước khi giới thiệu cho người ngoài cần một bộ câu hỏi có đáp án sự kiện (việc sau).
 - Chậm: mỗi câu hỏi một lần gọi model (vài chục giây trên GPU 6 GB) cộng một lần chạy Lean.
+
+<a id="adr-0041"></a>
+
+## ADR-0041: Web vận hành được: lưu trạng thái, hàng đợi, log, kiểm tra sức khỏe, sẵn sàng triển khai
+
+- **Status**: **Accepted** 2026-12-18 (người phụ trách dự án chọn «chắc chắn trên máy, sẵn sàng cho MVP và triển khai»).
+- **Liên quan**: [ADR-0039](#adr-0039), [ADR-0040](#adr-0040), [ADR-0011](#adr-0011) (biên tin cậy).
+
+### Bối cảnh
+
+`pipeline/web.py` giữ việc nền trong bộ nhớ: tắt máy chủ là mất, không giới hạn số việc Lean chạy cùng lúc, không ghi lại
+câu hỏi, lỗi chỉ in ra cửa sổ. Người phụ trách dự án muốn bản đủ chắc để dựng MVP và triển khai sau.
+
+### Quyết định
+
+1. **Lưu trạng thái bằng SQLite của thư viện chuẩn Python** (`pipeline/store.py`, tệp `lexproof.db` trong thư mục dữ liệu),
+   không thêm phụ thuộc. Bảng `jobs` giữ việc nền; bảng `asks` ghi mọi câu hỏi trên `/ask` cùng câu trả lời đã hiện.
+2. **Fail closed khi khởi động lại**: việc đang chờ hoặc đang chạy lúc máy chủ dừng được đánh dấu `interrupted`, không bao giờ
+   `done`; trang việc nói rõ không có kết quả.
+3. **Lịch sử câu hỏi chỉ là nhật ký**, không bao giờ đọc ngược. Câu trả lời lấy từ bộ nhớ đệm `answers` chỉ khi khóa trùng:
+   khóa là sha256 của mọi tệp Lean trong `LexProof/`, `lean-toolchain`, `pipeline/ask.py` và chính câu hỏi (hành vi, sự kiện,
+   khoản). Bộ chạy ca tất định nên cùng khóa cho cùng kết quả; đổi một tệp Lean là đổi khóa. Trang ghi rõ kết quả lấy lại.
+4. **Hàng đợi có giới hạn**: tối đa `--workers` việc chạy cùng lúc (mặc định 1, vì mỗi việc là một lần chạy Lean) và
+   `--max-queue` việc chờ (mặc định 8); quá thì trả 503 «máy chủ đang bận».
+5. **Vận hành**: log xoay vòng ở `logs/web.log` (truy cập, từ chối, lỗi kèm mã lỗi); `GET /healthz` trả JSON (commit, kho dữ
+   liệu, số việc theo trạng thái, có `lake` không, trạng thái model), mã 503 khi kho hoặc Lean hỏng; SIGTERM dừng gọn.
+6. **Cấu hình**: `--host`, `--port`, `--data-dir`, `--workers`, `--max-queue`, hoặc biến môi trường `LEXPROOF_HOST`,
+   `LEXPROOF_PORT`, `LEXPROOF_DATA`, `LEXPROOF_WORKERS`, `LEXPROOF_MAX_QUEUE`.
+7. **Mặc định vẫn chỉ 127.0.0.1.** Địa chỉ khác bị từ chối nếu thiếu `--allow-remote`; tên máy được nhận phải khai bằng
+   `--allow-host`. Kiểm `Host` và `Origin` giữ nguyên.
+
+### Hệ quả
+
+- Trước khi mở cho người khác qua mạng còn thiếu: đăng nhập và phân quyền (người hỏi, người duyệt), HTTPS (đặt sau một reverse
+  proxy), sao lưu `lexproof.db`, và đóng gói Lean kèm model. Mỗi việc đó cần quyết định riêng; bản này không làm.
+- Một thư mục dữ liệu chỉ cho một máy chủ: máy chủ thứ hai mở cùng tệp sẽ đánh dấu việc của máy chủ thứ nhất là bị ngắt.
+- Test: `pipeline/tests/test_store.py` (kết quả và lỗi còn sau khởi động lại, việc dở thành bị ngắt, hàng đợi có giới hạn,
+  ghi câu hỏi, bộ nhớ đệm, sao lưu), `test_web.py` (câu hỏi được ghi, trang lịch sử, lấy lại từ bộ nhớ đệm, kiểm tệp tải lên,
+  Lean quá hạn cho «không biết», hết chỗ cho 503, header bảo mật).
+
+### Bổ sung 2026-12-18 (cùng ngày): chịu tải, lỗi, bảo mật, sao lưu
+
+8. **Câu hỏi có giới hạn chạy cùng lúc**: tối đa `--lean-slots` (mặc định 2) lần tính bằng Lean và 1 lần đọc câu hỏi bằng model;
+   chờ quá 60 giây thì trả 503 «máy chủ đang bận».
+9. **Thời hạn cho mọi lệnh gọi ngoài**: Lean khi hỏi 120 giây (`LEXPROOF_LEAN_TIMEOUT`, chứng minh gấp đôi), đọc module 600 giây,
+   bản nháp 1800 giây, model 600 giây, `pdftotext` 120 giây. Lean quá hạn thì trang nói «không biết», không có câu trả lời và
+   không ghi vào lịch sử (fail closed); model quá hạn thì người dùng tự chọn sự kiện.
+10. **Bộ nhớ đệm câu trả lời** theo mục 3.
+11. **Sao lưu**: một bản lúc khởi động rồi mỗi `--backup-hours` giờ (mặc định 24) vào `backups/` qua API sao lưu của SQLite,
+    giữ 7 bản; `/healthz` báo bản mới nhất.
+12. **Bảo mật**: tệp tải lên phải đúng loại (chữ ký `%PDF-`, zip có `word/document.xml` giải nén không quá 50 MB, văn bản
+    UTF-8); mọi trang có header `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Content-Security-Policy`.
+13. **Đo tải**: `eval/load/loadtest.py`, kết quả cạnh script.

@@ -192,9 +192,11 @@ RESULT = re.compile(r"^KẾT QUẢ: (INVALID|XUNG ĐỘT|consistentOn)")
 def run_lean(lean_path):
     try:
         r = subprocess.run(["lake", "env", "lean", "--run", lean_path], cwd=ROOT, capture_output=True,
-                           text=True, encoding="utf-8")
+                           text=True, encoding="utf-8", timeout=int(os.environ.get("LEXPROOF_DRAFT_TIMEOUT", "1800")))
     except OSError as e:
         return {"ok": False, "why": "không chạy được lake: %s" % e, "stdout": "", "stderr": ""}
+    except subprocess.TimeoutExpired as e:
+        return {"ok": False, "why": "Lean không trả lời trong %d giây" % e.timeout, "stdout": "", "stderr": ""}
     out = {"ok": r.returncode == 0, "stdout": r.stdout, "stderr": r.stderr, "why": None}
     if not out["ok"]:
         out["why"] = "Lean thoát với mã %d" % r.returncode

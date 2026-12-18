@@ -446,6 +446,10 @@ python pipeline/web.py
 
 Mở trình duyệt vào **http://127.0.0.1:8765**. Trang chỉ mở trên chính máy này; người khác trong mạng không vào được.
 
+Dữ liệu, lịch sử câu hỏi (`lexproof.db`) và log (`logs/web.log`) nằm trong `eval/web/`; đổi bằng `--data-dir`. Tình trạng máy
+chủ: **http://127.0.0.1:8765/healthz**. Các tham số khác (`--workers`, `--max-queue`, `--lean-slots`, `--backup-hours`, `--host`): `python pipeline/web.py --help`
+và [ADR-0041](decisions.md#adr-0041).
+
 - **Đọc kết quả**: văn bản đã duyệt, kernel đã chứng minh gì, từng điều nói gì. Không cần model.
 - **Hỏi tình huống**: gõ câu hỏi, bấm «Đọc câu hỏi», kiểm các sự kiện model đọc ra, bấm «Hỏi». Câu trả lời do Lean tính.
 - **Cách đọc kết quả**: ý nghĩa của bảy loại câu trả lời.

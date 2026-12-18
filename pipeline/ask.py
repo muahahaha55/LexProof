@@ -152,6 +152,20 @@ def program(mod, body):
     return head + "\n" + body
 
 
+LEAN_TIMEOUT = int(os.environ.get("LEXPROOF_LEAN_TIMEOUT", "120"))   # seconds per Lean call (ADR-0041)
+
+
+class LeanTimeout(RuntimeError):
+    """Lean did not answer in time. The caller reports «không biết», never an answer."""
+
+
+def _lean(cmd, timeout):
+    try:
+        return subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=timeout)
+    except subprocess.TimeoutExpired:
+        raise LeanTimeout("Lean không trả lời trong %d giây" % timeout) from None
+
+
 def run_lean(text, check_only=False):
     os.makedirs(WORK, exist_ok=True)
     fd, path = tempfile.mkstemp(suffix=".lean", prefix="_ask-", dir=WORK)
@@ -159,7 +173,7 @@ def run_lean(text, check_only=False):
         f.write(text)
     try:
         cmd = ["lake", "env", "lean"] + ([] if check_only else ["--run"]) + [path]
-        r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+        r = _lean(cmd, LEAN_TIMEOUT)
         if r.returncode != 0:
             raise RuntimeError("Lean báo lỗi:\n" + (r.stdout + r.stderr)[-3000:])
         return r.stdout
@@ -216,7 +230,7 @@ theorem asked_status :
     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
-    r = subprocess.run(["lake", "env", "lean", os.path.abspath(path)], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+    r = _lean(["lake", "env", "lean", os.path.abspath(path)], 2 * LEAN_TIMEOUT)
     if r.returncode != 0:
         raise RuntimeError("kernel không chấp nhận tệp chứng minh:\n" + (r.stdout + r.stderr)[-3000:])
     return r.stdout.strip()

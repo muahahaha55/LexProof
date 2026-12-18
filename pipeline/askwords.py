@@ -16,6 +16,7 @@ sys.path.insert(0, HERE)
 import localmodel as LM   # noqa: E402
 
 UNKNOWN = "không rõ"
+MODEL_TIMEOUT = int(os.environ.get("LEXPROOF_MODEL_TIMEOUT", "600"))   # seconds per model call (ADR-0041)
 NO_ACT = "khong_ro"
 
 ACT_PROMPT = """Bạn đọc một câu hỏi của người dùng về luật và chọn HÀNH VI mà câu hỏi hỏi tới, trong danh sách dưới đây.
@@ -109,7 +110,7 @@ def extract(menu, question, glosses=None, model="qwen3.5:9b", rewrite=False):
     a = json.loads(LM.generate(model, (ACT_PROMPT_V3 if rewrite else ACT_PROMPT).format(
         none=NO_ACT, question=question,
         acts="\n".join("- %s: %s" % (x, gl.get(x, x.replace("_", " "))) for x in acts)), think=False,
-        fmt=act_schema_v3(acts) if rewrite else act_schema(acts)))
+        fmt=act_schema_v3(acts) if rewrite else act_schema(acts), timeout=MODEL_TIMEOUT))
     cands = []
     for x in a.get("acts") or []:
         if x in acts and x not in cands:
@@ -130,7 +131,7 @@ def extract_facts(menu, question, act, glosses=None, model="qwen3.5:9b", alterna
     f = json.loads(LM.generate(model, FACT_PROMPT.format(
         unknown=UNKNOWN, question=question, act="%s: %s" % (act, gl.get(act, "")),
         facts="\n".join("- %s: %s — %s" % (x["name"], gl.get(x["name"], x["name"].replace("_", " ")), " | ".join(x["labels"]))
-                        for x in entry["atoms"])), think=False, fmt=fact_schema(entry["atoms"])))
+                        for x in entry["atoms"])), think=False, fmt=fact_schema(entry["atoms"]), timeout=MODEL_TIMEOUT))
     labels = {x["name"]: x["labels"] for x in entry["atoms"]}
     for name, v in (f.get("facts") or {}).items():
         if name not in labels or v.get("value") not in labels[name]:
