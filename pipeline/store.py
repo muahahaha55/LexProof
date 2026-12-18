@@ -37,6 +37,7 @@ CREATE TABLE IF NOT EXISTS users (
   disabled INTEGER NOT NULL DEFAULT 0, created TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS sessions (token_hash TEXT PRIMARY KEY, user TEXT NOT NULL, created TEXT NOT NULL, expires TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS resets (token_hash TEXT PRIMARY KEY, user TEXT NOT NULL, created TEXT NOT NULL, expires TEXT NOT NULL, used INTEGER NOT NULL DEFAULT 0);
+CREATE TABLE IF NOT EXISTS reset_requests (id INTEGER PRIMARY KEY AUTOINCREMENT, user TEXT NOT NULL, at TEXT NOT NULL, done TEXT);
 CREATE TABLE IF NOT EXISTS audit (
   id INTEGER PRIMARY KEY AUTOINCREMENT, at TEXT NOT NULL, user TEXT, action TEXT NOT NULL, target TEXT, detail TEXT);
 CREATE TABLE IF NOT EXISTS answers (key TEXT PRIMARY KEY, module TEXT NOT NULL, result TEXT NOT NULL, created TEXT NOT NULL);
@@ -191,6 +192,24 @@ class Store:
     def delete_session(self, token_hash):
         with self.lock, self.db:
             self.db.execute("DELETE FROM sessions WHERE token_hash=?", (token_hash,))
+
+    def request_reset(self, name):
+        """A user says they forgot the password. Only an existing enabled account is recorded (the caller shows the same page
+        either way, so the form does not reveal which names exist). One open request per account."""
+        with self.lock, self.db:
+            u = self.db.execute("SELECT name FROM users WHERE name=? AND disabled=0", (name,)).fetchone()
+            if not u or self.db.execute("SELECT 1 FROM reset_requests WHERE user=? AND done IS NULL", (name,)).fetchone():
+                return False
+            self.db.execute("INSERT INTO reset_requests(user, at) VALUES (?,?)", (name, now()))
+            return True
+
+    def open_reset_requests(self):
+        with self.lock:
+            return [dict(r) for r in self.db.execute("SELECT id, user, at FROM reset_requests WHERE done IS NULL ORDER BY id")]
+
+    def close_reset_requests(self, name):
+        with self.lock, self.db:
+            self.db.execute("UPDATE reset_requests SET done=? WHERE user=? AND done IS NULL", (now(), name))
 
     def create_reset(self, token_hash, user, minutes):
         """A single-use password reset. Older unused resets of the same account stop working."""

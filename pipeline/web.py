@@ -539,6 +539,7 @@ border-radius:10px;padding:8px 12px;font-size:13.5px}.steps b{display:block;font
 pre{background:#f8f9fb;border:1px solid var(--line);border-radius:8px;padding:10px;overflow:auto;white-space:pre-wrap;font:12.5px/1.5 Consolas,monospace}
 details summary{cursor:pointer;color:var(--brand);margin:6px 0}code{font:12.5px Consolas,monospace;background:#f2f4f7;border-radius:4px;padding:1px 5px}
 .foot{max-width:1120px;margin:auto;padding:0 20px 30px;color:var(--muted);font-size:12.5px}
+.err{background:#fef3f2;border:1px solid #fda29b;color:#b42318;border-radius:10px;padding:10px 14px;margin:12px 0;font-weight:600}
 form.inline{display:inline}.banner{background:var(--amberbg);border:1px solid #fedf89;border-radius:10px;padding:10px 14px;margin:12px 0}
 .box{background:var(--bluebg);border:1px solid #c7d7fe;border-radius:10px;padding:10px 16px;margin:12px 0}
 .row{display:flex;gap:16px;flex-wrap:wrap;margin:10px 0}.row label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--muted)}
@@ -940,13 +941,28 @@ def history_page():
     return page("Lịch sử", body, active="/history")
 
 
-def login_page(nxt="/", msg=""):
-    msg += ('<p class=small>Quên mật khẩu: nhờ quản trị tạo liên kết đặt lại (không có thư điện tử trong hệ thống này).</p>')
+def login_page(nxt="/", msg="", name=""):
     body = ('<h1>Đăng nhập</h1>%s<div class=card><form method=post action="/login" data-wait="Đang kiểm tra…">'
-            '<input type=hidden name=next value="%s"><p><label>Tên đăng nhập<br><input name=name autocomplete=username required autofocus></label></p>'
-            '<p><label>Mật khẩu<br><input name=password type=password autocomplete=current-password required></label></p>'
-            '<p><button>Đăng nhập</button></p></form></div>') % (msg, E(nxt))
+            '<input type=hidden name=next value="%s"><p><label>Tên đăng nhập<br><input name=name value="%s" autocomplete=username required %s></label></p>'
+            '<p><label>Mật khẩu<br><input name=password type=password autocomplete=current-password required %s></label></p>'
+            '<p><button>Đăng nhập</button> &nbsp; <a href="/forgot">Quên mật khẩu?</a></p></form></div>') % (
+        msg, E(nxt), E(name), "" if name else "autofocus", "autofocus" if name else "")
     return page("Đăng nhập", body)
+
+
+def forgot_page(msg=""):
+    body = ('<h1>Quên mật khẩu</h1>%s<div class=card><p>Nhập tên đăng nhập. Quản trị sẽ thấy yêu cầu của bạn và gửi liên kết đặt lại '
+            'mật khẩu (dùng một lần, hết hạn sau 60 phút). Hệ thống này không gửi thư điện tử.</p>'
+            '<form method=post action="/forgot"><p><label>Tên đăng nhập<br><input name=name autocomplete=username required autofocus></label></p>'
+            '<p><button>Gửi yêu cầu</button> &nbsp; <a href="/login">Quay lại đăng nhập</a></p></form></div>') % msg
+    return page("Quên mật khẩu", body)
+
+
+def reset_link_page(name, url):
+    body = ('<h1>Liên kết đặt lại mật khẩu</h1><div class=card><p>Gửi liên kết này cho <b>%s</b> (qua kênh bạn tin cậy). Liên kết dùng một '
+            'lần, hết hạn sau 60 phút, và <b>chỉ hiện một lần này</b>.</p><p><input value="%s" readonly style="width:100%%" onclick="this.select()"></p>'
+            '<p><a href="/admin">← Quay lại Quản trị</a></p></div>') % (E(name), E(url))
+    return page("Liên kết đặt lại", body, active="/admin")
 
 
 def password_form(action, hidden, extra_top, msg, button):
@@ -977,7 +993,11 @@ def admin_page():
         for x in st.users())
     logs = "".join("<tr><td class=small>%s</td><td>%s</td><td>%s</td><td>%s</td><td class=small>%s</td></tr>" % (
         E(a["at"]), E(a["user"] or ""), E(a["action"]), E(a["target"] or ""), E(a["detail"] or "")) for a in st.recent_audit())
-    body = ("<h1>Quản trị</h1><div class=card><h2>Tài khoản</h2><table><tr><th>Tên đăng nhập</th><th>Tên hiển thị</th><th>Vai</th>"
+    reqs = "".join('<tr><td>%s</td><td class=small>%s</td><td><form method=post action="/admin/reset" class=inline>'
+                   '<input type=hidden name=name value="%s"><button>Tạo liên kết đặt lại</button></form></td></tr>' % (E(r["user"]), E(r["at"]), E(r["user"]))
+                   for r in st.open_reset_requests())
+    body = ("<h1>Quản trị</h1>" + ('<div class=banner><b>Yêu cầu đặt lại mật khẩu đang chờ</b><table><tr><th>Tài khoản</th><th>Lúc</th><th></th></tr>%s</table></div>' % reqs if reqs else "")
+            + "<div class=card><h2>Tài khoản</h2><table><tr><th>Tên đăng nhập</th><th>Tên hiển thị</th><th>Vai</th>"
             "<th>Trạng thái</th><th>Tạo lúc</th></tr>%s</table><p class=small>Tạo, đổi mật khẩu, khóa tài khoản: "
             "<code>python pipeline/auth.py</code> trên máy chủ (không làm qua web).</p></div>"
             "<div class=card><h2>Nhật ký thao tác (100 gần nhất)</h2><table><tr><th>Lúc</th><th>Ai</th><th>Việc</th><th>Đối tượng</th>"
@@ -1423,7 +1443,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def gate(self, method, path):
         """Answers and returns True when the request may not go on (login needed or role too low)."""
-        if path in ("/login", "/reset") or (path == "/healthz" and method == "GET") or (path == "/logout" and method == "POST"):
+        if path in ("/login", "/reset", "/forgot") or (path == "/healthz" and method == "GET") or (path == "/logout" and method == "POST"):
             return False
         if self.user is None:
             nxt = self.path if method == "GET" else "/"
@@ -1443,17 +1463,45 @@ class Handler(BaseHTTPRequestHandler):
         keys = ("user:" + name.lower(), "ip:" + self.client_address[0])
         if LIMITER.blocked(*keys):
             get_store().audit(name, "login-blocked", self.client_address[0], None)
-            return self.send_html(login_page(nxt, "<p class=bad>Sai quá nhiều lần. Thử lại sau 15 phút.</p>"), 429)
+            return self.send_html(login_page(nxt, "<div class=err>Sai quá nhiều lần: tài khoản này tạm khóa đăng nhập 15 phút. "
+                                                  "Cần giúp thì bấm «Quên mật khẩu?».</div>", name), 429)
         u = AU.check_login(get_store(), name, f.get("password") or "")
         if u is None:
             LIMITER.fail(*keys)
             get_store().audit(name, "login-fail", self.client_address[0], None)
-            return self.send_html(login_page(nxt, "<p class=bad>Sai tên đăng nhập hoặc mật khẩu.</p>"), 401)
+            left = LIMITER.remaining(*keys)
+            return self.send_html(login_page(nxt, '<div class=err>Sai tên đăng nhập hoặc mật khẩu. %s</div>' % (
+                "Còn %d lần thử trước khi bị khóa 15 phút." % left if left else "Đã hết lượt thử: tạm khóa 15 phút."), name), 401)
         LIMITER.clear(*keys)
         tok = AU.new_token()
         get_store().create_session(AU.token_hash(tok), u["name"], SESSION_HOURS)
         get_store().audit(u["name"], "login", self.client_address[0], None)
         self.redirect(nxt, self.session_cookie(tok, SESSION_HOURS * 3600))
+
+    def do_forgot(self):
+        """Records «I forgot my password» for the administrator. The answer is the same whether or not the name exists."""
+        f = self.form()
+        name, ip = (f.get("name") or "").strip(), "req:" + self.client_address[0]
+        if LIMITER.blocked(ip):
+            return self.send_html(forgot_page("<div class=err>Quá nhiều yêu cầu. Thử lại sau 15 phút.</div>"), 429)
+        LIMITER.fail(ip)   # a few requests per address per window, whatever the name
+        if re.fullmatch(r"[A-Za-z0-9._-]{1,40}", name) and get_store().request_reset(name):
+            get_store().audit(name, "reset-requested", self.client_address[0], None)
+        self.send_html(forgot_page("<div class=ok><b>Đã ghi nhận.</b> Nếu tên đăng nhập có thật, quản trị sẽ thấy yêu cầu và gửi liên kết "
+                                   "đặt lại cho bạn. Liên hệ quản trị nếu cần gấp.</div>"))
+
+    def do_admin_reset(self):
+        """The administrator makes the one-time link for an account (shown once, never stored in clear)."""
+        name = (self.form().get("name") or "").strip()
+        if not get_store().user(name):
+            return self.send_html(admin_page(), 404)
+        tok = AU.new_token()
+        get_store().create_reset(AU.token_hash(tok), name, 60)
+        get_store().close_reset_requests(name)
+        audit("reset-link-made", name, "60 phút")
+        host = self.headers.get("Host", "127.0.0.1")
+        scheme = "https" if SECURE_COOKIES else "http"
+        self.send_html(reset_link_page(name, "%s://%s/reset?token=%s" % (scheme, host, tok)))
 
     def do_reset(self):
         """Sets a new password from a one-time link made by the administrator (`auth.py reset NAME`)."""
@@ -1567,6 +1615,8 @@ class Handler(BaseHTTPRequestHandler):
         if p == "/login":
             done = "<p class=ok>Đã đặt mật khẩu mới. Hãy đăng nhập.</p>" if "done" in q else ""
             return self.send_html(login_page(AU.safe_next(q.get("next", ["/"])[0]), done))
+        if p == "/forgot":
+            return self.send_html(forgot_page())
         if p == "/reset":
             tok = q.get("token", [""])[0]
             if not get_store().reset_user(AU.token_hash(tok)):
@@ -1640,6 +1690,10 @@ class Handler(BaseHTTPRequestHandler):
             return self.do_logout()
         if p == "/reset":
             return self.do_reset()
+        if p == "/forgot":
+            return self.do_forgot()
+        if p == "/admin/reset":
+            return self.do_admin_reset()
         if p == "/account":
             return self.do_account()
         m = re.match(r"^/ask/([\w-]+)/words$", p)

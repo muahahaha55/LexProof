@@ -469,9 +469,9 @@ python pipeline/web.py --host 0.0.0.0 --allow-remote --allow-host ten-may-hoac-i
 ```
 
 Mở ra mạng chưa có HTTPS thì mật khẩu đi qua mạng không mã hóa: đặt sau một reverse proxy có HTTPS rồi thêm `--secure-cookies`.
-Đổi mật khẩu, khóa tài khoản: `python pipeline/auth.py passwd|disable|enable TEN`; xem tài khoản: `list`. **Người dùng quên mật khẩu**: quản
-trị chạy `python pipeline/auth.py reset TEN`, gửi đường dẫn `/reset?token=…` in ra (thêm địa chỉ trang web phía trước); liên kết dùng một
-lần, hết hạn sau 60 phút. Người đang đăng nhập tự đổi mật khẩu ở mục **Tài khoản**. Nhật ký thao tác ở
+Đổi mật khẩu, khóa tài khoản: `python pipeline/auth.py passwd|disable|enable TEN`; xem tài khoản: `list`. **Người dùng quên mật khẩu**: bấm «Quên mật khẩu?» ở trang
+đăng nhập; yêu cầu hiện ở trang Quản trị, quản trị bấm «Tạo liên kết đặt lại» (hoặc chạy `python pipeline/auth.py reset TEN`) rồi gửi
+liên kết cho người dùng; liên kết dùng một lần, hết hạn sau 60 phút. Người đang đăng nhập tự đổi mật khẩu ở mục **Tài khoản**. Nhật ký thao tác ở
 trang **Quản trị**. Câu hỏi của mỗi người tự xóa sau 90 ngày (`--retention-days`).
 
 ### Cập nhật khi repo có bản mới

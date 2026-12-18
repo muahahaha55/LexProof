@@ -229,6 +229,31 @@ class ServerTests(unittest.TestCase):
         self.assertEqual(self.req("/login", {"name": "hoi", "password": PW}, headers={"Origin": "null"})[0], 403)
         self.assertIn("same-origin", self.req("/login")[1]["Referrer-Policy"])
 
+    def test_wrong_password_is_explained_and_forgot_password_goes_to_the_admin(self):
+        W.STORE.create_user("lang", "Người lãng", "ask", AU.hash_password(PW))
+        code, _, body = self.req("/login", {"name": "lang", "password": "sai-mat-khau-1"})
+        self.assertEqual(code, 401)
+        self.assertIn("Sai tên đăng nhập hoặc mật khẩu", body)
+        self.assertIn("Còn 2 lần", body)                          # 3 allowed in this server, one used
+        self.assertIn('value="lang"', body)                       # the name is kept, only the password is retyped
+        self.assertIn('href="/forgot"', body)                     # the button is there
+        # forgot password: same page for a real and a made-up name; only the real one reaches the admin
+        a = self.req("/forgot", {"name": "lang"})
+        b = self.req("/forgot", {"name": "khong-co-that"})
+        self.assertEqual(a[0], 200)
+        self.assertEqual(a[2], b[2])
+        adm = self.cookie_of("quan")
+        page = self.req("/admin", cookie=adm)[2]
+        self.assertIn("Yêu cầu đặt lại mật khẩu đang chờ", page)
+        self.assertIn(">lang<", page)
+        self.assertNotIn("khong-co-that</td>", page)
+        code, _, link = self.req("/admin/reset", {"name": "lang"}, cookie=adm)
+        self.assertEqual(code, 200)
+        tok = link.split("/reset?token=")[1].split('"')[0]
+        self.assertEqual(self.req("/reset?token=" + tok)[0], 200)   # the link works
+        self.assertNotIn("Yêu cầu đặt lại mật khẩu đang chờ", self.req("/admin", cookie=adm)[2])
+        self.assertEqual(self.req("/admin/reset", {"name": "lang"}, cookie=self.cookie_of("hoi"))[0], 403)   # not for non-admins
+
     def test_menu_follows_the_role(self):
         ask, rev = self.cookie_of("hoi"), self.cookie_of("duyet")
         self.assertNotIn('href="/docs"', self.req("/help", cookie=ask)[2])

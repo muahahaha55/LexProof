@@ -2959,6 +2959,14 @@ tên người duyệt), lịch sử câu hỏi ai cũng xem được và giữ m
     tài khoản bị kết thúc, và việc thử liên kết sai bị giới hạn theo địa chỉ như đăng nhập sai. Người đang đăng nhập đổi mật khẩu
     ở trang **Tài khoản** (phải nhập mật khẩu hiện tại; các phiên khác bị đăng xuất, phiên đang dùng được cấp mã mới). Cả hai
     việc đều vào nhật ký. Tự phục vụ qua thư điện tử cần máy chủ gửi thư; chưa làm.
+12. **Nút «Quên mật khẩu?» và thông báo sai mật khẩu** (bổ sung 2026-12-19, sau lần dùng thử đầu). Trang đăng nhập có liên kết «Quên
+    mật khẩu?» tới `/forgot`: người dùng nhập tên đăng nhập, yêu cầu hiện ở trang Quản trị («Yêu cầu đặt lại mật khẩu đang chờ»),
+    quản trị bấm «Tạo liên kết đặt lại» để nhận liên kết dùng một lần (hiện một lần duy nhất, gửi cho người dùng bằng kênh riêng).
+    Trang trả lời giống hệt dù tên có thật hay không, và giới hạn số yêu cầu mỗi địa chỉ, nên không dò được tên tài khoản. Sai mật
+    khẩu thì trang báo trong khung đỏ, giữ lại tên đã gõ và nói còn bao nhiêu lần thử trước khi khóa 15 phút.
+13. **Lỗi `Origin: null` khi đăng nhập** (cùng ngày): header `Referrer-Policy: no-referrer` khiến trình duyệt gửi `Origin: null` cho
+    biểu mẫu cùng trang, và kiểm tra CSRF từ chối đăng nhập. Nay đặt `same-origin`, và `null` chỉ được nhận khi trình duyệt báo
+    `Sec-Fetch-Site: same-origin`.
 
 ### Hệ quả
 

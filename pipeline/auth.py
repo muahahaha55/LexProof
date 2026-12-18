@@ -112,6 +112,11 @@ class LoginLimiter:
         self.fails[key] = [t for t in self.fails.get(key, []) if t > cut]
         return self.fails[key]
 
+    def remaining(self, *keys):
+        """Attempts left before the first of `keys` is blocked."""
+        with self.lock:
+            return max(0, self.max - max(len(self._recent(k)) for k in keys))
+
     def blocked(self, *keys):
         with self.lock:
             return any(len(self._recent(k)) >= self.max for k in keys)
