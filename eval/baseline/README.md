@@ -76,8 +76,14 @@ và `results-chatgpt-2026-12-17.md` không đổi, và chỉ được đọc là
     kèm PDF giảm nhưng không loại bỏ khả năng này. Baseline trả lời tình huống, công cụ có thêm định lý «không bỏ sót xung đột»: hai thứ không
     so được ở điểm này.
 
-### Việc mã còn lại (chưa làm)
+### Mã cho v2 (xong 2026-12-19)
 
-- `build.py`: sinh từ một bảng nhãn; nhận bộ ca của `eval/law91-cases/`.
-- `score.py`: thêm khoảng Wilson, McNemar chính xác, chia theo loại ca, nhãn đa số, đọc đáp án chuẩn thay cho cột «Mã hóa».
-- Thư mục `answers/raw/`.
+- `labels.py`: đọc bảng nhãn từ `docs/review/huong-dan-gan-nhan.md`; phiếu mù và câu lệnh in cùng chữ (chỉ thay tên luật). Bảng đổi
+  dạng hoặc thiếu nhãn thì dừng.
+- `eval/law91-cases/build.py freeze` sinh `prompt-law91.txt` từ bộ ca đã đóng băng. `build.py` của thư mục này và `prompt-law44.txt`
+  giữ nguyên để không đổi hash của v1.
+- `stats.py`: khoảng Wilson, McNemar chính xác, Cohen và Fleiss kappa, nhãn đa số.
+- `score.py`: thêm bộ `law91` (chỉ số chính, phụ (a) (b) (c), theo loại ca, cặp P, ca thời hạn, mơ hồ chấm riêng) và `--compare`.
+  Đầu ra cho bộ Law 44 không đổi.
+- `answers/raw/`: chỗ lưu bản thô.
+- Kiểm thử: `pipeline/tests/test_law91cases.py`.

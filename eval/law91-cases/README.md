@@ -77,7 +77,8 @@ Câu in đầu phiếu để người gán nhãn và mô hình đọc cùng mộ
 - Tình huống không nói có văn bản pháp luật khác quy định riêng thì coi như không có.
 - Mọi sự kiện không nêu mà không có mặc định ở trên thì **không được hỏi**; ca phải nêu đủ.
 
-Hai việc phải xong trước khi in phiếu: (a) Phong hoặc người học luật đối chiếu từng giả định với chữ luật; (b) `docs/review/huong-dan-gan-nhan.md` hiện viết cho Luật 44, cần thêm phụ lục cho Luật 91 (cùng bảng nhãn, cùng định nghĩa «được phép» và «không điều chỉnh»).
+`build.py freeze` in **mọi gạch đầu dòng** của mục này lên phiếu và câu lệnh, và từ chối đóng băng cho tới khi mục này có một dòng
+`Đã xác nhận: <ai>, <ngày>` (đặt trước tiêu đề mục sau). Hai việc phải xong trước khi in phiếu: (a) Phong hoặc người học luật đối chiếu từng giả định với chữ luật; (b) `docs/review/huong-dan-gan-nhan.md` hiện viết cho Luật 44, cần thêm phụ lục cho Luật 91 (cùng bảng nhãn, cùng định nghĩa «được phép» và «không điều chỉnh»).
 
 ## Gán nhãn
 
@@ -102,6 +103,17 @@ Hai việc phải xong trước khi in phiếu: (a) Phong hoặc người học 
 - Cặp P: tỉ lệ cặp mà hệ thống đúng **cả hai** ca.
 - Ca nào sai thì ghi nguyên nhân (mã hóa sai điều kiện, thiếu norm, ngoài phạm vi, đáp án chuẩn đáng ngờ). Sửa mã hóa theo ca sai là được phép, nhưng ca đó chuyển sang tập phát triển và số báo cáo ghi rõ «trước sửa» và «sau sửa».
 
+## Công cụ
+
+Ca viết vào `cases.md` (mẫu khối ở đầu tệp). Trong lúc viết: `python eval/law91-cases/build.py check` liệt kê lỗi và ô còn thiếu
+của từng nhóm. Đủ 60 ca, ≥ 24 ca thật, giả định đã xác nhận: `python eval/law91-cases/build.py freeze "<ghi chú>"`. Từ đó `cases.md`
+không được sửa: `check`, `freeze` và `score.py` đều từ chối khi hash khác `RECORD.md`.
+
+Đáp án chuẩn, sau khi hai người nộp và thảo luận: `gold.json`, dạng `{"<mã ca>": {"p1": "<nhãn đầu P1>", "p2": "<nhãn đầu P2>",
+"chuan": "<nhãn sau thảo luận>" | null}}`; `null` là ca `mơ hồ`. Chấm baseline: `python eval/baseline/score.py
+eval/baseline/answers/<mô hình>-law91-<ngày>-run{1,2,3}.json`; so hai hệ thống: `score.py --compare A.json B.json`.
+Kết quả của hệ thống được chấm cùng cách khi đổi sang cùng dạng JSON (việc của bước mã hóa).
+
 ## Việc cần làm (chưa làm)
 
 | Việc | Ai |
@@ -109,5 +121,5 @@ Hai việc phải xong trước khi in phiếu: (a) Phong hoặc người học 
 | Xác nhận «Giả định chung» với chữ luật | Phong hoặc người học luật |
 | Phụ lục Luật 91 cho `huong-dan-gan-nhan.md` | AI soạn, người duyệt |
 | Viết 60 ca theo bảng trên | Phương (AI hỗ trợ kiểm bao phủ theo bảng, không viết thay phần tình huống thật) |
-| `build.py` cho bộ này (sinh phiếu mù, kiểm lọt số điều, ghi sha256 vào `RECORD.md`), tách từ `eval/law44-cases/build.py` | AI, sau khi có ca |
+| ~~`build.py`~~ xong 2026-12-19: `check` (kiểm trường, số chữ, lộ số điều, cặp, bao phủ theo bảng) và `freeze` (phiếu `phieu/P1.md`, `P2.md`, câu lệnh `eval/baseline/prompt-law91.txt`, sha256 vào `RECORD.md`) | AI |
 | Tìm hai người gán nhãn độc lập | Phương (việc P1, P2 trong `docs/roadmap.md#plan`) |
