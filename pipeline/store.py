@@ -247,10 +247,16 @@ class Store:
             r = self.db.execute("SELECT result FROM answers WHERE key=?", (key,)).fetchone()
         return json.loads(r["result"]) if r else None
 
+    MAX_ANSWERS = 50000   # cached answers kept; past that the oldest go (a miss only costs one Lean run)
+
     def save_answer(self, key, module, result):
         with self.lock, self.db:
             self.db.execute("INSERT OR REPLACE INTO answers(key, module, result, created) VALUES (?,?,?,?)",
                             (key, module, json.dumps(result, ensure_ascii=False), now()))
+            n = self.db.execute("SELECT COUNT(*) FROM answers").fetchone()[0]
+            if n > self.MAX_ANSWERS:
+                self.db.execute("DELETE FROM answers WHERE key IN (SELECT key FROM answers ORDER BY created, rowid LIMIT ?)",
+                                (n - self.MAX_ANSWERS,))
 
     # ---------------------------------------------------------------- backup
 

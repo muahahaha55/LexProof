@@ -290,6 +290,60 @@ class HardeningTests(unittest.TestCase):
         finally:
             W.SLOT_WAIT = old
 
+    def test_bad_question_refused_before_lean(self):
+        old = W.ASK.ask_many
+
+        def no_lean(mod, qs):
+            raise AssertionError("Lean must not run for an invalid question")
+        W.ASK.ask_many = no_lean
+        try:
+            for form in ({"act": "uong_ruou_bia", "s:khong_co_that": "x"},
+                         {"act": "uong_ruou_bia", "s:tuoi_nguoi_uong": "200 tuổi"},
+                         {"act": "uong_ruou_bia", "clause": "x\" ++ IO.Process.run"}):
+                out = W.ask_post("law44", form)
+                self.assertIn("Câu hỏi không hợp lệ, chưa chạy Lean", out)
+            with self.assertRaises(W.RequestRefused):
+                W.ask_post("law44", {"act": "khong_co_hanh_vi"})
+        finally:
+            W.ASK.ask_many = old
+
+    def test_new_questions_are_rate_limited_per_account(self):
+        old = (W.AUTH_REQUIRED, W.ASK_RATE, W.ASK_LIMITER, W.STORE, W.ASK.ask_many)
+        d = tempfile.mkdtemp()
+        W.STORE = W.ST.Store(os.path.join(d, "t.db"))
+        W.AUTH_REQUIRED, W.ASK_RATE, W.ASK_LIMITER = True, 2, W.AU.LoginLimiter(max_fails=2, window=60)
+        W.ASK.ask_many = lambda mod, qs: [{"answer": {"kind": "unknown", "missing": []}, "scope": {"kind": "inScope"}}]
+        W.CTX.user = {"name": "an", "display": "An", "role": "ask"}
+        try:
+            for i in range(2):
+                W.answer("law44", {"act": "a", "situation": {"x": str(i)}, "params": {}, "clause": None})
+            W.answer("law44", {"act": "a", "situation": {"x": "0"}, "params": {}, "clause": None})   # cached: not counted
+            with self.assertRaises(W.RateLimited):
+                W.answer("law44", {"act": "a", "situation": {"x": "9"}, "params": {}, "clause": None})
+        finally:
+            W.CTX.user = None
+            W.STORE.close()
+            W.AUTH_REQUIRED, W.ASK_RATE, W.ASK_LIMITER, W.STORE, W.ASK.ask_many = old
+            shutil.rmtree(d, ignore_errors=True)
+
+    def test_connection_cap_and_timeout(self):
+        import socket
+        self.assertEqual(W.Handler.timeout, W.CONN_TIMEOUT)
+        srv = W.Server(("127.0.0.1", 0), W.Handler, max_connections=1)
+        th = __import__("threading").Thread(target=srv.serve_forever, daemon=True)
+        th.start()
+        try:
+            hold = socket.create_connection(srv.server_address)     # holds the only slot (sends nothing)
+            __import__("time").sleep(0.3)
+            other = socket.create_connection(srv.server_address)
+            other.settimeout(5)
+            self.assertIn(b"503", other.recv(200))
+            other.close()
+            hold.close()
+        finally:
+            srv.shutdown()
+            srv.server_close()
+
     def test_security_headers(self):
         h = W.Handler.__new__(W.Handler)
         h.wfile, h.request_version, h.requestline = io.BytesIO(), "HTTP/1.1", "GET / HTTP/1.1"

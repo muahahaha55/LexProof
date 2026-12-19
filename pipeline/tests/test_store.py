@@ -77,6 +77,16 @@ class StoreTests(unittest.TestCase):
         self.assertTrue(st.ok())
         st.close()
 
+    def test_answer_cache_is_bounded(self):
+        st = ST.Store(self.path)
+        st.MAX_ANSWERS = 3
+        for i in range(5):
+            st.save_answer("k%d" % i, "m", {"i": i})
+        self.assertIsNone(st.cached_answer("k0"))
+        self.assertIsNone(st.cached_answer("k1"))
+        self.assertEqual(st.cached_answer("k4"), {"i": 4})
+        st.close()
+
     def test_answer_cache_and_backup(self):
         st = ST.Store(self.path)
         self.assertIsNone(st.cached_answer("k"))

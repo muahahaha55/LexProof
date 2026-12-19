@@ -2916,6 +2916,21 @@ câu hỏi, lỗi chỉ in ra cửa sổ. Người phụ trách dự án muốn 
     UTF-8); mọi trang có header `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Content-Security-Policy`.
 13. **Đo tải**: `eval/load/loadtest.py`, kết quả cạnh script.
 
+### Bổ sung 2026-12-19: chống làm nghẽn, chia công bằng, đo tài nguyên
+
+14. **Câu hỏi được kiểm bằng Python trước khi chạy Lean**: hành vi, tên sự kiện và giá trị phải có trong bảng atom đã duyệt, khoản
+    phải có dạng «Điều N …» (tối đa 80 ký tự). Sai thì từ chối ngay, không tốn một lần chạy Lean (trước đó một câu sai tốn khoảng
+    5 giây Lean chỉ để báo «không khớp»). Thử chèn mã Lean gọi lệnh hệ thống vào ô sự kiện và ô khoản: bị coi là dữ liệu.
+15. **Giới hạn kết nối**: tối đa `--max-connections` (mặc định 64) kết nối cùng lúc, quá thì trả 503 ngay mà không mở luồng; mỗi
+    kết nối phải gửi xong yêu cầu trong 30 giây (chặn kiểu «slowloris»).
+16. **Chia công bằng**: khi bật đăng nhập, mỗi tài khoản tối đa `--ask-rate` (mặc định 20) câu hỏi mới mỗi phút; câu lấy từ bộ nhớ
+    đệm không tính. Quá thì trả 429.
+17. **Bộ nhớ đệm có giới hạn**: tối đa 50 000 câu trả lời, quá thì xóa câu cũ nhất.
+18. **Đo tài nguyên**: một lần hỏi là một tiến trình Lean khoảng 280 MB, khoảng 4,3 giây. Máy dev (14 nhân, 20 luồng, 16 GB) với 6
+    chỗ Lean: 16 câu hỏi mới cùng lúc xong trong 11,7 giây (với 2 chỗ: 35,7 giây), tức khoảng 80 câu mới mỗi phút
+    (`eval/load/results-2026-12-19-slots6.md`). Mặc định `--lean-slots` nay là một phần ba số luồng CPU, trong khoảng 2 đến 6;
+    nút thắt là CPU, không phải RAM.
+
 <a id="adr-0042"></a>
 
 ## ADR-0042: Tài khoản, vai trò, nhật ký thao tác và thời hạn giữ câu hỏi cho web

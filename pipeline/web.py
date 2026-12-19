@@ -73,6 +73,11 @@ SECURITY_HEADERS = {
     "X-Content-Type-Options": "nosniff", "X-Frame-Options": "DENY", "Referrer-Policy": "same-origin",
     "Content-Security-Policy": "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; "
                                "img-src 'self' data:; frame-ancestors 'none'; form-action 'self'"}
+MAX_CONNECTIONS = 64                  # HTTP connections served at once; more get 503 at once (main: --max-connections)
+CONN_TIMEOUT = 30                     # seconds a client may take to send its request (slow clients, «slowloris»)
+ASK_RATE = 20                         # new questions (not from the cache) per account per minute, when login is on
+ASK_LIMITER = AU.LoginLimiter(max_fails=ASK_RATE, window=60)
+CLAUSE_RE = re.compile(r"^Điều \d+[^\n]{0,80}$")
 MAX_DOCX_XML = 50 * 1024 * 1024               # uncompressed word/document.xml larger than this: refused (zip bomb)
 MIN_LETTERS = 500                     # fewer letters than this in the extracted text: a scanned PDF, refused
 
@@ -1069,6 +1074,11 @@ def answer(mod, q):
     hit = st.cached_answer(key)
     if hit is not None:
         return hit, fp[:12]
+    if AUTH_REQUIRED and ASK_RATE:   # fairness: one account cannot take every Lean slot with new questions
+        k = "ask:" + actor()
+        if ASK_LIMITER.blocked(k):
+            raise RateLimited("tài khoản này đã hỏi %d câu mới trong một phút; câu đã hỏi rồi vẫn trả lời ngay" % ASK_RATE)
+        ASK_LIMITER.fail(k)
     with slot(LEAN_SLOTS, "Lean"):
         res = ASK.ask_many(mod, [q])[0]
     st.save_answer(key, mod, res)
@@ -1264,15 +1274,41 @@ def ask_words(mod, form):
     return ask_page(mod, ex["act"], q, extracted=ex, question=question, msg=msg)
 
 
+def question_problems(entry, chosen):
+    """Checks a question against the reviewed atom table in Python, before any Lean run: a made-up act, fact or value is
+    refused here at no cost instead of costing a Lean process (and cannot reach the generated Lean text)."""
+    atoms = {a["name"]: a for a in entry["atoms"]}
+    bad = []
+    for kind, bucket in (("situation", chosen["situation"]), ("parameter", chosen["params"])):
+        for k, v in bucket.items():
+            a = atoms.get(k)
+            if a is None or a["kind"] != kind:
+                bad.append("sự kiện «%s» không thuộc hành vi này" % k)
+            elif v not in a["labels"]:
+                bad.append("giá trị «%s» không có trong miền của «%s»" % (v, k))
+    if chosen["clause"] and not CLAUSE_RE.match(chosen["clause"]):
+        bad.append("khoản phải có dạng «Điều N …» (tối đa 80 ký tự sau số điều)")
+    return bad
+
+
+class RateLimited(Exception):
+    pass
+
+
 def ask_post(mod, form):
     act = form.get("act", "")
     mn = ask_menu(mod)
     entry = next((e for e in mn["acts"] if e["act"] == act), None)
     if entry is None:
-        raise ValueError("không có hành vi «%s»" % act)
+        raise RequestRefused(400, "không có hành vi «%s» trong module %s" % (act, mod))
     chosen = {"id": "Q", "act": act, "clause": (form.get("clause") or "").strip() or None,
               "situation": {k[2:]: v for k, v in form.items() if k.startswith("s:") and v},
               "params": {k[2:]: v for k, v in form.items() if k.startswith("p:") and v}}
+    bad = question_problems(entry, chosen)
+    if bad:
+        chosen["clause"] = chosen["clause"] or ""
+        return ask_page(mod, act, chosen, question=(form.get("question") or "").strip(),
+                        msg="<div class=err>Câu hỏi không hợp lệ, chưa chạy Lean: %s.</div>" % E("; ".join(bad)))
     q = json.loads(json.dumps(chosen))
     assumed = ASK.assume_normal(mod, entry, q) if form.get("assume_normal") and mod == "law44" else []
     try:
@@ -1411,7 +1447,36 @@ def check_request(headers, post):
             raise RequestRefused(403, "Từ chối: yêu cầu gửi từ trang khác (%s)." % origin)
 
 
+class Server(ThreadingHTTPServer):
+    """One thread per connection, but at most MAX_CONNECTIONS at once: past that the client gets 503 at once instead of a
+    thread. Each connection must send its request within CONN_TIMEOUT seconds (Handler.timeout)."""
+    daemon_threads = True
+
+    def __init__(self, addr, handler, max_connections=MAX_CONNECTIONS):
+        super().__init__(addr, handler)
+        self.slots = threading.BoundedSemaphore(max_connections)
+
+    def process_request(self, request, client_address):
+        if not self.slots.acquire(blocking=False):
+            LOG.warning("connection from %s refused: %d connections open", client_address[0], MAX_CONNECTIONS)
+            try:
+                request.sendall(b"HTTP/1.0 503 Service Unavailable\r\nContent-Type: text/plain; charset=utf-8\r\n"
+                                b"Retry-After: 30\r\nConnection: close\r\n\r\nMay chu dang qua tai, thu lai sau.\n")
+            except OSError:
+                pass
+            self.shutdown_request(request)
+            return
+        super().process_request(request, client_address)
+
+    def process_request_thread(self, request, client_address):
+        try:
+            super().process_request_thread(request, client_address)
+        finally:
+            self.slots.release()
+
+
 class Handler(BaseHTTPRequestHandler):
+    timeout = CONN_TIMEOUT
     def send_html(self, text, code=200):
         b = text.encode("utf-8")
         self.send_response(code)
@@ -1572,6 +1637,8 @@ class Handler(BaseHTTPRequestHandler):
         if isinstance(e, RequestRefused):
             LOG.warning("refused %s %s: %s", self.command, self.path, e.message)
             return self.send_html(page("Lỗi", "<p class=bad>%s</p>" % E(e.message)), e.code)
+        if isinstance(e, RateLimited):
+            return self.send_html(page("Chậm lại", "<div class=err>Hỏi nhanh quá: %s. Thử lại sau một phút.</div>" % E(str(e))), 429)
         if isinstance(e, ST.QueueFull):
             return self.send_html(page("Bận", "<p class=bad>Máy chủ đang bận: %s. Thử lại sau vài phút.</p>" % E(str(e))), 503)
         ref = uuid.uuid4().hex[:8]
@@ -1757,7 +1824,7 @@ def setup_logging(data_dir):
 
 
 def main(argv=None):
-    global WORK, STORE, LEAN_SLOTS, AUTH_REQUIRED, SECURE_COOKIES, SESSION_HOURS, RETENTION_DAYS
+    global WORK, STORE, LEAN_SLOTS, ASK_RATE, ASK_LIMITER, AUTH_REQUIRED, SECURE_COOKIES, SESSION_HOURS, RETENTION_DAYS
     env = os.environ.get
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--host", default=env("LEXPROOF_HOST", "127.0.0.1"))
@@ -1765,7 +1832,15 @@ def main(argv=None):
     ap.add_argument("--data-dir", default=env("LEXPROOF_DATA", WORK), help="work files, SQLite store and logs")
     ap.add_argument("--workers", type=int, default=int(env("LEXPROOF_WORKERS", "1")), help="background jobs at once")
     ap.add_argument("--max-queue", type=int, default=int(env("LEXPROOF_MAX_QUEUE", "8")), help="jobs allowed to wait")
-    ap.add_argument("--lean-slots", type=int, default=int(env("LEXPROOF_LEAN_SLOTS", "2")), help="questions computed at once")
+    ap.add_argument("--max-connections", type=int, default=int(env("LEXPROOF_MAX_CONNECTIONS", "64")),
+                    help="HTTP connections at once; more get 503")
+    ap.add_argument("--ask-rate", type=int, default=int(env("LEXPROOF_ASK_RATE", "20")),
+                    help="new questions per account per minute when login is on (0: no limit)")
+    # one question = one Lean process, about 280 MB and one core for about 4.5 s (measured 2026-12-19): by default a third
+    # of the logical processors, between 2 and 6
+    auto_slots = max(2, min(6, (os.cpu_count() or 2) // 3))
+    ap.add_argument("--lean-slots", type=int, default=int(env("LEXPROOF_LEAN_SLOTS", str(auto_slots))),
+                    help="questions computed at once (default: a third of the CPUs, 2 to 6)")
     ap.add_argument("--backup-hours", type=float, default=float(env("LEXPROOF_BACKUP_HOURS", "24")),
                     help="copy the store every N hours into backups/ (0: never)")
     ap.add_argument("--require-login", action="store_true", help="accounts needed even on 127.0.0.1 (always on for other hosts)")
@@ -1785,6 +1860,7 @@ def main(argv=None):
     setup_logging(WORK)
     STORE = ST.Store(os.path.join(WORK, "lexproof.db"), workers=a.workers, max_queue=a.max_queue)
     LEAN_SLOTS = threading.BoundedSemaphore(a.lean_slots)
+    ASK_RATE, ASK_LIMITER = a.ask_rate, AU.LoginLimiter(max_fails=max(1, a.ask_rate), window=60)
     AUTH_REQUIRED = a.require_login or a.host not in LOCAL_HOSTS
     SECURE_COOKIES, SESSION_HOURS, RETENTION_DAYS = a.secure_cookies, a.session_hours, a.retention_days
     if AUTH_REQUIRED and not any(u["role"] == "admin" and not u["disabled"] for u in STORE.users()):
@@ -1809,8 +1885,7 @@ def main(argv=None):
                 LOG.error("backup failed", exc_info=True)
             time.sleep(a.backup_hours * 3600)
     threading.Thread(target=backups, daemon=True).start()
-    srv = ThreadingHTTPServer((a.host, a.port), Handler)
-    srv.daemon_threads = True
+    srv = Server((a.host, a.port), Handler, max_connections=a.max_connections)
 
     def warm():   # the reading data needs one Lean run per module (about 25 s): do it before the first visitor asks
         for name in readable_modules():
