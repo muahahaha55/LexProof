@@ -288,6 +288,59 @@ giảm số cặp; kiểm theo cặp chỉ trên các atom cặp đó đọc (`P
 chi phí không còn phụ thuộc atom không liên quan. Số đo và giới hạn: N8 trong
 [requirements.md](requirements.md); thí nghiệm: [experiments.md#situation-model-experiment](experiments.md#situation-model-experiment).
 
+#### 7.5 Model mở Qwen3.5-9B: giá trị, năng lực, giới hạn
+
+Qwen3.5-9B (Ollama, lượng tử hóa Q4_K_M, chạy trên máy phát triển) nằm ở Tier 2, bên **không tin cậy** của biên ở 7.1. Mọi đầu ra của nó đi qua
+bốn lớp trước khi thành kết luận: lược đồ JSON đóng, `translate.check`, người duyệt, kernel. Số đo dưới đây lấy từ
+[eval/localmodel/README.md](../eval/localmodel/README.md) (W2, lần 1 đến 11) và các phép đo ghi ở [roadmap.md#plan](roadmap.md#plan).
+
+**Giá trị.** Chạy trên máy nên câu hỏi và văn bản của người dùng không rời máy; không tốn tiền cho mỗi lần chạy, nên chạy lại và đo được;
+nhiệt độ 0 cho kết quả lặp lại. Ba việc nó làm có ích:
+
+1. *Đổi câu hỏi thành sự kiện* ([ADR-0040](decisions.md#adr-0040)). Nó chỉ chọn hành vi và nhãn trong bảng atom đã duyệt; người dùng xác nhận;
+   câu trả lời do kernel tính. Đo trên bộ câu hỏi thử (W4): hành vi đúng 14/20, sự kiện đúng 15/25, một chỗ sai hẳn. Sai ở đây dẫn tới
+   «không biết» hoặc người dùng sửa ở bước xác nhận, không dẫn tới một câu trả lời sai.
+2. *Soạn nháp norm cho người duyệt sửa.* Trên 15 điều đã duyệt của Luật 44 (lần 11): 15/15 điều ra JSON hợp lệ và qua `check`; nhãn bước 1 đúng
+   65/69 đơn vị; tính chất (cấm, bắt buộc, được phép) đúng 54/69, sáu điều khó nhất 15/20. Đây là bản nháp có cấu trúc đúng, chưa phải bản dịch đúng.
+3. *Chỉ chỗ đáng đọc kỹ.* Cho model trả lời hai lần, chỗ hai lần **quyết định khác nhau** (so chính xác bằng `semdiff`, không cần model chấm) bắt được
+   16/21 hành vi sai, và 16/20 chỗ bị đánh dấu là sai (14 điều có đủ hai câu trả lời; cả 15 điều thì 22/35 bị đánh dấu là sai, dưới dự đoán 70%).
+   Cảnh báo phủ định (`pipeline/polarity.py`) là mã, không dùng model.
+
+**Giới hạn đã đo.**
+
+| Điều | Số đo | Nghĩa |
+|---|---|---|
+| Điều kiện | Hành vi quyết định giống bản duyệt: 17/48 (lần 11); sáu điều đích 0/9. Tính chất tăng 50 → 54 mà hành vi quyết định giống giảm 20 → 17 | Model đoán đúng loại quy định nhưng sai **khi nào** nó áp dụng. Ví dụ Điều 16: bỏ bối cảnh «bán qua thương mại điện tử», cấm cả việc bán thường (15/32 tình huống khác) |
+| Norm giống bản duyệt | 20/77 chặt, 23/77 nới (lần 11) | Chênh phần lớn do cấp nguồn (model đặt ở khoản, bản duyệt tách nhánh) và 25 đơn vị có norm mà bản duyệt không có |
+| Ép ràng buộc không đủ | Lược đồ ép đúng cấu trúc (Điều 12 từ 1/9 lên 6/9) nhưng không ép được điều kiện | Thêm ràng buộc lược đồ cho 9B hết hiệu quả sau lần 11 |
+| Nhiệt độ cao | Mẫu 0,7: tính chất 38/69, hành vi giống 11/48 | Đa mẫu để bắt bất đồng là dùng được, nhưng từng mẫu kém bản nhiệt độ 0 |
+| Lỗi nhất quán | Bỏ sót 5 hành vi sai mà cả hai lần cùng sai | Bất đồng không thấy lỗi mà model **luôn** mắc; cần người |
+| Tốc độ | 103 phút cho 15 điều (lần 11). Luật 91: GPU bị giới hạn 10 W, khoảng 1,9 token/giây, 2/4 điều thử bị ngắt ở giới hạn 1 giờ | Văn bản dài không thực tế trên máy này |
+| Luật 91, Điều 11 | Cả 3 norm sai điều kiện khi đọc lại với chữ luật | Cùng kiểu lỗi với Luật 44, ở một luật chưa từng dùng để chỉnh |
+
+**Hai điều làm các con số trên lạc quan hoặc lệch.**
+
+- Đáp án của W2 là bản dịch **do Claude soạn rồi người duyệt chấp nhận**, không phải chân lý. «Khác bản duyệt» có thể là một cách đọc khác mà vẫn đúng;
+  và model Claude dễ «giống» hơn vì cùng văn phong.
+- 15 điều đo cũng là 15 điều dùng để chỉnh câu lệnh và lược đồ qua 11 lần. Số trên Luật 91 (chưa dùng để chỉnh) mới là số đáng tin hơn, nhưng
+  mới có một điều đọc lại với chữ luật (Điều 11) nên chưa đủ để nói gì về tỉ lệ.
+
+**Quy tắc dùng trong pipeline.**
+
+| Được dùng | Không dùng |
+|---|---|
+| Chuyển câu hỏi thành sự kiện, với bước xác nhận của người dùng | Đưa ra kết luận hay diễn giải pháp lý tự do |
+| Soạn nháp norm, luôn gắn «bản nháp, chưa duyệt» | Quyết định điều kiện, ngoại lệ hay cấp nguồn mà không có người duyệt từng norm |
+| Gắn cờ chỗ hai lần trả lời khác nhau để người duyệt đọc kỹ | Dùng bất đồng để **bỏ qua** những chỗ đồng thuận |
+| Cảnh báo phủ định, đọc lại norm bằng lời (mã, không phải model) | Làm cổng: cổng chỉ là người duyệt và kernel |
+
+**Khi nào đổi model.** Quyết định bằng số đo, không bằng cảm giác: chạy cùng cấu hình (bước 1 và `--cover`) trên 15 điều, ngưỡng đã ghi trước ở
+README W2 (≥ 12/15 qua `check` và ≥ 40/77 norm giống), rồi **phép đo quyết định là tỉ lệ norm người duyệt chấp nhận trên Luật 91/2025**, vì đáp án
+của 15 điều cũ thiên lệch như trên. Luật là văn bản công khai nên gọi API được (`data_collection: deny`, khóa chỉ qua biến môi trường); **không gửi** nhãn,
+đáp án chuẩn hay phiếu duyệt. Việc hỏi bằng lời (mục 1) vẫn nên ở 9B trên máy để dữ liệu người dùng không rời máy. Dữ liệu người duyệt sửa bản nháp,
+ghi kèm loại lỗi (phủ định, điều kiện, sai chủ thể, sai cấp nguồn), là thứ duy nhất có thể dùng để tinh chỉnh model sau này ([ADR-0039](decisions.md#adr-0039)),
+và cũng là bằng chứng chọn model.
+
 ### 8. Quyết định kiến trúc
 
 19 ADR theo khuôn MADR: [decisions.md#muc-luc](decisions.md#muc-luc).
